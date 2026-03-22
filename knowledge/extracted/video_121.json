@@ -1,0 +1,266 @@
+{
+  "video_id": 121,
+  "youtube_url": "https://www.youtube.com/watch?v=uZFKiMA3M1I",
+  "topics": [
+    "portfolio review",
+    "opening range breakouts and breakdowns",
+    "position sizing based on conviction",
+    "stop placement consistency",
+    "swing trading vs day trading account size thresholds",
+    "VWAP as key level",
+    "surfing the rising moving averages",
+    "car buying discussion"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "MRNA",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Short position, added when it lost VWAP, covering into weakness"
+    },
+    {
+      "ticker": "LVGO",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Good flag setup, watching for breakout, thinks it could go to 70+"
+    },
+    {
+      "ticker": "IMPH",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "loss",
+      "notes": "Bought, surfing rising 20-day, got stopped out"
+    },
+    {
+      "ticker": "FMC",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Either get stopped out or goes to 20+"
+    },
+    {
+      "ticker": "SHAK",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Surfing the rising 20 day moving average"
+    },
+    {
+      "ticker": "COUP",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Sold for tiny profit, not a great setup to begin with, too extended"
+    },
+    {
+      "ticker": "FSLY",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "New highs pre market"
+    },
+    {
+      "ticker": "VTIQ",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Sold some pre-market, surfing the rising 10 day"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Disappointing, expected 1000 but not moving fast enough"
+    },
+    {
+      "ticker": "DKNG",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Swing short, showing big relative weakness, target mid 30s"
+    },
+    {
+      "ticker": "IMPX",
+      "direction": "long",
+      "setup_type": "gap_and_go",
+      "outcome": "loss",
+      "notes": "Bought 150k shares, took $30k loss on intraday add, poor price action above VWAP"
+    },
+    {
+      "ticker": "SOXL",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Bought 5000 shares as semis getting stronger"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "loss",
+      "notes": "Bought 35k shares, took $38k loss on sudden crash, no hard stop"
+    },
+    {
+      "ticker": "SC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Surfing 10-day MA, hit new all-time highs"
+    },
+    {
+      "ticker": "PDD",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Almost at new highs, super strong"
+    },
+    {
+      "ticker": "CAR",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Shorted 35k shares, rejecting off 200-day MA, swing short"
+    },
+    {
+      "ticker": "TDOC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "watching",
+      "notes": "Good for tomorrow if it holds up"
+    },
+    {
+      "ticker": "SHOP",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "Interesting on short side if shows relative weakness, could have $100-150 fade"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Not every trade is created equal - there are once-a-week, once-a-month, and once-a-year opportunities. Size accordingly.",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "New traders should risk the same dollar amount on every trade. Once you get more experience, start betting more on higher conviction trades.",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Be very consistent with stops. If you start second-guessing yourself it will mess you up mentally.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Generally use low of day as stop when going long, and high of day as stop when going short.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When buying opening range highs, stop is at opening range lows. When shorting opening range lows, stop is at opening range highs.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Only use hard stops when the price is near the entry. Most of the time use mental stops.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Rarely have more than 20-25% of portfolio in any one stock overnight. Can go 30-50% intraday.",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If account is under $300-500k, keep day trading to compound faster. Transition to swing trading above that.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Those who hesitate won't be trading for long. When your stop is hit, get out immediately.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Can add to positions using 1-minute, 5-minute, and 60-minute opening range highs as different entry points.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The 1-minute opening range has a lower accuracy rate but the 5-minute and 60-minute have higher win rates with wider stops.",
+      "category": "entry",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "opening_range_breakout",
+      "description": "Buy on opening range high breakout with stop at opening range lows. Can use 1-min, 5-min, or 60-min timeframes for entries.",
+      "entry_criteria": "Stock takes out the high of the opening range candle on chosen timeframe",
+      "exit_criteria": "Stock takes out the low of the day (invalidates the breakout)",
+      "keywords": [
+        "opening range",
+        "ORH",
+        "ORL",
+        "breakout",
+        "1-minute",
+        "5-minute",
+        "60-minute"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "position_sizing",
+      "metric": "market_cap",
+      "threshold": "20-25%",
+      "operator": "max",
+      "direction": "maximum"
+    },
+    {
+      "setup_type": "account_transition",
+      "metric": "dollar_volume",
+      "threshold": "300000-500000",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "IMPX",
+      "setup_type": "gap_and_go",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Added 150k shares at 189 average, took $30k loss. Stock couldn't hold above VWAP - don't hold long stocks going down."
+    },
+    {
+      "ticker": "GBTC",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Bought 35k shares, planned to risk $10-12k but lost $38k due to no hard stop. Could have saved $15k with a hard stop."
+    },
+    {
+      "ticker": "COUP",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Sold for tiny profit. Entry wasn't great - good entry was in 160s. Extended stocks with bad entries should be cut quickly."
+    }
+  ],
+  "market_regime_notes": "One of the easiest markets ever traded. Everything is working. Know that when things are too good, pain is coming sooner rather than later. Being cautious - moving stops up, getting short exposure to prepare for rug pull. Don't want to sit 150% net long.",
+  "key_quotes": [
+    "Those who hesitate they won't be trading for long. You hesitate you die.",
+    "Not every trade is created equal. There are once-a-week opportunities, once-a-month opportunities, and once-a-year opportunities and you got to size accordingly.",
+    "It's very important to be very consistent with the stops because otherwise you're just gonna mess yourself up mentally and start second-guessing your decisions.",
+    "I always buy breakouts I never buy weakness. I buy strength and I short weakness. I don't like to fight with the market.",
+    "I figured out I'm not that smart figuring out where things are gonna go so I just wait for things to start moving in a direction and then I just go in the direction."
+  ],
+  "video_date": "2020-06-02",
+  "video_title": "Best swing trading market ever. Just activate autopilpot and all bad news gets absorbed",
+  "recap_num": 128
+}

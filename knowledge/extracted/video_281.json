@@ -1,0 +1,313 @@
+{
+  "video_id": 281,
+  "youtube_url": "https://www.youtube.com/watch?v=HprTJJp8yUY",
+  "topics": [
+    "earnings breakouts",
+    "episodic pivots",
+    "market regime",
+    "breakout vs EP distinction",
+    "broker selection",
+    "commission structure",
+    "liquidity vs volume distinction",
+    "silver setups"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "TTD",
+      "direction": "long",
+      "setup_type": "earnings_gap",
+      "outcome": "win",
+      "notes": "Very good breakout setup breaking out on earnings day; treated as regular breakout with earnings fuel; chased half size at 874; ideal entry was opening range highs"
+    },
+    {
+      "ticker": "ROKU",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Good earnings; getting extended; no setup on long side"
+    },
+    {
+      "ticker": "OLED",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Good setup surfing 50-day; flagging for months; but too thin"
+    },
+    {
+      "ticker": "DRAFTKINGS",
+      "direction": "watching",
+      "setup_type": "earnings_gap",
+      "outcome": "unknown",
+      "notes": "Potential EP candidate; breaking out of year-long base on earnings"
+    },
+    {
+      "ticker": "JMPP",
+      "direction": "watching",
+      "setup_type": "earnings_gap",
+      "outcome": "unknown",
+      "notes": "Waste product; gapped up and already fading - not an EP"
+    },
+    {
+      "ticker": "CME",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Broken below flag; already down 20%; still not close to 100-day; complete disaster"
+    },
+    {
+      "ticker": "CCIV",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Sold at first sign of weakness; up 500% in month; buying rumor sell news"
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "short",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Still short from 60s; covered some; still have 2/3 to 3/4 position; earnings Feb 25"
+    },
+    {
+      "ticker": "RIOT",
+      "direction": "short",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Still very strong; holding above 10 EMA on 60-min; watching for weakness"
+    },
+    {
+      "ticker": "MARA",
+      "direction": "short",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Lagging RIOT; weaker; near lows of day while RIOT holding"
+    },
+    {
+      "ticker": "SOS",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Might be shortable at VWAP and opening range lows"
+    },
+    {
+      "ticker": "HEQ",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Silver ETF; incredibly liquid despite low share volume; traded 40% of day's volume; got error message exceeding gross volume of instrument"
+    },
+    {
+      "ticker": "SLV",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Decent setup; clean range break; but lower ADR than HEQ"
+    },
+    {
+      "ticker": "SNAP",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Had great setup earlier (5-star); should have bought there"
+    },
+    {
+      "ticker": "CCIV",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Potential short setup - very extended; may sell remainder"
+    },
+    {
+      "ticker": "FISKAR",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Back in its flag; big volume"
+    },
+    {
+      "ticker": "SPACE",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "One of the few decent long setups"
+    },
+    {
+      "ticker": "APPIAN",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Beautiful flag; had earnings today; if stays tight today could break out next week"
+    },
+    {
+      "ticker": "EBON",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Crypto play; potential opening range lows setup"
+    },
+    {
+      "ticker": "FATE",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Breaking out; good setup that was missed"
+    },
+    {
+      "ticker": "CENTURY",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Steel related; flagging nicely"
+    },
+    {
+      "ticker": "SHOAL",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Decent setup; surfing 50-day"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "When a stock breaks out on earnings, treat it as a regular breakout but with extra fuel from the earnings catalyst",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Entry on an earnings breakout is always opening range highs - do not wait and chase",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Episodic pivot vs earnings breakout: EP is a gap up 15-30%+ on first or second earnings acceleration; regular earnings breakout is a breakout that happens to be on earnings day",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Prefer first or second EP from a company - third EP has diminishing returns from the same catalyst type",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Liquidity and volume are different things - a stock can trade low share volume but be incredibly liquid (ETFs especially)",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When you pay percentage commissions you are getting ripped off - always use per-share or flat-fee brokers",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "0.06% commission is horribly expensive for active traders - on $22M in trades that equals $13,200 vs $200 with per-share broker",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Prefer HEQ over SLV when both have setups due to ADR advantage (5 vs 2.5)",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Holding into catalyst from position of strength: already have profit padding and stock has gone up a lot - know your exit levels",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "In a slow/correction market, very few quality setups exist - 2-3 setups maximum; fade rate is much higher on marginal setups",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Clear account from broker if getting kicked out; clearing firm issues can force covering positions",
+      "category": "risk_management",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "earnings_gap",
+      "description": "Stock breaks out of a base or flag on the same day as earnings. The earnings provide the catalyst/fuel for the breakout. Treat exactly like a regular breakout but with higher probability.",
+      "entry_criteria": "Opening range highs on the day of earnings; ideally the stock was already in a clean base/flag before earnings",
+      "exit_criteria": "Close below 10-day or 20-day moving average",
+      "keywords": [
+        "earnings breakout",
+        "opening range highs",
+        "flag",
+        "base",
+        "volume"
+      ]
+    },
+    {
+      "setup_type": "episodic_pivot",
+      "description": "First or second time a company delivers a major earnings surprise (first/second earnings acceleration). Stock gaps up 15-30%+ on earnings. This starts a new multi-month trend.",
+      "entry_criteria": "Opening range highs; big volume gap up; must be first or second acceleration",
+      "exit_criteria": "Close below 10-day or 20-day moving average",
+      "keywords": [
+        "episodic pivot",
+        "first acceleration",
+        "earnings surprise",
+        "gap up",
+        "new trend"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "daily_move_percent",
+      "threshold": "15-30%",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "any",
+      "metric": "dollar_volume",
+      "threshold": "150M",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "any",
+      "metric": "adr_percent",
+      "threshold": "3.5%",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "TTD",
+      "setup_type": "earnings_gap",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Earnings breakout - treat as regular breakout with earnings fuel; entry is always opening range highs. Chased at 874 vs ideal 858; still profitable but imperfect entry."
+    },
+    {
+      "ticker": "HEQ",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Traded 40% of day's volume with minimal slippage - ETFs can be incredibly liquid despite low share volume. Compare dollar volume not just share volume for liquidity assessment."
+    },
+    {
+      "ticker": "CCIV",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Pipe offering at $15 was a disaster - buy the rumor sell the news in practice. When the news finally comes out on a rumor-driven stock, sell immediately."
+    }
+  ],
+  "market_regime_notes": "Market in correction/consolidation (late Feb 2021). Very few long setups - only TTD (earnings breakout) and HEQ/SLV (silver breakout). Plug still in profitable short. RIOT/MARA showing strength vs expectations. This is a 'bear market for people who can't trade' but opportunities exist for skilled traders who know how to identify them.",
+  "key_quotes": [
+    "When a stock breaks out on earnings that gives fuel to the setup versus something like this that is a potential episodic pivot",
+    "The entry is always opening range highs - there shouldn't be a struggle if you're struggling with easy concepts you need to focus",
+    "Liquidity and volume are different things - HEQ doesn't trade a lot of volume but it is incredibly liquid",
+    "Anytime you pay percentage commissions you're getting ripped off",
+    "TTD happened to break out on earnings so what's the entry there is no struggle it's very easy - always opening range highs",
+    "Prefer first or second EP - upwork already had two prior EPs so this third one has diminishing returns"
+  ],
+  "video_date": "2021-02-19",
+  "video_title": "Lots of strength under the surface but not many good setups…",
+  "recap_num": 290
+}

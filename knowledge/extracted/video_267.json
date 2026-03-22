@@ -1,0 +1,259 @@
+{
+  "video_id": 267,
+  "youtube_url": "https://www.youtube.com/watch?v=6iCYjLxS9GQ",
+  "topics": [
+    "meme stock squeeze day 3",
+    "broker technical issues",
+    "leaders breaking down",
+    "VWAP as supply/demand indicator",
+    "growth to meme rotation",
+    "multiple broker strategy",
+    "cell rules discipline"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "GME",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Building higher lows intraday then lower highs; added as it failed VWAP repeatedly; 300 level key support"
+    },
+    {
+      "ticker": "GSX",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "stopped_out",
+      "notes": "Got stopped out pre-market; added back when started failing"
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Had offering, gapped down; initially stopped out; watching for breakdown if loses opening range lows"
+    },
+    {
+      "ticker": "DRAFTKINGS",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Held half overnight, stopped out pre-market, came back higher"
+    },
+    {
+      "ticker": "TILRAY",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Stopped out mostly pre-market, came back; bought back later"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Got rid of pre-market at break even; earnings after hours"
+    },
+    {
+      "ticker": "XSPA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Below 20-day; watching for reclaim"
+    },
+    {
+      "ticker": "AMC",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Small starter; covered; went down significantly"
+    },
+    {
+      "ticker": "BB",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Another meme squeeze"
+    },
+    {
+      "ticker": "EXPR",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Going to new highs, short squeeze"
+    },
+    {
+      "ticker": "ROKU",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Broke 60-min range, gapping down; leader breaking down"
+    },
+    {
+      "ticker": "AIRBNB",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "win",
+      "notes": "Bought around 155; good entry but lamented selling too early"
+    },
+    {
+      "ticker": "UVXY",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Range break two days ago; 400-800K shares position as market hedge"
+    },
+    {
+      "ticker": "WORKHORSE",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "win",
+      "notes": "Incredible breakout from 6-7 month flag on weekly, though choppy on daily"
+    },
+    {
+      "ticker": "KROX",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Flag pattern"
+    },
+    {
+      "ticker": "PLTR",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Strong; amazing relative strength"
+    },
+    {
+      "ticker": "BITCOIN",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "50-day acting as support; range-bound"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "When broker has technical issues, reduce size or stop trading. You have no edge if you can't see quotes.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Have multiple brokers - if one goes down you can hedge positions in another to protect yourself.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "In market corrections, previous leaders are the ones that pull back the most (high beta stocks).",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When you get this type of crazy moves in a handful of stocks, it is usually not a great time for the broader market.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't trade breakouts when many leaders are breaking down; the odds are not great.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Do not sell rules violations even when you feel uncomfortable in the market; have no regrets, only learning opportunities.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "VWAP works because it is a visualization of supply and demand on the right stocks.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Mental capital is important. When feeling uncomfortable, sizing down is okay even if you might be wrong.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The trend in the market is shifting from growth to meme; be aware of the dominant theme.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "There's a lack of setups and many breakout failures before a market correction.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When all these indices and leaders show weakness, best to not be aggressively buying breakouts.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If you have an internet outage, use your phone or satellite backup. Never trade blind.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "parabolic_short",
+      "description": "Intraday bear flag: stock below VWAP, builds lower highs, then range break to the downside",
+      "entry_criteria": "First red 5-minute candle take-out OR VWAP fail with lower highs forming a range then break; NOT on day one",
+      "exit_criteria": "Cover into momentum; target is 10 or 20-day MA; cover portions as stock falls",
+      "keywords": [
+        "bear flag",
+        "lower highs",
+        "range break",
+        "VWAP fail",
+        "backside"
+      ]
+    },
+    {
+      "setup_type": "base_breakout",
+      "description": "Long base on weekly chart (6-7 months+) with higher lows and tight range, then volume breakout",
+      "entry_criteria": "Buy opening range highs or break of multi-week range on high volume",
+      "exit_criteria": "Trail with 10 or 20-day MA",
+      "keywords": [
+        "weekly flag",
+        "higher lows",
+        "long base",
+        "volume breakout"
+      ]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "WORKHORSE",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "On the daily chart it was choppy, but on the weekly there was a clean flag. Sometimes you need to go to a higher timeframe to see the clean pattern."
+    },
+    {
+      "ticker": "AIRBNB",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Bought around 155; sold early. Should have trailed with 10-day or 20-day to capture the full move."
+    },
+    {
+      "ticker": "GME",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Intraday: built lower highs, failed VWAP, range broke to the downside. Perfect textbook bear flag triggered 38% down move."
+    }
+  ],
+  "market_regime_notes": "Day 3 of meme stock squeeze (late January 2021). Platform/broker lag widespread across all brokers. Market shifting from growth to meme momentum. Leaders ROKU, SHOP, TSLA breaking down while GME, AMC, BB, EXPR squeezing. UVXY showing strength. Not a good time to aggressively buy breakouts. Better time to look for short opportunities in meme stocks once they confirm backside. Things are too choppy for normal trading.",
+  "key_quotes": [
+    "When you get technical issues, your edge is greatly diminished. If you cannot control your risk in a desired way, maybe it's better to trade less and trade smaller.",
+    "The trend is shifting from growth to meme.",
+    "Before pullbacks and corrections there are lots of breakout failures and a lack of setups.",
+    "VWAP works because it is a visualization of supply and demand.",
+    "Having different brokers gives you an edge. If one is down you can hedge in another.",
+    "You can't trade blindly. Even if the setup is good, if you don't see what's going on you have no edge."
+  ],
+  "video_date": "2021-01-27",
+  "video_title": "When is Gamestop going to stop? (going higher)",
+  "recap_num": 275
+}

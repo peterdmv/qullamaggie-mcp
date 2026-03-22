@@ -1,0 +1,332 @@
+{
+  "video_id": 312,
+  "youtube_url": "https://www.youtube.com/watch?v=dTJueSUqdh4",
+  "topics": [
+    "live trading",
+    "crypto miners",
+    "semiconductor sector",
+    "airline/reopening trade",
+    "watchlist review",
+    "market regime",
+    "position sizing",
+    "swing trading vs day trading"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "NNOX",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "possible EP if peak volume comes in; above moving averages"
+    },
+    {
+      "ticker": "UPST",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "surfing 10-day; incredible strength; target 200+; held from 80s"
+    },
+    {
+      "ticker": "LRCX",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "win",
+      "notes": "semiconductor leader; described as 'amazing'; straight up"
+    },
+    {
+      "ticker": "AMAT",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "win",
+      "notes": "took 2-3 tries before nailing it; semiconductor leader; straight up"
+    },
+    {
+      "ticker": "AAL",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "airlines finally moving; reopening trade"
+    },
+    {
+      "ticker": "JETS",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "airline ETF position"
+    },
+    {
+      "ticker": "KWEB",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "capping higher"
+    },
+    {
+      "ticker": "MU",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "would re-buy if takes out Friday highs; building higher lows; semiconductor"
+    },
+    {
+      "ticker": "FCX",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "commodities sector exposure; too liquid/slow for full position"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "5.3 ADR; trading in 2% range for 3-4 sessions; extremely tight; targeting 70-80"
+    },
+    {
+      "ticker": "RIOT",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "beautiful setup; bitcoin miner; could make big moves"
+    },
+    {
+      "ticker": "MARA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "no setup; watching crypto miner"
+    },
+    {
+      "ticker": "SAVE",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "good setup; airline; already long AAL/JETS so passed"
+    },
+    {
+      "ticker": "TCAT",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "mentioned as moving"
+    },
+    {
+      "ticker": "HCFV",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "long since 2-3 weeks"
+    },
+    {
+      "ticker": "ETH",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "win",
+      "notes": "bought at $17; straight up from 90; took 5 losses before nailing it; building higher lows"
+    },
+    {
+      "ticker": "SOXL",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "win",
+      "notes": "semiconductor ETF; straight up"
+    },
+    {
+      "ticker": "CLF",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "commodity name; wake me up at $30"
+    },
+    {
+      "ticker": "VALE",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "ADR stock; all over the place; better traded off weekly"
+    },
+    {
+      "ticker": "MGM",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "nice follow through from Friday"
+    },
+    {
+      "ticker": "PPTH",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "shorted previously; featured in YouTube video"
+    },
+    {
+      "ticker": "SOS",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "shorted it; covered too early"
+    },
+    {
+      "ticker": "TME",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "slippage on big size; annoying stock"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "You want to buy some breakouts, see them having follow-through, and then see new things setting up - that's a good sign",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Get stopped out sometimes - it is not the end of the world. Best trades I'm usually early, especially on the short side, I'm usually early once or twice and then I nail it",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If a stock is too liquid, don't trade it - FCX example: too liquid to trade meaningfully",
+      "category": "screening",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "ADR stocks (like VALE) are better traded off the weekly due to choppiness on daily",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Identify if a stock is an explosive mover or a grinder by looking at its previous moves",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Commodity names are generally better bought near moving averages; don't tend to be as good on breakouts",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Swing traders can average easily 100% per year on the long side without leverage in a good market; 500-1000% in a really good year",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Once account size starts becoming an issue (10 million+), some stocks become problematic to trade due to size",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You don't need Bloomberg terminal or a lot of data to make tens or hundreds of millions; you only need a few basic datasets",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Difference between making money and keeping it - that's why diversifying across 21 stocks in different sectors and trading both long and short matters",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Leverage kills - Dan Sanger went from 10k to 48M then gave back half because of heavy margin in a sector that tanked",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When you create a big candle on the way in (e.g. market order in GBTC), consider the slippage candle on the way out",
+      "category": "entry",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "flag_pattern",
+      "description": "High tight flag - stock makes big move then goes sideways building higher lows before next breakout",
+      "entry_criteria": "Buy when breaks out of tight range with volume",
+      "exit_criteria": "Trail with 10 or 20-day moving average",
+      "keywords": [
+        "high tight flag",
+        "building higher lows",
+        "surfing 10-day",
+        "tight range"
+      ]
+    },
+    {
+      "setup_type": "episodic_pivot",
+      "description": "EP - stock gaps up on news with big volume out of a multi-month base",
+      "entry_criteria": "Gap up of 10%+ on big volume with significant news; buy opening range highs or when it takes out intraday highs",
+      "exit_criteria": "Trail with moving averages",
+      "keywords": [
+        "EP",
+        "episodic pivot",
+        "gap up",
+        "peak volume",
+        "news"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "flag_pattern",
+      "metric": "adr_percent",
+      "threshold": "5-6%",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "general",
+      "metric": "dollar_volume",
+      "threshold": "100M+ daily",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "general",
+      "metric": "adr_percent",
+      "threshold": "5.3%",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "AMAT",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Took 2-3 tries before finally nailing it; getting stopped out early is normal on the best trades"
+    },
+    {
+      "ticker": "ETH",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Bought at $17; took 5 losses before nailing it; building higher lows is bullish structure even through shakeouts"
+    },
+    {
+      "ticker": "GBTC",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "5.3 ADR stock trading in 2% range - extreme tightness signals a big move coming"
+    },
+    {
+      "ticker": "DAN_SANGER",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Went from 10k to 48M using heavy leverage then gave back half in fiber optic sector collapse - leverage kills; find the sweet spot between leverage and returns"
+    }
+  ],
+  "market_regime_notes": "Bull market environment with semiconductors as the leading sector. Reopening/airline trade weakening. Bitcoin building a beautiful flag below 60,000 with potential for 80-100k move. Crypto miners setting up. Market in a 'free money' environment recently. The period is characterized as strong with things breaking out and new things setting up simultaneously.",
+  "key_quotes": [
+    "You want to buy some breakouts, you want to see them having follow-through, and then you want to see new things setting up - that's a good sign",
+    "If bitcoin breaks sixty thousand it's gonna go to eighty hundred thousand very easily",
+    "There is nothing worse than technical issues 10 minutes before trading starts",
+    "What return can you expect as a decent swing trader - easily 100% on average per year just trading on the long side without using any leverage",
+    "The difference between making money and actually keeping it - that's why I have 21 stocks in different sectors",
+    "Leverage kills - that's why [Dan Sanger] came gave a lot of it back",
+    "You only need a few basic datasets; there's a lot of nice data in bloomberg but you really don't need it to make a lot of money"
+  ],
+  "video_date": "2021-04-05",
+  "video_title": "Semiconductors big follow through from the breakouts",
+  "recap_num": 318
+}

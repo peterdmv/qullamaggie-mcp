@@ -1,0 +1,299 @@
+{
+  "video_id": 276,
+  "youtube_url": "https://www.youtube.com/watch?v=oIP6H81jpEc",
+  "topics": [
+    "TILRAY backside short",
+    "APHA short setup",
+    "GME long watch",
+    "BINGO high tight flag",
+    "W flagging",
+    "crypto recovery",
+    "shorting parabolics complexity",
+    "stop placement after hours",
+    "SNDL meme stock",
+    "episodic pivots early trend criteria"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "TILRAY",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Stopped out going higher, now lower in pre-market; watching for VWAP fail short entry; also watching for bounce"
+    },
+    {
+      "ticker": "APHA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Weed; showing relative weakness vs TILRAY; building lower highs; watching for short entry on VWAP fail"
+    },
+    {
+      "ticker": "GME",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Getting tight on 60-min; ADR 67%; could be long or short; wait for range to resolve; shorted small at opening range lows"
+    },
+    {
+      "ticker": "FUTU",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Bought short but gapped wrong; want big bounce to 185-190 then short"
+    },
+    {
+      "ticker": "MSTR",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Reclaiming; crypto recovery; still holding"
+    },
+    {
+      "ticker": "MARA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "At new highs; showing relative strength"
+    },
+    {
+      "ticker": "RIOT",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "At new highs; strong"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Near all-time highs pre-market"
+    },
+    {
+      "ticker": "ETHG",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Ethereum trust; finally moving"
+    },
+    {
+      "ticker": "BINGO",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Up 2200% in a month+; BUILDING HIGH TIGHT FLAG; very tight; watching for continued move; incredible setup"
+    },
+    {
+      "ticker": "W",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Made 1300% move from March to August; went sideways for months; now flag in a flag; all MAs turning higher; bought"
+    },
+    {
+      "ticker": "LASER",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Beautiful base; needs to break out and hold"
+    },
+    {
+      "ticker": "EXCEL",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Beautiful base; needs to break out and hold"
+    },
+    {
+      "ticker": "SNDL",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Weed/meme stock; reclaiming VWAP; potential run to $10"
+    },
+    {
+      "ticker": "NVIDIA",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Perfect flag breakout; ADR only 2.7%; slow mover; skip for better opportunities"
+    },
+    {
+      "ticker": "NVAX",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "Perfect EP that was missed: long sideways base with higher lows for 6-7 months, then gap on Phase 3 data"
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Below all MAs; short from yesterday; watching for bounce/fail"
+    },
+    {
+      "ticker": "SNAP",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Space found support on 65 EMA on 60-min"
+    },
+    {
+      "ticker": "SALVA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Could be minor setup; needs more sideways"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Shorting parabolics is by far the most complex of all trading methods. Only recommend breakouts for most traders.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Stops apply in after-hours and pre-market too. Money lost outside market hours is the same money.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The best episodic pivots come on stocks that have been going sideways for several months or years - not on already-extended stocks.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "NVAX was a perfect EP: long sideways base with higher lows for 6-7 months, enormous volume on Phase 3 results. That's the ideal template.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Buying meme stocks based on short interest data is irrelevant. Short interest data is 2 weeks old. Follow price action.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "WSB had juice to push stocks in Jan 2021 but now most money has been lost. Can't expect another GME-level squeeze.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "GME with ADR 67% can make huge moves either way in minutes. Wait for range to resolve before entry.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For stocks like GME that get very tight on 60-min, you can trade both ways - long or short depending on direction of break.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Include open profits when determining current account size for position sizing purposes.",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You can make 100% per year just trading on the long side without margin every year if you're good enough.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Wall Street and financial media were wrong about retail causing the 2020 rally - all Robin Hooders combined are less than 1% of market.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "flag_pattern",
+      "description": "BINGO: stock up 2200% in a month, now building tight high tight flag; incredible setup for continuation",
+      "entry_criteria": "Break above the flag range",
+      "exit_criteria": "Trail with 10 or 20-day",
+      "keywords": [
+        "high tight flag",
+        "continuation",
+        "parabolic stock",
+        "tight flag"
+      ]
+    },
+    {
+      "setup_type": "base_breakout",
+      "description": "W pattern: stock made huge move (1300%), went sideways for months forming a flag, now flag-in-flag; all MAs turning higher",
+      "entry_criteria": "Range break when all MAs turning higher and tight",
+      "exit_criteria": "Trail with 20-day",
+      "keywords": [
+        "flag in flag",
+        "long base",
+        "MAs turning",
+        "post-big-move consolidation"
+      ]
+    },
+    {
+      "setup_type": "episodic_pivot",
+      "description": "NVAX template: perfect EP has stock going nowhere for many months with higher lows forming a long tight base, then enormous volume on catalyst",
+      "entry_criteria": "Opening range highs on day of massive gap with 10x+ average volume",
+      "exit_criteria": "Trail with 20-day",
+      "keywords": [
+        "long base",
+        "higher lows",
+        "6-7 months sideways",
+        "massive volume",
+        "Phase 3 data"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "relative_volume",
+      "threshold": "10x+ average daily volume",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "general",
+      "metric": "adr_percent",
+      "threshold": "5+%; avoid slow stocks like NVIDIA with ADR 2.7%",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "NVAX",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "missed",
+      "lesson": "Template for perfect EP: going sideways with higher lows for 6-7 months, then gaps on Phase 3 vaccine data. This is exactly what you want - stock early in a new trend, not already extended."
+    },
+    {
+      "ticker": "BINGO",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win_potential",
+      "lesson": "Up 2200% in a month+ and STILL building a high tight flag. This market is incredible. The setup is valid even after a 2200% run if the flag is tight enough."
+    },
+    {
+      "ticker": "W",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "Made 1300% move from March to August, went sideways for 6+ months forming a long base, now breaking out with all MAs turning higher. Flag in a flag pattern. This is the long-term consolidation breakout."
+    }
+  ],
+  "market_regime_notes": "Late February 2021. Post-weed mania. Crypto recovering strongly (MARA, RIOT, MSTR all at or near new highs). New setups emerging across many sectors. GME declining but tight on 60-min. Things feeling slow but there are big movers out there. The 1999-2000 parallel - stocks that were up 2000% are still building flags and going higher. The market is in an extraordinary period.",
+  "key_quotes": [
+    "Shorting parabolics is by far the most complex of all trading methods. Stick to breakouts - trust me on that.",
+    "Stops apply after hours and pre-market too. Money lost there is the same money.",
+    "The best EPs come on stocks that have been going sideways for many months, not already-extended stocks.",
+    "Short interest data is 2 weeks old and irrelevant. Follow price action, not short interest.",
+    "You can make 100% per year just on the long side without margin if you're good enough.",
+    "All Robin Hooders combined are less than 1% of market. They didn't cause the 2020 rally.",
+    "Wait for the range to resolve on GME before taking sides - it can move huge either way."
+  ],
+  "video_date": "2021-02-11",
+  "video_title": "Many extended stocks building high tight flags",
+  "recap_num": 285
+}

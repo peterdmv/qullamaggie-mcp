@@ -1,0 +1,268 @@
+{
+  "video_id": 257,
+  "youtube_url": "https://www.youtube.com/watch?v=46Dw3UTmKlA",
+  "topics": [
+    "live trading session",
+    "200-day MA bounce setups",
+    "day count reset",
+    "plug power analysis",
+    "biotech setups",
+    "software sector",
+    "oil sector breakouts",
+    "mega cap weakness",
+    "MRNA flag setup"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "ZOOM",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Bounced off 200-day MA after mixed securities offering — noted as a swing/position trade setup type but not Qullamaggie's style"
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Day one coming off two-day consolidation; does not short day one; watching for tomorrow"
+    },
+    {
+      "ticker": "FUBO",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Took a little loss when it took out opening range lows, then re-entered when it started breaking out of a flag"
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Big pullback to 50 day, undercut it, reclaimed, building higher lows — really nice looking setup for tomorrow, potentially 5-star"
+    },
+    {
+      "ticker": "BNTX",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "win",
+      "notes": "Went and had follow-through"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Reclaiming 10 EMA and 20 EMA after dip, very strong, added more"
+    },
+    {
+      "ticker": "BLDP",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Sold two days ago, not following cell rules, now up further"
+    },
+    {
+      "ticker": "MP",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Starting to come out of range, but too thin"
+    },
+    {
+      "ticker": "APXT",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Gapping up big — merger rumors context"
+    },
+    {
+      "ticker": "EXPRT",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Nicely surfing the 50-day; if stays tight today/tomorrow could be a five-star setup similar to NIO"
+    },
+    {
+      "ticker": "TTD",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Could set up in next few days"
+    },
+    {
+      "ticker": "DM",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Possibly building a butterfly/flag if goes sideways more"
+    },
+    {
+      "ticker": "LASER",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Good looking setup"
+    },
+    {
+      "ticker": "AMAZON",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "About to lose the rising 100-day MA — not good; weekly looks like breaking down"
+    },
+    {
+      "ticker": "FACEBOOK",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Breaking down"
+    },
+    {
+      "ticker": "MICROSOFT",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Weak"
+    },
+    {
+      "ticker": "APPLE",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Strongest of the mega caps"
+    },
+    {
+      "ticker": "AIRBNB",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "About to break lower"
+    },
+    {
+      "ticker": "UAL",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Tight setup, waiting for Nasdaq pullback to catalyze"
+    },
+    {
+      "ticker": "LIFT",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Looking good for tomorrow"
+    },
+    {
+      "ticker": "FIVERR",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Good setup last week, straight up since"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "The 200-day moving average bounce is a valid setup type for swing and position trading — risk a defined amount to make 10x.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Never short a stock on day one of a new leg higher — the extended count resets after 1-2 days of consolidation.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If stopped out of a position intraday, you can re-enter if a new valid setup forms later in the same session.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For breakout setups: a pre-existing trend with 50-day MA support, tight consolidation, and 5-star pattern quality is the target.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Must trade with a big edge — trading without edge leads to mediocre results after 10 years.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Mega cap stocks (AMZN, FB, MSFT) losing key moving averages is a warning sign for the broader market.",
+      "category": "market_regime",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Look for the leader in any sector to determine where money is flowing.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Do not trade stocks that are too thin — liquidity is a key criterion for stock selection.",
+      "category": "screening",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "other",
+      "description": "200-day MA bounce: stock falls to the 200-day moving average, gaps down on an offering, bounces. Can risk 10 dollars to make 100-200 with patience. Not Qullamaggie's primary setup but valid for swing/position traders.",
+      "entry_criteria": "Stock bounces off 200-day MA, ideally after an offering or news event",
+      "exit_criteria": "Close below the 200-day MA",
+      "keywords": [
+        "200-day",
+        "bounce",
+        "moving average",
+        "swing trade"
+      ]
+    },
+    {
+      "setup_type": "flag_pattern",
+      "description": "EXPRT surfing the 50-day MA; if stays tight today/tomorrow it will be a 5-star setup similar to NIO — a must-watch.",
+      "entry_criteria": "Break above the tight flag after surfing the 50 MA",
+      "exit_criteria": "Close below the 50-day MA",
+      "keywords": [
+        "50-day",
+        "surfing",
+        "tight",
+        "5-star",
+        "similar to NIO"
+      ]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "FUBO",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Stopped out on opening range lows then re-entered later when it broke out of a flag — shows it is valid to re-enter same stock same day if new setup forms."
+    },
+    {
+      "ticker": "BLDP",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Sold two days ago breaking sell rules; now up further — repeated lesson about following cell rules consistently."
+    },
+    {
+      "ticker": "EXPRT",
+      "setup_type": "flag_pattern",
+      "direction": "watching",
+      "outcome": "unknown",
+      "lesson": "Surfing the 50-day nicely — this is the type of setup to watch for; if it stays tight tomorrow it will look just like NIO did before its big move."
+    }
+  ],
+  "market_regime_notes": "Mega caps (AMZN, FB, MSFT) are breaking down or losing key MAs. This is a warning sign. Oil sector leading, airlines and cruise lines building setups. Software names mixed. Biotech (MRNA, BNTX) setting up well. TSLA very strong and recovering. The leading stocks to watch: EXPRT potentially like NIO a few weeks ago.",
+  "key_quotes": [
+    "Never short day one — when extended stocks go sideways for 1-2 days the extended count resets.",
+    "You need to trade with a big edge or you're gonna be one of these guys that trades a hundred thousand dollar account after 10 years.",
+    "EXPRT if it stays tight today tomorrow it's going to be a five-star setup similar to NIO just a few weeks back.",
+    "Amazon is about to lose the rising 100-day — that's not good.",
+    "The bounce off the 200-day moving average is a valid setup you should study in your market winner study."
+  ],
+  "video_date": "2021-01-12",
+  "video_title": "EV Gold Rush",
+  "recap_num": 265
+}

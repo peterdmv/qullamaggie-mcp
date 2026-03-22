@@ -1,0 +1,151 @@
+{
+  "video_id": 330,
+  "youtube_url": "https://www.youtube.com/watch?v=3rC0N_n3S3s",
+  "topics": [
+    "live trading session",
+    "day trading OTC stocks",
+    "ETF trading discovery",
+    "parabolic shorts",
+    "silver trading"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "SPXL",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Covered most before close at small profit"
+    },
+    {
+      "ticker": "X",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Straight up from breakout two days ago, too late to chase"
+    },
+    {
+      "ticker": "CLF",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Caught this one - big trade"
+    },
+    {
+      "ticker": "PRPO",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "win",
+      "notes": "Tiny bit remaining, big trade"
+    },
+    {
+      "ticker": "BTX",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "win",
+      "notes": "Most remaining, big trade percentage-wise"
+    },
+    {
+      "ticker": "ETC",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "OTC stock, most profitable day trading setup playing out - testing VWAP, potential re-entry if fails"
+    },
+    {
+      "ticker": "TNA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Violently building higher lows, exciting potential for big move"
+    },
+    {
+      "ticker": "HEQ",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Triple silver ETF, still holding"
+    },
+    {
+      "ticker": "PRX",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Surfing 100-day getting tighter with higher lows, earnings tomorrow could be catalyst"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "OTC/penny stocks that fade from parabolic are the most profitable day trading setup - how first million was made",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For OTC parabolic shorts: after VWAP test fails, re-entry possible - don't necessarily need to buy the first bounce back to VWAP",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "ETFs are a major discovery for scaling - can do 10x average daily volume with minimal slippage unlike individual stocks",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Triple ETFs can make enormous moves: HEQ made 150% from flag break when silver ran; TNA made 171% when Russell ran 40%",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't need to watch markets much when managing ETF positions - can travel and still trade effectively",
+      "category": "psychology",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Follow instructions on screen for position sizing and risk - all answered there",
+      "category": "risk_management",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "parabolic_short",
+      "description": "OTC/pink sheet stock that goes parabolic and then starts unwinding - huge intraday moves",
+      "entry_criteria": "Short at VWAP fail or opening range lows after failed bounce; day 2-3 type setups preferred",
+      "exit_criteria": "Cover when stock finds support or shows reversal; prefer not to hold over weekend",
+      "keywords": [
+        "OTC",
+        "parabolic",
+        "unwind",
+        "VWAP",
+        "opening range",
+        "pink sheet"
+      ]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "BTX",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Big trade but only half size - could have been bigger day if full size; not adapting fast enough when market turns"
+    },
+    {
+      "ticker": "ETC",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "OTC stock parabolic unwind - this is the most profitable day trading setup, how first million was made"
+    }
+  ],
+  "market_regime_notes": "Very slow market with few individual stock setups. ETF discovery as major scaling vehicle. Silver sector holding up. Market needs a real washout. Indices reclaiming 20-day preventing hoped-for pullback.",
+  "key_quotes": [
+    "This is how I made my first million - these types of OTC parabolic setups",
+    "ETFs - even though they don't trade a lot of dollar volume, they're still super liquid - you can do insane size with minimal slippage",
+    "You catch a couple of moves like this per year on significant size with a trailing stop - you can outperform most market participants",
+    "Violently building higher lows - there is something about TNA"
+  ],
+  "video_date": "2021-05-05",
+  "video_title": "Limited opportunities",
+  "recap_num": 338
+}

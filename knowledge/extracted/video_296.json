@@ -1,0 +1,265 @@
+{
+  "video_id": 296,
+  "youtube_url": "https://www.youtube.com/watch?v=192CMaTR5uU",
+  "topics": [
+    "parabolic short risk management",
+    "covering shorts in volatile pre-market",
+    "crypto breakouts relative strength",
+    "day trading vs swing trading",
+    "short selling risks and mathematics",
+    "mean reversion setups",
+    "bounce attempts in downtrend",
+    "relative strength in weak market",
+    "scaling accounts"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "EYES",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "loss",
+      "notes": "Covered pre-market after it squeezed; started covering in 14s, got out in 18s area; took significant loss because forgot was short and woke up late"
+    },
+    {
+      "ticker": "CAN",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Bought breakout; crypto name showing extreme relative strength during market correction; five-star setup in context because held up while other momentum stocks down 50-70%"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Breaking out of range; reclaiming moving averages; bitcoin showing strength; bought"
+    },
+    {
+      "ticker": "MSTR",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Bought crypto play; getting rejected on 10-day for now; watching closely"
+    },
+    {
+      "ticker": "MSDR",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Another crypto play; interesting setup"
+    },
+    {
+      "ticker": "MARA",
+      "direction": "short",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Was short; covered when started showing relative strength with Bitcoin"
+    },
+    {
+      "ticker": "RIOT",
+      "direction": "short",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Was short; covered when Bitcoin/crypto names showed strength"
+    },
+    {
+      "ticker": "DISCO",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Large cap stock up 22 of last 25 sessions; watching for potential mean reversion pullback to 20-day"
+    },
+    {
+      "ticker": "ARKK",
+      "direction": "short",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Still short; covering some but not all; not going long bunch of stuff yet"
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Holding; building higher lows over 100-day; good sign it held there"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Running into declining 20-day; watching for continued strength or rejection"
+    },
+    {
+      "ticker": "DKNG",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Strong again; whole sector working"
+    },
+    {
+      "ticker": "DDD",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Building higher lows; could easily bounce back to 35 if market bounces"
+    },
+    {
+      "ticker": "KBIO",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "loss",
+      "notes": "Historical: was short going into weekend; left for 15 minutes; came back down 500%; lost quarter of account; cautionary tale about parabolic shorts"
+    },
+    {
+      "ticker": "CPE",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Most profitable day trading short setup - mean reversion; parabolic move, short from opening range lows"
+    },
+    {
+      "ticker": "NIO",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Historical: bought breakout at 19.70; trailed 20-day; got more than double; chart porn example"
+    },
+    {
+      "ticker": "CMT",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Intriguing commodity name"
+    },
+    {
+      "ticker": "VIAC",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "One of the ones that held up well during correction"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "When short parabolic stocks, always turn on computer when pre-market opens (4-5 AM Eastern) to check positions. Missing this cost significant money on ICE.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If you need to get out of a position, get out immediately regardless of how much you move the price. Do not hesitate.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a momentum stock is showing extreme relative strength versus the market (e.g., holding while others down 50-70%), that makes it a five-star setup even if the chart itself isn't perfect.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Shorting is an incredibly difficult game. The mathematics are stacked against you: you can lose 1000% but only gain 100%. Never recommend it to most people.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Short locates can cost a million dollars per year or more; this is a real cost of the short selling business.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Catching bottoms is mostly a loser's game. The big part in the middle is where you make big money with lowest risk.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "As an account grows, you must grow your position sizing to match; there is usually a lag before you get comfortable at new size levels.",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The mean reversion short (stock up parabolic then fading from opening range highs) is one of the most profitable day trading setups.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Pay attention to setups forming; when there are a lot of quality setups, the market is telling you the odds of success are highest.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Random stocks with random setups give random results. Superstar stocks with superstar setups give superstar results.",
+      "category": "screening",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "flag_pattern",
+      "description": "Crypto-related stock showing extreme relative strength during market-wide correction; breaking out of range while other momentum stocks down 50-70%",
+      "entry_criteria": "Opening range highs on breakout; stock must be showing clear relative strength versus correction",
+      "exit_criteria": "Stop below breakout level; if stopped out respect the stop",
+      "keywords": [
+        "relative strength",
+        "crypto",
+        "breakout",
+        "while market sells off"
+      ]
+    },
+    {
+      "setup_type": "mean_reversion_short",
+      "description": "Stock up parabolic intraday, fading from opening range highs; most profitable day trading short setup",
+      "entry_criteria": "Opening range lows breakdown after failed parabolic move",
+      "exit_criteria": "Cover at VWAP or target 10-20% move",
+      "keywords": [
+        "mean reversion",
+        "opening range lows",
+        "parabolic fade",
+        "intraday"
+      ]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "EYES",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "Forgot was short; woke up late; cost hundreds of thousands. Always check pre-market when short parabolic stocks."
+    },
+    {
+      "ticker": "KBIO",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "Left for 15 minutes; came back down 500% on short; lost quarter of account. These things happen. Only reason still trading is not hesitating to cover immediately."
+    },
+    {
+      "ticker": "CAN",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Even with relative strength advantage setups can fail in choppy markets. Context matters but not a guarantee."
+    },
+    {
+      "ticker": "NIO",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Bought at 19.70 breakout; trailed with 20-day; got more than double. This is what a five-star breakout looks like."
+    }
+  ],
+  "market_regime_notes": "Market bouncing but running into declining moving averages (10-day, 20-day). Casino environment - can't get conviction in either direction. Bounce attempts often fail. Some crypto names showing extreme relative strength. Preferring to wait for clear setups rather than trading bounces. Year-to-date up about 100-120% despite choppy period. Mostly covered shorts, small long exposure in crypto names.",
+  "key_quotes": [
+    "If you need to get out, get out. I don't give a damn how much I push up the price. I get out.",
+    "Random stocks with random setups give random results. Superstar stocks with superstar setups give superstar results.",
+    "Shorting is a hard game. The mathematics are so stacked against you. You can never make more than 100% but you can very easily lose 1000%.",
+    "I paid probably a million bucks in locates this year and I don't even short that much anymore.",
+    "Catching bottoms is mostly a losers game. The big part in the middle is where you make your big money with the lowest risk.",
+    "When a stock is up 1000% and it's not going down when the market goes down, it is trying to tell you something. Your job is to listen.",
+    "Pay attention to when there are a lot of quality setups; the market is telling you your odds of success are highest."
+  ],
+  "video_date": "2021-03-10",
+  "video_title": "Bounces everywhere",
+  "recap_num": 302
+}

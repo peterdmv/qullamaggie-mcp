@@ -1,0 +1,328 @@
+{
+  "video_id": 127,
+  "youtube_url": "https://www.youtube.com/watch?v=DIvPxYjxRlg",
+  "topics": [
+    "portfolio management",
+    "position sizing",
+    "relative strength",
+    "market regime analysis",
+    "trailing stops",
+    "intermittent fasting",
+    "trading books",
+    "swing trading vs day trading",
+    "sector rotation",
+    "moving averages as sell signals"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "FMCI",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Merger announced with Tattooed Chef, raised stop, watching around rising 20-day"
+    },
+    {
+      "ticker": "NKLA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Short from high 80s area, core position of 12,500 shares, also day trading opening range lows"
+    },
+    {
+      "ticker": "SHOP",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Went short briefly then covered pre-market, watching for breakout above 765 area, target 1000"
+    },
+    {
+      "ticker": "TQQ",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Shorted as hedge for longs, lost about 22K on two trades, covering on drops"
+    },
+    {
+      "ticker": "BYND",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Retesting pivot, thinks there are better ones"
+    },
+    {
+      "ticker": "PDD",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Near all-time highs, showing relative strength on down days"
+    },
+    {
+      "ticker": "SC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Up 60% from 57-58 entry, riding the 10-day moving average"
+    },
+    {
+      "ticker": "DDOG",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "All-time highs, surfing 10-day"
+    },
+    {
+      "ticker": "ZM",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Almost at all-time highs, very strong"
+    },
+    {
+      "ticker": "TWLO",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "stopped_out",
+      "notes": "Bought when it bounced off rising 20-day on Monday, stopped out"
+    },
+    {
+      "ticker": "PTON",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Got stopped out on Thursday pullback"
+    },
+    {
+      "ticker": "BILL",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "loss",
+      "notes": "Bought 35K shares, got stopped out for 26K loss, plans to rebuy"
+    },
+    {
+      "ticker": "AMD",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "stopped_out",
+      "notes": "Got stopped out, still in a range, could be rebuy in few days"
+    },
+    {
+      "ticker": "BA",
+      "direction": "short",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Short from 221 area when it started breaking down"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Sizing down due to relative weakness, sold 100 shares, 900 left, watching 10-day"
+    },
+    {
+      "ticker": "MELI",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Surfing 10 and 20 day, near all-time highs"
+    },
+    {
+      "ticker": "FSLY",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Surfing 20-day, very strong"
+    },
+    {
+      "ticker": "LVGO",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Got stopped out near loss of day, now about to break range again, thinks it goes to 80-90"
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Setting up nicely on 60-min chart, building higher lows for 2 months, watching 64 area for breakout"
+    },
+    {
+      "ticker": "NVAX",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "One of hottest momentum stocks"
+    },
+    {
+      "ticker": "CES",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "All-time highs, surfing rising 10-day"
+    },
+    {
+      "ticker": "GSX",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Fraud stock flagging with many shorts, could squeeze to 50-60 but halt risk"
+    },
+    {
+      "ticker": "CLDX",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Accidentally got filled, ended up taking 15K loss after halt"
+    },
+    {
+      "ticker": "DKNG",
+      "direction": "short",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Still short but could reverse long if it builds setup, watching rising 20-day"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Sell some into strength every 3-5% move, maybe 5-10% of position each time, then use trailing stop for the rest",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Use close below 10-day and 20-day moving averages as sell signals for momentum stocks, not the 50-day which is too slow",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Stop looking at 1-minute and 5-minute charts after initial entry; focus on 60-minute and daily for swing trades",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Focus on stocks with rising 10 and 20 day moving averages; buy when price is close to these MAs, not extended far above them",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You need to verify trading rules for yourself by studying thousands of stocks rather than taking someone's word",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "100% swing trading preferred over day trading; big money is in swing trading",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When many stocks reverse at the same time, it is a potential sign of danger for the market",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Focus on the liquid momentum leaders, the fast-moving stocks with high ADR; avoid slow names like Microsoft and Merck",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Only set hard stops on positions that are close to your entry; no point setting hard stop on something 30% above entry",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If stock shows relative weakness when market is up, size down; if stock shows relative strength when market is down, that's very bullish",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Scan for the 2% strongest stocks on every time frame (1 month, 3 months, 6 months, 1 year) to find stocks with momentum",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "With 250K account, you can do 50-100% returns per year swing trading if you trade both long and short",
+      "category": "position_sizing",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "flag_pattern",
+      "description": "Stock makes a big move, then goes sideways for 3 weeks to 2 months near 10 and 20 day moving averages, building higher lows, then breaks out of the tight range",
+      "entry_criteria": "Buy as stock breaks out of the tight range, ideally at opening range highs",
+      "exit_criteria": "Sell some every 3-5% gain; trail rest with 10-day and 20-day MA closes",
+      "keywords": [
+        "high tight flag",
+        "higher lows",
+        "surfing moving averages",
+        "tight range",
+        "breakout"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "flag_pattern",
+      "metric": "days_in_base",
+      "threshold": "3 weeks to 2 months",
+      "operator": "range",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "screening",
+      "metric": "dollar_volume",
+      "threshold": "60000000",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "screening",
+      "metric": "adr_percent",
+      "threshold": "3.5",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "SC",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Went sideways 2 weeks before breaking out at 57-58, now up 60%. Don't panic out of strong stocks that are above their moving averages."
+    },
+    {
+      "ticker": "TSLA",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Went sideways about 2 months before breaking out. Anticipated the setup and bought before the breakout."
+    },
+    {
+      "ticker": "NKLA",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Bought at 14.50, sold in low 70s for almost 200% gain. Sometimes bought pullback to rising 10-day on 60-min chart."
+    },
+    {
+      "ticker": "BILL",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Took 26K loss but plans to rebuy if it sets up again. Following stops is critical even when it hurts."
+    }
+  ],
+  "market_regime_notes": "Best bull market seen since starting trading in 2011. Garden-variety pullback, not a major sell-off. Leaders holding up well above 10 and 20 day MAs. As long as leaders aren't breaking down, no reason to worry about major pullback. Could test 50-day on the indices. Expects market to eventually bounce off 50-day if correction deepens.",
+  "key_quotes": [
+    "Love your stops not your stocks - Dan Sanger",
+    "The big money is in swing trading not day trading",
+    "You need to go back look at thousands of stocks and just look at big moves. Most of the big moves in individual stocks they keep surfing the rising twenty days for many months even quarters",
+    "If you define clear sell rules you won't panic out of positions. You need to go back and verify for yourself by studying thousands of stocks",
+    "Scan for the 2% strongest stocks on every time frame one month six months three months a year etc then you'll automatically catch the best ones",
+    "Focus on the leaders the liquid momentum leaders"
+  ],
+  "video_date": "2020-06-12",
+  "video_title": "Leading stocks holding up like champions despite the market weakness",
+  "recap_num": 135
+}

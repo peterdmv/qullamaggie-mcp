@@ -1,0 +1,136 @@
+{
+  "video_id": 422,
+  "video_date": "2021-11-09",
+  "video_title": "Days like today is when the big winners get separated from the rest",
+  "recap_num": 405,
+  "source": "fewmoredays.io",
+  "youtube_url": null,
+  "topics": [
+    "reading_price_action",
+    "position_sizing",
+    "pullback_days",
+    "relative_strength",
+    "recent_ipos",
+    "crypto_stocks",
+    "mean_reversion",
+    "risk_management"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "RBLX",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "stopped_out",
+      "notes": "Bought opening range highs; stopped out; sized too aggressively; volume was really good; market was kinda extended which hurt follow-through; building higher lows intraday after stop"
+    },
+    {
+      "ticker": "SOXL",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Sold remaining half-size position (long); shorted opening range lows; up 87% in less than a few weeks — extended, never done such a big move before"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Got rid of it when it broke yesterday's lows; cited as a great sell in hindsight"
+    },
+    {
+      "ticker": "LCID",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Noted as potentially hurt by TSLA weakness"
+    },
+    {
+      "ticker": "MARA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Pulling back because it ran up 55% while BTC was sideways over past month; now correcting the optimism"
+    },
+    {
+      "ticker": "IVAN",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Tiny position; reminds of QS late last year; getting in early with tiny size in case it quadruples"
+    },
+    {
+      "ticker": "NEWR",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Breaking out to 2.5-year highs; noted but not traded (too thin)"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "On down/pullback days, keep track of which stocks are holding up — their relative strength is telling you what wants to go higher",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If you are on margin, you must see signs of extended moves coming and sell/lighten up; you can't get complacent thinking things will go up forever",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Sell partials and lighten up on extended positions, especially when using margin; things can pull back hard and fast",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a recent IPO has good volume and EPs but the market is extended, follow-through may be worse than if earnings had come a couple weeks earlier",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Stocks that are pulling back with leverage need to be sold on stops (break of prior day lows) rather than held through",
+      "category": "exit",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Down/pullback days reveal the true leaders — stocks that hold up or go up on down days are telling you they want to go higher",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a stock has been up 87% in less than a few weeks and has never made such a big move before, it is extended and may be a short opportunity",
+      "category": "entry",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "RBLX",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Sized too aggressively on an earnings gap; market being extended reduced follow-through; acknowledge sizing mistake and reassess rather than chasing"
+    },
+    {
+      "ticker": "SOXL",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "After 87% move in less than a few weeks — an unprecedented move — shorting opening range lows was the right play; extended moves on parabolic names can reverse"
+    },
+    {
+      "ticker": "TSLA",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Selling when it broke prior day lows was the right call — an excellent sell in hindsight"
+    }
+  ],
+  "market_regime_notes": "November 9 2021 pullback day; market extended; identifying relative strength on down days as key signal for future leaders",
+  "key_quotes": [
+    "These types of days are super valuable bc you see what's holding up, you see the strength it's so clear, the stocks are telling you, all you have to do is listen. The stocks are telling you what they want to do.",
+    "Especially if you're on margin you gotta see these things coming, you can't get complacent and think things are gonna go up forever and ever, you gotta sell some, you gotta lighten up, especially on the extended ones, things can pull back hard and fast."
+  ]
+}

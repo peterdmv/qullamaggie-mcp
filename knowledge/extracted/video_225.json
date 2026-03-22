@@ -1,0 +1,265 @@
+{
+  "video_id": 225,
+  "youtube_url": "https://www.youtube.com/watch?v=krq4pIAKokM",
+  "topics": [
+    "parabolic short day",
+    "EV sector crack",
+    "JUMIA short",
+    "XPEV short",
+    "NIO short",
+    "short execution",
+    "managing multiple shorts",
+    "parabolic short mechanics"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "NIO",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Pre-market short at 57-57.5; covered into flush; +120k locked in; 80000 shares; expecting 40-50s"
+    },
+    {
+      "ticker": "XPEV",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Pre-market short; 150000 shares; covered most; +140k locked in; was up 600-700k at best"
+    },
+    {
+      "ticker": "JUMIA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Short 110000 shares; best performer of the day; tanking hard; target low 20s; covered 20-25%"
+    },
+    {
+      "ticker": "SPE",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "stopped_out",
+      "notes": "Short; lost 160k; stopped out on vwap reclaim"
+    },
+    {
+      "ticker": "BLINK",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "stopped_out",
+      "notes": "Only got starter filled; covered up already; wanted gap up for better entry"
+    },
+    {
+      "ticker": "LI",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Watching; weakest China EV"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Sold pre-market when EVs cracking; also sold more when they looked weak"
+    },
+    {
+      "ticker": "AMD",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Sold completely; sector weak when EVs cracking"
+    },
+    {
+      "ticker": "BLDP",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Sold completely; locked in profit; sector pulling back"
+    },
+    {
+      "ticker": "SPG",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Reopening play; sold some pre-market"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Going straight up; nearing double from entry"
+    },
+    {
+      "ticker": "TQQQ",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Bought some; hoping for year-end rally"
+    },
+    {
+      "ticker": "FNGU",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "FANG triple ETF; looking good"
+    },
+    {
+      "ticker": "NNOX",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Nice breakout yesterday; low volume for me but interesting"
+    },
+    {
+      "ticker": "CRSR",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Corsair; parabolic building; keep an eye on"
+    },
+    {
+      "ticker": "TILRAY",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Tried cannabis play; reclaiming 200-day; got stopped out"
+    },
+    {
+      "ticker": "CRON",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Cannabis play; stopped out"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Days like this (major sector crack) only come a handful of times per year - when they do, you must increase account by double digit percentages",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Pre-market short entry on parabolic stocks: use tight stops (1-1.5 dollars) on initial entries; add as it confirms",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On parabolic short days: focus on a few main ones, don't try to track everything; you'll miss everything that way",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Short positions as day trades when you don't have buying power to hold overnight; not optimal but practical",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When shorts start working, tighten stops aggressively to lock in gains",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Weak stock characteristics: can't get above vwap, builds lower highs, fades every bounce attempt",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Jumia fundamental analysis: declining revenues in e-commerce during COVID = total piece of s**t; opposite of Amazon's 40%+ revenue growth",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Cover parabolic shorts into waterfall decline; don't cover all at once - scale out as it falls",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Shorting is hard; you have to be precise with entries; wait for perfect setups where you almost can't lose",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Up 22 positions simultaneously is too many - 10 would be ideal; trim non-performers",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "parabolic_short",
+      "description": "Multiple related parabolic stocks all cracking on same day; sector crack; need to have pre-positioned or catch opening range lows",
+      "entry_criteria": "Pre-market short on tight range break OR opening range lows OR vwap fail after initial bounce attempt",
+      "exit_criteria": "Cover into waterfall decline; scale out; target 20-30% lower or 10-day EMA",
+      "keywords": [
+        "sector crack",
+        "pre-market",
+        "opening range lows",
+        "vwap fail",
+        "waterfall decline"
+      ]
+    },
+    {
+      "setup_type": "other",
+      "description": "Weak stock vs strong stock differentiation within sector crack",
+      "entry_criteria": "Short the weakest (can't reclaim vwap, builds lower highs) vs cover the ones that do reclaim",
+      "exit_criteria": "Stay short as long as stock can't get above vwap or builds lower highs",
+      "keywords": [
+        "relative weakness",
+        "vwap rejection",
+        "lower highs",
+        "sector leader vs laggard"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "parabolic_short",
+      "metric": "daily_move_percent",
+      "threshold": "stock up many hundreds of percent from lows; on day of crack looking for 20-30%+ decline",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "XPEV",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Pre-market entry at tight range break; covered too aggressively intraday; was up 600-700k but ended at 140k; missed overnight move; 'should have just held them'"
+    },
+    {
+      "ticker": "NIO",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Pre-market entry 57-57.5; covered into flush; locked 120k; higher they go the better the eventual opportunity"
+    },
+    {
+      "ticker": "JUMIA",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Weak fundamentals (declining revenue), can't get above vwap, builds lower highs; best performer on crack day; target 20-25 (10-day EMA area)"
+    },
+    {
+      "ticker": "SPE",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "stopped_out",
+      "lesson": "Got stopped out when reclaimed vwap; acceptable; move on to next setup"
+    }
+  ],
+  "market_regime_notes": "EV sector crack day - first major crack. NIO, XPEV, LI, BLINK, SPE, JUMIA, APEO all cracking. Shorting is hard because required pre-positioning or very quick execution at opening range lows. Melt-up scenario interrupted by EV sector reversal. Higher they go the better - larger opportunity on backside. Cannabis names (CRON, TILRAY) starting to set up for next run.",
+  "key_quotes": [
+    "Days like this only come a handful of times per year - when they do you better increase your account by double digit percentages",
+    "I'm either gonna make 5 million or lose 500-700k today",
+    "Shorting is hard - you have to be so precise with your entries",
+    "Wait for perfect setups where you almost can't lose on shorts",
+    "The higher they go the better - bigger opportunity on the backside",
+    "I shorted $15 million worth of EV stocks and if they could have just gone down another 5% intraday..."
+  ],
+  "video_date": "2020-11-24",
+  "video_title": "Enormous opportunity in the EV sector",
+  "recap_num": 235
+}

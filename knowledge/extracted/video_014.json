@@ -1,0 +1,205 @@
+{
+  "video_id": 14,
+  "youtube_url": "https://www.youtube.com/watch?v=V5ETDZgbnOs",
+  "topics": [
+    "earnings season screening",
+    "portfolio management",
+    "emerging markets breakout",
+    "platform technical issues",
+    "opening range breakout entries",
+    "position sizing across multiple names"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "TIVO",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Broke declining 100-day, news about opioid lawsuit settlement spiked it 14%. Had 75K shares, sold ads down to 63K. Lucky timing on entry."
+    },
+    {
+      "ticker": "SPWR",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "stopped_out",
+      "notes": "Bought on pullback to rising 200-day, whole solar sector had big reversal, took $9,000 loss"
+    },
+    {
+      "ticker": "RDTR",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Held 3,000 short overnight from ~6,000 intraday. Gapping down a couple bucks. Target around 167-178 area."
+    },
+    {
+      "ticker": "MNK",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "stopped_out",
+      "notes": "Stopped out near open with 13 cents slippage, then reversed higher. Bought back at 960, 15K shares. Crazy reversal."
+    },
+    {
+      "ticker": "BRCU",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Brazil ETF breaking out of flag pattern, bought 25,000 shares. Target 40-50 over next months if legit EM breakout."
+    },
+    {
+      "ticker": "EDU",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "China growth stock, decent 32% growth estimates, building higher lows all year, but too extended for entry"
+    },
+    {
+      "ticker": "CDNS",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Very slow grower, not his type of stock despite nice uptrend"
+    },
+    {
+      "ticker": "PBR",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Brazilian oil company, same theme as BRCU, breaking out"
+    },
+    {
+      "ticker": "SDNE",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "stopped_out",
+      "notes": "Brazilian stock, bought on breakout but got stopped out - totally crapped out"
+    },
+    {
+      "ticker": "PAGS",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "stopped_out",
+      "notes": "Brazilian payments stock, also reversed badly"
+    },
+    {
+      "ticker": "ROKU",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Super strong, painful to look at having missed the trade"
+    },
+    {
+      "ticker": "ACAD",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Having nice follow-through, super strong"
+    },
+    {
+      "ticker": "APPS",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Held for almost 6 months, big pullback to support, built higher lows for a month, now breaking out"
+    },
+    {
+      "ticker": "SHOP",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Building rising higher lows, needs more time, fits criteria for long-term uptrend. Reports in a few days."
+    },
+    {
+      "ticker": "ORLGY",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Keeps going higher, looking to sell some"
+    },
+    {
+      "ticker": "JCP",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Broke out of range on slightly increased volume"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "99% of the time when I buy something, the low of the day is my stop",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Main long setup is buying stocks gapping up on good earnings in an uptrend on opening range highs (1-min, 5-min, or 60-min chart) with the low of the day as stop",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The more times a breakout level or support level is tested, the higher the probability of an eventual breakout or breakdown",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For short entries on extended stocks, look for intraday lower highs that fail at VWAP",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Normal portfolio exposure is 10-15 positions",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Total portfolio is about 2/3 long and 1/3 short as normal allocation",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "breakout",
+      "description": "Opening range breakout on stocks gapping up on good earnings with established uptrend",
+      "entry_criteria": "Buy on opening range highs on 1-min, 5-min, or 60-min timeframe",
+      "exit_criteria": "Low of the day as initial stop, trail using higher lows",
+      "keywords": [
+        "opening range",
+        "gap up",
+        "earnings",
+        "low of day stop"
+      ]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "TIVO",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Lucky timing - bought on breakout of declining 100-day right as settlement news hit, spiked 14%"
+    },
+    {
+      "ticker": "SPWR",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Chased entry slightly, whole sector reversed. Took $9,000 loss."
+    },
+    {
+      "ticker": "MNK",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Got stopped out at lows with slippage, then immediately reversed higher. Re-bought higher. Sometimes stops trigger at the worst moment."
+    }
+  ],
+  "market_regime_notes": "Earnings season starting, mostly slow-growing industrials and banks reporting early. Growth stocks report in mid-to-late season. Portfolio of ~3.1M with 11 positions, about 2/3 long and 1/3 short. Brazil/emerging markets theme very strong. Not a strong directional market day.",
+  "key_quotes": [
+    "Hardest part is the patience part. That's the hardest part. It gets really really boring.",
+    "First half hour, first hour - that's where things move and then rest the time usually ninety percent of the time it's just watching paint dry.",
+    "Cover into weakness, sell into strength. It's just a very simple method. Nothing complicated."
+  ],
+  "video_date": "2019-10-23",
+  "video_title": "Swing trades starting to work again",
+  "recap_num": 15
+}

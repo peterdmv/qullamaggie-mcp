@@ -1,0 +1,395 @@
+{
+  "video_id": 252,
+  "youtube_url": "https://www.youtube.com/watch?v=9o5_4iZ0zjI",
+  "topics": [
+    "sector rotation success",
+    "cannabis sector explosion on Democrat win",
+    "mean reversion long setup execution",
+    "bounce play mechanics",
+    "department store breakouts",
+    "short exposure reduction",
+    "GBTC milestone trade",
+    "position sizing and risk"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "DISTILRY",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "cannabis beast; sold some pre-market; what was predicted came true"
+    },
+    {
+      "ticker": "TLRY",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Tilray; very tight weekly; reclaimed declining 50; between declining 50 and rising 10; could go to 20"
+    },
+    {
+      "ticker": "DQ",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "new highs; awesome"
+    },
+    {
+      "ticker": "QS",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "7-figure trade from yesterday; mean reversion bounce; down 61% in 5 sessions; went green then bought when took out opening range highs; closing in on 2 million trade"
+    },
+    {
+      "ticker": "SKLZ",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "nice entry from yesterday"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "on its way to becoming one of biggest trades ever; 3 million dollar trade target; one of biggest trades"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "new highs pre-market; straight up"
+    },
+    {
+      "ticker": "RIOT",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "up 400% from entry 6-7 weeks ago; still have two-thirds; patience paid off"
+    },
+    {
+      "ticker": "MARA",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "sold when closed below 10-day; it's up 500% since bought; should have used 20-day"
+    },
+    {
+      "ticker": "TTD",
+      "direction": "short",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "still straight down; can't catch a bid; still short"
+    },
+    {
+      "ticker": "CRWD",
+      "direction": "short",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "CrowdStrike; still working; accidentally deleted from position list but still short"
+    },
+    {
+      "ticker": "BINGO",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "stopped_out",
+      "notes": "stopped out yesterday; now gapping down; was 5-star if it had gapped UP then failed"
+    },
+    {
+      "ticker": "ROKU",
+      "direction": "short",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "only short stopped out when it capped down"
+    },
+    {
+      "ticker": "KSS",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Kohl's; building powerful flags; need one more day sideways"
+    },
+    {
+      "ticker": "JWM",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "strongest department store; picked up today; breaking out"
+    },
+    {
+      "ticker": "JWN",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Nordstrom; breaking out today; picked up"
+    },
+    {
+      "ticker": "MACY",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Macy's; starting to shape up"
+    },
+    {
+      "ticker": "CGC",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "cannabis; big volume; Democrat win catalyst; missed opening range breakout"
+    },
+    {
+      "ticker": "APHA",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Aphria cannabis; buying into gap"
+    },
+    {
+      "ticker": "JKS",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "stopped_out",
+      "notes": "JinkoSolar; not working out; stopped out"
+    },
+    {
+      "ticker": "ACB",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "stopped_out",
+      "notes": "Aurora Cannabis; stopped out"
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "fuel cell; keep surfing the 20-day"
+    },
+    {
+      "ticker": "BLDP",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "fuel cell; surfing 20-day"
+    },
+    {
+      "ticker": "SNAP",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "in a few days will be 5-star setup; holding up really well"
+    },
+    {
+      "ticker": "ROKU",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "if tightens up = 5-star long setup again"
+    },
+    {
+      "ticker": "FUV",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "EV; surfing 20-day building higher lows"
+    },
+    {
+      "ticker": "SEDG",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "SolarEdge; beautiful breakout yesterday but missed again"
+    },
+    {
+      "ticker": "TAN",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "gapping up over high tight flag; sold 30% too early unfortunately"
+    },
+    {
+      "ticker": "POWW",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Ammo Inc; surfing 20-day, classic triangle, gapped up over range; opening range highs entry; gone now"
+    },
+    {
+      "ticker": "BNTX",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "BioNTech; pulled back to rising 150-day where previously found support; starting to perk"
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Moderna; building higher lows above rising 50-day"
+    },
+    {
+      "ticker": "DARS",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "5-star setup right there; textbook flag"
+    },
+    {
+      "ticker": "ARKK",
+      "direction": "short",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "ARK Innovation; may cover if closes strong today; seeing more bullish signs"
+    },
+    {
+      "ticker": "TNA",
+      "direction": "short",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "3x Russell ETF; covered pre-market"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Mean reversion bounce play mechanics: stock must be down 50-60%+ in 5-6 sessions; wait until it goes green on the day; buy when it takes out opening range highs - that is the lowest risk highest probability entry",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If stock gaps UP on potential short, the gap ruins the setup; need gap down then recovery for short; gap up then fail for long entry on parabolic shorts",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Got most sector rotation right: shorted tech/software, bought weed/oil/gold - this is how you outperform",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The stock market is only as risky as you make it - it's all about position sizing; avoid binary event stocks (biotech with earnings)",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Holding stocks overnight is fine - the day trader crowd brainwashing about overnight risk is wrong; position sizing is the key",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "MARA - should have used 20-day stop, not 10-day; bitcoin stocks can pullback past 10-day and continue higher",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Cannabis sector benefited from Democrat Georgia wins - political catalyst; always think about which sectors benefit from political changes",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Reduce short exposure when seeing more bullish signs from sector rotation; don't hold shorts indefinitely",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a sector gets hot from political catalyst, opening range breakouts are valid entries early in the move",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "QS mean reversion: 7-figure trade; down 61% in 5 sessions, then went green, took out opening range highs - bought there; this is how you do a bounce play",
+      "category": "entry",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "other",
+      "description": "Mean reversion bounce play - full mechanics: stock down 50-60%+ in 5-6 sessions (QS down 61%); wait for it to go green on the day; buy when it takes out opening range highs (not before); this is lowest risk / highest probability entry for a bounce",
+      "entry_criteria": "Stock down 50%+ in 5-6 sessions; day when it goes green; take out opening range highs = entry signal",
+      "exit_criteria": "Trail with 10 EMA on 60-minute; stop at opening range lows",
+      "keywords": [
+        "bounce play",
+        "mean reversion",
+        "opening range highs",
+        "61% down",
+        "5 sessions",
+        "lowest risk highest probability",
+        "green on day"
+      ]
+    },
+    {
+      "setup_type": "flag_pattern",
+      "description": "Tilray setup: very tight weekly chart between declining 50-day and rising 10-day; reclaimed declining 50; potential to go to 20",
+      "entry_criteria": "Reclaim of declining 50-day with tight price action between 10 and 50-day",
+      "exit_criteria": "Trail with 10-day MA",
+      "keywords": [
+        "tight weekly",
+        "declining 50",
+        "rising 10",
+        "reclaim",
+        "cannabis"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "other",
+      "metric": "daily_move_percent",
+      "threshold": "50-61",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "other",
+      "metric": "days_in_base",
+      "threshold": "5-6 sessions",
+      "operator": "range",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "QS",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Down 61% in 5 sessions; waited until went green on day; bought when took out opening range highs; 7-figure trade (closing in on 2 million); this is exactly how to execute a mean reversion bounce play"
+    },
+    {
+      "ticker": "MARA",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Up 500% from entry but sold too early (closed below 10-day); should have used 20-day for bitcoin names; lesson: match stop type to stock volatility"
+    },
+    {
+      "ticker": "RIOT",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Still holding two-thirds with 400% gain after 6-7 weeks; GBTC on its way to 3 million trade; patience in holding winning trades is the key differentiator"
+    },
+    {
+      "ticker": "BINGO",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "stopped_out",
+      "lesson": "Had it gapped UP to 35+ then failed = 5-star short; instead it gapped DOWN = ruined setup; gap direction is critical for short setup quality"
+    }
+  ],
+  "market_regime_notes": "January 7, 2021 - Democrat wins Georgia senate = Blue Wave confirmed. Cannabis stocks surging (APHA, CGC, DISTILRY). Solar also gapping. Bitcoin names very strong (GBTC heading to 3M trade, RIOT up 400%). Department stores finally breaking out (JWM, JWN). Tech/software shorts (TTD, CRWD) still working. ARK ETFs potentially stabilizing. Market more balanced now. Getting most of sector rotation right = shorted tech, bought weed/oil/gold. Reducing short exposure as signs of broader bullishness increase.",
+  "key_quotes": [
+    "This is how you do a bounce play: stock was down 61% in 5 sessions, went green on the day, took out opening range highs - that's where you buy it - lowest risk highest probability",
+    "I got most of the sector rotation right - shorted tech and sauce names, got into weed and oil and gold - happy with that",
+    "GBTC is on its way to becoming one of my biggest trades ever - 3 million dollar trade target",
+    "The stock market is only as risky as you make it - it's all about position sizing",
+    "If BINGO had gapped up to 35+ then failed, that would have been a 5-star short; instead it gapped down and ruined everything",
+    "Stocks are as risky as you make them - avoid binary events, avoid going all-in on pre-clinical biotechs",
+    "RIOT up 400% in 6-7 weeks and I still have two-thirds of my shares - that's what patience looks like"
+  ],
+  "video_date": "2021-01-06",
+  "video_title": "2021 not showing any signs of slowing down",
+  "recap_num": 261
+}

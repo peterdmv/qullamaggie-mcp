@@ -1,0 +1,341 @@
+{
+  "video_id": 284,
+  "youtube_url": "https://www.youtube.com/watch?v=E1ah3mwoV40&t=5s",
+  "topics": [
+    "market correction environment",
+    "no long setups signal",
+    "tight vs loose patterns",
+    "relative strength identification",
+    "oil and gas sector strength",
+    "reopening trade",
+    "snap/pinterest as leaders",
+    "earnings reaction trading"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "GME",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Building higher lows; held up well on big down day; has earnings; will hold through; expects big move eventually"
+    },
+    {
+      "ticker": "SNAP",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Superstar stock; one of the few leaders grinding higher; strong relative strength"
+    },
+    {
+      "ticker": "PINTEREST",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Social media; still grinding higher; champion"
+    },
+    {
+      "ticker": "APPS",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Incredible strength; continuing higher"
+    },
+    {
+      "ticker": "FUBO",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Shorted when gap down rallied back to 10-day and got rejected; still short"
+    },
+    {
+      "ticker": "TESLA",
+      "direction": "short",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Adding short; declining 10 and 20-day MAs looping lower; near 100-day target"
+    },
+    {
+      "ticker": "ARKK",
+      "direction": "short",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Short; building lower highs below 50-day; could go to 100-200 day MA if markets take another leg lower"
+    },
+    {
+      "ticker": "CME",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Still getting rejected at declining 10-day; potential big bounce eventually"
+    },
+    {
+      "ticker": "AMC",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Also in tight range; meme stock situation"
+    },
+    {
+      "ticker": "FSR",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "A lot of volume; back into flag; filed for a memorandum of understanding"
+    },
+    {
+      "ticker": "HALO",
+      "direction": "watching",
+      "setup_type": "earnings_gap",
+      "outcome": "unknown",
+      "notes": "Had earnings - earnings related breakout/EP potential"
+    },
+    {
+      "ticker": "SQUARE",
+      "direction": "short",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Got stopped out; still weak"
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Potential short - bounced and getting rejected; vaccine name still extended"
+    },
+    {
+      "ticker": "MACY'S",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Sold too early; still holding up well; department stores doing well"
+    },
+    {
+      "ticker": "KSS",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Sold too early; now at new highs; department stores"
+    },
+    {
+      "ticker": "JWN",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Department store; also doing well"
+    },
+    {
+      "ticker": "SAVA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Good setup; too many people in this stream piling in causing price to move"
+    },
+    {
+      "ticker": "CCL",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Cruise line; broke out of channel on Feb 16; reopening play"
+    },
+    {
+      "ticker": "FOSSIL",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Decent setup; good flag"
+    },
+    {
+      "ticker": "UPWORK",
+      "direction": "watching",
+      "setup_type": "earnings_gap",
+      "outcome": "unknown",
+      "notes": "Third EP; usually prefer first or second; already had one here and one there"
+    },
+    {
+      "ticker": "RVLV",
+      "direction": "watching",
+      "setup_type": "earnings_gap",
+      "outcome": "unknown",
+      "notes": "Potential EP; big volume; IPO base breakout; negative revenue growth is concern"
+    },
+    {
+      "ticker": "BAIDU",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "China stock; shows strength"
+    },
+    {
+      "ticker": "XOP",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Oil sector ETF; closed below 20-day previously which would have stopped him out"
+    },
+    {
+      "ticker": "TWITTER",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Strong; pocket pivot from 200-day surfing to breakout; one of biggest long winners this year for him"
+    },
+    {
+      "ticker": "TDOC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Pocket pivot from 200-day; bought there; was biggest long winner this year; sold when closed below 20-day"
+    },
+    {
+      "ticker": "LFMD",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "High tight flag that failed due to market correction; wide coming into it; not good setup now"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Too early to buy breakouts when market is in correction - even if it rallies it will run into declining 10 and 20-day MAs and lose steam",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "A proliferation of quality setups is the buy signal after a correction - not just one or two random stocks; need lots of good setups",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You can identify which stocks will be market leaders by watching what holds up best during the correction",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Prefer to stop buying breakouts in correction - wait for new bases to form; study which stocks are holding up for future setups",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When commenting on a liquid stock as good setup, many viewers pile in causing price to run - avoid commenting on illiquid stocks",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "EP rule: usually prefer first or second earnings acceleration - Upwork is already on 3rd EP, diminishing returns",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Pocket pivot: very tight stock surfing the 200-day then breaking out on big volume; very similar to breakout setup",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Sell rules must be obeyed: TDOC closed below 20-day so sold; even though it then went sideways - rules protect capital",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When GME shows relative strength on a day when everything else is -10 to -50% that is the highest quality tell for future move",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't favorite stocks or sectors - they change; what's hot in oil today may be cold in 3 months",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Earnings/revenue growth are fuel for stock moves; you want to find companies with accelerating EPS and revenue",
+      "category": "screening",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "base_breakout",
+      "description": "Pocket pivot: stock has been in a deep correction or going sideways for months, surfing the 200-day moving average. Then breaks out on very high volume. Very similar to regular breakout but with longer base.",
+      "entry_criteria": "Break of the range on volume; stock surfing 200-day or near major support",
+      "exit_criteria": "Close below 20-day moving average",
+      "keywords": [
+        "pocket pivot",
+        "200-day",
+        "surfing",
+        "long base",
+        "volume breakout"
+      ]
+    },
+    {
+      "setup_type": "episodic_pivot",
+      "description": "RVL example: potential EP - big gap up on earnings, breaking IPO base. But negative revenue growth is a concern - need fundamental surprise to sustain. Ideal is first or second EP.",
+      "entry_criteria": "Opening range highs on earnings gap day; big volume; must be surprise not already-known numbers",
+      "exit_criteria": "Close below 10-day or 20-day moving average",
+      "keywords": [
+        "EP",
+        "earnings gap",
+        "IPO base",
+        "big volume",
+        "first or second acceleration"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "daily_move_percent",
+      "threshold": "15-30%+",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "any",
+      "metric": "dollar_volume",
+      "threshold": "5-6M shares / 100M+ dollar",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "breakout",
+      "metric": "days_in_base",
+      "threshold": "multiple weeks",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "TDOC",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Pocket pivot from 200-day; was biggest long winner of the year. Sold when closed below 20-day per rules. Now going sideways - rules worked even though could have held longer."
+    },
+    {
+      "ticker": "MACY'S",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Sold at ~$15; hit $22 two days later. Classic problem of overriding sell rules to take profits too early. Never sell just because a stock looks 'too high'."
+    },
+    {
+      "ticker": "GME",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "Showed green on day when market was -30% in many stocks - this is the highest quality relative strength tell. Expects big move when it finally breaks declining 10-day."
+    }
+  ],
+  "market_regime_notes": "Market correction/consolidation (early March 2021). No long setups except occasional one-off like FSR or SNAP. Oil/gas, airlines, cruise lines, department stores (reopening trade) doing well but already moved. Tech/ARKK type names still weak. Qullamaggie net short. The key is identifying which stocks are showing relative strength during correction - those will be the leaders when market turns.",
+  "key_quotes": [
+    "Too early to buy breakouts - a proliferation of setups would be the buy signal for me right now",
+    "A correction is a good thing - you see which stocks hold up best because those will be the next leaders",
+    "It's not the time to buy breakouts - it's the time to study, to sharpen your tools",
+    "When I have a following some people use it to their advantage - buy then tweet it out; I don't want to do that",
+    "Always opening range highs - when a stock breaks out on earnings that gives fuel to the setup",
+    "Earnings and revenue growth are fuel - you can trade them in so many ways once you identify them"
+  ],
+  "video_date": "2021-02-24",
+  "video_title": "Trade with rules. Join the stream",
+  "recap_num": 293
+}

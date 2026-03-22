@@ -1,0 +1,349 @@
+{
+  "video_id": 65,
+  "youtube_url": "https://www.youtube.com/watch?v=ZwPbyiN3Qvo",
+  "topics": [
+    "coronavirus market gap down",
+    "TVIX volatility trade",
+    "APT coronavirus mask play",
+    "Ebola 2014 comparison for corona stocks",
+    "portfolio management during pullback",
+    "relative strength identification during selloff",
+    "Tesla short adding",
+    "CODX long swing trade",
+    "NMAX breakout",
+    "selling weaker positions to reduce exposure",
+    "streaming growth plans",
+    "Minervini criticism for thin stock tweets",
+    "Steve Burns Twitter criticism",
+    "momentum trading philosophy",
+    "no use for RSI MACD or Bollinger Bands"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "TVIX",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Triple volatility ETF. Bought from Friday, added more. Has highest ADR at 9.3% vs UVXY 7.2% and VXX 4.9% - uses TVIX for best bang for buck with less buying power. Sold some into strength, adding more. 8300+ shares. Could go to 100 (another 50%+). Historically 30-100%+ moves during corrections."
+    },
+    {
+      "ticker": "APT",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "stopped_out",
+      "notes": "Long 20K shares. Added yesterday late day. Gapping up 20% pre-market. Stopped out of two-thirds. Makes face masks - coronavirus play. Near highs of day after stopping him out. Back to watching. Comparing to Ebola 2014 when APT went up 300% while market pulled back 10%."
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Short from Friday, added pre-market at 858ish range. Short 2100 shares. Opened on falling 10-day MA. Added more throughout day, up to 2600 shares. Looking for break of rising 65-period EMA on 60-min chart - first time since early December. Stock up 150% since last time below this line."
+    },
+    {
+      "ticker": "CODX",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Long 60K shares from $3.35 average. Super lucky fill - had three 20K share buy orders at 328, 331, 338. Corona PR sent it straight up. Up $60K+ at one point. Sold some in low 4s. Still thinks could go to $6-7. Triangle pattern with higher lows for 1-2 months."
+    },
+    {
+      "ticker": "NMAX",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Bought 25K shares. Breaking out of nice flag with higher lows. Sector strong. Volume already close to average daily volume. Willing to add more on highs of day break. Earnings tomorrow before bell - won't hold into earnings as company could go bankrupt."
+    },
+    {
+      "ticker": "LK",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Sold in premarket gap below stop. Another higher low put in though."
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Right at stop. Rising 10-day bounce."
+    },
+    {
+      "ticker": "BLDP",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Stopped out. Undercut stop by few cents and bounced - annoying."
+    },
+    {
+      "ticker": "FCEL",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Gapping higher despite overall market selloff."
+    },
+    {
+      "ticker": "ZM",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Near all-time highs. Up 13% from lows. On its own planet. Makes sense if people can't go to work - video conferencing."
+    },
+    {
+      "ticker": "ETHE",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Up 60% in a few sessions. $10 spread. Holy shit. Need to sell some into strength."
+    },
+    {
+      "ticker": "VXRT",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Long 80K shares from yesterday. Perfect looking breakout but gapping down. Less than half position remains."
+    },
+    {
+      "ticker": "SC",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Only a third of position left from December entry at ~$39. Up 35%. Sizing down - not time to be aggressive."
+    },
+    {
+      "ticker": "PALL",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Palladium pulling back. Should have bought SHNO instead."
+    },
+    {
+      "ticker": "BABA",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "199.60s final stop."
+    },
+    {
+      "ticker": "AVLR",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Low 82 final stop. Sizing down."
+    },
+    {
+      "ticker": "DXCM",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Holding up. Almost back at ATH."
+    },
+    {
+      "ticker": "GMPX",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Interesting on 60-min chart. If gets volume and starts breaking out late day may buy."
+    },
+    {
+      "ticker": "COCP",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "New coronavirus play. Took out highs of day with big volume. Building higher lows intraday."
+    },
+    {
+      "ticker": "LAKE",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Face mask maker like APT but very thin. Not trading it."
+    },
+    {
+      "ticker": "IQ",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Netflix of China. Streaming names should do well with coronavirus - people at home. Strong chart."
+    },
+    {
+      "ticker": "BILI",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Twitch of China. Strong chart."
+    },
+    {
+      "ticker": "ENPH",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Incredibly strong - holding up during selloff."
+    },
+    {
+      "ticker": "SEDG",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Solar stock incredibly strong during selloff."
+    },
+    {
+      "ticker": "TDOC",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Telemedicine - had it in smallest account, sold few weeks ago after 40% gain. Keeps going higher. Relative strength standout."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Use TVIX over UVXY or VXX because it has the highest ADR (9.3% vs 7.2% vs 4.9%) - same bang for the buck with less buying power",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Corona/virus stocks can make big moves despite markets going down - compare to Ebola 2014 where APT went up 300% while Nasdaq pulled back 10%",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "During market pullbacks, identify relative strength stocks - they go up the most when market heaviness lifts",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Size down to sleeping point during volatile markets - not the time to be aggressive or complacent on long side",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Keep the flowers and pull out the weeds - keep strongest positions and sell weakest ones when market goes lower",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't hold into earnings for companies that could go bankrupt at any time",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Rising 65-period EMA on 60-minute chart: if broken for the first time in months, signals potential trend change",
+      "category": "entry",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Do not use RSI, MACD, or Bollinger Bands. Less is better. Price is most important. Moving averages give nice visual information for trending stocks but everything else is noise.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "RSI is totally worthless as an overbought indicator - the best stocks are overbought most of the time, above RSI 80-90 for big part of their move",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "I'm not a day trader - pretty much all I do is hold positions overnight. When market goes higher buy strong stocks, when market goes lower keep strongest and sell weakest.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Study as many traders as possible, study methods, do backtesting, take bits and pieces of everyone, create your own method, then dump all these people because most make no money",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Most people on trading Twitter make very little or no money from trading - they sell services, books, and subscriptions instead",
+      "category": "psychology",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "coronavirus_sector_trade",
+      "description": "During a virus-driven market pullback, stocks in the coronavirus/pandemic sector can make 100-300%+ moves even as the broad market declines. Based on Ebola 2014 precedent.",
+      "entry_criteria": "Buy coronavirus plays (mask makers, biotech with treatments, testing companies) on breakouts with volume. APT and LAKE type names.",
+      "exit_criteria": "These stocks tend to peak around when the market bottoms - sell into the panic peak",
+      "keywords": [
+        "coronavirus",
+        "ebola",
+        "pandemic",
+        "sector_trade",
+        "APT",
+        "LAKE",
+        "CODX"
+      ]
+    },
+    {
+      "setup_type": "volatility_trade",
+      "description": "Long TVIX during market corrections - ADR 9.3% means big moves. Historical corrections produce 30-200%+ moves in volatility instruments.",
+      "entry_criteria": "Market showing signs of correction. Buy TVIX on dips or breakouts. Use trailing stop.",
+      "exit_criteria": "Sell into strength in 100-share lots. Cover when market stabilizes.",
+      "keywords": [
+        "TVIX",
+        "VIX",
+        "volatility",
+        "correction",
+        "market_pullback"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "volatility_trade",
+      "metric": "adr_percent",
+      "threshold": "9.3",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "coronavirus_sector_trade",
+      "metric": "daily_move_percent",
+      "threshold": "300",
+      "operator": "max",
+      "direction": "maximum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "CODX",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Set three buy orders at different levels (328, 331, 338) for 20K shares each. Got filled at 335 average on 60K shares when corona PR triggered move. Up $60K+. Having multiple limit orders at different levels ensures fills on fast moves."
+    },
+    {
+      "ticker": "APT",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Stopped out of 2/3 position then stock went back to highs of day. Comparing to 2014 Ebola where APT went up 300% - coronavirus plays can run big during market pullbacks."
+    },
+    {
+      "ticker": "BLDP",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Undercut stop by a few cents and bounced - annoying. Tight stops on volatile stocks can get picked off by a few cents."
+    },
+    {
+      "ticker": "TVIX",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Chose TVIX over UVXY and VXX because of highest ADR (9.3%). Same bang for buck with less capital. Smart instrument selection matters."
+    }
+  ],
+  "market_regime_notes": "Coronavirus market gap down. Due for decent correction - historical overbought readings. Wouldn't be surprised if pullback to rising 200-day in major indices (also breakout support area - double support). Entered a choppy market - breakouts probably won't work for next few months. Strategic sector trades (coronavirus plays, volatility) are the opportunity. This is a golden time to identify relative strength. Potential big oil sector trade opportunity later in the year similar to Q1 2016 when oil stocks went up 100-200%.",
+  "key_quotes": [
+    "Keep the flowers and pull out the weeds.",
+    "RSI is totally worthless as an overbought indicator - the best stocks are overbought most of the time.",
+    "Do not use RSI, MACD, or Bollinger Bands - the less you use the better. Price is really the most important.",
+    "Study as many traders as possible, study methods, do backtesting, take bits and pieces of everyone, create your own method - and then you kind of dump all these people because most of them make no money.",
+    "I don't need money to make money from streaming. I'm a trader. I don't really give a shit if I have 30 viewers or 3,000 viewers - quality over quantity.",
+    "It's gonna be a challenging environment going forward when it comes to buying breakouts - at least for the next few weeks probably for the next few months.",
+    "I hate that kind of marketing - Lambos would attract all the wrong type of people."
+  ],
+  "video_date": "2020-02-24",
+  "video_title": "Coronavirus getinng HOT again and will the markets finally have a pullback",
+  "recap_num": 72
+}

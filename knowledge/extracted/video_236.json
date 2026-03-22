@@ -1,0 +1,196 @@
+{
+  "video_id": 236,
+  "youtube_url": "https://www.youtube.com/watch?v=AF2GQOH6L8s&t=2s",
+  "topics": [
+    "market correction day",
+    "relative strength stocks",
+    "no breakout environment",
+    "patience after correction",
+    "MRNA short",
+    "broker comparison"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "MRNA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Same trade as video 235 - shorted 85k shares at break of 162; big bounce; held some overnight; same content as video 235"
+    },
+    {
+      "ticker": "LASE",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Still short almost half position; going to 10-day target"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Shaken out at lows - wrong stop placement"
+    },
+    {
+      "ticker": "QS",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "stopped_out",
+      "notes": "Sold at lows - wrong stop placement, lesson learned"
+    },
+    {
+      "ticker": "SNAP",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Showing relative strength; 80% of position from ~41"
+    },
+    {
+      "ticker": "FASTLY",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Relative strength; almost back to highs"
+    },
+    {
+      "ticker": "RIOT",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Bounced on 10-day undercut/reclaim"
+    },
+    {
+      "ticker": "SQ",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Strong; flagging"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Sold last shares - below 10 and 20 day"
+    },
+    {
+      "ticker": "SILO",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Strong move"
+    },
+    {
+      "ticker": "GLSI",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Up 2800% yesterday; did not trade; too expensive to borrow"
+    },
+    {
+      "ticker": "DQ",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Stopped out; watching to rebuy on 50-day reclaim"
+    },
+    {
+      "ticker": "PINTEREST",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Flagging; waiting for more consolidation"
+    },
+    {
+      "ticker": "CHWY",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Setting up"
+    },
+    {
+      "ticker": "CRWD",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "win",
+      "notes": "All-time highs after dip; best stocks bounce right back"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "During market soft periods, look for stocks holding up well - stocks showing relative strength are the leaders to buy on stabilization",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Use yesterday's lows as stop level, not retracement lows inside the candle",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The best stocks bounce back immediately after market dips - sell the ones violating support, hold the ones that hold",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Interactive Brokers smart algo prevents bad fills by waiting for bids to come back vs hard stops that get swept",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Have multiple broker accounts (at minimum 2) for redundancy and different capabilities",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "95% of trades come from the watchlist - intraday scanners are mostly to keep busy",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Breakout setups work better when market has been going sideways or down - not after extended up move",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't look for breakouts when there are no good setups; patience is required",
+      "category": "psychology",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "flag_pattern",
+      "description": "After a pullback, look for stocks surfing the 10 or 20-day MA, showing relative strength vs indices. These are the setup stocks to buy when they tighten up again.",
+      "entry_criteria": "Stock surfing 10 or 20-day MA, not violating support levels during market dip; getting tight range",
+      "exit_criteria": "Close below 10-day or 20-day MA",
+      "keywords": [
+        "relative strength",
+        "surfing 10-day",
+        "20-day support",
+        "tight range"
+      ]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "GLSI",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "unknown",
+      "lesson": "Up 2800% - bigger squeeze than Kodak (400%). Did not trade. Borrow cost was $5-6/share on 20k shares = $100k just to borrow. Next day everyone would be on guard - these once-in-a-long-time squeezes don't happen back-to-back."
+    }
+  ],
+  "market_regime_notes": "Note: This video has substantially identical content to video 235 (same trading day, duplicate stream or alternate recording). Same tickers discussed, same trades. Market correction day with indices testing 20-day. Focus on relative strength stocks for next breakout opportunity.",
+  "key_quotes": [
+    "When markets are soft, look for stocks holding up well - stocks showing relative strength",
+    "Use yesterday's lows as stop, not retracement lows inside the candle",
+    "The best stocks bounce back immediately - sell the ones violating support, keep the ones that hold",
+    "IB smart algo prevents bad fills - it waits for bids to come back before continuing to sell",
+    "95% of my money is made from my watchlist - intraday scanners just keep me busy"
+  ],
+  "video_date": "2020-12-10",
+  "video_title": "Leaders are still leading, shakeout yesterday",
+  "recap_num": 245
+}

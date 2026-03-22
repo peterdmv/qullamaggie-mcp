@@ -1,0 +1,167 @@
+{
+  "video_id": 413,
+  "video_date": "2021-10-26",
+  "video_title": "Easy money is back! All you gotta do is pick it up from the ground",
+  "recap_num": 396,
+  "source": "fewmoredays.io",
+  "youtube_url": null,
+  "topics": [
+    "flag_pattern",
+    "parabolic_short",
+    "episodic_pivot",
+    "mean_reversion",
+    "swing_trading_vs_daytrading",
+    "imagination_in_trading",
+    "position_sizing",
+    "simplicity_in_trading"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "BKKT",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Just like DWAC — textbook 5-star flags. Missed ORHs but bought in 16s and 26s (low volume areas). Added most size in 32s when it started building LHs after a push. Hit 60 premarket. Regret for not being more aggressive. Flags rated 5-star."
+    },
+    {
+      "ticker": "DWAC",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Still holding short, not covering. Next stop 10-day which is 50% lower; DWACW 60/70% lower. Every inch wanted to cover but staying disciplined."
+    },
+    {
+      "ticker": "PHUN",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Even from current levels still has 50% to go to reach the 10-day. 60-min breakdown yday, down almost 40% since."
+    },
+    {
+      "ticker": "HUDI",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "watching",
+      "notes": "Had parabolic move, faded. Not yet extended enough on 60-min for mean reversion short. Need to see it start failing VWAP or breaking ranges to downside first."
+    },
+    {
+      "ticker": "URA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Surfing 10-day, building HLs. Very juicy setup."
+    },
+    {
+      "ticker": "CCJ",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Surfing 10-day, building HLs. Very juicy setup."
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "watching",
+      "setup_type": "mean_reversion",
+      "outcome": "watching",
+      "notes": "Now 20% over 10-day. Historical precedents: 32% over at Jul2020, 28% at Feb2020, 27% at Sep2020. Monthly breakout above 710 area was strong. A mean reversion (fmd) could be interesting around 1300."
+    },
+    {
+      "ticker": "MQ",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "win",
+      "notes": "Bought breakout from IPO base. Saw Citron tweet and others tweeting about it, right sectors (crypto payments), partnership with COIN and BKKT, breaking out of trendline. Went straight up. Stars aligned — experience and intuition overriding traditional setup requirements."
+    },
+    {
+      "ticker": "OCGN",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "watching",
+      "notes": "Nice intraday flag break, was watching premarket but missed ORHs — everything happens in the first 5 minutes."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "On mean reversion shorts, you can only trade them on extended stocks — do not short HUDI-type stocks until they are clearly extended on the 60-min chart.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On parabolic short positions, hold until the 10-day MA target even when every instinct says cover — the 10-day can be 50% lower.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a hot sector's flags trigger (like BKKT after DWAC), buy the 5-star flag breakouts — they are textbook and highly reliable in momentum markets.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When experience and intuition align with hot market, right sector, key partnerships, and chart about to break out — override strict setup requirements and take the trade (e.g., MQ).",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Do not overanalyze trades — EPs, flag breakouts, very simple. If you can't see the forest for the trees, analyzing individual trees won't help.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't track more than 3 things at once — overanalyzing is the main problem for most traders.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Increasing time frames (from intraday to swing) can triple profitability for most traders who over-analyze short-term noise.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Imagination is the biggest superpower in trading — if you can't imagine a stock making a big move, you'll never catch a big move.",
+      "category": "psychology",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "flag_pattern",
+      "description": "Textbook 5-star flags like those seen on BKKT and DWAC — tight consolidation after a big move, building higher lows, then continuation breakout.",
+      "entry_criteria": "Buy ORHs on the breakout from the flag. Can also buy in the 32s when stock starts building LHs after a push (when you miss the ideal entry).",
+      "exit_criteria": "Trail — these things can make very large moves. Don't underestimate the full target.",
+      "keywords": ["flag", "5_star", "higher_lows", "tight_consolidation", "breakout", "momentum"]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "BKKT",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Textbook 5-star flags like DWAC. Missed ideal ORH entry, bought in 16s/26s/32s. Hit 60 premarket but got only partial size — should have been more aggressive on these textbook setups in hot sector environments."
+    },
+    {
+      "ticker": "MQ",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Not a traditional setup — experience and intuition overrode strict criteria. Hot market, right sector (crypto payments), key partnerships (COIN, BKKT), Citron catalyst, chart breaking out of trendline — all stars aligned. Went straight up. Sometimes experience justifies overriding rigid rules."
+    },
+    {
+      "ticker": "TSLA",
+      "setup_type": "mean_reversion",
+      "direction": "short",
+      "outcome": "watching",
+      "lesson": "Used historical data on % extension above 10-day to time mean reversion: at 20% above 10-day (vs 27-32% at prior tops), not quite there yet. Target ~1300 for a future mean reversion day (fmd)."
+    }
+  ],
+  "market_regime_notes": "Strong momo environment in late October 2021. Uranium names (URA, CCJ) surfing 10-day building HLs. DWAC/PHUN/BKKT momo still playing out. Described as 'easy money is back.' Market making it easy to pick up money from the ground.",
+  "key_quotes": [
+    "BKKT was just like DWAC — look how textbook these flags are, 5-star.",
+    "Imagination is the biggest superpower you can have in trading — if you can't imagine something making a big move, you're never gonna catch a big move.",
+    "Don't overanalyse — keep to the basics. If you're tracking more than 3 things I think you're doing it wrong.",
+    "EPs, flag breakouts, very simple.",
+    "If you can't see the forest for the trees in your trading, analysing trees is not gonna help you.",
+    "All these daytraders over-analysing their trades — if you just increased your time frames boom you're gonna triple your profitability."
+  ]
+}

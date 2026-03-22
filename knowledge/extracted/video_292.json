@@ -1,0 +1,125 @@
+{
+  "video_id": 292,
+  "youtube_url": "https://www.youtube.com/watch?v=o2l4Ym25Evg",
+  "topics": [
+    "triple digit growers watchlist",
+    "position trading growth stocks",
+    "recurring revenue vs one-time earnings",
+    "market regime identification",
+    "when to do nothing",
+    "episodic pivot criteria",
+    "identifying elite growth stocks"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "GMBL",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Only meaningful long; high tide flagging; building higher lows; tiny position"
+    },
+    {
+      "ticker": "FLGT",
+      "direction": "watching",
+      "setup_type": "earnings_gap",
+      "outcome": "unknown",
+      "notes": "Quadruple digit EPS and revenue; COVID genetic testing company; went from single digit millions to 300M quarterly"
+    },
+    {
+      "ticker": "DMTK",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Not comparable to FLGT in quality"
+    },
+    {
+      "ticker": "APPS",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Perfect example of consistently accelerating growth; still in uptrend"
+    },
+    {
+      "ticker": "FUTU",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "China retail brokerage; easy to understand; still in uptrend"
+    },
+    {
+      "ticker": "TIGR",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Tiger brokerage; China retail brokerage similar to FUTU"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "When you have no edge and nothing to do, do nothing. Stay in your short positions and trail them.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Build a watchlist of triple digit EPS and revenue growers; these can go up 300-1000% in the right market conditions.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You want consistently accelerating growth, not random growth spikes from one-time items like bio bucks or large one-time contracts.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Focus on easy to understand business models; avoid complex financial companies.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Focus on stocks still in uptrends even amid market weakness; if a growth stock is going sideways while others rally, market has no confidence in its continued growth.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "A typical year has 2-3 bull runs; those are when triple digit growth stocks make massive moves.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "position_trade_growth",
+      "description": "Triple digit EPS and revenue growth stocks in uptrends; position trade for 3-6-9-12 months using weekly charts",
+      "entry_criteria": "Consistently accelerating growth, not one-time; easy to understand business; still in uptrend; surfing moving averages",
+      "exit_criteria": "Trail with 20-day or 50-day for position trade timeframe",
+      "keywords": [
+        "triple digit growth",
+        "accelerating revenue",
+        "position trade",
+        "uptrend",
+        "weekly chart"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "position_trade_growth",
+      "metric": "daily_move_percent",
+      "threshold": "100%+ EPS and revenue growth",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [],
+  "market_regime_notes": "Duplicate content of video 291. Hard penny market with no actionable setups on long side. Building triple digit growers watchlist for next bull run. Majority short exposure.",
+  "key_quotes": [
+    "I know exactly what I'm looking for in the markets and I just don't see any setups where I have an edge.",
+    "If you find a strategy and focus on triple digit or quadruple digit growth stocks, you can find a very big edge.",
+    "You want the holy-shit moment when you look at earnings and revenue.",
+    "These elite stocks are powered by rocket fuel in the right market condition.",
+    "A typical year has 2-3 bull runs; those are when triple digit growth stocks double, triple, quadruple in a very short amount of time."
+  ],
+  "video_date": "2021-03-08",
+  "video_title": "Late upload – Friday March 5th",
+  "recap_num": 300
+}

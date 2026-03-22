@@ -1,0 +1,130 @@
+{
+  "video_id": 381,
+  "video_date": "2021-03-29",
+  "video_title": "Watching pain dry",
+  "recap_num": 314,
+  "source": "fewmoredays.io",
+  "youtube_url": null,
+  "topics": [
+    "leverage_risk",
+    "episodic_pivot",
+    "index_analysis",
+    "moving_average_support_resistance",
+    "drawdowns",
+    "market_chop"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "VIAC",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Bought Friday when it started taking out ranges to the upside late day after Archegos liquidation created extreme moves with large wicks"
+    },
+    {
+      "ticker": "DISCA",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Bought Friday same as VIAC, waiting for selling to stop after Archegos forced liquidation wicks"
+    },
+    {
+      "ticker": "BIDU",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Wished he had bought the break of the 60min candle; bounced off the 200-day"
+    },
+    {
+      "ticker": "GME",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "watching",
+      "notes": "Flagging on the chart"
+    },
+    {
+      "ticker": "TWTR",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Got slammed at the declining 10-day, which acts as resistance on the way down"
+    },
+    {
+      "ticker": "HGEN",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "Was an EP; biotech EPs are difficult because quality is hard to judge"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Excessive leverage will blow up your account even with a 100% win rate over ten years — one over-leveraged trade can cause total ruin",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When buying extreme liquidation moves, wait for the selling to stop before entering",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The 10-day moving average acts as support in uptrends and resistance in downtrends",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The longer the consolidation, the bigger the eventual move",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When breakouts are not working on the indices, reduce exposure and wait for better conditions",
+      "category": "market_regime",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Expect to spend most of your trading career in a drawdown — you will not hit new highs every day",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Biotech EP setups are difficult to trade because it is hard to distinguish good from bad catalysts",
+      "category": "entry",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [],
+  "quantitative_criteria": [
+    {
+      "setup_type": "archegos_liquidation",
+      "metric": "wick_size_percent",
+      "threshold": "40%",
+      "operator": "equals",
+      "direction": "target"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "VIAC",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "Buy extreme liquidation-driven moves when selling exhausts and price starts reclaiming ranges"
+    },
+    {
+      "ticker": "BIDU",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "Missed trade — should have bought the 60-min candle break when it bounced off the 200-day"
+    }
+  ],
+  "market_regime_notes": "March 2021: Indices in choppy, range-bound conditions — breakouts not working on QQQs and IWM. Constructive bases building in many stocks but need more time. Archegos Capital blowup created extreme liquidation wicks in VIAC, TME, DISCA due to excessive leverage.",
+  "key_quotes": [
+    "You can have 100% winrate for ten years, and that one time you're gonna blow up — excessive leverage, that's what happens.",
+    "You're gonna spend most of your trading career in a drawdown, that's how it works, not gonna hit new highs every day, you have long periods of time where you're off from the highs, just get used to it.",
+    "The declining 10-day acts as support on the way up and resistance on the way down.",
+    "The longer we consolidate the bigger the move is gonna be."
+  ]
+}

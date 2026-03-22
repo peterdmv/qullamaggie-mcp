@@ -1,0 +1,352 @@
+{
+  "video_id": 177,
+  "youtube_url": "https://www.youtube.com/watch?v=Y8xs3JFgVwc",
+  "topics": [
+    "market correction psychology",
+    "learning from losses",
+    "bear flags in leaders",
+    "when to avoid breakouts",
+    "front side vs back side EMAs",
+    "scaling out",
+    "TVIX loss story",
+    "Wall Street Journal interview",
+    "Wall Street Bets",
+    "60-minute chart patterns"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "TQQQ",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "40000+ shares, 20000 pre-market plus 20000 opening range lows, targeting 50-day, covered quarter+, up significant"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Million dollar trade, showing relative weakness, bear flagging on 60min. Front side EMAs now acting as resistance. Down 32% from highs."
+    },
+    {
+      "ticker": "DPW",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Pump stock, different story every year - crypto then EV"
+    },
+    {
+      "ticker": "OSTK",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Covered aggressively, undercut 50-day, still had 40% of position (~11500 shares), down almost 50% from highs"
+    },
+    {
+      "ticker": "FVRR",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "On its own planet, hitting new highs, undercut 20-day and recovered"
+    },
+    {
+      "ticker": "NIO",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Holding up really well above 10-day, building high tight flag"
+    },
+    {
+      "ticker": "JD",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Showing relative strength, didn't undercut yesterday's lows"
+    },
+    {
+      "ticker": "TWTR",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Not acting well, will sell all if closes below 20-day"
+    },
+    {
+      "ticker": "BILI",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Will sell all if closes below 20-day"
+    },
+    {
+      "ticker": "SILO",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Same exit rule as others"
+    },
+    {
+      "ticker": "ZLW",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Perfect flag on flag setup - choppy stock got tight, breakout, higher lows, boom. Up 36%. Sized down during selloff."
+    },
+    {
+      "ticker": "AMD",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Good sale yesterday, would have gone much lower"
+    },
+    {
+      "ticker": "PDD",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Good sale yesterday"
+    },
+    {
+      "ticker": "PEN",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Incredible relative strength, showing it shouldn't be shorted even though up a lot"
+    },
+    {
+      "ticker": "UVXY",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "stopped_out",
+      "notes": "Stopped out, showing relative weakness vs TQQQ"
+    },
+    {
+      "ticker": "W",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Up 1000%+ then started closing below 10/20-day, straight down - example of what happens to overextended leaders"
+    },
+    {
+      "ticker": "TUP",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Up 66%, true market leader joke"
+    },
+    {
+      "ticker": "KCAC",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Insane late-day breakout, textbook - built higher lows all day with huge volume"
+    },
+    {
+      "ticker": "SHDY",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Strong stock should find support on 10/20/50-day. Undercut 20-day yesterday, closed above lows."
+    },
+    {
+      "ticker": "DKNG",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Holding up well during selloff"
+    },
+    {
+      "ticker": "NKLA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Couldn't respond to short seller report, straight down"
+    },
+    {
+      "ticker": "LAC",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Position trade, holding up well, thinks could 2-4x"
+    },
+    {
+      "ticker": "NUGT",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Gold miners position"
+    },
+    {
+      "ticker": "NVDA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Surfing 20-day perfectly since March lows, example of why 10/20-day stops work on leaders"
+    },
+    {
+      "ticker": "KODK",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "loss",
+      "notes": "Lost 1.5M on Kodak short squeeze, how WSJ found him"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "You learn from pain. You don't learn from books or watching streams or YouTube. Emotions and execution must be experienced.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Success in trading is not about how many times you fall, it's about how many times you get up.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Always have a plan for any scenario. Always have an out. When that out triggers, just execute. No second thoughts.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If you froze and couldn't execute, figure out what you'll do differently next time. That's what you should focus on.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When the market is below the 10 and 20-day moving averages, and those averages are sloping down or sideways (10 can be below 20), it's usually a shitty market for breakouts.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Even when price is above 10/20-day in a parabolic move, it can still be a bad environment for breakouts because the market is too extended.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Shorting SQQ doesn't necessarily work as well as shorting TQQQ because they work a little bit differently.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For every million in profits, expect roughly 800-900k in losses. That's the nature of the game.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Scale according to the stock's potential. A stock you think can go 20-30% - sell 5-7% of position every 3-4% move. A stock you think can 2-4x - don't scale much at all.",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Bear flags on the 60-minute chart are the exact opposite of bull flags. Lower highs and tight ranges, just like higher lows and tight ranges on the upside.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When leaders start closing below 10-day then 20-day, it's straight down. These stocks can be great shorts if you wait for the pattern.",
+      "category": "entry",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Look at relative strength during corrections to find future leaders. The stocks that hold up best will be first to break out when the market recovers.",
+      "category": "screening",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Day trading is totally unnecessary. Better to start with swing trading from the beginning.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Never go full-time trading if you need income from trading. Must be able to go months or quarters without making money.",
+      "category": "psychology",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "bear_flag",
+      "description": "60-minute chart bear flags on momentum leaders losing momentum. Same pattern as bull flags but inverted - lower highs forming tight ranges that break to the downside.",
+      "entry_criteria": "Short when tight range on 60-minute chart breaks to the downside, confirmed by declining 10/20/65 EMAs on 60min",
+      "exit_criteria": "Cover at next daily support level (20-day, 50-day, 100-day)",
+      "keywords": [
+        "bear flag",
+        "lower highs",
+        "60-minute",
+        "range break",
+        "declining EMAs",
+        "backside"
+      ]
+    },
+    {
+      "setup_type": "flag_on_flag",
+      "description": "A choppy stock that gets tight, breaks out, then builds higher lows and gets tight again for a second breakout.",
+      "entry_criteria": "Buy the breakout of the second flag after higher lows form",
+      "exit_criteria": "Close below 10 or 20-day depending on speed",
+      "keywords": [
+        "flag on flag",
+        "higher lows",
+        "tightness",
+        "double breakout"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "general",
+      "metric": "adr_percent",
+      "threshold": "3.8",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "TSLA",
+      "setup_type": "bear_flag",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Textbook bear flags on 60min chart. Same patterns repeat on long and short side. Range breaks work both ways. Multiple range breaks led to continuation lower. Down 32% from highs."
+    },
+    {
+      "ticker": "ZLW",
+      "setup_type": "flag_on_flag",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Perfect flag on flag setup. Choppy stock got tight, breakout, then higher lows and another breakout. Up 36%. Memorize this chart pattern."
+    },
+    {
+      "ticker": "OSTK",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Down almost 50%. Once momentum stocks lose momentum on the front side, the backside can be equally dramatic. The stocks that go up the most also go down the most."
+    },
+    {
+      "ticker": "NVDA",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Surfed the 20-day since March lows without a single close below it. Perfect example of why 10/20-day stops work on leaders. These moving averages work because he has looked at thousands of stocks over many decades."
+    },
+    {
+      "ticker": "W",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "unknown",
+      "lesson": "Up 1000%+ then closed below 10-day, below 20-day, straight down. This pattern repeats every year. Leaders going up the most become the best shorts."
+    }
+  ],
+  "market_regime_notes": "Market extended after parabolic move, sharp pullback underway. Nasdaq could easily test 50-day or even 100-day. Many new post-COVID traders will get wiped out having never seen sustained downside. Expected several weeks of pullback/sideways. Best scenario: fast washout to 100-day, then base building for Q4 setups. Bear flags forming in former leaders (CARVANA, SHOP, SQ). Looking for relative strength stocks during correction as future leaders.",
+  "key_quotes": [
+    "You learn from pain. That's how you learn. You don't learn stuff from books or watching a stream.",
+    "Success in trading is not about how many times you fall, it's about how many times you get up.",
+    "Always have a plan for any scenario. Always have an out. When that out triggers, just execute. No second thoughts.",
+    "For every million in profits I have maybe 800-900k in losses.",
+    "Bear flags on the 60-minute chart - you gotta learn these patterns. They just repeat over and over and over again.",
+    "If you learn the setups you can see the signs. You don't need any handholding.",
+    "Day trading is totally unnecessary. It's better to start with swing trading from the beginning."
+  ],
+  "video_date": "2020-09-04",
+  "video_title": "Finally a washout in the markets – Newbies getting schooled",
+  "recap_num": 187
+}

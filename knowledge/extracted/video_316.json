@@ -1,0 +1,371 @@
+{
+  "video_id": 316,
+  "youtube_url": "https://www.youtube.com/watch?v=X4UrqrZmwq8",
+  "topics": [
+    "live trading",
+    "market conditions",
+    "episodic pivot criteria",
+    "struggling trader review offer",
+    "semiconductor weakness",
+    "crypto miners",
+    "sector rotation",
+    "community building",
+    "position management"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "BTC",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "getting a little gap up; beautiful flag below 60k; still building higher lows"
+    },
+    {
+      "ticker": "UPST",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "still_holding",
+      "notes": "found support on rising 20; gap up on earnings; only EP in his portfolio"
+    },
+    {
+      "ticker": "CHETS",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "reopening trade; sold swing from couple weeks ago; airlines look terrible"
+    },
+    {
+      "ticker": "LRCX",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "semiconductor leader; still strong; trailing with 20-day; target 750"
+    },
+    {
+      "ticker": "AMAT",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "semiconductor; trailing with 20-day; sold third when closed below 10-day"
+    },
+    {
+      "ticker": "SOXS",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "inverse semiconductor ETF"
+    },
+    {
+      "ticker": "RIOT",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "beautiful setup; surfing 50-day; five-star setup; Citron shorted it explaining why lagging vs MARA"
+    },
+    {
+      "ticker": "MARA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "much stronger than RIOT; already going higher while RIOT struggles"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "holding; sized down when lost 551 area; bought some back; keeping third"
+    },
+    {
+      "ticker": "SI",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "crypto bank; holding up well; strong relative to other crypto names; sized down"
+    },
+    {
+      "ticker": "SHOPIFY",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "setting up; triggered 2 sessions ago"
+    },
+    {
+      "ticker": "TWTR",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "found support on rising 20-ema; working nicely"
+    },
+    {
+      "ticker": "SQ",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "holding up really well; great setup when bounced off rising 150-day missed it"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "so strong; building flag; not in it but kicking self; maybe should have done instead of MU"
+    },
+    {
+      "ticker": "MU",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "very tight stop; really tiny loss; never great setup but stopped out"
+    },
+    {
+      "ticker": "UBER",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "not an EP; just 2-3% gap up; would be gap up breakout"
+    },
+    {
+      "ticker": "RBLX",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "still holding; strong from Friday"
+    },
+    {
+      "ticker": "UCO",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "oil ETF; beautiful setup"
+    },
+    {
+      "ticker": "XLF",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "financial ETF; kind of breaking out of flag"
+    },
+    {
+      "ticker": "KRE",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "banking ETF; breaking out; very good looking setup previously"
+    },
+    {
+      "ticker": "KBE",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "banking ETF; similar to KRE"
+    },
+    {
+      "ticker": "GS",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "beautiful setup; not in it but watching"
+    },
+    {
+      "ticker": "CS",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Credit Suisse - lost 6B from Archegos; nomura too; showing bad risk management"
+    },
+    {
+      "ticker": "C",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "citigroup looks good; decent setup"
+    },
+    {
+      "ticker": "TUIA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "recent IPO; setting up nicely; higher lows; very tight; too thin for real size"
+    },
+    {
+      "ticker": "TTD",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "internet stock; breaking out of range"
+    },
+    {
+      "ticker": "CROWDSTRIKE",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "undercut rising 150; had little breakout day of range; bouncing higher"
+    },
+    {
+      "ticker": "CAM",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "China crypto name; totally lost momentum; died"
+    },
+    {
+      "ticker": "NTLA",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "fell back into range; not good"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "EP (episodic pivot) criteria: gap up of more than 10%, big volume out of the gate, and significant news (not just a 2-3% gap up)",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "All stocks in portfolio come from own scans - no ideas from other people; every single one from own research",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When something looks like it's building lower highs below 50-day, be cautious - size down TSM when it ran into declining 50-day",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If a stock closes below the 10-day, sell a third or half of position",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "A lot of stocks are weaker than indices - that's worrying; want stocks to hold up better than index generally",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Clean energy sector (solars, fuel cells, icy ln etf) all looking terrible - don't fight the trend",
+      "category": "screening",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Free money market is over; the past few months have been trickier with lower win rates",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Best times to go long: late march to late august 2020 (free money), early november 2020 to mid-february 2021 (free money); now it's trickier",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When stocks are more sensitive than the index (large down moves on tiny index drops), that's a bad sign",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Use the 10-ema as a trailing stop for faster-moving positions in volatile markets",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For struggling traders, do a google sheets document with your last 50 trades - show entry and exit on daily chart - to identify patterns in losses",
+      "category": "psychology",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "episodic_pivot",
+      "description": "EP must have: gap up more than 10%, big volume out of the gate, news that is genuinely significant. A 2-3% gap up with news is just a regular gap up breakout, not an EP.",
+      "entry_criteria": "Gap 10%+ with big volume; buy opening range highs or when it confirms by taking out intraday highs",
+      "exit_criteria": "Trail with moving averages",
+      "keywords": [
+        "EP",
+        "episodic pivot",
+        "10% gap",
+        "big volume",
+        "significant news"
+      ]
+    },
+    {
+      "setup_type": "flag_pattern",
+      "description": "Five-star crypto miner setup: RIOT surfing 50-day beautifully; had 3-day tight range; then breaking through declining 20-day; fundamental shorts piling up creating short squeeze potential",
+      "entry_criteria": "Buy when breaks through declining 20-day with volume on 60-minute chart tightening up",
+      "exit_criteria": "Trail; sell half near session high if reverses",
+      "keywords": [
+        "surfing 50-day",
+        "declining 20-day",
+        "five-star",
+        "crypto miner",
+        "tight range"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "daily_move_percent",
+      "threshold": "10%",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "general",
+      "metric": "adr_percent",
+      "threshold": "5%+",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "RIOT",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Shook out of half of size; happens all the time - get used to getting shaken out of stuff. Citron short explains why RIOT was lagging vs MARA"
+    },
+    {
+      "ticker": "SI",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Crypto-related bank showing relative strength vs other crypto names; bought around 131, was up nearly 40% at peak; sold down when lost key levels"
+    },
+    {
+      "ticker": "MU",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Never was a great setup; used very tight stop so minimal loss; lesson: mediocre setups will more often fail than great ones"
+    },
+    {
+      "ticker": "CAM",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "China crypto name that totally lost momentum; when a China/scam stock loses momentum it often goes to zero"
+    },
+    {
+      "ticker": "NTLA",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Fell back into range - when a stock falls back into the range it broke out of, exit quickly"
+    }
+  ],
+  "market_regime_notes": "Transitioning from free money market to harder environment. Past two periods of 'free money' have ended. Now requires much more selectivity. Reopening/airline trade dead. Clean energy stocks (solar, fuel cells) all terrible. Semiconductors still leading but showing some weakness. Banking sector starting to set up. Crypto miners (RIOT, MARA) mixed - MARA much stronger. Big lesson: from early March to mid-February 2021 was free money; now need to earn it. Win rate has definitely gone down.",
+  "key_quotes": [
+    "EP criteria: gap up of more than 10%, big volume out of the gate, and news obviously",
+    "All of these stocks in my portfolio are from my own scans every single one of them",
+    "The free money market is over - it's not the easy money we've been accustomed to",
+    "You want your stocks to hold up better than the index generally - that's a bad sign when they don't",
+    "Riot has a five-star setup - you almost can't have a more beautiful setup than this",
+    "I'm seeing too many things that were looking good but now going the wrong way - not a fan",
+    "Starting in a free money environment is not a good thing - people think they're a genius when in reality they were just lucky"
+  ],
+  "video_date": "2021-04-12",
+  "video_title": "New project on the stream starting this week",
+  "recap_num": 322
+}

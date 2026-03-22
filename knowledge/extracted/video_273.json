@@ -1,0 +1,300 @@
+{
+  "video_id": 273,
+  "youtube_url": "https://www.youtube.com/watch?v=fz3OIpJ8XrU",
+  "topics": [
+    "bitcoin going mainstream",
+    "crypto stocks",
+    "solar sector setups",
+    "high tight flag PLUG",
+    "lithium stocks",
+    "episodic pivot NVAX missed",
+    "relative strength in sectors",
+    "patience in winning trades"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "SI",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Crypto stock; bought high tight flag at $71; up 110% since entry"
+    },
+    {
+      "ticker": "MSTR",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Bought on relative strength / flag; up 65% since; headed to $1000"
+    },
+    {
+      "ticker": "ETHG",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Ethereum trust (pink sheet); hasn't moved much yet"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Bitcoin trust (pink sheet); up 20-25% since entry"
+    },
+    {
+      "ticker": "MARA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Crypto stock; was flagging nicely but gapped up; lamented missing reentry"
+    },
+    {
+      "ticker": "RIOT",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Crypto stock; was flagging but gapped up"
+    },
+    {
+      "ticker": "RKT",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "Recent IPO; gapping up on earnings; liquid"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Starting to break out of flag again; watched for buying opportunity"
+    },
+    {
+      "ticker": "SCDG",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Solar; good setup"
+    },
+    {
+      "ticker": "TAN",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Solar ETF; good setup; bought"
+    },
+    {
+      "ticker": "CRSP",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "CRISPR; relentlessly building higher lows; nice setup"
+    },
+    {
+      "ticker": "EMPH",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Biotech; good looking setup; triple digit earnings growth"
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "200K shares; 5-star high tight flag surfing 20-day; biggest position dollar-wise; hoping for $100"
+    },
+    {
+      "ticker": "LAC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Lithium; long for 1-2 months; breaking out of flag; trailing with 20-day"
+    },
+    {
+      "ticker": "TROPIC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Personal position held for years; surfing 50-day; up 500% from $15-20 entry"
+    },
+    {
+      "ticker": "JKS",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Solar; intriguing big flag on weekly; reminds of DQ two months before triple"
+    },
+    {
+      "ticker": "NVAX",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "Missed! Phase 3 vaccine data; EP setup, gapping huge; would have been perfect long"
+    },
+    {
+      "ticker": "DASH",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Good setup but wide on daily; better on 60-min"
+    },
+    {
+      "ticker": "OCTN",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Day 2 of second leg higher; potential short watch for day 3"
+    },
+    {
+      "ticker": "LEMONADE",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Flag in development; good sector"
+    },
+    {
+      "ticker": "BLINK",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Charging station; building higher lows"
+    },
+    {
+      "ticker": "SPACE",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "SPAC; bought then stopped out; too wide"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Bitcoin going mainstream as hedge funds and pension funds start allocating to it. Not speculative like 2017.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a stock doubles or triples you need to decide on 10-day or 20-day as trailing stop. Generally 20-day better in this bull market.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Stocks you forget about for years often become your best performers (long-term hold).",
+      "category": "exit",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "You don't want to be more than 1% of a stock's daily volume if you want to buy and sell the same day.",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For PLUG at 200K shares in a stock with high daily volume, it is at the limit - consider if adding more would exceed 1% of daily volume.",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Buy stocks when they are near the moving average, not when they are way above it. On the scan right now PLUG would be 5-star.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The best breakouts from flags almost always happen near the 10 or 20-day MA.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For episodic pivots with huge volume (10x average), gap-ups may be buyable at opening range highs.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Stop should be within about 1/2 of average daily range. If you must use a full ADR stop, the setup must be really outstanding.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "ATR vs ADR doesn't matter much; the concept is the same. It's about the magnitude of daily moves.",
+      "category": "entry",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "flag_pattern",
+      "description": "PLUG 5-star high tight flag: stock has made a huge move, now relentlessly building higher lows surfing the 20-day; range getting very tight",
+      "entry_criteria": "Break above the flag range; 20-day has caught up to price",
+      "exit_criteria": "Trail with 20-day MA; consider 10-day on faster stocks",
+      "keywords": [
+        "high tight flag",
+        "surfing 20-day",
+        "higher lows",
+        "tight range",
+        "5-star"
+      ]
+    },
+    {
+      "setup_type": "episodic_pivot",
+      "description": "NVAX: long sideways base with higher lows for 6-7 months, then enormous gap up on Phase 3 vaccine data - 10x+ average volume",
+      "entry_criteria": "Opening range highs on massive volume; first or second base",
+      "exit_criteria": "Trail with 20-day",
+      "keywords": [
+        "long base",
+        "phase 3",
+        "vaccine data",
+        "massive volume",
+        "gap up"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "position_sizing",
+      "metric": "dollar_volume",
+      "threshold": "no more than 1% of daily dollar volume if buying and selling same day",
+      "operator": "max",
+      "direction": "maximum"
+    },
+    {
+      "setup_type": "general",
+      "metric": "adr_percent",
+      "threshold": "stop = half of ADR is ideal",
+      "operator": "range",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "TROPIC",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Bought for $10K around $15-20 years ago. Forgot about it. Now at $125. 500%+ return. Sometimes inactivity is the best trading strategy. The best ones are the ones you forget about."
+    },
+    {
+      "ticker": "NVAX",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "missed",
+      "lesson": "MISSED. 90% efficacy in Phase 3 UK trial. Perfect long base with higher lows for months. Gapped up enormous. Should have bought opening range highs. Too many things going on."
+    },
+    {
+      "ticker": "PLUG",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "On scan right now this would be a 5-star setup: relentlessly building higher lows, surfing 20-day, range getting very tight. This is what you want to buy near the moving averages."
+    }
+  ],
+  "market_regime_notes": "February 2021. Bitcoin mainstream adoption beginning (hedge funds, pension funds buying). Crypto stocks (SI, MSTR, GBTC, RIOT, MARA) in strong uptrend. Solar sector extremely strong. Lithium stocks (LAC, PLL) setting up. Overall bull market with constant new sectors emerging. Airlines, oil & gas also showing strength. Market is a 'constant melt-up'.",
+  "key_quotes": [
+    "Bitcoin going mainstream. Last time it ran in 2017 was mostly retail. Now hedge funds and pension funds are buying.",
+    "The best ones are the ones you forget about - you just hold and years later it's a 500% return.",
+    "You don't want to be more than 1% of a stock's daily volume if you're buying and selling the same day.",
+    "On the scan right now PLUG would be 5-star - relentlessly building higher lows, surfing 20-day, getting very tight.",
+    "Stop should be within about half of ADR. If you must use full ADR stop, the setup must be really outstanding."
+  ],
+  "video_date": "2021-02-08",
+  "video_title": "Coins are back after some digestion! Long and strong",
+  "recap_num": 282
+}

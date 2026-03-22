@@ -1,0 +1,278 @@
+{
+  "video_id": 234,
+  "youtube_url": "https://www.youtube.com/watch?v=IKVebjU0cnk&t=6379s",
+  "topics": [
+    "QS quantum scape run",
+    "LASER short management",
+    "IB outage day 2",
+    "SNOW short prep",
+    "SPAC mania",
+    "EV sector",
+    "position management in bull market"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "QS",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "win",
+      "notes": "Presentation day; went to all-time highs; taking out eyes of day; low float + hyped story + big event = explosive move; half size from ~41-42; re-bought after shakeout"
+    },
+    {
+      "ticker": "LASE",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Continuing to fall; still short ~100k shares; first target 10-day; second target 20-day; already made significant profits; close to $1M+ trade"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "8,500 shares; grinding up to S&P 500 inclusion"
+    },
+    {
+      "ticker": "SNOW",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Going higher; will set up like PLTR did; ultra liquid; could go to 500 then set up as a short"
+    },
+    {
+      "ticker": "SQ",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Breaking out nicely; slow mover but good setup"
+    },
+    {
+      "ticker": "RIOT",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Crypto names going"
+    },
+    {
+      "ticker": "MARA",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Going strong; bitcoin mania"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Bitcoin tracking vehicle; building high-tight flag"
+    },
+    {
+      "ticker": "IIPR",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Triggering and working"
+    },
+    {
+      "ticker": "THCB",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "still_holding",
+      "notes": "Solid battery SPAC; holding well"
+    },
+    {
+      "ticker": "PLTR",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "VWAP again; ultra liquid"
+    },
+    {
+      "ticker": "PINTEREST",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Flagging really nicely; 100 target"
+    },
+    {
+      "ticker": "WEED/CGC",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Cannabis names starting to set up, if tightens up could be good"
+    },
+    {
+      "ticker": "FUBO",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Stopped out"
+    },
+    {
+      "ticker": "DQ",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Straight up; solar name"
+    },
+    {
+      "ticker": "FASTLY",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Options working well"
+    },
+    {
+      "ticker": "MSFT",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Mega cap with 6-7 month sideways - considering options"
+    },
+    {
+      "ticker": "AMZN",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "High-tight flag on weekly, looks explosive"
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "No-man's land; don't see a long or short setup currently; wait for 20-day violation"
+    },
+    {
+      "ticker": "KOOPA",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "stopped_out",
+      "notes": "Bouncing off 20-day; watching"
+    },
+    {
+      "ticker": "TQQQ",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Sized down to 38.5k shares; big position"
+    },
+    {
+      "ticker": "RIG",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Small position; oil & gas sector"
+    },
+    {
+      "ticker": "CELL",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Building higher lows, getting tight"
+    },
+    {
+      "ticker": "BLDP",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Fuel cell sector setting up"
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Trying to come out of a range"
+    },
+    {
+      "ticker": "FCEL",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Fuel cell sector building"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "In a bull market: trim and trail - sell one-third to half after 3-5 days and trail with 10-day",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If a stock doesn't go up for 3-5 days, get rid of it",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Focus on bigger positions and avoid tiny 1-1.5% positions that are irrelevant - too many stocks dilutes focus",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't trade stocks with ADR below 5% - too slow; focus on ADR 5%+ for trading",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Intraday scanners are mostly to keep busy - 95% of money made from watchlist, not intraday scanners",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Avoid slow stocks (ADR 2-3%) for trading - they waste time; need fast-moving stocks to build accounts",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a hyped stock has a low float and hot sector story with a catalyst event, it can make explosive moves",
+      "category": "entry",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [],
+  "quantitative_criteria": [
+    {
+      "setup_type": "stock_filter",
+      "metric": "adr_percent",
+      "threshold": "5%",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "stock_filter",
+      "metric": "dollar_volume",
+      "threshold": "sufficient for meaningful position sizing",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "QS",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Low float + hyped story (solid state batteries, VW + Bill Gates backing) + catalyst event (presentation) = explosive move. Went to 100+ on the day. Half size due to illiquidity. Got shaken out of intraday adds but held main position."
+    },
+    {
+      "ticker": "LASE",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Up 350%+ in 4-5 days. VWAP failures confirmed backside. Close to $1M+ trade. First target 10-day, second target 20-day. Citroen and others figured out the same setup."
+    }
+  ],
+  "market_regime_notes": "Late 2020 extreme bull market. SPAC mania, EV/battery mania, crypto mania all concurrent. IB had outage (second occurrence). QS exploded on presentation day confirming hype-driven low float dynamics. Market approaching frothy levels. Best setups: parabolic shorts on recent runners, and holding winners in strong sectors.",
+  "key_quotes": [
+    "In a bull market: trim and trail - that's all you need to do. No need to do anything fancy.",
+    "95% of my money is made from my watch list - intraday scanners just keep me busy so I don't get bored",
+    "Avoid slow stocks with ADR 2-3% - focus on fast movers with ADR 5%+",
+    "If a stock doesn't go up for 3-5 days, get rid of it",
+    "SNOW at 200 times sales is one of the most ridiculously valued companies - it will be a great short when it sets up"
+  ],
+  "video_date": "2020-12-09",
+  "video_title": "$QS what a beast! + Warhammer Total War gaming",
+  "recap_num": 244
+}

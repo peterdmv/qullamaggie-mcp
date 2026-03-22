@@ -1,0 +1,339 @@
+{
+  "video_id": 242,
+  "youtube_url": "https://www.youtube.com/watch?v=l4lpLA7vvbg",
+  "topics": [
+    "bull market melt-up",
+    "flag patterns",
+    "high tight flag",
+    "short setups on extended stocks",
+    "moving average trailing stops",
+    "ADR-based stop selection",
+    "broker selection",
+    "market indices analysis"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "FUBO",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "up 75% in four sessions; 950% YoY revenue growth; trailing with 10 EMA on 60min; eventually could be short tomorrow if gaps up"
+    },
+    {
+      "ticker": "PLTR",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "stopped_out",
+      "notes": "shorted 200K shares, losing 20-day; got stopped out of most; still holding small; if breaks to upside target 40"
+    },
+    {
+      "ticker": "QS",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "win",
+      "notes": "going to 120; 10 bagger potential; use 10-day as trailing stop due to high ADR"
+    },
+    {
+      "ticker": "EDIT",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "CRISPR stock, up 20% in 10 minutes; high tight flag breakout, ADR 9.6"
+    },
+    {
+      "ticker": "CRSP",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "CRISPR sector, perfect high tight flag, ADR 6.9; passed as already heavily exposed"
+    },
+    {
+      "ticker": "AIRBNB",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "up 30% in 3 sessions, waiting for setup; gap down ruined potential setup"
+    },
+    {
+      "ticker": "CHEWY",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "if goes to 120-130 will be great short opportunity"
+    },
+    {
+      "ticker": "CRWD",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "if goes to 250 will be great short setup"
+    },
+    {
+      "ticker": "MARA",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "bitcoin related; doubled from re-buy - insane market"
+    },
+    {
+      "ticker": "DKS",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "DraftKings; broke out a few days ago; too early to tell; laggard name"
+    },
+    {
+      "ticker": "SNAP",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "mid-late November breakout; still holding"
+    },
+    {
+      "ticker": "FNGU",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "3x tech ETF long; considering sizing down"
+    },
+    {
+      "ticker": "FCEL",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "fuel cell stock, keeping going; straight up"
+    },
+    {
+      "ticker": "NVX",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "stopped_out",
+      "notes": "vaccine name; got stopped out but setting up again; prefer NVX over MRNA"
+    },
+    {
+      "ticker": "SBE",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "SPAC; got stopped out and rebought twice using 10/20 EMA support pattern"
+    },
+    {
+      "ticker": "PINS",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Pinterest; five-star setup if it breaks out; at lower end of range"
+    },
+    {
+      "ticker": "LASER",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "win",
+      "notes": "one of rare occasions with perfect exit; used 10/20 day MAs"
+    },
+    {
+      "ticker": "AMD",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "ADR 3.5 - slower name; use 20-day as trailing stop"
+    },
+    {
+      "ticker": "REDFIN",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "up 27-28 out of 30 sessions, refuses to go down; real estate hot sector"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "bought early October; multiple entries; bitcoin exposure"
+    },
+    {
+      "ticker": "NTLA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "CRISPR sector, same as EDIT and CRSP"
+    },
+    {
+      "ticker": "NIU",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "building flag; good setup but needs more sideways"
+    },
+    {
+      "ticker": "SOXL",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "triple semiconductor ETF, found support on 20 and 50 day"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "On stocks with ADR 7%+, use 10-day as trailing stop; on stocks with ADR 3.5%, use 20-day as trailing stop",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On hyper fast movers (up 50-100% in a few days), use 10 and 20 EMAs on 60-minute chart as trailing stop",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Gap downs in bullish tape are generally bullish - usually resolve to the upside",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't short early - wait for stocks to overextend, then look for weakness; early shorts get squeezed",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Strength means nothing without a setup - it's just throwing darts; only a setup gives you edge",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You should never trade stocks with ADR below 3%; minimum ADR should be higher for meaningful returns",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Best time to buy breakouts is when markets are coming out of a correction or long sideways range",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When running out of good setups, that is when problems will arise - be cautious",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The shittiest stocks make the biggest moves in momentum markets",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Sell a third to half into strength on breakout, then trail remainder with 10-day",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Valuation doesn't matter in a momentum market - momentum is all that matters",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Use Interactive Brokers or Centerpoint Securities - avoid Robinhood and Ameritrade (go down constantly)",
+      "category": "other",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Large liquid stocks that act like small caps are the best trading vehicles - can do huge size",
+      "category": "screening",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "high_tight_flag",
+      "description": "Stock makes big move (50-200%+), pulls back in orderly flag, builds higher lows, then breaks out on volume; EDIT as example - up 20% in 10 minutes",
+      "entry_criteria": "Breakout above flag range; opening range high on breakout day",
+      "exit_criteria": "Sell third into strength, trail remainder with 10-day MA (for ADR 7%+) or 10 EMA on 60min for ultra-fast movers",
+      "keywords": [
+        "high tight flag",
+        "ADR 9.6",
+        "CRISPR sector",
+        "parabolic",
+        "opening range highs"
+      ]
+    },
+    {
+      "setup_type": "parabolic_short",
+      "description": "Stock goes straight up 4-5+ days in a row, all early shorts getting squeezed - that's when you short it; not too early",
+      "entry_criteria": "Stock is very extended, early shorts being squeezed, stock starts showing weakness below VWAP",
+      "exit_criteria": "Trail with 10 EMA on 60min",
+      "keywords": [
+        "parabolic",
+        "extended",
+        "shorts squeezed",
+        "backside",
+        "weakness",
+        "VWAP failure"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "general",
+      "metric": "adr_percent",
+      "threshold": "7+",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "general",
+      "metric": "adr_percent",
+      "threshold": "3",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "high_tight_flag",
+      "metric": "adr_percent",
+      "threshold": "9.6",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "FUBO",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Up 75% in 4 sessions; 950% revenue growth; trailing with 10 EMA on 60min for hyper movers"
+    },
+    {
+      "ticker": "SBE",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Classic shakeout then re-entry pattern: stopped out, found support on 10/20 EMA on 60min, built higher lows, rebought twice successfully"
+    },
+    {
+      "ticker": "LASER",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "One of rare perfect exits; covered when it closed on the 20-day support - moving averages nearly perfect for momentum stocks"
+    },
+    {
+      "ticker": "EDIT",
+      "setup_type": "high_tight_flag",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "CRISPR sector breakout - high tight flag; ADR 9.6; these are the types of stocks to trade"
+    }
+  ],
+  "market_regime_notes": "December 2020 mania/melt-up phase. Russell leading, QQQ holding 20-day support. Everything gapping up. Speculative leaders: EV/battery names, fuel cells, CRISPR biotech, bitcoin-related. Concern: only a few mega caps holding up indices while smaller stocks stalling. Warning signs of rotation beginning. Comparison to late 1999 internet bubble - same psychology. Very few remaining good setups = time to be cautious, not aggressive.",
+  "key_quotes": [
+    "The shittiest stock makes the biggest moves - it's kind of funny how it works",
+    "Gap downs in bullish tape are bullish - they usually result upside",
+    "Strength means nothing if you don't have a setup - it's just throwing darts",
+    "The higher the ADR the faster the moving average you should use",
+    "This is the type of market where you're gonna get chopped up if you're not careful - the easy money is over",
+    "Most of them do the same things the same behaviors - that's why rules are so important as a trader",
+    "A stock was overvalued at 17 and yet it had a breakout that went up 150% in two weeks - valuations don't matter right now"
+  ],
+  "video_date": "2020-12-21",
+  "video_title": "Gap down found rising support in pre market",
+  "recap_num": 251
+}

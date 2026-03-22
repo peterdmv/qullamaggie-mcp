@@ -1,0 +1,265 @@
+{
+  "video_id": 9,
+  "youtube_url": "https://www.youtube.com/watch?v=jtyYLDlgdbE&t=1s",
+  "topics": [
+    "ROKU frustration",
+    "beaten-down retail stocks",
+    "Evernote pattern database",
+    "Stock Bee recommendation",
+    "transition from day trading to swing trading",
+    "portfolio allocation",
+    "holding through earnings",
+    "drawdowns",
+    "macro irrelevance",
+    "scaling out methodology"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "ROKU",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "stopped_out",
+      "notes": "Bought earlier, got stopped out by minimal margin. Stock then went straight up. Tightened stop too early - would be up 10-12%. Very frustrating. Big earnings winner with strong growth, pulled back to rising MA, range break. Half million dollar position. Banned from looking at it today."
+    },
+    {
+      "ticker": "PDD",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Very strong stock. Recently discussed."
+    },
+    {
+      "ticker": "TIVO",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "BBY-like high tight flag off lows. CEO change driving gap up."
+    },
+    {
+      "ticker": "BBY",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "High tight flag from lows. Very strong, broke opening range highs."
+    },
+    {
+      "ticker": "SNAP",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Gapping down, too volatile on trade deal headlines. Setup ruined by gap down."
+    },
+    {
+      "ticker": "NAT",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Covered yesterday for tiny profit on partial size. Was excited for today but gap down ruined setup."
+    },
+    {
+      "ticker": "DVIS",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Infinity squeeze pump thesis from Twitter. 2,500 shares, ultra thin. Stock going higher."
+    },
+    {
+      "ticker": "RLGY",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "stopped_out",
+      "notes": "Small cap beaten-down name. Building higher lows. Got stopped out for tiny loss."
+    },
+    {
+      "ticker": "MNK",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Mallinckrodt. Watching. Approaching declining 20-day, retesting resistance."
+    },
+    {
+      "ticker": "JCP",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Building higher lows every single day for over a month. Bullish base-in-a-base pattern. 50K shares, may add 50K more on volume breakout."
+    },
+    {
+      "ticker": "IPH",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Building higher lows, flag pattern. Max size for liquidity. Average volume 400-500K, has 4K shares."
+    },
+    {
+      "ticker": "XLNX",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "Earlier trade example - bought on earnings, 5G theme. Risked ~$2, ran up ~$40. Perfect example of earnings gap trade like ROKU."
+    },
+    {
+      "ticker": "DOKU",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "stopped_out",
+      "notes": "Bought opening range highs on 1/5 min, got stopped out at opening range lows. Never got back in, went straight up. Another missed big trade."
+    },
+    {
+      "ticker": "BABA",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Leading China stock. Higher lows all year, building big triangle. Could be big winner when China trade tensions resolve."
+    },
+    {
+      "ticker": "TTD",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "The Trade Desk. Big clean moves, pulled back, found support, building range near 200-day. Could break to 250."
+    },
+    {
+      "ticker": "CRWD",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Recent IPO with strong growth. On fundamental watchlist. Tracked as high-growth recent IPO."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Small losers, big winners - that's my mantra. Take a lot of small losses every single day, that's fine.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't tighten stops too early on winning positions - the ROKU trade would have been up 10-12% but got stopped out by minimal margin",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Unless you're running a hundred million, you probably shouldn't care about macro at all. If the charts are good you'll make money regardless of macro.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "With day trading, you have to move stops more aggressively because risk reward is smaller - going for 2-5x initial risk vs 20-50x for swing trades",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Position sizing based on liquidity - for thin stocks keep positions small, for volatile large caps (TWTR, AMD, MU) can buy multi-million dollar positions",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Hold through earnings if you have a good profit cushion",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Base-in-a-base is generally a bullish pattern",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "One big winning trade pays for a hundred small losers",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Very high expectations of every trade. When expectations aren't fulfilled in choppy markets, don't force it.",
+      "category": "psychology",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "episodic_pivot",
+      "description": "Big earnings winner, very strong earnings, strong outlook. Pulls back with other extended momentum names, finds support on rising moving average, builds a little bottom, then range break.",
+      "entry_criteria": "Buy on range break with tight stop. Risk $2 for potential $40-100 move.",
+      "exit_criteria": "Don't tighten stop too early. Hold for multi-month moves.",
+      "keywords": [
+        "earnings",
+        "pullback",
+        "moving average",
+        "range break",
+        "momentum"
+      ]
+    },
+    {
+      "setup_type": "base_breakout",
+      "description": "Base-in-a-base pattern: stock builds initial base, then builds another tighter base within it with higher lows. Generally bullish.",
+      "entry_criteria": "Buy breakout from inner base with volume",
+      "exit_criteria": "Not specified",
+      "keywords": [
+        "base",
+        "higher lows",
+        "volume",
+        "consolidation"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "other",
+      "metric": "portfolio_allocation",
+      "threshold": "5-25",
+      "operator": "range",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "other",
+      "metric": "position_count",
+      "threshold": "15-20",
+      "operator": "range",
+      "direction": "maximum"
+    },
+    {
+      "setup_type": "other",
+      "metric": "drawdown_percent",
+      "threshold": "10",
+      "operator": "max",
+      "direction": "maximum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "ROKU",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Don't tighten stops too early. Was up 10-12% but got stopped out by minimal margin. Stock continued higher without him. Half million dollar position."
+    },
+    {
+      "ticker": "XLNX",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "5G theme earnings gap - risked $2, ran up $40. Same playbook as ROKU. These earnings trades can be extremely lucrative if identified early."
+    },
+    {
+      "ticker": "DOKU",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Got shaken out at opening range lows, stock went straight up. Sometimes you get shaken out and many times you get back in, but not always."
+    }
+  ],
+  "market_regime_notes": "Choppy market, nothing has any follow-through. Indices in range. Swing trading long side is frustrating - getting stopped out on small losses daily. China trade tensions creating daily volatility. Multiple 10% drawdowns per year are normal but now take weeks/months vs single days earlier in career. Don't swing trade in a choppy market - it's stupid.",
+  "key_quotes": [
+    "Small losers, big winners - that's my mantra.",
+    "One trade like that pays for a hundred small losers.",
+    "Don't swing trade in a choppy market, it's stupid.",
+    "Macro is irrelevant - if the charts are good you're gonna make money. Unless you're running a hundred million you probably shouldn't care about macro at all.",
+    "I have tens of thousands of charts in Evernote - different types of earnings gappers, CP earnings growth... this is something you have to do if you want to make many millions in the markets.",
+    "You need to study, put hundreds of hours in studying how stocks move. Build a pattern database in your head. It's gonna take years but it's gonna be worth it.",
+    "Going from mainly day trading to mainly swing trading took a few years. Going from short-term swing to longer-term swing and position trading took another few years.",
+    "Hold through earnings if I have a good profit cushion.",
+    "I once had a 50% drawdown. I've had a lot of 20% intraday drawdowns. That's not happening anymore."
+  ],
+  "video_date": "2019-10-10",
+  "video_title": "NO MORE $4200 Sushi",
+  "recap_num": 8
+}

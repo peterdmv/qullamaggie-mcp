@@ -1,0 +1,326 @@
+{
+  "video_id": 189,
+  "youtube_url": "https://www.youtube.com/watch?v=iH1Zf6WJX_E",
+  "topics": [
+    "loose stops for longer-term holds",
+    "gap up management",
+    "episodic pivot on news",
+    "lithium sector",
+    "VWAP usage for shorts",
+    "relative strength leaders",
+    "high tight flags"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "LAC",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Rebound from undercut of 50-day, had 40% pullback in 4-5 days, using recent retracement low as stop"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Reshorted starter 10k shares, got rejected at VWAP perfectly, then fat-fingered covered position and re-shorted with slippage"
+    },
+    {
+      "ticker": "FSLY",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Still in, broke out, pulled back to rising 10-day, found support, having another leg higher"
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Triggered on Friday"
+    },
+    {
+      "ticker": "NVAX",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Triggered on Friday"
+    },
+    {
+      "ticker": "PLL",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Halted, sales agreement with Tesla for nano-cap, massive volume"
+    },
+    {
+      "ticker": "BYND",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "still_holding",
+      "notes": "Bought 15000 shares on news, taking out year-long range, biggest volume day in a long time"
+    },
+    {
+      "ticker": "NIO",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Bought 100000 shares starter, building higher lows, potential high tight flag in progress"
+    },
+    {
+      "ticker": "DKNG",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Holding, showed relative strength"
+    },
+    {
+      "ticker": "CRWD",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Setup was 4-5 days ago, now just continuation"
+    },
+    {
+      "ticker": "SC",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Going straight up, very strong"
+    },
+    {
+      "ticker": "DOKU",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Looks intriguing, building higher lows for 3 months"
+    },
+    {
+      "ticker": "VVPR",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Surfing 20-day, big momentum stock, tightening up, very good setup"
+    },
+    {
+      "ticker": "RUN",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Beast, very strong, watching next few days"
+    },
+    {
+      "ticker": "CMPH",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Already broken out"
+    },
+    {
+      "ticker": "PTON",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Could be mother of all high tight flags if goes sideways a few more days"
+    },
+    {
+      "ticker": "AMD",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Triggered yesterday, today is follow-through move - don't chase today"
+    },
+    {
+      "ticker": "APPS",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Breakout was days ago in the stream, now just continuation"
+    },
+    {
+      "ticker": "XPEV",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Bought yesterday midday, IPO breakout that failed today"
+    },
+    {
+      "ticker": "KIRK",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Setting up really nicely, just needs to break out"
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Broke out few days ago, grinding higher"
+    },
+    {
+      "ticker": "OSTK",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Potentially setting up but looks more like a bear flag"
+    },
+    {
+      "ticker": "WIX",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Pretty decent looking setup"
+    },
+    {
+      "ticker": "SHLL",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "IPO breakout attempt, very hot sector"
+    },
+    {
+      "ticker": "W",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Setting up, surfing 50-day, building higher lows"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "If you want to hold for longer term you need wide/loose stops - a 40% pullback in 4-5 days is normal",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "With a news gapper, the number one thing is volume - should have enormous volume in first few minutes, clearly visible vs yesterday",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Second thing for news gapper is the overall chart - is it coming out of a range, is it a neglected stock, or already up 100% in a week",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Third thing for news gapper is the news itself - how significant is it",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't chase follow-through days - if breakout was yesterday, today is not the entry",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "VWAP rejection works well for shorts - stocks getting rejected at or near VWAP is a consistent pattern",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Cup and handle, head and shoulders, forks and knives - these patterns don't exist in my world. Look at trend and fast moving averages (10, 20, 50)",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Post the news if you know it - odds get much better with news, like BYND went from random stock to high probability with significant news",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Increased volume on breakout - need to clearly see big volume in first few minutes",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "It feels like a dead cat bounce when SPY gets rejected on 50-day and NASDAQ gets rejected on declining 20-day",
+      "category": "market_regime",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "episodic_pivot",
+      "description": "News-driven breakout taking out a long-term range with massive volume increase",
+      "entry_criteria": "1) Enormous volume in first few minutes (clearly visible vs prior day), 2) Good overall chart - coming out of range/neglected stock, 3) Significant news catalyst",
+      "exit_criteria": "Standard sell rules - sell third to half after 3-5 days, trail with 10-day MA",
+      "keywords": [
+        "news",
+        "volume",
+        "range breakout",
+        "episodic pivot",
+        "first minute volume"
+      ]
+    },
+    {
+      "setup_type": "high_tight_flag",
+      "description": "Stock that has made a huge move then goes sideways building a tight flag pattern",
+      "entry_criteria": "Big prior move, goes sideways for several days, tight price action near highs",
+      "exit_criteria": "Standard trailing stop rules",
+      "keywords": [
+        "high tight flag",
+        "sideways",
+        "tight",
+        "big prior move"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "relative_volume",
+      "threshold": "first minute volume should be a significant fraction of prior day total volume",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "BYND",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "Bought 15k shares on news taking out year-long range - didn't know about news at first, higher probability trade once news identified"
+    },
+    {
+      "ticker": "NIO",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "Bought 100k shares starter even though up 3 days in a row - was close to passing but relative strength too strong to ignore"
+    },
+    {
+      "ticker": "LAC",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "Need wide stops for longer holds - 40% pullback in 4-5 days is normal, panic selling loses position"
+    },
+    {
+      "ticker": "TSLA",
+      "setup_type": "other",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "Fat-fingered cover, had to re-short with slippage - happens weekly, costs money"
+    },
+    {
+      "ticker": "XPEV",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "IPO breakout from hot sector (China EV) failed - IPO breakouts can be super lucrative but also fail"
+    }
+  ],
+  "market_regime_notes": "Markets showing dead cat bounce characteristics - SPY getting rejected on 50-day, NASDAQ rejected on declining 20-day. Leading momentum stocks are all green while indices are flat/down. Concerned about sucker rally. Still heavily long. Feels like markets could surprise with rally into election or tank - impossible to know.",
+  "key_quotes": [
+    "If you want to hold for a longer term you kind of have you know need wide stops. Look at this pullback, this was like 40 percent in 4-5 days, and if you panicked out of it you panicked out of it",
+    "Cup and handle, head and shoulders, forks and knives, cars and trucks - I really don't look at those patterns. I look at the trend and how it's acting on the fast moving averages the 10, 20, and 50",
+    "Number one thing with a news gapper is volume. It should have enormous volume in the first few minutes. It should be obvious",
+    "I don't know why VWAP works but it works. I don't care if it's magic, if it works it works",
+    "Don't chase it today, yesterday was the entry. Today is just a follow-through move"
+  ],
+  "video_date": "2020-09-28",
+  "video_title": "Back to an autopilot market environment",
+  "recap_num": 199
+}

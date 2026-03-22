@@ -1,0 +1,345 @@
+{
+  "video_id": 300,
+  "youtube_url": "https://www.youtube.com/watch?v=XE96XfekTv4",
+  "topics": [
+    "live trading stream",
+    "watchlist review",
+    "NFT stocks speculation",
+    "market regime assessment",
+    "position sizing",
+    "crypto stocks",
+    "daylight savings",
+    "risk of concentration"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "SNAP",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Strong stock, high tight flag candidate"
+    },
+    {
+      "ticker": "MU",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Very good looking linear orderly flag, large liquid stock, planning 250k shares"
+    },
+    {
+      "ticker": "MARA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Much stronger than bitcoin itself, building higher lows, crypto miner"
+    },
+    {
+      "ticker": "RIOT",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Crypto miner, setting up alongside MARA for next week"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Bitcoin trust, building another flag"
+    },
+    {
+      "ticker": "CCL",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Cruise line, good looking entry on Friday"
+    },
+    {
+      "ticker": "RCL",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Cruise line, watching alongside CCL"
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Failed high tide flag, heavily shorted"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Heavily shorted, failed high tide flag"
+    },
+    {
+      "ticker": "FCX",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Going sideways, needs time"
+    },
+    {
+      "ticker": "MSTR",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Crypto-adjacent, building higher lows"
+    },
+    {
+      "ticker": "FUTU",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Fast grower, 80% QoQ revenue growth, wants more sideways"
+    },
+    {
+      "ticker": "SAVA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Too thin to trade, lacks volume"
+    },
+    {
+      "ticker": "OCG",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "still_holding",
+      "notes": "NFT-related micro cap"
+    },
+    {
+      "ticker": "ZKIN",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "still_holding",
+      "notes": "Chinese steel company, NFT play, bought as speculation"
+    },
+    {
+      "ticker": "TCAT",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "NFT play, very thin"
+    },
+    {
+      "ticker": "GME",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Flagging on 60 min, speculative meme stock second leg"
+    },
+    {
+      "ticker": "TWITTER",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Building higher lows, good setup for next day"
+    },
+    {
+      "ticker": "W",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Big flag, watching"
+    },
+    {
+      "ticker": "BAIDU",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "China name, few more days needed"
+    },
+    {
+      "ticker": "PDD",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "China name, reports tomorrow, removed from watchlist pre-earnings"
+    },
+    {
+      "ticker": "HEQ",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "stopped_out",
+      "notes": "Silver ETF, slippage on exit; was more than half of volume traded that day"
+    },
+    {
+      "ticker": "LDI",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "IPO base, 4.5-5 star setup, very thin"
+    },
+    {
+      "ticker": "ZS",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "China name in watch list"
+    },
+    {
+      "ticker": "PINTEREST",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Looking good, not a setup today"
+    },
+    {
+      "ticker": "GROUPON",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Needs a few more days"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "There's always a reason for a strong stock to go up and a weak stock to go down; your job is to find those stocks",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Numbers are the fuel; trade the setups on stocks that have a lot of fuel (earnings, revenue growth, future revenues)",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Have a set of rules that you follow no matter what; do not let the market or emotions dictate your actions",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Sell partials into strength (3-5 days), then trail the rest — same rules for all long trades",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Do not buy breakouts during a correction — very fast way to lose money",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Concentration is for losers; when on margin, use 15-20 different positions across different sectors, including both longs and shorts",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Never disrespect risk or low-probability events — it's the low-probability events that take you out",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Position size is the ultimate risk manager",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You are not stopped out of a stock a maximum number of times; you rebuy if the setup is still valid",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The longer a stock can go sideways, the better the setup becomes; patience during base building is critical",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When you see many things setting up across different sectors, that is a very bullish sign for the market",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When many extended stocks are topping out and no new things are setting up, start looking at the short side",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The adding of complexity and listening to too many inputs will mess up your performance — only listen to the market",
+      "category": "psychology",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "flag_pattern",
+      "description": "High tight flag — stock builds tight, orderly range after a big move with relentlessly building higher lows; the best pattern according to Bulkowski",
+      "entry_criteria": "Buy on breakout of the tight range on volume; or on opening range highs",
+      "exit_criteria": "Sell partials into strength 3-5 days; trail rest with moving average stops",
+      "keywords": [
+        "higher lows",
+        "tight",
+        "linear",
+        "orderly",
+        "relentless"
+      ]
+    },
+    {
+      "setup_type": "parabolic_short",
+      "description": "Former high-flying momentum stock that has failed its trend, now bear-flagging below declining moving averages",
+      "entry_criteria": "Short when stock fails at declining 20-day EMA or loses key support on high volume",
+      "exit_criteria": "Cover into weakness; trail with 10-day or intraday MAs",
+      "keywords": [
+        "failed high tide flag",
+        "declining 20 day",
+        "bear flag",
+        "lower highs"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "relative_volume",
+      "threshold": "trades average daily volume within first 30 minutes",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "general",
+      "metric": "adr_percent",
+      "threshold": "meaningful ADR required to make position worthwhile at large account size",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "HEQ",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Was more than half of total volume traded that day — illustrates liquidity constraints at large account size"
+    },
+    {
+      "ticker": "PLUG",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Failed high tide flag in mid-February was the short entry; shorting former leaders that have topped"
+    },
+    {
+      "ticker": "TSLA",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "still_holding",
+      "lesson": "Failed high tight flag; heavily shorted along with PLUG when market started topping"
+    }
+  ],
+  "market_regime_notes": "Market is recovering from a correction that started in mid-February; breakouts working again since last week. Many setups developing across different sectors (semiconductors, China names, cruise lines, crypto miners) — a very bullish sign. The prior period saw extended stocks getting tired and no new things setting up, which triggered heavy shorting. Current environment: optimistic, waiting for more setups to fully form.",
+  "key_quotes": [
+    "Numbers are the fuel; our job is to trade the setups on stocks that have a lot of fuel.",
+    "Do not buy breakouts during a correction — that is a very fast way of losing a lot of money.",
+    "Concentration is for mostly losers; if you're a trader you're gonna blow up unless you have a really small account.",
+    "Never disrespect risk and low probability events because it's the low probability events that gonna take you out.",
+    "The more complexity you add the worse your performance will be.",
+    "It's important to have a set of rules that you follow no matter what and not letting the market dictate based on emotions.",
+    "Position size is the ultimate risk manager.",
+    "Good enough is all you need to make a shit load of money in the markets."
+  ],
+  "video_date": "2021-03-17",
+  "video_title": "Late upload – Monday March",
+  "recap_num": 306
+}

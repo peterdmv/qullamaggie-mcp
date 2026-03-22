@@ -1,0 +1,137 @@
+{
+  "video_id": 345,
+  "youtube_url": "https://www.youtube.com/watch?v=gMf10voYB1M&t=91s",
+  "topics": [
+    "live trading session",
+    "micro cap setups",
+    "semiconductor strength",
+    "trailing stop importance",
+    "small account trading"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "CROWDSTRIKE",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "One of stronger software names, building long flag"
+    },
+    {
+      "ticker": "LEDS",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Great small account setup - shows how to build account, doubled/tripled in days"
+    },
+    {
+      "ticker": "AMC",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Bouncing off rising 20 EMA again"
+    },
+    {
+      "ticker": "BB",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Not able to bounce as much, surfing 10 EMA on 60-min"
+    },
+    {
+      "ticker": "FORD",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Up 40% in couple weeks, momentum stock - who would have thought"
+    },
+    {
+      "ticker": "FIVE",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "Potential EP, got rejected on 50-day - not an EP"
+    },
+    {
+      "ticker": "SOXL",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Just added to position - semiconductor ETF"
+    },
+    {
+      "ticker": "BNTX",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Wake me up when at high 200s - barely up 10% from entry"
+    },
+    {
+      "ticker": "UPST",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "One easy entry was on the EP, since then tricky"
+    },
+    {
+      "ticker": "GCI",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "Had EP recently - high volume came in"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Trailing stop is why you don't sell everything after 3-5 days - stock could go to 30x from entry",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You catch a few trades like this per quarter with trailing stop and you'll have triple-digit years every single year even if all other trades break even",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Small account edge: micro/small cap stocks that double/triple in days - this is how to build to first million",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "EP requires stock to get rejected on declining 50-day to disqualify as EP",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For SOXL type semiconductor setups: volume so-so but if takes out highs of day later it can still work",
+      "category": "entry",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "SOXL",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Semiconductor ETF - you catch a few of these per quarter with trailing stop and you'll have triple-digit years even if everything else breaks even"
+    },
+    {
+      "ticker": "LEDS",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Micro cap example: doubled/tripled in days - small account edge for building first million"
+    }
+  ],
+  "market_regime_notes": "Broad-based strength with many things following through. Semis particularly strong. Small caps also getting moves. Micro caps offering enormous moves for small accounts.",
+  "key_quotes": [
+    "This is why you use a trailing stop - this is why you don't sell everything after 3-5 days",
+    "You catch a few trades like this per quarter - you're gonna have triple-digit years every single year even if all your other trades break even",
+    "Small account edge: learn how to trade explosive stocks, learn momentum"
+  ],
+  "video_date": "2021-06-04",
+  "video_title": "AMC to $2 MILLION",
+  "recap_num": 356
+}

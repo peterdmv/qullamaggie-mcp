@@ -1,0 +1,151 @@
+{
+  "video_id": 349,
+  "youtube_url": "https://www.youtube.com/watch?v=G8E2ynt3af0&t=3686s",
+  "topics": [
+    "live trading session",
+    "AMC shorting",
+    "episodic pivot follow through",
+    "small account edge setups",
+    "weekend holding rules"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "SENZ",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "win",
+      "notes": "Opening range highs last week, now up 44% - diagnostics/research EP on study data"
+    },
+    {
+      "ticker": "AMC",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Still short from two days ago and yesterday's adds, may add if loses 42 area"
+    },
+    {
+      "ticker": "BB",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "May add short if starts losing lows"
+    },
+    {
+      "ticker": "FASTLY",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Shorted at 117, breaking long uptrend"
+    },
+    {
+      "ticker": "ROBLOX",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Found support on rising 20, buyers came in at touch - strength"
+    },
+    {
+      "ticker": "SHOPIFY",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Snap broke out, shopify flag looks good"
+    },
+    {
+      "ticker": "SNAP",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Strong"
+    },
+    {
+      "ticker": "NVIDIA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "High-tide flag, possibly a bit too short for mega cap"
+    },
+    {
+      "ticker": "CLF",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "CLF about to break out of little flag"
+    },
+    {
+      "ticker": "MXL",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Another semi name, better to trade SOXL"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "If AMC/BB close strong, hold shorts over weekend; if down 30% each then cover them",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Opening range highs on EP is the key entry - then you can hold for multi-week move (44% in week example)",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For individual semis: AMAT/LRCX much better than MXL, or just trade SOXL triple semiconductor ETF for best bang for buck",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Roblox: stock touched 20-day and buyers bought it up into range - that shows strength",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Parabolic short: AMC undercut 10-day and closed way off lows with wick - could easily bounce back to high 40s",
+      "category": "risk_management",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "episodic_pivot",
+      "description": "Small cap EP on study/diagnostic data - diagnostic and research companies can have EPs on data releases not just earnings",
+      "entry_criteria": "Opening range highs on day of announcement with high volume",
+      "exit_criteria": "Trail with 20-day moving average",
+      "keywords": [
+        "opening range highs",
+        "data release",
+        "small cap",
+        "study data",
+        "EP"
+      ]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "SENZ",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Opening range highs entry week ago, up 44% now - small account edge, diagnostic research EP on study data"
+    },
+    {
+      "ticker": "FASTLY",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "still_holding",
+      "lesson": "Shorted at 117 when it was breaking long uptrend - former leader breaking down after months of weakness"
+    }
+  ],
+  "market_regime_notes": "AMC and BB both possibly in topping/distribution phase. Meme stock energy dispersing. Roblox/tech showing strength. CLF steel holding up.",
+  "key_quotes": [
+    "SENZ: opening range highs last week, up 44% - that's an EP, small account edge",
+    "If they close strong I'll hold over the weekend; if down 30% I'll cover - AMC/BB shorts",
+    "For individual semis: AMAT/LRCX much better, or just trade SOXL for best bang for buck"
+  ],
+  "video_date": "2021-06-11",
+  "video_title": "Droves of former leaders (tech/software) starting to set up",
+  "recap_num": 361
+}

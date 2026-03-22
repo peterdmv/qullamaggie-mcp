@@ -1,0 +1,315 @@
+{
+  "video_id": 144,
+  "youtube_url": "https://www.youtube.com/watch?v=cMkRsqvlVHM&t=4669s",
+  "topics": [
+    "rug pull day - systematic selling and short switching",
+    "Tesla short entry from long - parabolic short setup",
+    "TQQ and FNGU triple ETF shorts",
+    "GSX fraud stock short on range breakdown",
+    "systematic stop management using 20-day MA",
+    "high correlation selling as red flag",
+    "finding strength and weakness during selloffs",
+    "market regime change detection",
+    "workhorse short on lower highs breakdown",
+    "listening to the market - stocks communicate through price action"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "TSLA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Sold long when everything faded. Sold half at 1718, other half at 1707. Went short low 1700s after first crack and bounce. Added pre-market. Thinks it could go to $1000 over next few weeks. Classic parabolic short setup."
+    },
+    {
+      "ticker": "VXRT",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Went up almost 50% in few hours. Sold more than half into spike. Still 40% of position. Wants to go higher."
+    },
+    {
+      "ticker": "FSLY",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Sold half when broke below 20 EMA on 60-min. Should have gone short - going straight to $60."
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "COVID name that doesn't care about selloff. Breakout yesterday. Gapping up pre-market."
+    },
+    {
+      "ticker": "BNTX",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Sold adds yesterday at break even. Holding original shares from a month ago. Held rising 10 EMA on 60-min."
+    },
+    {
+      "ticker": "VIR",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Clear institutional buyer at 49.74-49.75 accumulating shares. Straight line on 60-min chart. Wants to go higher."
+    },
+    {
+      "ticker": "BE",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Part of bigger theme, using 20 MA as trailing stop."
+    },
+    {
+      "ticker": "ROKU",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Little pullback. Just came out of big range, holding for longer term."
+    },
+    {
+      "ticker": "TQQ",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Big short - 30K shares. Shorted on VWAP loss and added on further weakness. Covered 4500 shares. Could easily go sub-100."
+    },
+    {
+      "ticker": "FNGU",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Triple FANG ETF. Heavily short ~6000 shares. Shorted when took out mid-late day candle (156 area). Could go to $100."
+    },
+    {
+      "ticker": "GSX",
+      "direction": "short",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Fraud stock. Shorted when started breaking range at 84.60 area."
+    },
+    {
+      "ticker": "WIMI",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Short overnight. Gapping down. Previously took loss, now adding back."
+    },
+    {
+      "ticker": "ZM",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Shorted 7K shares. Loses 20-day could go straight to 50-day. Using highs of day as stop."
+    },
+    {
+      "ticker": "SHOP",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Bounced perfectly off rising 20 MA. Sized down. Still intact unless takes out yesterday's lows."
+    },
+    {
+      "ticker": "SCS",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Strongest of the bunch. Found support on 65 EMA, didn't even hit 10 MA. Super strong."
+    },
+    {
+      "ticker": "TWLO",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Stopped out. Took out lows of day."
+    },
+    {
+      "ticker": "NET",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Stopped out. Bounced off 10/20-day but then failed."
+    },
+    {
+      "ticker": "PDD",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Stopped out when took out lows of day."
+    },
+    {
+      "ticker": "BILI",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Stopped out. Undercut rising 20 MA."
+    },
+    {
+      "ticker": "DDOG",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Sold. Gapping down."
+    },
+    {
+      "ticker": "WKHS",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Shorted 50K shares starter. Lower highs, super tight, about to break down below rising 65 EMA. USPS deadline event today - probably won't get chosen."
+    },
+    {
+      "ticker": "LRN",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Shorted when Citron was positive on it. Same patterns as other breakdowns."
+    },
+    {
+      "ticker": "BYND",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Below all major MAs (10, 20, 50). Not a leader anymore. Broken down."
+    },
+    {
+      "ticker": "APT",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Mask stock. Not oversold at all, going sideways for a month."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "When you start seeing high correlation to the downside - everything correcting at the same time instead of rotating - that's a huge red flag. Sell the weakest names outright, size down others, go short.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "I'm putting stops because the technicals are confirming. I'm not letting my opinions or emotions guide me. I'm gonna let technicals guide me. The 20-day MA has been a good guide for many months.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "These types of days are a great way to find strength and weakness. Relative strength during selloffs reveals the next leaders.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Stocks don't go up forever. When a stock that's been trending breaks the trendlines, there's a good chance it's going to go down. The same patterns over and over again - not rocket science.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a stock loses the 20-day MA and it starts acting as resistance instead of support, that's the confirmation of a breakdown. Same pattern on the way down as on the way up.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "I have a hard time switching from going short a stock I was just long. Very hard time. But you have to do it when the setup is there.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The easy money in the markets is over. The past 3-3.5 months were the easiest ever seen. Next 3-4 months will require more work, more selectivity, quicker profit-taking.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When the tide goes out we see who's been swimming naked. The Robin Hood crowd and David Day Trader crowd have been swimming naked - they have no idea what to do when stocks stop going up.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Listen to what stocks are telling you. They are talking to you - sometimes yelling, sometimes whispering. All you have to do is listen.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For COVID names that are still strong while everything else sells off - those show extreme relative strength. VIR, MRNA, BNTX, VXRT - these don't care about market weakness.",
+      "category": "screening",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "parabolic_short",
+      "description": "Classic Tesla parabolic short - stock goes parabolic after months of trending, first crack leads to bounce, then short the bounce failure",
+      "entry_criteria": "Stock parabolic for months. First sell signal: everything starts fading simultaneously (high correlation). Sell long on weakness. Short after first crack and bounce. Add on further weakness.",
+      "exit_criteria": "Cover into flushes. Hold for multi-week decline. Target could be 50%+ decline.",
+      "keywords": [
+        "parabolic",
+        "first crack",
+        "bounce failure",
+        "Tesla",
+        "momentum reversal"
+      ]
+    },
+    {
+      "setup_type": "parabolic_short",
+      "description": "Triple ETF shorts (TQQ, FNGU) after multi-month parabolic run",
+      "entry_criteria": "ETF losing VWAP on a day when many stocks are breaking down. Add on bounces that fail. Very liquid and volatile.",
+      "exit_criteria": "Cover partial into flushes. Could go down 15-20% from entry.",
+      "keywords": [
+        "TQQ",
+        "FNGU",
+        "triple ETF",
+        "VWAP breakdown"
+      ]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "TSLA",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "still_holding",
+      "lesson": "Sold long aggressively when saw high correlation selling midday. Sold half at 1718, rest at 1707. Went short low 1700s. Classic parabolic reversal. Thinks target is $1000. Was long and switched to short same day."
+    },
+    {
+      "ticker": "TQQ",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "still_holding",
+      "lesson": "30K shares short. Shorted on VWAP loss, added on bounce failure. Could go sub-100. Big liquid position."
+    },
+    {
+      "ticker": "VXRT",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "COVID momentum leader up 50% in hours while everything else sold off. Extreme relative strength. Sold into spike but kept core position."
+    },
+    {
+      "ticker": "ZM",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "still_holding",
+      "lesson": "Extended stock losing 20-day. If loses it, goes straight to 50-day. Same pattern on all extended names breaking down."
+    },
+    {
+      "ticker": "WKHS",
+      "setup_type": "other",
+      "direction": "short",
+      "outcome": "still_holding",
+      "lesson": "Lower highs pattern, super tight, testing 65 EMA third time. Forward-looking event that will probably disappoint. Speculative balloon about to pop."
+    }
+  ],
+  "market_regime_notes": "Major character change day. High correlation selling midday was the key signal. Sold 5-6 stocks outright, sized down many others, went heavily short. Went from heavily long to more short than has been in 4 months. The easy money is over. Next 3-4 months will be harder. SPY holding up well while NASDAQ tanks - interesting divergence. A lot of speculative balloons going to pop. Robin Hood crowd going to be on tilt.",
+  "key_quotes": [
+    "When you start seeing high correlation to the downside - everything correcting at the same time - that's a huge red flag.",
+    "I'm not letting my opinions or emotions guide me. I'm gonna let technicals guide me. The 20-day moving average has been a good guide for many months.",
+    "The easy money in the markets is over. The past 3-3.5 months have been the easiest I've seen in my trading career.",
+    "Stocks are talking to you - sometimes yelling, sometimes whispering, but always communicating. All you have to do is listen.",
+    "Only when the tide goes out do you discover who's been swimming naked. The Robin Hood crowd - they've been swimming naked this whole time.",
+    "I think we are getting into a point where a lot of these balloons - the speculative stocks - they're gonna pop one by one."
+  ],
+  "video_date": "2020-07-14",
+  "video_title": "Finally the expected rug pull! Now what",
+  "recap_num": 154
+}

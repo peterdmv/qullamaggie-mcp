@@ -1,0 +1,322 @@
+{
+  "video_id": 266,
+  "youtube_url": "https://www.youtube.com/watch?v=dErH0zxsFaI",
+  "topics": [
+    "GME short squeeze day 2",
+    "parabolic short setup rules",
+    "day one rule for shorting",
+    "trailing stops 10 vs 20 day",
+    "fuel cell/EV stocks",
+    "VWAP usage",
+    "bear flag intraday patterns",
+    "covering shorts into weakness"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "GME",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Went from down $900K to up $1.5M; $2.4-2.5M intraday swing; paying ~$150K/day in borrow fees; shorted bear flags on 5-min chart below VWAP"
+    },
+    {
+      "ticker": "PLTR",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Up big from Friday; watching with 10 or 20-day trailing stop"
+    },
+    {
+      "ticker": "TDOC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Didn't even dip, amazing move"
+    },
+    {
+      "ticker": "GSX",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Still short from previous day"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Relonged when broke 875 level late day; could go 1000+ before earnings"
+    },
+    {
+      "ticker": "BB",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Closed strong; gapping up"
+    },
+    {
+      "ticker": "CCIV",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Watching for move"
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "High tight flag on 60-min, surfing 10-day; got stopped out, rebought at opening range highs; 10-day/20-day held on pullback"
+    },
+    {
+      "ticker": "FCEL",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Fuel cell; up 100%+ since bought; should have trailed with 20-day"
+    },
+    {
+      "ticker": "BLDP",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Surfing 10-day perfectly"
+    },
+    {
+      "ticker": "BITCOIN",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Bounced off 50-day; building flag between 10 and 50 day; want re-buy on breakout"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Up 320% from initial entry in early October; added on flag break"
+    },
+    {
+      "ticker": "PLL",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "win",
+      "notes": "More than doubled from flag break on weekly"
+    },
+    {
+      "ticker": "TILRAY",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "High tight flag; watching"
+    },
+    {
+      "ticker": "BINGO",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Day 2-3 of third leg; shorted opening range lows after lower highs formed"
+    },
+    {
+      "ticker": "SPWR",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Multiple high tight flags; example of pattern"
+    },
+    {
+      "ticker": "AMC",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Short squeeze; watching"
+    },
+    {
+      "ticker": "UBER",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Undercut 50-day and reclaimed; bullish"
+    },
+    {
+      "ticker": "LYFT",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Undercut 50-day and reclaimed; bullish"
+    },
+    {
+      "ticker": "LASER",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Win rate on parabolic shorts is 70-80%; went down 50% in 5-6 sessions after short"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Never short a parabolic on day one. Ever. This saves you enormous money and headache.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Wait for day two, three, four, five for parabolic short entries depending on the move.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On parabolic shorts, wait for five star opportunities with 70-80% win rate, not random shorts.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For fast-moving stocks (ADR 10%+) trail with 10-day; for slower stocks trail with 20-day.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On short positions always cover into weakness; your max target is known (can't go down >100%).",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Short targets should be the 10-day or 20-day moving average.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When the stock goes down 10-15%, cover 20-25% of your short position to lock in gains and withstand volatility.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On long positions use trailing stops because upside is unknown; on shorts use profit targets.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When rebying a stock after being stopped out, check if the setup is still valid (e.g. bounced off 10-day on 60-min).",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For parabolic shorts, add separate stop for each add and tighten your stop with each add.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Stop should be around one-third, half or two-thirds of ADR. Half ADR stop on 10 ADR stock is fine.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't follow market manipulation or news excuses; follow your setups.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Having different brokers as backup gives you an edge; if one is down, hedge in another.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "VWAP is a magic line - a visualization of supply and demand. It works on the right stocks.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Win rate on breakouts and episodic pivots is about 25-30%; on parabolic shorts much higher, well over 50%.",
+      "category": "psychology",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "parabolic_short",
+      "description": "Three-leg structure: stock has first leg higher, second leg higher, third leg is the entry day. Wait for the backside action - lower highs followed by a range break.",
+      "entry_criteria": "On intraday chart: wait for first red 5-minute candle whose low is taken out. Or on VWAP chart: failed VWAP reclaim forming lower highs then range break. Never short day one.",
+      "exit_criteria": "Cover into weakness. Target is 10 or 20-day MA. Cover 20-25% when stock drops 10-15%.",
+      "keywords": [
+        "three legs",
+        "backside",
+        "bear flag",
+        "VWAP fail",
+        "lower highs",
+        "range break",
+        "day two",
+        "parabolic"
+      ]
+    },
+    {
+      "setup_type": "flag_pattern",
+      "description": "High tight flag: stock surfing 10-day MA making higher lows, very tight price action, then breaks out",
+      "entry_criteria": "Buy when stock breaks above flag range",
+      "exit_criteria": "Trail with 10-day for fast stocks, 20-day for slower",
+      "keywords": [
+        "high tight flag",
+        "surfing 10-day",
+        "higher lows",
+        "tight",
+        "breakout"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "parabolic_short",
+      "metric": "adr_percent",
+      "threshold": "10+%",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "general",
+      "metric": "adr_percent",
+      "threshold": "5+%",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "GME",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Perfect bear flag intraday: below VWAP, tried to reclaim, failed, lower highs, then range break = 38-42% move down same day. Cover into downmoves partially."
+    },
+    {
+      "ticker": "LASER",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Went down 50% in 5-6 sessions after short. Cover into weakness at 10-20% intervals. Borrow fees eat profits on longer holds."
+    },
+    {
+      "ticker": "PLUG",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "stopped_out_then_rebought",
+      "lesson": "Stopped out then rebought at opening range highs because setup still valid - bounced right off 10 and 20 EMA on 60-min. That is how you rebuy after stop-out."
+    },
+    {
+      "ticker": "FCEL",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Should have trailed with 20-day instead of selling into strength. Stock more than doubled after sell."
+    }
+  ],
+  "market_regime_notes": "Day 2 of GME/meme squeeze (late January 2021). Retail mania continues. Leaders like ROKU breaking down while meme stocks flying. Market overall still in bull mode but under surface leaders weakening. Borrow fees on hard-to-borrow stocks like GME are ~$150K/day. Most stocks doing an offering should be considered as positive catalyst since they can keep the stock alive.",
+  "key_quotes": [
+    "Never ever short day one. Ever. You can save yourself so much money so much headache with that one rule.",
+    "On parabolic shorts the win rate is way higher than on episodic pivots - well over 50%.",
+    "For fast-moving stocks generally trail with 10-day; for slower stocks trail with 20-day.",
+    "On a short you always know your target. You know the stock can't go down more than 100%. Your targets should be the 10 or 20-day moving averages.",
+    "Cover 20-25% when the stock goes down 10% - that locks it up and you can withstand the volatility.",
+    "Shooting is hard. Fundamental shorting is always a bad risk/reward pretty much always."
+  ],
+  "video_date": "2021-01-26",
+  "video_title": "You can be a victim of the markets or CHOOSE to be in control",
+  "recap_num": 274
+}

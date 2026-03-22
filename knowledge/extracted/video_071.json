@@ -1,0 +1,298 @@
+{
+  "video_id": 71,
+  "youtube_url": "https://www.youtube.com/watch?v=62v5pmWOr2k",
+  "topics": [
+    "coronavirus stocks short management",
+    "INO trade follow-through",
+    "Tesla long-term short thesis",
+    "CODX SPCE comparison continues",
+    "sector strength analysis software solar biotech",
+    "annual returns discussion",
+    "margin usage rules",
+    "KWEB China ETF position",
+    "TVIX short building",
+    "work from home theme identification",
+    "overnight position risk"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "CODX",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Short 35,000 shares. Below VWAP again. Building lower highs since yesterday. Doing exactly what SPCE did. Key breakdown level low 14s ($14.20-14.30). Covered some into flush but willing to add more on range break."
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Short position. Big level at 737-738. If it breaks tomorrow could add thousands of shares. Wouldn't be surprised if it goes sub-700 and to sub-600 over next few months. Long-term short willing to hold for months."
+    },
+    {
+      "ticker": "INO",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Got stopped out of 40,000 shares premarket (at small profit). Sold most on pullback. Stock went up 77% from entry. Made at least $250k, probably $300k. Can't believe this market."
+    },
+    {
+      "ticker": "TVIX",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Short 5,000 shares, quarter size. Building lower highs intraday. Stop at high of day. Building position over several days for big unwind. Programmed to go toward zero."
+    },
+    {
+      "ticker": "TQQ",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Sold 500 shares, still have 6,500. Got shaken out late day on Friday. Rejected at 65 EMA on 60-min chart."
+    },
+    {
+      "ticker": "LK",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "China markets hit 52-week highs. Barely down premarket despite everything. Stop at 31.90. Five-star setup. Reports March 11-12."
+    },
+    {
+      "ticker": "KWEB",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Bought 15,000 shares, sold half and half of that. Quarter size remaining. China showing relative strength. Hitting rising 50-day."
+    },
+    {
+      "ticker": "DXCM",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Surfing 20-day MA, they can't break it below that. Still looks great."
+    },
+    {
+      "ticker": "ZM",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Gapping down slightly on earnings. Great growth but valuation at nosebleed levels - 60x sales for large cap."
+    },
+    {
+      "ticker": "WORK",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Breaking out. Surfing rising 20-day. Remote working theme. Bought shares."
+    },
+    {
+      "ticker": "APT",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Nice late-day short yesterday, anticipated breakdown. $1.50 fade. Didn't hold overnight. Now gapping up."
+    },
+    {
+      "ticker": "AHPI",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Gapping up premarket."
+    },
+    {
+      "ticker": "IBIO",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Gapping up, another virus stock."
+    },
+    {
+      "ticker": "BILLY",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Chinese stock, holding up really well, breaking out. Shiner names not messing around."
+    },
+    {
+      "ticker": "STND",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Fading back but still looks good. Five-star setup. Raised stop."
+    },
+    {
+      "ticker": "NIO",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Still explosive pattern. Five-star flag."
+    },
+    {
+      "ticker": "GMPX",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Flagging nicely."
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Strong, maybe along for later."
+    },
+    {
+      "ticker": "GILD",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Taking out highs, big update."
+    },
+    {
+      "ticker": "TDOC",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Incredible strength, unbelievable. Remote working/telemedicine theme."
+    },
+    {
+      "ticker": "DDOG",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Looks really nice."
+    },
+    {
+      "ticker": "VTIQ",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Looks good."
+    },
+    {
+      "ticker": "NET",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Super explosive, hopefully goes sideways for a few more days."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Annual trading returns have been between 80% and 400%, averaging about 200% or 150% after taxes.",
+      "category": "other",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Use margin only when you have longs and shorts at the same time, never in the same direction. Example: 90% long and 30% short = 120% overall, using a little margin.",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On Tesla short: willing to hold for months as long as it doesn't stop out. Long-term shorts need wide stops (806 stop for $737 entry area).",
+      "category": "exit",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "When a stock breaks out, it should go immediately. If it falls back into its range, size down (sell a third or half). Prefer breakouts that go right away.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You really gotta notice the small nuances - comparing stocks to markets for relative strength and weakness. That's a big edge.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Three strongest sectors right now: solar (strongest), software, biotech. Focus on the strongest sectors.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Remote working stocks (Zoom, Work, Team) are a theme - coronavirus forcing companies to use these services. Theme identification is key.",
+      "category": "screening",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Hold positions through earnings all the time when you have nice profits and think the next report will be good.",
+      "category": "exit",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "parabolic_short",
+      "description": "CODX continuing SPCE-like pattern. Shopping around in range for days, trying to break down, finding support, bouncing, then eventually cracking. Need patience.",
+      "entry_criteria": "Break below key range level ($14.20-14.30), lower highs on 5-min chart, below VWAP",
+      "exit_criteria": "Cover into flushes, add back on bounces to VWAP",
+      "keywords": [
+        "SPCE pattern",
+        "range shopping",
+        "lower highs",
+        "patience"
+      ]
+    },
+    {
+      "setup_type": "breakout",
+      "description": "Work (WORK) remote working theme breakout. Surfing rising 20-day, in the right sector (remote work/coronavirus beneficiary).",
+      "entry_criteria": "Breaking out of range, above rising 20-day, in hot theme",
+      "exit_criteria": "Trail stops",
+      "keywords": [
+        "remote working",
+        "theme",
+        "20-day",
+        "breakout"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "other",
+      "metric": "daily_move_percent",
+      "threshold": "150-200%",
+      "operator": "max",
+      "direction": "maximum"
+    },
+    {
+      "setup_type": "other",
+      "metric": "market_cap",
+      "threshold": "60x sales",
+      "operator": "max",
+      "direction": "maximum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "INO",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Stock went up 77% from entry. Got stopped out of 40k shares premarket in the low-mid 8s. Should have known to hold through - the trade made $250-300k total. Had two $300k trades in one day."
+    },
+    {
+      "ticker": "TSLA",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "still_holding",
+      "lesson": "Key level at 737. If breaks tomorrow will add significantly. Wouldn't be surprised sub-600 in months. Long-term short requiring patience."
+    },
+    {
+      "ticker": "CODX",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "still_holding",
+      "lesson": "Doing exactly what SPCE did. Every time tests low of range it pops - exact same play. Patience needed until range finally breaks."
+    }
+  ],
+  "market_regime_notes": "Market still very choppy and dangerous. Third day of bounce, potential for more downside. Software, solar, and biotech strongest sectors. China showing significant relative strength. Remote working theme emerging as major trade. Very dangerous for buying breakouts - could gap down any day. Fed cut 50bps but market still uncertain.",
+  "key_quotes": [
+    "You really gotta notice these small nuances in stocks compared to the markets. That's a big edge if you can read the tape and spot relative strength and relative weakness.",
+    "When a stock takes out highs, I prefer breakouts that go immediately. I don't like the ones that fall back into ranges.",
+    "My annual trading returns have been between 80% and 400%. I've been averaging about 200% or so, maybe 150% after taxes.",
+    "I use margin only when I have longs and shorts at the same time but never in the same direction.",
+    "This is a very dangerous market environment for buying breakouts. Don't forget that."
+  ],
+  "video_date": "2020-03-04",
+  "video_title": "Corona stocks momentum leaving",
+  "recap_num": 78
+}

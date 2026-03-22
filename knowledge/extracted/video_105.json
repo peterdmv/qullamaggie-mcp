@@ -1,0 +1,222 @@
+{
+  "video_id": 105,
+  "youtube_url": "https://www.youtube.com/watch?v=9wmeTRTVN8k",
+  "topics": [
+    "portfolio management",
+    "short management",
+    "wait and see day",
+    "market support levels",
+    "rising 20-day support",
+    "earnings avoidance",
+    "setup patience"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "AAL",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Airlines super weak, main short focus sector if bounce occurs"
+    },
+    {
+      "ticker": "W",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Showing relative strength, flagging on down days - sign of strength, got out about breakeven"
+    },
+    {
+      "ticker": "SHOP",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Got stopped out on gap up with upgrade, strong but needs sideways action"
+    },
+    {
+      "ticker": "DFS",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Down four days in a row, aggressively tightening stop, near declining 50-day"
+    },
+    {
+      "ticker": "COF",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Almost at declining 50-day, watching for rejection"
+    },
+    {
+      "ticker": "SYF",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "In high 40s, has declining 50-day resistance"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Watching 697 area at rising 20-day, Elon tweet gave shorting opportunity, got stopped out at 722 when it found buyers at rising 20-day"
+    },
+    {
+      "ticker": "PTON",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Very tempted to buy, riding rising 20-day, reports in 2 days so cannot buy"
+    },
+    {
+      "ticker": "MARK",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Could be next big pump, added more to 150K shares, watching for volume"
+    },
+    {
+      "ticker": "INO",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Should have traded this - best setup of the day, too focused on mindset of wanting gap down"
+    },
+    {
+      "ticker": "PCRX",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Event on Wednesday, will sell bunch before event"
+    },
+    {
+      "ticker": "CHPR",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Held rising 65 EMA perfectly, gap down to it then straight up"
+    },
+    {
+      "ticker": "FUEL",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Small cap short, covered some pre-market"
+    },
+    {
+      "ticker": "GDX",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Looks amazingly good, gold found support on rising 20-day, buying back nugget"
+    },
+    {
+      "ticker": "CAPR",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Over 9.15 is too high to chase - need to wait for tight range to form on 5-min or 60-min chart"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "When a stock flags sideways while the market is down several days, that is a big sign of strength",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't buy stocks that report earnings within 2 days no matter how good the setup looks",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Wait for a tight range to form on the 5-minute or 60-minute chart before buying - don't chase 15% above current price",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When indices and stocks bounce off the rising 20-day moving average, that is a good sign for longs",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "It is a wait-and-see day when the market is in the middle of nowhere - right at big support",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Reduce short exposure when market hits rising 20-day support area",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't get stuck in a mindset about what the stock should do - trade what you see not what you think should happen",
+      "category": "psychology",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "A lot of buy setups will develop over the coming week if markets don't tank - be patient",
+      "category": "entry",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "rising_20_day_bounce",
+      "description": "Stocks and indices finding support at the rising 20-day moving average",
+      "entry_criteria": "Stock pulls back to rising 20-day, holds, starts building higher lows",
+      "exit_criteria": "Stop below 20-day support",
+      "keywords": [
+        "rising 20-day",
+        "support",
+        "bounce",
+        "moving average"
+      ]
+    },
+    {
+      "setup_type": "flag_pattern",
+      "description": "Stock building a high tight flag - going sideways while market pulls back",
+      "entry_criteria": "Stock flagging sideways on down market days, relative strength, tight range",
+      "exit_criteria": "Stop below flag lows",
+      "keywords": [
+        "high tight flag",
+        "relative strength",
+        "sideways",
+        "flag"
+      ]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "INO",
+      "setup_type": "other",
+      "direction": "short",
+      "outcome": "unknown",
+      "lesson": "Best trade of the day that wasn't taken - got stuck in mindset wanting it to gap down below Friday's size instead of trading what was in front of him"
+    },
+    {
+      "ticker": "TSLA",
+      "setup_type": "other",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "Elon tweeted stock is too high, gave shorting opportunity. Tesla is special case - CEO gets away with things no other CEO would. Found buyers at rising 20-day"
+    },
+    {
+      "ticker": "CAPR",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "Don't chase 15% above current price. Wait for ranges to form before breakouts on 5-min or 60-min chart"
+    }
+  ],
+  "market_regime_notes": "Wait-and-see day. SPY right at rising 20-day MA support. Shorts have worked great past 3-4 sessions, now at big support area. If markets bounce, airline sector is main short focus. A lot of buy setups developing for coming week if markets hold. Short exposure reduced. Mixed - some longs working but also seeing declining MAs providing resistance on financial shorts.",
+  "key_quotes": [
+    "You need to see these ranges form before the breakouts - just wait for a tight range to form on a 5-minute or 60-minute chart, then you don't have to chase",
+    "It's a wait-and-see day - right at a big support area",
+    "I think there's gonna be a lot of opportunity over this week",
+    "Elon gave us a pretty good shorting opportunity with his tweet"
+  ],
+  "video_date": "2020-05-04",
+  "video_title": "Can the the indices hold the rising 20 SMA support",
+  "recap_num": 112
+}

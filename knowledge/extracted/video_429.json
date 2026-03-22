@@ -1,0 +1,220 @@
+{
+  "video_id": 429,
+  "video_date": "2021-11-19",
+  "video_title": "Leaders bouncing back with force after yesterdays gut check",
+  "recap_num": 412,
+  "source": "fewmoredays.io",
+  "youtube_url": null,
+  "topics": [
+    "episodic_pivots",
+    "moving_average_support",
+    "relative_strength",
+    "volume_analysis",
+    "float_vs_relative_volume",
+    "earnings_plays",
+    "monthly_chart_breakouts",
+    "sector_leadership"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "GTEC",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "Electric forklift sector EP; low quality EP — sector play, been a laggard; 60M shares; bought some; still building higher lows intraday"
+    },
+    {
+      "ticker": "LCID",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Undercut and reclaim of 10-day MA closing candle yesterday — sign of strength; went from low 43s fear of stop to reclaiming above 10-day like magic"
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Looking strong, surfing the 20-day nicely, just touched the 20-day"
+    },
+    {
+      "ticker": "XPEV",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "If it can stay like this rest of day will be a 5-star setup"
+    },
+    {
+      "ticker": "SI",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Super strong while crypto is weak; must be something here"
+    },
+    {
+      "ticker": "MARA",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Bounced off 50-day; would rather wait a few weeks for a new base and new setup to develop"
+    },
+    {
+      "ticker": "TAN",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Going to take out yesterday's highs; sign of strength; tennis ball action — building HLs on the daily; this is the kind of action you want after shakeouts"
+    },
+    {
+      "ticker": "GLD",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Just broke out on the monthly chart; from late 2018-early 2020 made big move; pulled back, found support on rising 20-monthly, undercut several times, built HLs; now surfing 10/20-monthly"
+    },
+    {
+      "ticker": "ZIM",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "still_holding",
+      "notes": "Insane earnings: triple-digit rev and eps growth; bought when it took out earnings-day high the day after earnings; boomer sector using blockchain; Jul-Sep 2020 went up 70%, Mar-May 2020 went up 121%"
+    },
+    {
+      "ticker": "BKKT",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Surfed the 10/20 EMA on the 60-minute; low float name; textbook flag pattern"
+    },
+    {
+      "ticker": "COIN",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Thinks will go to 1000 over next few years; triple-digit eps/rev growth; PE of 29 — not expensive; described as sick setup for next week"
+    },
+    {
+      "ticker": "GME",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Super tight; interesting"
+    },
+    {
+      "ticker": "LGVN",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "Missed it; buying intraday breakout in the 4.90s gave a triple; insane move"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "An undercut of the 10-day MA followed by a reclaim and close above it is a sign of strength — the 10/20-day MAs work like magic",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On high-momentum smaller/mid-cap names use the 10/20-day MA; on slower momentum names can also use the 50-day or even 100-day MA",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When crypto is weak and a crypto-adjacent stock (SI) is super strong, that relative strength means something — pay attention",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Relative volume is more important than float for determining if a stock can make a big move; even high-float stocks can make huge moves with the right relative volume",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Low float is anything less than 10M shares, but nowadays relative volume matters more than float size",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "After a shakeout, look for tennis ball action — stocks that build HLs on the daily and take out yesterday's highs; that is the kind of action you want to see",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "After a stock bounces off the 50-day MA following a sell-off from highs, wait a few weeks for a new base and new setup rather than immediately buying the bounce",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The 10/20-day MA works on any timeframe — daily, weekly, monthly, or the 60-minute; surfing these MAs is the key to big returns",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For an EP with follow-through buy: enter when the stock takes out the earnings-day high on the day after earnings",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "A sector EP (low-quality) is one where the stock has been a laggard but is moving with a hot sector; trade it with reduced expectations",
+      "category": "entry",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "flag_pattern",
+      "description": "Stock surfing the 10/20-day MA — touching it and bouncing, building higher lows along the MA; same pattern on 60-min, daily, weekly, and monthly charts",
+      "entry_criteria": "Buy when stock touches and holds the 10/20-day MA; look for undercut and reclaim as confirmation of strength",
+      "exit_criteria": "Sell on a decisive close below the 20-day MA",
+      "keywords": ["10day", "20day", "surfing", "higher_lows", "tennis_ball"]
+    },
+    {
+      "setup_type": "episodic_pivot",
+      "description": "EP follow-through entry: buy when stock takes out the earnings-day high on the day after earnings rather than chasing the gap",
+      "entry_criteria": "Enter when stock takes out earnings-day high (next session)",
+      "exit_criteria": "Use 10/20-day MA as trailing stop",
+      "keywords": ["ep_followthrough", "earnings_day_high", "day_two_entry"]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "general",
+      "metric": "float",
+      "threshold": "10M shares",
+      "operator": "max",
+      "direction": "maximum"
+    },
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "earnings_growth",
+      "threshold": "triple digit revenue and EPS growth",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "LCID",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "When doubting in the low 43s whether it would stop out, the undercut and reclaim of the 10-day MA closing candle confirmed strength — all you had to do was look at the volume and follow the price action"
+    },
+    {
+      "ticker": "ZIM",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Entered on the day after earnings when stock took out the earnings-day high; triple-digit rev/eps growth with prior moves of 70% and 121% in similar situations"
+    }
+  ],
+  "market_regime_notes": "November 19 2021; leaders bouncing back with force after a gut-check pullback; EV, crypto, solar sectors showing strength; momentum market with bounces confirming leadership",
+  "key_quotes": [
+    "I started doubting back here in the low 43s, like is this gonna stop me out, then it reclaimed and closed above the 10day, it's like magic.",
+    "10/20day, and sometimes it can be the 50day on larger cap names but I would generally say in the small/mid cap, the higher momo names it's the 10/20day.",
+    "All you had to do was look at the volume and follow the price action.",
+    "Relative volume is more important than the float itself.",
+    "Low float I would say anything less than 10M, but nowadays doesn't really matter, we've seen so many examples of high float stocks make huge moves.",
+    "I think COIN will go to 1000 over the next few years... triple digit eps rev growth PE29 — not even expensive."
+  ]
+}

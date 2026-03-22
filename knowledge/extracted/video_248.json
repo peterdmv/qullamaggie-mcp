@@ -1,0 +1,318 @@
+{
+  "video_id": 248,
+  "youtube_url": "https://www.youtube.com/watch?v=DuEGgCe5tuQ",
+  "topics": [
+    "market transition",
+    "reducing long exposure",
+    "increasing short exposure",
+    "sector scanning",
+    "value rotation",
+    "department stores breakout",
+    "crypto strength",
+    "mean reversion trade criteria"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "QS",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "still short; covering none above 80; expect move to 80"
+    },
+    {
+      "ticker": "NXTD",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "stopped_out",
+      "notes": "bitcoin play; tanked fast"
+    },
+    {
+      "ticker": "TTD",
+      "direction": "short",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "stop at break even; still below moving averages; 50% chance of further downside to 100-day"
+    },
+    {
+      "ticker": "PINS",
+      "direction": "short",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Pinterest; shorting some; weak"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "bitcoin trust; holding well"
+    },
+    {
+      "ticker": "SKLZ",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Skills; going up; still strong"
+    },
+    {
+      "ticker": "KSS",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Kohl's; still on watch; 60-minute looks good"
+    },
+    {
+      "ticker": "JWM",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "JWill department stores; good flag setup"
+    },
+    {
+      "ticker": "MACY",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "department store; another flag setup"
+    },
+    {
+      "ticker": "FUSE",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "stopped_out",
+      "notes": "crypto SPAC; bought; stopped out; did too much size, pushed stock down 3% by myself"
+    },
+    {
+      "ticker": "SOXL",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "triple semiconductor ETF; also bought; stopped out"
+    },
+    {
+      "ticker": "HVBTF",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "bitcoin OTC; tiny position"
+    },
+    {
+      "ticker": "ARKG",
+      "direction": "short",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "ARK Genomics; short; if this fails speculation money leaving"
+    },
+    {
+      "ticker": "ARKK",
+      "direction": "short",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "ARK Innovation; short; both ARK ETFs at key 20-day support; if hold = risk on"
+    },
+    {
+      "ticker": "ROKU",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "still vulnerable; could go to 50-day"
+    },
+    {
+      "ticker": "SABER",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "building higher lows; not exciting yet"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "market barometer; still holding"
+    },
+    {
+      "ticker": "DQ",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "China EV; new highs"
+    },
+    {
+      "ticker": "LASE",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Laser; had 52% down in 6 sessions, then 75% bounce; mean reversion example"
+    },
+    {
+      "ticker": "FUBO",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "down 62% in 5-6 sessions; potential bounce from 20-day"
+    },
+    {
+      "ticker": "SNOW",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "down 21-22% in 2 weeks - NOT a mean reversion candidate"
+    },
+    {
+      "ticker": "CCL",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Carnival Cruise; sold to clean up portfolio before 3-day weekend"
+    },
+    {
+      "ticker": "NCLH",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Norwegian Cruise; sold to clean up"
+    },
+    {
+      "ticker": "BOLT",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Bitcoin Lightning; watching"
+    },
+    {
+      "ticker": "MGNI",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Magnite; still watching"
+    },
+    {
+      "ticker": "CANN",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "cannabis stock; bought yesterday when took out highs late day; hot sector"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Mean reversion candidates require BIG moves - 50%+ down in days; stocks down 20% in 2 weeks are NOT mean reversion candidates",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Mean reversion entry: wait for gap down then opening range highs; or gap up then opening range lows if on short side",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When market is mixed with more short setups than long setups, reduce long exposure and increase short exposure",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't hold expensive borrows over long weekends (3-day weekends)",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If you do too much size on illiquid stock you can move it 3% by yourself - know position size limits relative to average volume",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "ARK ETFs are speculation indicators - when they fail key support, speculative money is leaving",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If ARK ETFs hold 20-day MA = risk on; if they fail = risk off for speculative names",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Most sectors with good setups are value rotation plays (cruise, airlines, dept stores) - not growth plays",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Only bitcoin/crypto remains strong in speculative space; everything else in speculative space stalling",
+      "category": "market_regime",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "other",
+      "description": "Mean reversion long setup criteria: stock must be down 50%+ in a short period (like LASER -52% in 6 sessions, QS -57% in 4 sessions, FUBO -62% in 5-6 sessions); then look for gap down + opening range highs as entry",
+      "entry_criteria": "Stock must be down 50%+ quickly; then gap down and take out opening range highs; SNOW down 21% in 2 weeks is NOT enough",
+      "exit_criteria": "Trail with 10 EMA on 60-minute",
+      "keywords": [
+        "mean reversion",
+        "50%+ down",
+        "opening range highs",
+        "gap down",
+        "bounce play",
+        "parabolic reversal"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "other",
+      "metric": "daily_move_percent",
+      "threshold": "50",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "general",
+      "metric": "adr_percent",
+      "threshold": "5+",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "FUSE",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Did too much size on illiquid stock - pushed it down 3% by myself; know your size limits relative to stock's liquidity"
+    },
+    {
+      "ticker": "LASER",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Classic mean reversion: down 52% in 6 sessions then bounced 75%; THAT is a mean reversion candidate - not stocks only down 20%"
+    },
+    {
+      "ticker": "FUBO",
+      "setup_type": "flag_pattern",
+      "direction": "watching",
+      "outcome": "unknown",
+      "lesson": "Down 62% in 5-6 sessions - potential bounce from 20-day; same as LASER; need to reach 20-day first before buying bounce"
+    },
+    {
+      "ticker": "SNOW",
+      "setup_type": "flag_pattern",
+      "direction": "watching",
+      "outcome": "unknown",
+      "lesson": "Down only 21-22% in 2 weeks - NOT a mean reversion candidate; needs much bigger move for that edge"
+    }
+  ],
+  "market_regime_notes": "End of December 2020 (three-day New Year's weekend approaching). Market increasingly mixed. Bitcoin/crypto strong. Tech/software/growth names weakening or stalling. Value rotation (cruise, airlines, department stores, oil) showing occasional setups. Overall bias shifting slightly short. Cleaning up long exposure. ARK ETFs at key 20-day support - holding for now. Cautious into long weekend.",
+  "key_quotes": [
+    "Mean reversion candidates need powerful moves - LASER was down 52% in 6 days, QS was down 57% in 4 sessions; SNOW down 21% in 2 weeks is NOT a candidate",
+    "You need big big moves - that's where your edge will be in mean reversion",
+    "Don't hold expensive borrows over 3-day weekends",
+    "I'm cleaning my portfolio because I just don't see a big edge and there are more short setups than long setups",
+    "ARK ETFs are my speculation indicators - if they start losing support, that's when I get worried"
+  ],
+  "video_date": "2020-12-30",
+  "video_title": "Brandi Love wishing me a Merry Christmas",
+  "recap_num": 257
+}

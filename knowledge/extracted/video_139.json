@@ -1,0 +1,240 @@
+{
+  "video_id": 139,
+  "youtube_url": "https://www.youtube.com/watch?v=UTbvV7Rqd4E",
+  "topics": [
+    "runaway bull market management",
+    "trailing stops with 60-minute moving averages for parabolic stocks",
+    "aggressive stop management on extended positions",
+    "level 2 is a waste of time for swing traders",
+    "studying thousands of stocks to find 3-5 setups",
+    "selling into strength strategy",
+    "short setups developing in extended names",
+    "140% net long exposure management",
+    "Nikola short with expensive locates",
+    "the importance of developing your own expertise"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "NIO",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Broke out midday on record volume, guided higher, surfing rising 20-day. Bought at 9.20, target 14-15. Sold partial."
+    },
+    {
+      "ticker": "BLDP",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Using 20 EMA on 60-minute chart as trailing stop. Up big, selling partials."
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Trailing the 10-day, planning to move to 20 MA on 60-min chart. Money printer stock. Best trading stock ever seen."
+    },
+    {
+      "ticker": "DKNG",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Small position, building lower highs, looks weak."
+    },
+    {
+      "ticker": "NKLA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Shorted opening range lows, covered two-thirds. Target was low 50s. SSR made sizing difficult, expensive locates cost $6-7K for 10K shares."
+    },
+    {
+      "ticker": "FSLY",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "loss",
+      "notes": "Shorted showing relative weakness, building lower highs intraday. Fat fingered stop, took $61K loss. Bounced off rising 10-day."
+    },
+    {
+      "ticker": "LVGO",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Bought 10K shares, looks like PDD/BILI pattern from days ago. Sold 20% of adds at 7% gain."
+    },
+    {
+      "ticker": "AYRO",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "TV pump, bought 100K shares. 4M float. Up $200K, target $10+. Sold partials into strength."
+    },
+    {
+      "ticker": "BILI",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Big volume reversal, likely news-driven. Watching for support on rising 20-day."
+    },
+    {
+      "ticker": "PDD",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Undercut rising 20 MA on 60-min and bouncing. Want to see support hold."
+    },
+    {
+      "ticker": "MARK",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Bought 50K shares, then added another 50K. Has earnings after hours."
+    },
+    {
+      "ticker": "LMND",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "IPO priced at $29, almost tripled. Watching for short entry, ideal tomorrow or late day."
+    },
+    {
+      "ticker": "SCS",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Hit 120, been talking about it since bought at 88. Incredible strength."
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Had 100K share order ready in mid-40s, didn't execute. Now at $10. Missed trade regret."
+    },
+    {
+      "ticker": "BE",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Fuel cell play, along with BLDP for EV sector exposure."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "When stocks go straight up and are extended, switch from daily 10/20-day stops to the 20 MA on the 60-minute chart. Daily stops give back too much of the move on parabolic names.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "In a runaway market, if your stock is not up today, you should consider selling it. If everything else is green and yours is red, it's probably weak.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You need to go back and look at thousands of stocks, 20-30 years, on the monthly and daily charts. You will find 3-5 setups that occur over and over again. Spend at least 1000 hours doing this.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Level 2 is a waste of time for swing traders. Guys who use level 2 sell complexity. Trading can be very simple. You don't need level 2 to see patterns on the daily or 60-minute chart.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "At 140% net long, move stops aggressively because a rug pull could be brutal. Sleep with one eye open when heavily margined long in a runaway market.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Sell small pieces into strength and trail your stops. That's the strategy in a runaway bull market.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Lower volume in a consolidation is what you want to see. When a stock is in a range, you want lower volume and building lower highs before a breakdown.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You need to develop your own expertise, your own setups - things you believe in, things you have backtested that you know work. All struggles stem from not knowing what you're doing.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When you have a stock that's already extended, trying to squeeze the last drops out of a wet towel. Very small margins of error - buy precisely when they come out of a range.",
+      "category": "entry",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Fast finger mistakes near the open are dangerous. Too many of them in past few weeks is a warning sign to slow down.",
+      "category": "psychology",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "parabolic_short",
+      "description": "Short extended stocks showing relative weakness, building lower highs intraday while market is strong",
+      "entry_criteria": "Stock showing relative weakness on a strong market day, building lower highs, losing intraday support",
+      "exit_criteria": "Cover into flushes, target rising 10 or 20-day moving average on daily chart",
+      "keywords": [
+        "relative weakness",
+        "lower highs",
+        "extended",
+        "short"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "parabolic_short",
+      "metric": "daily_move_percent",
+      "threshold": "15%+ downside potential",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "NKLA",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Opening range lows short worked well but expensive locates ($6-7K for 10K shares) and SSR limited sizing. Covered two-thirds into flush."
+    },
+    {
+      "ticker": "FSLY",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "Took $61K loss. Nothing goes down in a runaway bull market - all momentum stocks go straight up. Fat fingered the stop order."
+    },
+    {
+      "ticker": "AYRO",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "TV pump on low float stock. Bought 100K shares, up $200K. In this market you can put any stock's price target 20-50% higher."
+    },
+    {
+      "ticker": "LVGO",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Looked exactly like PDD and BILI patterns from recent days. Pattern recognition across similar momentum names."
+    }
+  ],
+  "market_regime_notes": "Best runaway market in 20+ years. Best swing trading and day trading market ever seen. Everything going straight up. If struggling in this market, should stop trading and study. Warning flags present but doesn't mean going down yet. 140% net long. A lot of geniuses being minted daily - easy right now but could end any moment.",
+  "key_quotes": [
+    "If your stock is not up today you should consider selling it. It's one of those days - if your stock is not up, it's probably a piece of shit.",
+    "You need to go back look at thousands of stocks, go back 20-30 years. You're gonna develop 3 to 5 setup ideas where you have an edge.",
+    "My job is not to give you fish, my job is to teach you how to fish.",
+    "If you want to make millions in trading you have to learn to listen.",
+    "These environments are the most dangerous - when things go straight up and keep going higher. But they can also be the most profitable. So it's a balance thing.",
+    "If you're struggling in this market you should stop trading right now and spend that thousand hours studying how stocks actually move."
+  ],
+  "video_date": "2020-07-06",
+  "video_title": "Couple of rants about spending 1000+ hours studying how stocks move",
+  "recap_num": 149
+}

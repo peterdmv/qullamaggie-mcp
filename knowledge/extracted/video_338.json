@@ -1,0 +1,94 @@
+{
+  "video_id": 338,
+  "youtube_url": "https://www.youtube.com/watch?v=Pde5BeC0JEk&t=80s",
+  "topics": [
+    "live trading session",
+    "market bounce",
+    "declining moving averages",
+    "relative strength",
+    "patience"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "PIANTX",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Breaking out of range but wanted it to build a tight inside day first, passing"
+    },
+    {
+      "ticker": "TESLA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Still very weak, can't reclaim 20 EMA on 60-min, keeps getting rejected"
+    },
+    {
+      "ticker": "ROBLOX",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Looks great but don't know if follow through"
+    },
+    {
+      "ticker": "VIAC",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Surfing below 200-day, now monster range break, not my type of setup"
+    },
+    {
+      "ticker": "SQUARE",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Very strong, one of few holding uptrend, showing relative strength"
+    },
+    {
+      "ticker": "SEMIS",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "All running into declining moving averages"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "After big bounce from lows, market runs back into declining moving averages - built higher lows but not making progress yet",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Short setups that have moved from gutter rarely produce EPs - need new highs for proper EP",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When stock breaks out 3 days ago the entry was then - don't chase 3 days later",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For a bounce setup: buy when it ACTUALLY starts breaking ranges, don't anticipate the bounce",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Relative strength during market pullback is key signal - stock going up while everything fades shows institutional accumulation",
+      "category": "screening",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [],
+  "quantitative_criteria": [],
+  "trade_examples": [],
+  "market_regime_notes": "Market bouncing strongly but running into declining moving averages. Good news: all major indices built higher lows. Bad news: still stuck in ranges. Russell weaker than spies and nasdaq. Short covering bounce but not clear bull signal yet.",
+  "key_quotes": [
+    "We built higher lows in all the major industries but we're just running back into declining moving averages - not really making progress",
+    "Don't anticipate the bounce - buy it when it actually starts breaking ranges",
+    "That should have been the entry 3 days ago when it triggered - you can't chase it now"
+  ],
+  "video_date": "2021-05-20",
+  "video_title": "Indices strong, BUT running into key moving averages",
+  "recap_num": 347
+}

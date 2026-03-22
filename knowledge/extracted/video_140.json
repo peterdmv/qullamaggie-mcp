@@ -1,0 +1,301 @@
+{
+  "video_id": 140,
+  "youtube_url": "https://www.youtube.com/watch?v=hgrjw6IxFGY",
+  "topics": [
+    "institutional quality stocks surf rising 10 and 20-day MAs",
+    "overstock parabolic short setup",
+    "Tesla short position management",
+    "AYRO offering intraday - piece of shit micro caps do this",
+    "simplicity over complexity in trading",
+    "NIO short attempts and challenges",
+    "back watchlist tracking methodology",
+    "scanning for top 1-2% momentum stocks",
+    "why options are a sucker's game",
+    "BLDP FOMO re-buy in runaway market"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "BCRX",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Nice run, gapping up. Selling some pre-market."
+    },
+    {
+      "ticker": "SCS",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Keeps holding above rising 10-day. Incredible strength."
+    },
+    {
+      "ticker": "LVGO",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Nice run, riding the 10 and 20-day. Sold some adds."
+    },
+    {
+      "ticker": "PDD",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Big shakeout, found support on rising 10-day, higher low. Textbook."
+    },
+    {
+      "ticker": "SHOP",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Keeps riding rising 10-day."
+    },
+    {
+      "ticker": "FSLY",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Bought yesterday, riding rising 10-day, building higher lows. Thinks it could go to 100-110+."
+    },
+    {
+      "ticker": "NET",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Wants to go higher."
+    },
+    {
+      "ticker": "DDOG",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Wants to take another leg higher."
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "stopped_out",
+      "notes": "Went short ~3000 shares overnight. Got stopped out of half. Too strong."
+    },
+    {
+      "ticker": "BILI",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Still holding, riding rising 10-day, building higher low."
+    },
+    {
+      "ticker": "OSTK",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Shorted 30K shares, up six figures. Quick trade. Covered some, target high-mid 30s (rising 10-day). Up 1600% in 4 months."
+    },
+    {
+      "ticker": "NIO",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "loss",
+      "notes": "Multiple short attempts. Starter 60K shares, got stopped out, re-shorted, then shorted 70K more. Lost $32K. Hard to short in bull market."
+    },
+    {
+      "ticker": "DKNG",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Short since 38-39, using declining 10-day as trailing stop."
+    },
+    {
+      "ticker": "AYRO",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Got stopped out on same day they had an offering intraday. Was up almost $300K, made only $5K. Piece of shit micro caps do intraday offerings."
+    },
+    {
+      "ticker": "BLDP",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "FOMO re-buy at higher price after getting stopped out. Bought 40K shares. Normally stupid but adapting to runaway market."
+    },
+    {
+      "ticker": "ZM",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Bought 7K shares, not traditional setup. Super tight, thinks could speed up to 310-320. Playing for potential melt-up."
+    },
+    {
+      "ticker": "PRTS",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Five-star high tight flag breakout. Put on back watchlist to track."
+    },
+    {
+      "ticker": "MDB",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Setting up, alert set. Could trigger."
+    },
+    {
+      "ticker": "TQQ",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Potentially watching for a short."
+    },
+    {
+      "ticker": "NKLA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Gap up today, opening range highs entry. Passed on it, didn't like the gap up."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Institutional quality stocks should surf the rising 10 and 20-day moving averages. Stop trading random piece of shit stocks and start focusing on the leaders.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Scans are simple - just scan for the strongest stocks on every timeframe (1 month, 3 months, 6 months). Just a momentum criteria and liquidity criteria. Don't need fancy stuff.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Complexity is a loser's game. Everyone chases complexity but simplicity is the way to financial freedom. If it ain't complex you can't sell it - simplicity doesn't sell.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Options are a sucker's game - needless complexity. Every time you add complexity you have worse odds. You always want the odds in your favor.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Legit companies never do offerings intraday. Only piece of shit micro caps that knowingly pump their own stock do intraday offerings.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If you haven't done this yet: go to e-signal, look at 5000 stocks on the monthly chart, find every stock that doubled or tripled in a short time. Put them in a watchlist. Go through daily and intraday charts going back 10-25 years looking for patterns.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Every year I'm trying to do it even more simple. Wouldn't be surprised if in five years I don't even use any moving averages. Always trying to remove stuff because it's all a distraction.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Use back watchlists - track stocks with good setups and check how they performed weeks later. This is how you build the skill of understanding how stocks move.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When I see an extended stock that just cannot dip, there is something going on. That's a sign of demand.",
+      "category": "entry",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "High tight flags only work in very very few market environments. This is one of them. Be aware they don't work in most markets.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "high_tight_flag",
+      "description": "Momentum stock surfing rising moving averages, goes sideways in tight consolidation, then breaks out on volume",
+      "entry_criteria": "Stock riding rising 10 or 20-day MA, tight consolidation, breakout on increasing volume. Five-star version like PRTS.",
+      "exit_criteria": "Trail rising 10 or 20-day moving average",
+      "keywords": [
+        "high tight flag",
+        "rising 10-day",
+        "rising 20-day",
+        "tight consolidation",
+        "breakout"
+      ]
+    },
+    {
+      "setup_type": "parabolic_short",
+      "description": "Overextended stock up 1000%+ that starts failing at resistance, building lower highs",
+      "entry_criteria": "Stock up huge over few months, starts breaking down. Target is rising 10-day moving average.",
+      "exit_criteria": "Cover into flushes, target rising 10-day",
+      "keywords": [
+        "overextended",
+        "parabolic",
+        "1600% move",
+        "overstock"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "momentum_scan",
+      "metric": "dollar_volume",
+      "threshold": "60 million",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "momentum_scan",
+      "metric": "adr_percent",
+      "threshold": "3.5%",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "momentum_scan",
+      "metric": "relative_volume",
+      "threshold": "top 7% price gain over 6 months",
+      "operator": "max",
+      "direction": "maximum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "OSTK",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Shorted 30K shares, up six figures quickly. Extended 1600% in 4 months. Target rising 10-day in high-mid 30s. Classic overextended short."
+    },
+    {
+      "ticker": "AYRO",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Was up $300K then they did an intraday offering. Made only $5K. Legit companies never do intraday offerings - only pump micro caps."
+    },
+    {
+      "ticker": "NIO",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "Lost $32K on multiple attempts. Shorted, stopped out, reshorted, stopped again. Hard to short in a raging bull market."
+    },
+    {
+      "ticker": "BLDP",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "FOMO re-buy after getting shaken out. Not usual behavior but sometimes you have to adapt in a melt-up market. Has profit padding to take risk."
+    }
+  ],
+  "market_regime_notes": "Runaway bull market continues. Feels like a potential melt-up coming. Everything just keeps going higher. Adapting by doing some untraditional setups (BLDP re-buy, ZM chase) but warns those without profit padding should not do this. High failure rate on chase setups.",
+  "key_quotes": [
+    "Institutional quality stocks should surf the rising 10 and 20-day moving averages. Stop trading random piece of shit stocks. Start focusing on the leaders.",
+    "Complexity is a loser's game. Everyone's chasing complexity but simplicity is the way to financial freedom.",
+    "Options are a sucker's game. It's needless complexity. Every time you add complexity you have worse odds.",
+    "The more things you have in your charts, the more things you look at, the more distracted you get. Trading is all about execution and you execute the best if you only watch a few things.",
+    "Every year I'm trying to do it even more simple. I wouldn't be surprised if in five years I don't even use any moving averages."
+  ],
+  "video_date": "2020-07-08",
+  "video_title": "Big shorting opportunities developing in $NIO and $OSTK",
+  "recap_num": 150
+}

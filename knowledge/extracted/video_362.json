@@ -1,0 +1,195 @@
+{
+  "video_id": 362,
+  "video_date": "2019-10-14",
+  "video_title": "Markets back into range after failed breakout attempt",
+  "recap_num": 9,
+  "source": "fewmoredays.io",
+  "youtube_url": null,
+  "topics": ["shorting_momo_stocks", "intraday_trading", "parabolic_short", "low_float_runners", "stop_management", "position_sizing", "market_regime"],
+  "tickers_discussed": [
+    {
+      "ticker": "SES",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "loss",
+      "notes": "Stock up 500% in two sessions; stalked short multiple times intraday; took multiple small/mid losses totaling ~40k; didn't see it going to 26; eventually stock started fading late day; considered correct trading process despite losses"
+    },
+    {
+      "ticker": "BPTH",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Historical reference: up 650% in a week ($2 to $15), then gapped up from $15 to $17, went sideways built HLs, intraday breakout then more than doubled within 30 mins with 3/4 halts; shorted 10k shares at ~$67 avg when it took out a green candle on last halt; went from $67 to $27; made $250k in a couple of hours"
+    },
+    {
+      "ticker": "LFIN",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Historical reference: tripled intraday, went absolutely nuts, halted on red candle, went higher then down with halts, then gapped down ~50% after halt"
+    },
+    {
+      "ticker": "SDC",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Daytrading setup: over-extended stock, bought the opening range breakout at 10.59 with 20-30c stop; went up over $1 — easily a 3R setup intraday"
+    },
+    {
+      "ticker": "NAT",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "watching",
+      "notes": "Up 10% past 3-4 sessions which is not enough extension; needs straight-up big up days; currently stepping higher on 60-min; no over-extension yet, possibly wait for sideways consolidation and MA catch-up"
+    },
+    {
+      "ticker": "INMD",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "Strong recent IPO, big growth mentioned briefly"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Never short a parabolic momo stock on the first day; I never short the first day, it's stupid",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On high-momo short setups you almost never nail the trade on the first try, and often not even on the first day; expect to get stopped out multiple times before nailing it",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On parabolic short candidates look for: price exceeding vwap on an overshoot then failing back below; or breaking below a range that price had been building (hls pattern breaking down); use the most recent lower high as your stop",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Always use hard stops on momo/parabolic short trades; you don't want to get stuck on the short side of a parabolic; accept slippage rather than hold through a major move against you",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Do not chase a 15% candle to the downside; wait for a proper setup with a defined stop even if it means missing the move",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On intraday daytrades in extended stocks: look for opening range breakout (ORB) with tight 20-30c stop for potential 3R+ moves",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On intraday shorts: look for an overshoot of vwap followed by a rejection — that is the candle to short; a stock that can't even bounce to vwap on a failed overshoot is showing strength and should not be shorted",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Scale in on bigger trades; most trades get in all at once, but on larger conviction trades scale in on multiple add points",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For daytrades in parabolic stocks: target 5-7R risk/reward; these are high-octane trades not 20-50R multi-month holds",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If a parabolic stock closes weak, cover half on close and hold 1/3 to 1/2 overnight maximum — borrow costs make longer holds prohibitive",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Wait for momo shift confirmation: on the 5-min chart the 20 EMA should start sloping downward before considering a short; as long as price is riding the rising 20 EMA on 1-min the stock is in a bull flag and still frontside",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "After getting stopped out multiple times on a momo stock do not keep trading it if you are exhausted; recognize the emotional exhaustion and step back",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On parabolic stocks the 1-min chart is necessary to watch because sometimes the setup is not visible on 5-min or 60-min but is very clear on 1-min",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Ideal market conditions for long setups: bullmarket with very little volatility and good breadth, market going up with very shallow drawdowns like Jan-May 2019 or late 2016 to early 2018",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Periods of shorts failing on first day train shorts into a pattern; eventually a runner that doesn't fade causes a short squeeze; recognizing this cycle gives an edge",
+      "category": "market_regime",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "parabolic_short",
+      "description": "A low-float stock up 300-650%+ over 1-2 sessions; previous sessions saw huge HLs on intraday chart; multiple trading halts; late day the stock exhausts buyers and starts fading",
+      "entry_criteria": "Wait for momo shift: stock stops building HLs on 1-min; 1-min 20 EMA starts sloping down; ideal entry is bounce to vwap that fails, or range break to downside after building extended intraday range; never short the first day",
+      "exit_criteria": "Cover into weakness; if closes weak cover half and hold small overnight; use most recent lower high as stop on adds",
+      "keywords": ["parabolic", "low_float", "halt", "vwap", "momo_shift", "higher_lows_breakdown", "backside"]
+    },
+    {
+      "setup_type": "opening_range_breakout_daytrade",
+      "description": "An over-extended stock (either direction) trades through the first 5-min candle high on strong volume",
+      "entry_criteria": "Buy/short the opening range break (first 5-min candle high/low); use 20-30c stop",
+      "exit_criteria": "Take 3R as partial; trail remaining",
+      "keywords": ["orb", "opening_range", "daytrade", "extended", "first_5min_candle"]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "parabolic_short",
+      "metric": "prior_day_gain_percent",
+      "threshold": "300%+",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "opening_range_breakout_daytrade",
+      "metric": "stop_size_dollars",
+      "threshold": "0.20-0.30",
+      "operator": "max",
+      "direction": "maximum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "BPTH",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Wait for the momo shift: after multiple halts the last green candle on a halt is the entry signal; risked $70k on 10k shares from ~$67 avg, stock went to $27; made ~$250k"
+    },
+    {
+      "ticker": "SES",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "Stock up 500% in two sessions; took multiple small losses (~$40k total) trying to short it; the stock didn't give a clean backside setup; correct process was maintained with hard stops even though result was a loss"
+    },
+    {
+      "ticker": "SDC",
+      "setup_type": "opening_range_breakout_daytrade",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Over-extended stock; ORB entry at 10.59 with 20-30c stop; went up $1+; easy 3R intraday daytrade setup on a high-momo stock"
+    }
+  ],
+  "market_regime_notes": "As of October 2019 the market is in a range after a failed breakout attempt. Many low-float runners have been fading on the first day for months — a pattern that has trained shorts into shorting first-day runners, making eventual runners that don't fade extremely dangerous for shorts.",
+  "key_quotes": [
+    "I never short the first day, it's stupid.",
+    "Many times on these high momo stocks I usually get stopped out a couple of times before I nail the trade, I almost never nail them on the first try.",
+    "You gotta stop out no matter what — sometimes you get sh*tty slippage but you don't want to get stuck in something like this on the short side, super dangerous.",
+    "I'm down about 40k on it today. I just didn't see this thing going to 26, but honestly I think I traded it correctly — when I saw the setups I took them, and I stopped out, that's the most important thing.",
+    "Remember the same way it went up up up it could go down down down.",
+    "I just need a win. These periods happen a few times per year, it's part of the game just have to man up and stay patient — I know the good times are gonna be back.",
+    "Ideal market for my setups: a bullmarket with very little volatility, and good breadth where a lot of stocks go up."
+  ]
+}

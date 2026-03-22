@@ -1,0 +1,130 @@
+{
+  "video_id": 418,
+  "video_date": "2021-11-03",
+  "video_title": "Trash getting hot – I love it",
+  "recap_num": 401,
+  "source": "fewmoredays.io",
+  "youtube_url": null,
+  "topics": [
+    "flag_pattern",
+    "breakout",
+    "uranium_sector",
+    "momo_stocks",
+    "market_leader_vs_laggard",
+    "slippage_as_signal",
+    "base_breakout"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "CCJ",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Uranium found support on rising 20-day, undercut and reclaimed, had follow-up breakouts. CCJ 'holy sh*t so explosive.'"
+    },
+    {
+      "ticker": "GME",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Going higher. Building HLs for ~10 months, breaking this long range. Not selling a single share until 300. 'The chart didn't lie, it didn't lie.' AMC couldn't take out the previous high — but GME is the leader."
+    },
+    {
+      "ticker": "AMC",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "watching",
+      "notes": "Couldn't take out previous high — that's a negative signal. The leader (GME) is breaking the range while the laggard (AMC) fails to make new highs."
+    },
+    {
+      "ticker": "BBBY",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "Not going higher with GME/AMC because BBBY gapped up into MAs and got rejected. Clear contrast: GME the leader breaking range vs BBBY getting rejected at MAs. That's why you trade the leader."
+    },
+    {
+      "ticker": "BKKT",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "loss",
+      "notes": "Bought some. Slippage issue: easy to get in (lot of sellers = no slippage on entry), hard to get out (no bids, had to wick it). 'Not a good sign generally when it's easy to get in but hard to get out.'"
+    },
+    {
+      "ticker": "AFRM",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "watching",
+      "notes": "'This one pisses in my face every single day, just keeps going higher.' Looks great on the 60-min. Missed it, keeps going without him."
+    },
+    {
+      "ticker": "SESN",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "Not bad."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "When a uranium/sector stock undercuts a key MA then reclaims it, that is a powerful signal for follow-up breakouts — the 20-day reclaim is a strong entry signal.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Slippage is a signal: easy to get in (lots of sellers) but hard to get out (no bids) = not a good sign for the stock — consider reducing or avoiding.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Trade the leader: GME breaking the range while BBBY gets rejected at MAs and AMC can't make new highs — always buy the leader, not the laggards.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Do not sell a single share of a breakout from a 10-month HLs base until the target (300 in GME's case) — let the chart do its work.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a leading sector stock finds support on the rising 20-day, undercuts and reclaims it, subsequent follow-up breakouts are high probability.",
+      "category": "entry",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "undercut_and_reclaim",
+      "description": "Stock temporarily dips below a key rising MA (20-day), then reclaims it — this is a powerful bullish signal and often leads to follow-up breakouts.",
+      "entry_criteria": "Buy on the reclaim of the key MA after the undercut. Confirm it's a rising MA, not declining.",
+      "exit_criteria": "Follow the subsequent breakout.",
+      "keywords": ["undercut", "reclaim", "20day", "rising_ma", "follow_up_breakout"]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "BKKT",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Slippage told the story: easy to get in (lots of sellers, no slippage on entry) but no bids when selling (had to wick it to exit). When entry is easy and exit is hard, that's a warning sign about the quality of the move."
+    },
+    {
+      "ticker": "GME",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "10 months of HLs, breaking a long range. Target 300. The chart setup was right — 'the chart didn't lie.' Compare the leader (GME breaking range) vs laggard (BBBY getting rejected at MAs) to confirm your trade selection."
+    }
+  ],
+  "market_regime_notes": "Early November 2021. Uranium finding support and having follow-up breakouts. 'Trash getting hot' — meme stocks (GME, AMC), speculative names getting hot again. Flags on weekly have been triggering over the past few weeks. Multiple sectors firing — uranium, meme stocks, crypto (AFRM). Strong bull environment.",
+  "key_quotes": [
+    "Uraniums found support on the rising 20-day, undercut and reclaimed and had follow-up breakouts.",
+    "GME — I'm not gonna sell a single share until 300.",
+    "The chart didn't lie, it didn't lie.",
+    "BBBY gapped up into these MAs and got rejected — while GME the leader is just breaking this long range.",
+    "Not a good sign generally when it's easy to get in but hard to get out.",
+    "A lot of these flags on the weekly have triggered over the past few weeks."
+  ]
+}

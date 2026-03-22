@@ -1,0 +1,58 @@
+{
+  "video_id": 382,
+  "video_date": "2021-04-21",
+  "video_title": "mic whine",
+  "recap_num": 329,
+  "source": "fewmoredays.io",
+  "youtube_url": null,
+  "topics": [
+    "position_sizing",
+    "index_analysis",
+    "market_regime"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "ETHE",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Sold near the lows — described as a classic mistake of selling at the wrong time"
+    },
+    {
+      "ticker": "SLV",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "Not looking too bad"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Sizing down into strength often results in missing the subsequent move higher",
+      "category": "position_sizing",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "IWM building a higher low is a very positive sign for market breadth",
+      "category": "market_regime",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "ETHE",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Sold near the lows — avoid panic-selling at the worst time"
+    }
+  ],
+  "market_regime_notes": "April 2021: Still range-bound overall but IWM appears to be building another higher low, which is a very positive sign. Semis looked like they were going higher after sizing was reduced.",
+  "key_quotes": [
+    "Sized down on my semis yday, looks like they're going higher now, that's a classic.",
+    "ETHE sold near the lows yday, another classic.",
+    "IWM looks like it may be building another hl, which is v v good."
+  ]
+}

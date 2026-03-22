@@ -1,0 +1,100 @@
+{
+  "video_id": 396,
+  "video_date": "2021-09-15",
+  "video_title": "Boring",
+  "recap_num": 379,
+  "source": "fewmoredays.io",
+  "youtube_url": null,
+  "topics": [
+    "short_selling",
+    "position_sizing",
+    "market_regime_analysis",
+    "stop_loss_management",
+    "commodity_stocks",
+    "intraday_entries"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "GSKY",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Viewers got shaken out. One bad candle cost them the trade - if that candle hadn't happened it would have been a homerun. Welcome to trading."
+    },
+    {
+      "ticker": "IRNT",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "Gamma squeeze play mentioned. Story referenced but no position."
+    },
+    {
+      "ticker": "ATER",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "watching",
+      "notes": "Had 200k shares located and was ready to pull the trigger but did not. Kicking himself for missing it."
+    },
+    {
+      "ticker": "SPY",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "If it breaks the 50-day this time around, may not stop at 100/150-day, may not stop until the 200-day."
+    },
+    {
+      "ticker": "BOIL",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Now up more than 100% from initial buy point. Visible on 60-min where he bought when it took out intraday highs. Despite thinking initially it wouldn't close below the 20-day."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Have your short borrows located in advance before the move - having 200k shares located and being ready to pull the trigger means you can act immediately when the setup triggers",
+      "category": "entry",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Accept that sometimes a single bad candle will shake you out of a position that would have been a homerun - that is part of trading",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When getting stopped out of long positions consistently over a couple weeks, increase short exposure - currently at approximately 50% short",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On the 60-min chart, buy when a stock takes out intraday highs after finding support at a key moving average",
+      "category": "entry",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "BOIL",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Entered on 60-min breakout of intraday highs. Despite being uncertain about it closing below the 20-day, the setup worked and is now up more than 100% from entry."
+    },
+    {
+      "ticker": "ATER",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "Had 200k shares located and was ready but hesitated and did not pull the trigger. When you have the setup and the borrows located, execute the trade."
+    }
+  ],
+  "market_regime_notes": "Been getting stopped out of long positions for the past couple of weeks. Increased short exposure to approximately 50% short. If SPY breaks the 50-day this time, may not find support until the 200-day - a much larger correction possible. Market is boring and choppy.",
+  "key_quotes": [
+    "Having fun yet? Welcome to trading.",
+    "I had 200k shares located and I was ready to pull the trigger but I didn't.",
+    "Now I'm probably 50% short.",
+    "If we break the 50-day this time around may not stop at the 100/150-day may not stop until the 200-day."
+  ]
+}

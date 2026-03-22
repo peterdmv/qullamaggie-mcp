@@ -1,0 +1,250 @@
+{
+  "video_id": 23,
+  "youtube_url": "https://www.youtube.com/watch?v=Wb_R-YqKoR0",
+  "topics": [
+    "AHRX parabolic short trade",
+    "XNET high tight flag setup",
+    "PCG momentum short setup",
+    "position management",
+    "China stocks thesis",
+    "gold and silver mining estimates",
+    "day trading setups for building small accounts",
+    "intraday P&L swings"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "XNET",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Compared to DGLY from 2014 - high tight flag setup. Bought 36K shares in mid $6.30s-$6.40s. Thinks it goes to $10. Building range at $6.40 area. Liquid for a micro-cap"
+    },
+    {
+      "ticker": "AHRX",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Up 700% in 5 sessions. Located 150K shares to short. Covered ~30% so far, buying every 10 cents down. Up about $15K total after initial $8K loss"
+    },
+    {
+      "ticker": "PCG",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Up 6 days in a row, more than doubled. Classic day trading setup: stock up multiple days reverses on open. Shorted opening range lows, use highs as stop"
+    },
+    {
+      "ticker": "BABA",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Bought more pre-market. Finally coming out of range on weekly. Building steady higher lows for most of the year"
+    },
+    {
+      "ticker": "JD",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Going sideways consolidating. China stocks strong overall"
+    },
+    {
+      "ticker": "ENDP",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Sold about a quarter of shares - losing rising 10-day, below rising 20-day. If closes below 20-day, sell another quarter or third"
+    },
+    {
+      "ticker": "MNK",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Bouncing, up on day. Sized down before close due to weak close and TEVA earnings risk"
+    },
+    {
+      "ticker": "PBR",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Big bounce from weak open, nearing highs of day. Brazilian stocks had gap down on political news but reversed"
+    },
+    {
+      "ticker": "BRCU",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Also big bounce from gap down, about to go green"
+    },
+    {
+      "ticker": "MU",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Highest of the day, bounced off white support line"
+    },
+    {
+      "ticker": "KR",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Slow grocery stock growing 3-5%. There are 500 better trades. Not explosive enough"
+    },
+    {
+      "ticker": "PAGS",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Looks great on weekly chart. Nice little growth stock but too thin for him"
+    },
+    {
+      "ticker": "ISEE",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Building higher lows on 60-min, range at low $4s. Could grind to $5 but probably won't trade"
+    },
+    {
+      "ticker": "CNST",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Almost 40% intraday fade - extreme momentum reversal. Example of sympathy stocks following sector leaders"
+    },
+    {
+      "ticker": "CNX",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Aluminum stock breaking long-term downtrend, declining 150-day and 200-day. Signs of commodity names trying to bottom"
+    },
+    {
+      "ticker": "BAC",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Taking out 2-year bull flag. Banks look good - JPM also broke out a month ago"
+    },
+    {
+      "ticker": "LUNA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Chart looks great, revenue growth 72% insane. But ultra thin micro-cap, EPS growth not great, would prefer better next year estimates"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Classic day trading setup for building small accounts: stock up multiple days in a row (60%+ in 3 days), on reversal day short the opening range lows using the highs as stop",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a stock gaps down to support and bounces, don't rush to downsize - have seen this scenario many times where gap-to-support bounces",
+      "category": "exit",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "On parabolic shorts: cover incrementally (every 10 cents) rather than all at once. Take some off the table as it moves in your favor",
+      "category": "exit",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "The perfect trifecta for a stock: big volume + good earnings/estimates + good chart setup",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When one stock in a sector goes crazy, sympathy stocks in the same group move too - be aware of sector sympathy moves",
+      "category": "screening",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Size down before earnings reports on your holdings - reduce risk going into binary events",
+      "category": "risk_management",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "You have to accept $100K+ intraday P&L swings as normal when running a multi-million dollar portfolio - position by position management is key",
+      "category": "psychology",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "flag_pattern",
+      "description": "High tight flag: stock has big move (100%+ in days), pulls back, goes sideways building higher lows, then breaks out again for another leg. Compared to DGLY 2014 which went up 140% in days, pulled back, went sideways, broke out and went up another 300%",
+      "entry_criteria": "Buy when breaking out of the consolidation range with volume. Can start position as it builds higher lows with tight stop",
+      "exit_criteria": "Target 50-100%+ from breakout. Trail stops",
+      "keywords": [
+        "high tight flag",
+        "higher lows",
+        "consolidation",
+        "volume breakout",
+        "multi-bagger"
+      ]
+    },
+    {
+      "setup_type": "parabolic_short",
+      "description": "Stock up multiple days in a row (60%+ in 3 days or 700% in 5 sessions), then reverses. Day trade or swing the short side",
+      "entry_criteria": "Short opening range lows on reversal day, use highs of first candle as stop. Or short below VWAP with VWAP reclaim as stop",
+      "exit_criteria": "Cover incrementally as it fades. Cover into support levels",
+      "keywords": [
+        "parabolic",
+        "opening range lows",
+        "reversal day",
+        "mean reversion",
+        "overextended"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "screening",
+      "metric": "eps_growth_next_year",
+      "threshold": "20",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "XNET",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "High tight flag similar to DGLY 2014. Liquid micro-cap with big prior move now consolidating. Bought 36K shares in range, targeting $10"
+    },
+    {
+      "ticker": "AHRX",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Up 700% in 5 sessions. Took initial $8K loss but added back on setup. Covered incrementally every 10 cents. Total profit ~$15K. Covered too much too early though"
+    },
+    {
+      "ticker": "PCG",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "unknown",
+      "lesson": "Classic reversal day trade: stock up 6 days doubled, short opening range lows use highs as stop. This is how to build a small account"
+    },
+    {
+      "ticker": "KR",
+      "setup_type": "other",
+      "direction": "watching",
+      "outcome": "unknown",
+      "lesson": "Grocery stock growing 3-5% - there are literally 500 better trades. Want explosive 20-50%+ growth names"
+    }
+  ],
+  "market_regime_notes": "Earnings season continues. Gold and silver stocks having big estimates and beats - noticed theme across the sector. Banks breaking out of multi-year flags (BAC, JPM). Commodity names showing signs of bottoming (steel, copper, aluminum). Software names weak. China stocks strong. Brazil stocks had political gap down but reversed to support.",
+  "key_quotes": [
+    "This is the way I built a small account to a big account - just finding these day trading opportunities on reversal days",
+    "The perfect trifecta: big volume, good earnings, good estimates, and good chart",
+    "There are literally 500 stocks that are better trades than this one - you want to find stocks expected to grow 20, 30, 50 percent",
+    "This is a high tight flag guys - and it's a liquid one. You don't get many liquid ones, not that many per year. I really think this thing goes to $10",
+    "A lot of gold and silver stocks not only have good earnings, they also have good forward estimates - just something I noticed"
+  ],
+  "video_date": "2019-11-06",
+  "video_title": "Earnings season",
+  "recap_num": 23
+}

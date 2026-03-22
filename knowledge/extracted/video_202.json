@@ -1,0 +1,383 @@
+{
+  "video_id": 202,
+  "youtube_url": "https://www.youtube.com/watch?v=G6sgZlSqPGI",
+  "topics": [
+    "live trading session",
+    "portfolio recovery from gap down",
+    "moving averages as support levels",
+    "support by ADR speed",
+    "fastly gap down analysis",
+    "gap down risk management",
+    "leading stocks support review",
+    "gold and silver setups",
+    "scanning methodology TC2000"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "FSLY",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "gap down in after hours; gave back 400-500k on position; sold at break even on remaining 60% of initial half position; guidance cut caused sell-off; could find support on 100 day and set up again in weeks/months"
+    },
+    {
+      "ticker": "BLEE",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Bilibili; closed below 20 day two days ago; sold; showed relative weakness vs China names"
+    },
+    {
+      "ticker": "DDOG",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "undercut 10 day, closed green; building higher lows; still intact"
+    },
+    {
+      "ticker": "CRWD",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "found support on 20 day"
+    },
+    {
+      "ticker": "SC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "found support on 20 day"
+    },
+    {
+      "ticker": "ESTC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "found support on 10 day"
+    },
+    {
+      "ticker": "ZM",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "did not even dip; trailing with 10 day"
+    },
+    {
+      "ticker": "NVDA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "found support on 10 day"
+    },
+    {
+      "ticker": "NIO",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "found support on 10 day"
+    },
+    {
+      "ticker": "TWTR",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "undercut 20 day and closed green; still building higher lows"
+    },
+    {
+      "ticker": "SILO",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "found support on 10 day"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "still_holding",
+      "notes": "found support on 10 day"
+    },
+    {
+      "ticker": "LAC",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "stopped_out",
+      "notes": "closed below 20 day; sold at close"
+    },
+    {
+      "ticker": "BYON",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "beyond meat; bouncing off 10 day"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "stopped out midday; earning soon on Wednesday; very tight setup"
+    },
+    {
+      "ticker": "CHWY",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "chewy; looking interesting; building higher lows"
+    },
+    {
+      "ticker": "DXCM",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "intriguing; potential setup"
+    },
+    {
+      "ticker": "SBWR",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "solar; got stopped out; 20 day needs to catch up more"
+    },
+    {
+      "ticker": "SCDG",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "solar; got stopped out"
+    },
+    {
+      "ticker": "PEN",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "got stopped out; showed relative strength during pullback"
+    },
+    {
+      "ticker": "GDX",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "gold miner ETF; setting up"
+    },
+    {
+      "ticker": "GDXJ",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "junior gold miners ETF; setting up nicely; could double if gold breaks out"
+    },
+    {
+      "ticker": "NUGT",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "3x gold miners ETF; alerts set"
+    },
+    {
+      "ticker": "JNUG",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "3x junior gold miners ETF; alerts set"
+    },
+    {
+      "ticker": "ZI",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "zoom info; setting up from base; recent IPO; hot sector; great numbers but too thin personally"
+    },
+    {
+      "ticker": "GRWG",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "getting tight again; potential setup"
+    },
+    {
+      "ticker": "SLV",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "silver starting to set up"
+    },
+    {
+      "ticker": "APPS",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "needs more time; maybe 5 days minimum"
+    },
+    {
+      "ticker": "TTD",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "closed below 10 day; potential short in a while"
+    },
+    {
+      "ticker": "PTON",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "when 10 and 20 cross on 60-min and start acting as resistance - that's when to get interested in short"
+    },
+    {
+      "ticker": "LVGO",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "livongo and tdoc still setting up"
+    },
+    {
+      "ticker": "TDOC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "still setting up"
+    },
+    {
+      "ticker": "ROKU",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "showing relative strength; not a good entry currently"
+    },
+    {
+      "ticker": "PINS",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "holding up well; second breakout potentially setting up"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Stock ADR determines which moving average to expect support at: ADR 5%+ stocks support at 10-day; ADR ~4% support at 20-day; ADR 2-3% support at 50-day",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When everything gaps down after you posted P&L = screenshot indicator: you were feeling like a genius and posted P&L, now market pulls back; it's black magic but there's logic",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "After a gap down in leaders, look at which ones found support at their key moving averages; those are the keepers",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Even extreme momentum stocks (up 1200% in 8 months) can sell off 20-50% on guidance cut; be aware of earnings risk on extended stocks",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Sell losing positions ASAP; hope is not a strategy; if you hold losers you will be a loser",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When stock undercuts a moving average but closes green (above previous day), it's okay; the combination of closing below AND below previous day's lows is the sell signal",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Fastly/similar: extreme momentum stocks are priced for perfection; any hint of negative guidance they sell 20-50% in a day",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Stocks like FSLY can find support at 100-day after big sell-off and set up again in weeks/months; the pattern repeats",
+      "category": "screening",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "TC2000 scan formula for 6-month gainers: C min L 126, ranked 90+; use ADR 5%+ and dollar volume 80 million+",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When gap down in a rising market opens into support (10/20 day): generally extremely bad time to short; odds not great",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For short setups on parabolic stocks: wait for 10 EMA to cross below 20 EMA on 60-min chart; that's when swing short becomes viable",
+      "category": "entry",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "flag_pattern",
+      "description": "TC2000 scan: 6-month price growth (C min L 126) ranked 90+, ADR 5%+, dollar volume 80M+. These are the stocks building higher lows along moving averages that have setup potential.",
+      "entry_criteria": "Opening range highs when breaking the range; buy full size",
+      "exit_criteria": "Trail with 10-day (ADR 5%+) or 20-day (ADR 4%); sell partial after 3-5 days",
+      "keywords": [
+        "6 month gainers",
+        "higher lows",
+        "tight range",
+        "momentum leader"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "flag_pattern",
+      "metric": "dollar_volume",
+      "threshold": "80 million minimum (raising to 100 million soon)",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "flag_pattern",
+      "metric": "adr_percent",
+      "threshold": "5%+",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "flag_pattern",
+      "metric": "relative_volume",
+      "threshold": "Top 90% of 6-month price gainers",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "FSLY",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Never had full size since entry; sold partials going up; gave back 400-500k on gap down; but managed well because sold 40% on way up; shows importance of scaling out of extended positions"
+    },
+    {
+      "ticker": "DDOG",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Undercut 10 day, closed green; still intact; shows importance of not selling based on intraday action - wait for close"
+    },
+    {
+      "ticker": "TWTR",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Undercut 20 day, closed green; still building higher lows; don't panic on intraday weakness"
+    }
+  ],
+  "market_regime_notes": "Sharp one-day sell-off after FSLY guidance cut; most leaders found support at key moving averages (10 or 20 day). Market still in bull run. Some sector rotation: solar pulling back, crypto still running, gold/silver setting up. 16 positions all green after pull-weeds-water-flowers approach. Screenshot P&L indicator triggered (posted P&L before market tanked).",
+  "key_quotes": [
+    "ADR of the stock determines which moving average it finds support at: ADR 5%+ stocks find support at 10 day; ADR 4% at 20 day; ADR 2-3% at 50 day",
+    "Every time I post a P&L the market tanks - it's almost like magic; the logic is I only post when I feel like a genius, and that's usually when the market is ready to pull back",
+    "If you hold losers you're going to be a loser; your number one job as a trader is to not blow up",
+    "When gap down in a rising market into support: generally an extremely bad time to initiate short positions",
+    "The 10 EMA crossing below 20 EMA on 60-min is when I start getting interested in short setup on parabolic stocks"
+  ],
+  "video_date": "2020-10-16",
+  "video_title": "Solar stocks leading",
+  "recap_num": 212
+}

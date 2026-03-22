@@ -1,0 +1,414 @@
+{
+  "video_id": 179,
+  "youtube_url": "https://www.youtube.com/watch?v=5ONzPHHdtIU",
+  "topics": [
+    "dead cat bounce",
+    "potential setups forming",
+    "base building period",
+    "high tight flag examples",
+    "relative strength screening",
+    "ADR filtering",
+    "swing trading school reference",
+    "patience during corrections",
+    "boating exam"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "TSLA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Down to 308 after hours, covered some in 320s, still short. Could bounce to 400-410 area. Showing relative weakness, re-shorted 5500 shares on VWAP fail."
+    },
+    {
+      "ticker": "TQQQ",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Still short, sized down to let bounce play out"
+    },
+    {
+      "ticker": "DOKU",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Getting tighter and tighter, building higher lows, holding 50-day. Trigger at 218 breakout or breakdown below today's lows."
+    },
+    {
+      "ticker": "DKNG",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Still green during selloff, amazing relative strength, trying to break out"
+    },
+    {
+      "ticker": "PEN",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "On its own planet, surfing 20-day like a champion, amazing stock"
+    },
+    {
+      "ticker": "NUGT",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Lowering stop if closes weak"
+    },
+    {
+      "ticker": "PRTY",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Low-priced, could be ready but few more days sideways with higher lows would be ideal"
+    },
+    {
+      "ticker": "CRWD",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Need good bases, none visible yet"
+    },
+    {
+      "ticker": "SQ",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Bouncing off 50-day building higher lows"
+    },
+    {
+      "ticker": "LVGO",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Looks good, building higher lows"
+    },
+    {
+      "ticker": "PINS",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Flagging very nicely, surfing 20-day, potential setup forming"
+    },
+    {
+      "ticker": "APPS",
+      "direction": "watching",
+      "setup_type": "high_tight_flag",
+      "outcome": "unknown",
+      "notes": "Leading momentum stock holding 20-day, can't even get to 50-day. Building range. High tight flag. One of strongest stocks in market."
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "On long watchlist, bounced off 50-day, flagging in tight range"
+    },
+    {
+      "ticker": "MIK",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Setting up"
+    },
+    {
+      "ticker": "SHLL",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Strong"
+    },
+    {
+      "ticker": "NIO",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Strong, needs time"
+    },
+    {
+      "ticker": "SILO",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Starting to act really well, setting up for next move"
+    },
+    {
+      "ticker": "JD",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Champion, showing relative strength"
+    },
+    {
+      "ticker": "LAC",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Position trade"
+    },
+    {
+      "ticker": "SHDY",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Holding up"
+    },
+    {
+      "ticker": "FVRR",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Actually looks really good, bouncing off 50-day building higher lows"
+    },
+    {
+      "ticker": "SLV",
+      "direction": "watching",
+      "setup_type": "high_tight_flag",
+      "outcome": "unknown",
+      "notes": "High tight flag in silver"
+    },
+    {
+      "ticker": "GLD",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Flagging, could get big moves if breakout"
+    },
+    {
+      "ticker": "ETSY",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Added to S&P 500, bouncing into declining 10/20-day, needs weeks of base building"
+    },
+    {
+      "ticker": "TME",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Setting up, has range, trying to break out but low ADR"
+    },
+    {
+      "ticker": "UAVS",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Flagging nicely, surfing 50-day, but needs news/catalyst, retail stock without organic buying"
+    },
+    {
+      "ticker": "AMD",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "ADR 3.8% - too slow for new traders"
+    },
+    {
+      "ticker": "NKLA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Straight down, couldn't refute short seller report"
+    },
+    {
+      "ticker": "DAL",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Airlines look interesting on weekly - long ranges with higher lows, potential setups later this week"
+    },
+    {
+      "ticker": "SAVE",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Trying to come up for air, looks really good on weekly"
+    },
+    {
+      "ticker": "NFLX",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "No support until rising 10-day"
+    },
+    {
+      "ticker": "NOX",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Short watch if keeps going, not that liquid"
+    },
+    {
+      "ticker": "GRP",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "4.5 star setup - doubled, flagging, showed relative strength during selloff, tight day yesterday"
+    },
+    {
+      "ticker": "CWH",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Kind of has a range break but wants to wait for more setups"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "When you see a lot of leading stocks starting to bear-flag, don't look for breakouts. Wait for the market to either have a real washout or find footing.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Volume dries up automatically before a breakout if the setup gets tighter.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Patience is an ability you have to train. You have to work on being systematic instead of emotional.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Do the same thing over and over again. Same setups, same process. The only thing that should change is your size as your account grows.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Opinions are worthless, only setups matter.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "ADR 5%+ recommended for trading. Stocks with ADR below 3.8% are too slow and shouldn't even appear in your scans.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You know the leading stocks by: 1) the ones up the most, and 2) the ones holding up best during a market selloff.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Better to do ETFs than individual stocks for sectors like silver and gold mining.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If you want to find setups, wait until there are lots of them. One or two random setups is not the time to get aggressive.",
+      "category": "market_regime",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "When shorting, don't add above VWAP. Wait for failure at VWAP to add.",
+      "category": "entry",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Everything you need to make tens of millions is in the swing trading school videos on YouTube. Setup-wise, that's all you need.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Never want to be more than 1% of a stock's daily volume.",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Close below the 10-day is stop for fast stocks, close below 20-day for slower stocks.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For long-term shorts (like fundamental shorts), if the stock goes up 500% against you, the position grows bigger and bigger. That's why you need an exit plan especially on shorts.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "high_tight_flag",
+      "description": "Leading momentum stock that doubled or more, then pulled back to 20-day (not even reaching 50-day due to strength), building tight range with higher lows. Needs a few more days of sideways to let 50-day catch up.",
+      "entry_criteria": "Breakout of tight range after higher lows form, 50-day starting to catch up to price",
+      "exit_criteria": "Close below 20-day",
+      "keywords": [
+        "high tight flag",
+        "doubled",
+        "20-day",
+        "tight range",
+        "higher lows",
+        "leading momentum"
+      ]
+    },
+    {
+      "setup_type": "weekly_range_break",
+      "description": "Stocks with long ranges on the weekly chart building higher lows over extended periods, setting up for range break.",
+      "entry_criteria": "Break above the weekly range after higher lows confirmed",
+      "exit_criteria": "Close below range support",
+      "keywords": [
+        "weekly",
+        "long range",
+        "higher lows",
+        "airlines",
+        "beaten down"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "general",
+      "metric": "adr_percent",
+      "threshold": "5",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "general",
+      "metric": "adr_percent",
+      "threshold": "3.8",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "general",
+      "metric": "dollar_volume",
+      "threshold": "1% of daily volume",
+      "operator": "max",
+      "direction": "maximum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "APPS",
+      "setup_type": "high_tight_flag",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "Leading momentum stock holding 20-day, couldn't even get to 50-day during selloff. Building range. If it can go sideways 2-3-4 more days - five star setup. Let the 50-day catch up."
+    },
+    {
+      "ticker": "GRP",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "4.5 star setup - doubled, flagging, showed relative strength during selloff, really tight day. Good momentum, but market conditions make follow-through uncertain."
+    },
+    {
+      "ticker": "TSLA",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Re-shorted on VWAP failure. Relative weakness vs QQQ is the key signal. Can bounce to 400-410 area but overall trend is down."
+    }
+  ],
+  "market_regime_notes": "Nasdaq bounced after testing 50-day in after-hours, gapping up. Doesn't trust the bounce - could gap and crap. Still short TSLA and TQQQ with reduced size. Many potential setups forming but need a few more days of sideways. Could get good setups by end of week or next week. Hope for market to go lower for better base building. Currently range-bound, waiting for direction. 10 and 20-day EMAs are key resistance for the bounce. Airlines and some growth stocks showing relative strength as potential future leaders.",
+  "key_quotes": [
+    "Opinions are worthless. Only setups matter.",
+    "Do the same thing over and over again. Same setups, same process. The only thing that should change is your size as your account grows.",
+    "If you haven't seen the swing trading school videos, everything you need to make tens of millions is in those videos.",
+    "Patience is an ability you have to train. You have to work on being systematic instead of emotional.",
+    "The only thing i'm really looking to do is potentially add to TQQQ and Tesla later if we get tightness and range break to the downside.",
+    "Volume dries up automatically before a breakout if the setup gets tighter."
+  ],
+  "video_date": "2020-09-09",
+  "video_title": "I’m in The Wall Street Journal today",
+  "recap_num": 189
+}

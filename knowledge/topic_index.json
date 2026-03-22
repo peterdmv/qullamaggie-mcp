@@ -1,0 +1,8280 @@
+{
+  "live trading session": [
+    79,
+    115,
+    116,
+    118,
+    119,
+    120,
+    145,
+    146,
+    147,
+    148,
+    149,
+    150,
+    181,
+    182,
+    184,
+    185,
+    186,
+    192,
+    197,
+    198,
+    199,
+    200,
+    201,
+    202,
+    203,
+    204,
+    253,
+    254,
+    255,
+    256,
+    257,
+    258,
+    259,
+    260,
+    261,
+    262,
+    263,
+    264,
+    324,
+    325,
+    326,
+    327,
+    328,
+    329,
+    330,
+    331,
+    332,
+    333,
+    334,
+    335,
+    336,
+    337,
+    338,
+    339,
+    340,
+    341,
+    342,
+    343,
+    344,
+    345,
+    346,
+    347,
+    348,
+    349,
+    350,
+    351,
+    352,
+    353,
+    354,
+    355,
+    356,
+    357,
+    358,
+    359,
+    360
+  ],
+  "position management": [
+    13,
+    19,
+    20,
+    21,
+    22,
+    23,
+    32,
+    35,
+    52,
+    73,
+    91,
+    95,
+    107,
+    109,
+    110,
+    111,
+    112,
+    114,
+    128,
+    146,
+    164,
+    168,
+    181,
+    183,
+    188,
+    192,
+    193,
+    195,
+    196,
+    197,
+    209,
+    210,
+    213,
+    216,
+    254,
+    301,
+    302,
+    304,
+    313,
+    314,
+    315,
+    316,
+    318,
+    319,
+    321
+  ],
+  "short_selling": [
+    85,
+    86,
+    87,
+    89,
+    90,
+    97,
+    153,
+    173,
+    363,
+    364,
+    365,
+    366,
+    368,
+    369,
+    370,
+    372,
+    373,
+    378,
+    385,
+    387,
+    388,
+    389,
+    390,
+    392,
+    396,
+    398,
+    400,
+    402,
+    425,
+    427,
+    434,
+    436,
+    437
+  ],
+  "position_management": [
+    87,
+    89,
+    90,
+    98,
+    102,
+    155,
+    157,
+    160,
+    169,
+    170,
+    171,
+    174,
+    361,
+    365,
+    367,
+    369,
+    370,
+    378,
+    391,
+    398,
+    421,
+    423,
+    425,
+    426
+  ],
+  "position_sizing": [
+    2,
+    99,
+    158,
+    172,
+    362,
+    364,
+    372,
+    373,
+    377,
+    382,
+    383,
+    384,
+    387,
+    396,
+    411,
+    413,
+    414,
+    416,
+    420,
+    422
+  ],
+  "episodic_pivot": [
+    364,
+    380,
+    381,
+    383,
+    386,
+    387,
+    392,
+    393,
+    394,
+    399,
+    404,
+    405,
+    412,
+    413,
+    414,
+    415,
+    416,
+    419,
+    420
+  ],
+  "market_regime": [
+    157,
+    160,
+    361,
+    362,
+    368,
+    374,
+    375,
+    382,
+    384,
+    385,
+    388,
+    389,
+    412,
+    416,
+    419,
+    430,
+    435,
+    436
+  ],
+  "parabolic_short": [
+    362,
+    365,
+    372,
+    374,
+    376,
+    377,
+    378,
+    379,
+    384,
+    389,
+    399,
+    400,
+    411,
+    412,
+    413,
+    420,
+    428
+  ],
+  "sector rotation": [
+    52,
+    92,
+    94,
+    127,
+    129,
+    145,
+    146,
+    148,
+    215,
+    243,
+    246,
+    247,
+    259,
+    298,
+    316,
+    339
+  ],
+  "position sizing": [
+    103,
+    127,
+    147,
+    198,
+    208,
+    217,
+    218,
+    220,
+    230,
+    244,
+    253,
+    265,
+    277,
+    300,
+    312,
+    317
+  ],
+  "sector_rotation": [
+    160,
+    363,
+    380,
+    395,
+    400,
+    404,
+    416,
+    417,
+    420,
+    421,
+    431,
+    432,
+    434,
+    435
+  ],
+  "portfolio management": [
+    14,
+    25,
+    31,
+    43,
+    103,
+    104,
+    105,
+    115,
+    117,
+    127,
+    128,
+    187,
+    200
+  ],
+  "episodic pivots": [
+    43,
+    165,
+    194,
+    206,
+    207,
+    208,
+    212,
+    213,
+    230,
+    231,
+    260,
+    281,
+    325
+  ],
+  "patience": [
+    86,
+    208,
+    210,
+    211,
+    235,
+    338,
+    361,
+    368,
+    372,
+    375,
+    384,
+    386
+  ],
+  "live trading stream": [
+    300,
+    301,
+    302,
+    303,
+    304,
+    305,
+    306,
+    307,
+    308,
+    309,
+    310,
+    311
+  ],
+  "live trading": [
+    312,
+    313,
+    314,
+    315,
+    316,
+    317,
+    318,
+    319,
+    320,
+    321,
+    322,
+    323
+  ],
+  "trailing stops": [
+    103,
+    109,
+    110,
+    115,
+    127,
+    128,
+    195,
+    241,
+    245,
+    246,
+    253
+  ],
+  "market regime": [
+    185,
+    195,
+    206,
+    209,
+    218,
+    220,
+    221,
+    281,
+    312,
+    325
+  ],
+  "market regime analysis": [
+    21,
+    82,
+    109,
+    127,
+    164,
+    205,
+    314,
+    324,
+    336
+  ],
+  "relative_weakness": [
+    85,
+    89,
+    90,
+    97,
+    98,
+    99,
+    151,
+    153,
+    398
+  ],
+  "relative strength": [
+    111,
+    127,
+    128,
+    181,
+    182,
+    184,
+    193,
+    194,
+    338
+  ],
+  "crypto_stocks": [
+    151,
+    153,
+    380,
+    392,
+    394,
+    422,
+    427,
+    431,
+    434
+  ],
+  "moving_average_support": [
+    159,
+    170,
+    423,
+    427,
+    429,
+    430,
+    432,
+    433,
+    434
+  ],
+  "swing_trading": [
+    361,
+    363,
+    365,
+    366,
+    367,
+    368,
+    369,
+    370,
+    380
+  ],
+  "flag_pattern": [
+    367,
+    383,
+    386,
+    388,
+    390,
+    412,
+    413,
+    415,
+    418
+  ],
+  "episodic_pivots": [
+    421,
+    423,
+    424,
+    425,
+    426,
+    428,
+    429,
+    433,
+    435
+  ],
+  "market_regime_analysis": [
+    1,
+    391,
+    394,
+    395,
+    396,
+    398,
+    399,
+    400
+  ],
+  "episodic pivot criteria": [
+    13,
+    269,
+    271,
+    291,
+    292,
+    302,
+    316,
+    332
+  ],
+  "earnings season": [
+    50,
+    51,
+    54,
+    104,
+    110,
+    206,
+    208,
+    327
+  ],
+  "short selling": [
+    91,
+    104,
+    111,
+    181,
+    195,
+    205,
+    334,
+    337
+  ],
+  "swing trading vs day trading": [
+    117,
+    127,
+    137,
+    187,
+    193,
+    195,
+    269,
+    312
+  ],
+  "trailing_stops": [
+    156,
+    172,
+    376,
+    377,
+    378,
+    387,
+    389,
+    391
+  ],
+  "parabolic shorts": [
+    175,
+    218,
+    229,
+    232,
+    288,
+    326,
+    329,
+    330
+  ],
+  "sell rules": [
+    186,
+    194,
+    196,
+    210,
+    216,
+    218,
+    223,
+    245
+  ],
+  "watchlist review": [
+    194,
+    196,
+    277,
+    278,
+    300,
+    301,
+    312,
+    320
+  ],
+  "crypto stocks": [
+    199,
+    220,
+    254,
+    255,
+    256,
+    268,
+    273,
+    300
+  ],
+  "mean_reversion": [
+    374,
+    380,
+    400,
+    411,
+    413,
+    422,
+    423,
+    428
+  ],
+  "short setups": [
+    7,
+    185,
+    231,
+    254,
+    255,
+    256,
+    280
+  ],
+  "relative_strength": [
+    88,
+    89,
+    375,
+    376,
+    422,
+    429,
+    433
+  ],
+  "relative strength identification": [
+    133,
+    196,
+    201,
+    255,
+    256,
+    283,
+    284
+  ],
+  "swing_trading_school": [
+    154,
+    156,
+    157,
+    158,
+    159,
+    161,
+    162
+  ],
+  "sell_rules": [
+    157,
+    158,
+    161,
+    162,
+    384,
+    389,
+    390
+  ],
+  "high tight flag": [
+    185,
+    209,
+    241,
+    242,
+    265,
+    278,
+    289
+  ],
+  "flag_patterns": [
+    361,
+    391,
+    392,
+    393,
+    400,
+    431,
+    432
+  ],
+  "parabolic_short_setups": [
+    1,
+    158,
+    159,
+    160,
+    161,
+    162
+  ],
+  "portfolio_management": [
+    1,
+    97,
+    100,
+    101,
+    156,
+    412
+  ],
+  "drawdowns": [
+    3,
+    9,
+    151,
+    306,
+    381,
+    436
+  ],
+  "mean reversion setups": [
+    27,
+    29,
+    82,
+    249,
+    296,
+    307
+  ],
+  "60_minute_chart": [
+    87,
+    88,
+    90,
+    97,
+    100,
+    102
+  ],
+  "risk management": [
+    112,
+    192,
+    205,
+    208,
+    218,
+    280
+  ],
+  "flag patterns": [
+    129,
+    185,
+    241,
+    242,
+    254,
+    324
+  ],
+  "earnings_plays": [
+    158,
+    392,
+    393,
+    421,
+    423,
+    429
+  ],
+  "market regime identification": [
+    277,
+    287,
+    291,
+    292,
+    293,
+    294
+  ],
+  "psychology": [
+    288,
+    383,
+    385,
+    390,
+    419,
+    420
+  ],
+  "breakout": [
+    376,
+    380,
+    386,
+    412,
+    416,
+    418
+  ],
+  "earnings_gap": [
+    377,
+    378,
+    380,
+    414,
+    415,
+    420
+  ],
+  "market_breadth": [
+    392,
+    393,
+    394,
+    397,
+    398,
+    431
+  ],
+  "live_trading_session": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "position review": [
+    43,
+    49,
+    50,
+    51,
+    53
+  ],
+  "sector analysis": [
+    106,
+    182,
+    193,
+    195,
+    304
+  ],
+  "earnings reactions": [
+    107,
+    109,
+    150,
+    328,
+    331
+  ],
+  "earnings plays": [
+    115,
+    207,
+    209,
+    217,
+    219
+  ],
+  "parabolic short setup": [
+    117,
+    133,
+    205,
+    241,
+    265
+  ],
+  "market conditions": [
+    128,
+    288,
+    316,
+    317,
+    320
+  ],
+  "live_trading": [
+    151,
+    152,
+    153,
+    154,
+    155
+  ],
+  "breakout_setups": [
+    157,
+    158,
+    159,
+    393,
+    397
+  ],
+  "risk_management": [
+    170,
+    372,
+    373,
+    377,
+    422
+  ],
+  "china stocks": [
+    207,
+    209,
+    211,
+    212,
+    213
+  ],
+  "year-end rally": [
+    220,
+    221,
+    222,
+    223,
+    228
+  ],
+  "biotech": [
+    364,
+    365,
+    366,
+    367,
+    371
+  ],
+  "momo_stocks": [
+    367,
+    368,
+    416,
+    417,
+    418
+  ],
+  "swing_trading_vs_daytrading": [
+    373,
+    385,
+    411,
+    413,
+    414
+  ],
+  "moving_average_support_resistance": [
+    381,
+    384,
+    388,
+    389,
+    390
+  ],
+  "gold and silver setups": [
+    12,
+    200,
+    202,
+    203
+  ],
+  "market regime assessment": [
+    43,
+    49,
+    103,
+    300
+  ],
+  "bear_market_trading": [
+    85,
+    86,
+    87,
+    90
+  ],
+  "opening_range_lows": [
+    87,
+    90,
+    97,
+    98
+  ],
+  "bear_flags": [
+    87,
+    97,
+    100,
+    151
+  ],
+  "market analysis": [
+    91,
+    193,
+    196,
+    207
+  ],
+  "pump stocks": [
+    106,
+    110,
+    111,
+    112
+  ],
+  "portfolio review": [
+    109,
+    110,
+    121,
+    201
+  ],
+  "bear flags": [
+    110,
+    145,
+    163,
+    288
+  ],
+  "ipo breakouts": [
+    117,
+    212,
+    213,
+    214
+  ],
+  "momentum leaders": [
+    145,
+    193,
+    194,
+    341
+  ],
+  "moving_averages": [
+    157,
+    361,
+    424,
+    425
+  ],
+  "market correction": [
+    181,
+    187,
+    208,
+    210
+  ],
+  "nio short": [
+    218,
+    221,
+    225,
+    238
+  ],
+  "xpev short": [
+    218,
+    224,
+    225,
+    226
+  ],
+  "ev sector": [
+    219,
+    220,
+    227,
+    234
+  ],
+  "broker selection": [
+    242,
+    247,
+    270,
+    281
+  ],
+  "triple digit growers watchlist": [
+    291,
+    292,
+    293,
+    294
+  ],
+  "position trading growth stocks": [
+    291,
+    292,
+    293,
+    294
+  ],
+  "recurring revenue vs one-time earnings": [
+    291,
+    292,
+    293,
+    294
+  ],
+  "when to do nothing": [
+    291,
+    292,
+    293,
+    294
+  ],
+  "higher_lows": [
+    361,
+    363,
+    369,
+    370
+  ],
+  "stop_management": [
+    362,
+    363,
+    365,
+    369
+  ],
+  "index_analysis": [
+    381,
+    382,
+    385,
+    389
+  ],
+  "small_cap_edge": [
+    393,
+    394,
+    397,
+    400
+  ],
+  "tesla_short": [
+    4,
+    154,
+    174
+  ],
+  "opening_range_breakdowns": [
+    4,
+    85,
+    102
+  ],
+  "watchlist_management": [
+    4,
+    151,
+    403
+  ],
+  "slow market conditions": [
+    7,
+    322,
+    323
+  ],
+  "shorting extended stocks": [
+    13,
+    43,
+    279
+  ],
+  "semiconductor strength": [
+    17,
+    343,
+    345
+  ],
+  "fuel cell stocks": [
+    26,
+    55,
+    95
+  ],
+  "tesla short position management": [
+    45,
+    140,
+    163
+  ],
+  "opening range trading": [
+    49,
+    96,
+    134
+  ],
+  "tesla short": [
+    67,
+    255,
+    256
+  ],
+  "patience in trading": [
+    75,
+    91,
+    313
+  ],
+  "mean reversion shorts": [
+    83,
+    103,
+    230
+  ],
+  "waiting for setups": [
+    83,
+    84,
+    237
+  ],
+  "bear_market_rally": [
+    86,
+    88,
+    89
+  ],
+  "opening range trades": [
+    91,
+    94,
+    116
+  ],
+  "triple etfs": [
+    91,
+    290,
+    295
+  ],
+  "loss management": [
+    96,
+    111,
+    113
+  ],
+  "cruise_lines": [
+    97,
+    101,
+    102
+  ],
+  "gold_miners": [
+    97,
+    98,
+    99
+  ],
+  "scanning methodology": [
+    109,
+    117,
+    130
+  ],
+  "parabolic short setups": [
+    115,
+    132,
+    277
+  ],
+  "adr importance": [
+    129,
+    194,
+    198
+  ],
+  "choppy_market": [
+    151,
+    153,
+    154
+  ],
+  "earnings_season": [
+    152,
+    373,
+    378
+  ],
+  "momentum_leaders": [
+    158,
+    160,
+    170
+  ],
+  "overstock short management": [
+    164,
+    165,
+    167
+  ],
+  "covering shorts": [
+    176,
+    283,
+    310
+  ],
+  "base building period": [
+    179,
+    180,
+    309
+  ],
+  "gap down management": [
+    183,
+    255,
+    256
+  ],
+  "seasonality": [
+    187,
+    363,
+    383
+  ],
+  "margin management": [
+    195,
+    253,
+    275
+  ],
+  "solar sector": [
+    196,
+    217,
+    219
+  ],
+  "scan methodology": [
+    196,
+    277,
+    279
+  ],
+  "episodic pivot": [
+    197,
+    205,
+    219
+  ],
+  "market regime filter": [
+    207,
+    208,
+    210
+  ],
+  "stock screening": [
+    217,
+    324,
+    325
+  ],
+  "cannabis sector": [
+    217,
+    223,
+    224
+  ],
+  "mrna short": [
+    219,
+    235,
+    236
+  ],
+  "breakout setups": [
+    221,
+    277,
+    278
+  ],
+  "earnings breakouts": [
+    230,
+    231,
+    281
+  ],
+  "plug power short": [
+    258,
+    259,
+    260
+  ],
+  "adr requirements": [
+    290,
+    295,
+    321
+  ],
+  "earnings season anticipation": [
+    314,
+    322,
+    323
+  ],
+  "struggling trader review": [
+    320,
+    326,
+    343
+  ],
+  "slow market": [
+    328,
+    331,
+    335
+  ],
+  "silver trading": [
+    330,
+    331,
+    336
+  ],
+  "earnings_gaps": [
+    363,
+    373,
+    374
+  ],
+  "trading_psychology": [
+    372,
+    375,
+    379
+  ],
+  "meme_stocks": [
+    379,
+    387,
+    388
+  ],
+  "ipo_breakout": [
+    386,
+    390,
+    394
+  ],
+  "psychology_of_trading": [
+    391,
+    397,
+    399
+  ],
+  "runaway_moves": [
+    416,
+    417,
+    420
+  ],
+  "ev_sector": [
+    424,
+    426,
+    427
+  ],
+  "position_sizing_mistakes": [
+    427,
+    434,
+    435
+  ],
+  "beaten_down_stocks": [
+    2,
+    4
+  ],
+  "triple_etf_trading": [
+    4,
+    398
+  ],
+  "pattern_database": [
+    5,
+    379
+  ],
+  "stop_loss_management": [
+    6,
+    396
+  ],
+  "gold stocks": [
+    7,
+    110
+  ],
+  "day trading opening range": [
+    7,
+    8
+  ],
+  "macro irrelevance": [
+    9,
+    56
+  ],
+  "earnings season preparation": [
+    13,
+    324
+  ],
+  "earnings season screening": [
+    14,
+    17
+  ],
+  "opening range breakout entries": [
+    14,
+    62
+  ],
+  "china stocks breakout": [
+    18,
+    21
+  ],
+  "earnings review": [
+    19,
+    20
+  ],
+  "china stocks thesis": [
+    20,
+    23
+  ],
+  "volume analysis": [
+    20,
+    120
+  ],
+  "annual returns discussion": [
+    20,
+    71
+  ],
+  "fuel cell sector momentum": [
+    27,
+    56
+  ],
+  "semiconductor sector": [
+    29,
+    312
+  ],
+  "scanning methodology - strongest stocks across timeframes": [
+    41,
+    42
+  ],
+  "vwap usage for shorts": [
+    42,
+    189
+  ],
+  "choppy market trading": [
+    50,
+    184
+  ],
+  "tesla short continuation": [
+    52,
+    70
+  ],
+  "vwap trading": [
+    52,
+    249
+  ],
+  "tesla short management": [
+    55,
+    56
+  ],
+  "selling into strength": [
+    61,
+    62
+  ],
+  "portfolio management during pullback": [
+    65,
+    133
+  ],
+  "coronavirus stocks fading": [
+    68,
+    73
+  ],
+  "codx short management": [
+    68,
+    75
+  ],
+  "codx short continuation": [
+    69,
+    70
+  ],
+  "margin usage rules": [
+    71,
+    308
+  ],
+  "semiconductor relative strength": [
+    73,
+    306
+  ],
+  "position sizing rules": [
+    77,
+    226
+  ],
+  "bear market psychology": [
+    82,
+    289
+  ],
+  "average_true_range": [
+    88,
+    156
+  ],
+  "china_stocks": [
+    89,
+    436
+  ],
+  "bear market rally": [
+    91,
+    93
+  ],
+  "fomo market": [
+    92,
+    201
+  ],
+  "short selling tesla": [
+    92,
+    184
+  ],
+  "triple etf trading": [
+    93,
+    342
+  ],
+  "growth stock strength": [
+    94,
+    119
+  ],
+  "60-minute chart patterns": [
+    94,
+    177
+  ],
+  "bankrupt_stocks": [
+    98,
+    100
+  ],
+  "portfolio_review": [
+    99,
+    102
+  ],
+  "fuel_cell_stocks": [
+    99,
+    101
+  ],
+  "breakout_entries": [
+    100,
+    170
+  ],
+  "mean_reversion_shorts": [
+    101,
+    102
+  ],
+  "scanning": [
+    110,
+    158
+  ],
+  "thermal cameras theme": [
+    110,
+    112
+  ],
+  "extended stock reversals": [
+    114,
+    115
+  ],
+  "trailing stops methodology": [
+    114,
+    133
+  ],
+  "portfolio rebalancing": [
+    116,
+    270
+  ],
+  "vwap usage": [
+    117,
+    266
+  ],
+  "covering shorts into weakness": [
+    118,
+    266
+  ],
+  "earnings plays on recent ipos": [
+    119,
+    120
+  ],
+  "opening range highs entries": [
+    119,
+    120
+  ],
+  "moving averages": [
+    129,
+    192
+  ],
+  "adr formula in tc2000": [
+    132,
+    164
+  ],
+  "high tight flag setup": [
+    133,
+    270
+  ],
+  "adr criteria for stock selection": [
+    136,
+    254
+  ],
+  "vaccine news impact": [
+    145,
+    219
+  ],
+  "60-minute chart analysis": [
+    145,
+    247
+  ],
+  "market narrowing": [
+    147,
+    149
+  ],
+  "importance of studying setups": [
+    148,
+    163
+  ],
+  "cruise line shorts": [
+    149,
+    150
+  ],
+  "undercut and reclaim": [
+    149,
+    150
+  ],
+  "bitcoin_breakout": [
+    151,
+    152
+  ],
+  "fat_finger_trade": [
+    154,
+    377
+  ],
+  "airlines_shorts": [
+    154,
+    155
+  ],
+  "win_rate_discussion": [
+    154,
+    174
+  ],
+  "position_sizing_basics": [
+    154,
+    156
+  ],
+  "pattern_recognition": [
+    157,
+    374
+  ],
+  "average_daily_range": [
+    158,
+    159
+  ],
+  "scanning_methodology": [
+    159,
+    172
+  ],
+  "market_conditions": [
+    159,
+    160
+  ],
+  "six_month_gainer_scan": [
+    161,
+    162
+  ],
+  "breakout_setup_examples": [
+    161,
+    162
+  ],
+  "sector_momentum": [
+    161,
+    162
+  ],
+  "trailing_stop_10_day": [
+    161,
+    162
+  ],
+  "earnings_proximity_rule": [
+    161,
+    162
+  ],
+  "scanning_criteria": [
+    161,
+    162
+  ],
+  "staircase_pattern": [
+    161,
+    162
+  ],
+  "playing defense": [
+    175,
+    176
+  ],
+  "market correction continuation": [
+    176,
+    282
+  ],
+  "patience during corrections": [
+    178,
+    179
+  ],
+  "adr filtering": [
+    179,
+    180
+  ],
+  "choppy market navigation": [
+    182,
+    185
+  ],
+  "breakout failures": [
+    182,
+    184
+  ],
+  "momentum stocks": [
+    182,
+    217
+  ],
+  "pattern recognition": [
+    182,
+    186
+  ],
+  "stop loss execution": [
+    183,
+    215
+  ],
+  "leading stocks": [
+    185,
+    186
+  ],
+  "short setups on extended stocks": [
+    186,
+    242
+  ],
+  "relative strength leaders": [
+    188,
+    189
+  ],
+  "high tight flags": [
+    189,
+    222
+  ],
+  "portfolio building": [
+    192,
+    196
+  ],
+  "election uncertainty": [
+    195,
+    200
+  ],
+  "opening range highs entry": [
+    197,
+    198
+  ],
+  "china ev stocks": [
+    201,
+    231
+  ],
+  "solar stocks": [
+    206,
+    207
+  ],
+  "cell rules": [
+    208,
+    237
+  ],
+  "base breakouts": [
+    217,
+    223
+  ],
+  "stop management": [
+    220,
+    306
+  ],
+  "jumia short": [
+    225,
+    227
+  ],
+  "amd breakout": [
+    226,
+    228
+  ],
+  "sizing down": [
+    229,
+    235
+  ],
+  "market regime recognition": [
+    229,
+    241
+  ],
+  "spac mania": [
+    234,
+    239
+  ],
+  "market correction day": [
+    235,
+    236
+  ],
+  "no breakout environment": [
+    235,
+    236
+  ],
+  "position sizing discipline": [
+    245,
+    347
+  ],
+  "reducing long exposure": [
+    248,
+    279
+  ],
+  "sector scanning": [
+    248,
+    249
+  ],
+  "sector momentum": [
+    250,
+    274
+  ],
+  "growth stock weakness": [
+    250,
+    251
+  ],
+  "parabolic short": [
+    255,
+    256
+  ],
+  "5-star setup framework": [
+    255,
+    256
+  ],
+  "palantir setup": [
+    258,
+    264
+  ],
+  "short squeeze dynamics": [
+    261,
+    344
+  ],
+  "gme short squeeze": [
+    261,
+    265
+  ],
+  "silver breakout": [
+    268,
+    342
+  ],
+  "lithium stocks": [
+    273,
+    305
+  ],
+  "no long setups signal": [
+    280,
+    284
+  ],
+  "market cycle recognition": [
+    282,
+    286
+  ],
+  "bounce setups in downtrend": [
+    290,
+    295
+  ],
+  "sector strength": [
+    290,
+    295
+  ],
+  "parabolic short on small caps": [
+    290,
+    295
+  ],
+  "screener fundamentals": [
+    290,
+    295
+  ],
+  "earnings quality": [
+    290,
+    295
+  ],
+  "identifying elite growth stocks": [
+    291,
+    292
+  ],
+  "elite growth stock identification": [
+    293,
+    294
+  ],
+  "scaling accounts": [
+    296,
+    299
+  ],
+  "china names": [
+    301,
+    302
+  ],
+  "biotech etf analysis": [
+    308,
+    309
+  ],
+  "mu earnings preview": [
+    308,
+    309
+  ],
+  "zoom short": [
+    308,
+    309
+  ],
+  "semiconductor accumulation": [
+    308,
+    309
+  ],
+  "reminiscences of a stock operator": [
+    308,
+    309
+  ],
+  "crypto miners": [
+    312,
+    316
+  ],
+  "community building": [
+    316,
+    328
+  ],
+  "futu offering disappointment": [
+    322,
+    323
+  ],
+  "patience philosophy": [
+    322,
+    323
+  ],
+  "market history education": [
+    322,
+    323
+  ],
+  "meme stocks": [
+    326,
+    346
+  ],
+  "energy sector": [
+    339,
+    340
+  ],
+  "ipo setups": [
+    341,
+    351
+  ],
+  "meme stocks amc/bb": [
+    343,
+    344
+  ],
+  "hot_sector": [
+    366,
+    367
+  ],
+  "vwap": [
+    372,
+    379
+  ],
+  "work_ethic": [
+    374,
+    390
+  ],
+  "fundamentals": [
+    374,
+    378
+  ],
+  "intraday_setups": [
+    376,
+    379
+  ],
+  "halts": [
+    377,
+    379
+  ],
+  "stop_orders": [
+    377,
+    379
+  ],
+  "crypto": [
+    379,
+    415
+  ],
+  "learning_process": [
+    383,
+    390
+  ],
+  "volume_analysis": [
+    386,
+    429
+  ],
+  "base_building": [
+    388,
+    390
+  ],
+  "short_setups": [
+    391,
+    394
+  ],
+  "commodity_stocks": [
+    396,
+    400
+  ],
+  "small_account_strategy": [
+    404,
+    419
+  ],
+  "snap_weekly_setup": [
+    405,
+    406
+  ],
+  "momentum_stocks": [
+    411,
+    421
+  ],
+  "imagination_in_trading": [
+    411,
+    413
+  ],
+  "setup_quality_rating": [
+    414,
+    415
+  ],
+  "htf_breakout": [
+    416,
+    417
+  ],
+  "micro_cap_short_squeezes": [
+    1
+  ],
+  "low_float_shorting_dangers": [
+    1
+  ],
+  "swing_trading_results": [
+    1
+  ],
+  "flag_breakouts": [
+    2
+  ],
+  "risk_reward_ratio": [
+    2
+  ],
+  "swing_vs_day_trading": [
+    2
+  ],
+  "earnings_gap_setups": [
+    2
+  ],
+  "dollar_volume_vs_share_volume": [
+    2
+  ],
+  "broker_recommendations": [
+    2
+  ],
+  "average_true_range_filter": [
+    2
+  ],
+  "uvxy_trading": [
+    3
+  ],
+  "exit_strategy_moving_averages": [
+    3
+  ],
+  "market_breadth_indicators": [
+    3
+  ],
+  "equity_curve_discussion": [
+    3
+  ],
+  "swing_trading_for_beginners": [
+    3
+  ],
+  "patience_in_trading": [
+    3
+  ],
+  "scaling_out_rules": [
+    3
+  ],
+  "scan_methodology": [
+    4
+  ],
+  "market_breadth_tools": [
+    4
+  ],
+  "mentors_and_resources": [
+    4
+  ],
+  "five_star_breakouts": [
+    4
+  ],
+  "previous_day_review": [
+    5
+  ],
+  "equity_curve_and_drawdowns": [
+    5
+  ],
+  "overstock_short_trade": [
+    5
+  ],
+  "tilray_700k_loss": [
+    5
+  ],
+  "swing_vs_day_trading_scaling": [
+    5
+  ],
+  "mentors_and_learning_resources": [
+    5
+  ],
+  "earnings_and_fundamentals": [
+    5
+  ],
+  "moving_averages_on_intraday": [
+    5
+  ],
+  "high_tight_flag_examples": [
+    5
+  ],
+  "mental_health_in_trading": [
+    5
+  ],
+  "roku_analysis": [
+    6
+  ],
+  "earnings_season_anticipation": [
+    6
+  ],
+  "gold_silver_etfs": [
+    6
+  ],
+  "broker_recommendation_centerpoint": [
+    6
+  ],
+  "level_2_tape_reading": [
+    6
+  ],
+  "triple_etf_benefits": [
+    6
+  ],
+  "pattern_database_building": [
+    6
+  ],
+  "patience_and_boredom": [
+    6
+  ],
+  "market range analysis": [
+    7
+  ],
+  "gold trades": [
+    8
+  ],
+  "sushi trading lesson": [
+    8
+  ],
+  "vwap for momentum shorts": [
+    8
+  ],
+  "china trade thesis": [
+    8
+  ],
+  "options vs stocks": [
+    8
+  ],
+  "position sizing based on liquidity": [
+    8
+  ],
+  "big winners review": [
+    8
+  ],
+  "roku frustration": [
+    9
+  ],
+  "beaten-down retail stocks": [
+    9
+  ],
+  "evernote pattern database": [
+    9
+  ],
+  "stock bee recommendation": [
+    9
+  ],
+  "transition from day trading to swing trading": [
+    9
+  ],
+  "portfolio allocation": [
+    9
+  ],
+  "holding through earnings": [
+    9
+  ],
+  "scaling out methodology": [
+    9
+  ],
+  "scs missed trade frustration": [
+    10
+  ],
+  "vwap rejection shorts": [
+    10
+  ],
+  "borrow fees": [
+    10
+  ],
+  "day trading risk reward": [
+    10
+  ],
+  "scaling out on day trades": [
+    10
+  ],
+  "contrarian thinking": [
+    10
+  ],
+  "covering with the crowd": [
+    10
+  ],
+  "weed stocks": [
+    11
+  ],
+  "netflix earnings gap": [
+    11
+  ],
+  "micro-cap momentum cycles": [
+    11
+  ],
+  "brazil stocks": [
+    11
+  ],
+  "beaten-down names": [
+    11
+  ],
+  "scaling out with moving averages": [
+    11
+  ],
+  "day trading vs swing trading boredom": [
+    11
+  ],
+  "flag pattern power": [
+    11
+  ],
+  "saas stock shorting thesis": [
+    11
+  ],
+  "brexit news": [
+    11
+  ],
+  "slow market patience": [
+    12
+  ],
+  "saas sector shorting": [
+    12
+  ],
+  "scaling out methodology recap": [
+    12
+  ],
+  "market bullish thesis": [
+    12
+  ],
+  "chat room pump stocks": [
+    12
+  ],
+  "beaten-down names thesis": [
+    12
+  ],
+  "china and emerging market strength": [
+    13
+  ],
+  "swing trading for part-time traders": [
+    13
+  ],
+  "emerging markets breakout": [
+    14
+  ],
+  "platform technical issues": [
+    14
+  ],
+  "position sizing across multiple names": [
+    14
+  ],
+  "earnings screening methodology": [
+    15
+  ],
+  "growth estimates analysis": [
+    15
+  ],
+  "gold and silver bull flag breakout": [
+    15
+  ],
+  "beyond meat short": [
+    15
+  ],
+  "services for earnings screening": [
+    15
+  ],
+  "large cap gap up fading pattern": [
+    15
+  ],
+  "earnings analysis for now and other names": [
+    16
+  ],
+  "gold and silver breakout analysis": [
+    16
+  ],
+  "tesla earnings reaction analysis": [
+    16
+  ],
+  "fuel cell and clean energy theme": [
+    16
+  ],
+  "futures trading discussion": [
+    16
+  ],
+  "nugt as leveraged gold play": [
+    16
+  ],
+  "disney monthly chart flag pattern": [
+    16
+  ],
+  "portfolio position updates": [
+    17
+  ],
+  "gold and silver positions": [
+    17
+  ],
+  "small account day trading strategy": [
+    17
+  ],
+  "infinity squeeze concept": [
+    17
+  ],
+  "emotional management in trading": [
+    17
+  ],
+  "portfolio management and position sizing": [
+    18
+  ],
+  "beaten down stocks bottoming pattern": [
+    18
+  ],
+  "oil and gas names breaking out": [
+    18
+  ],
+  "tiffany short trade": [
+    18
+  ],
+  "market regime bullish breakout": [
+    18
+  ],
+  "risk reward philosophy": [
+    18
+  ],
+  "maximum portfolio exposure": [
+    18
+  ],
+  "momentum trading frustration": [
+    19
+  ],
+  "gold and silver trading": [
+    19
+  ],
+  "portfolio stops management": [
+    19
+  ],
+  "bull flag setups": [
+    20
+  ],
+  "alibaba breakout": [
+    20
+  ],
+  "market regime bullishness": [
+    20
+  ],
+  "portfolio leverage": [
+    20
+  ],
+  "multi-year range breakouts": [
+    21
+  ],
+  "gold thesis": [
+    21
+  ],
+  "analysis error discussion": [
+    21
+  ],
+  "world of warcraft": [
+    21
+  ],
+  "waiting as trading strategy": [
+    21
+  ],
+  "earnings season trading": [
+    22
+  ],
+  "pcg short trade": [
+    22
+  ],
+  "thin stock liquidity concerns": [
+    22
+  ],
+  "pdt rule workarounds": [
+    22
+  ],
+  "growth stock screening": [
+    22
+  ],
+  "micro-cap opportunity": [
+    22
+  ],
+  "peloton and uber analysis": [
+    22
+  ],
+  "ahrx parabolic short trade": [
+    23
+  ],
+  "xnet high tight flag setup": [
+    23
+  ],
+  "pcg momentum short setup": [
+    23
+  ],
+  "gold and silver mining estimates": [
+    23
+  ],
+  "day trading setups for building small accounts": [
+    23
+  ],
+  "intraday p&l swings": [
+    23
+  ],
+  "busiest earnings day of season": [
+    24
+  ],
+  "dxcm earnings breakout": [
+    24
+  ],
+  "bingo momentum trade": [
+    24
+  ],
+  "ahrx short trade review": [
+    24
+  ],
+  "gold and silver stock estimates": [
+    24
+  ],
+  "china tariff trade news": [
+    24
+  ],
+  "longer-term entry ideas": [
+    24
+  ],
+  "portfolio management in bull market": [
+    24
+  ],
+  "warrant dilution risk": [
+    24
+  ],
+  "earnings season review": [
+    25
+  ],
+  "multi-year base breakouts": [
+    25
+  ],
+  "emerging market stocks": [
+    25
+  ],
+  "equity curve and drawdown history": [
+    25
+  ],
+  "position sizing and conviction betting": [
+    25
+  ],
+  "watchlist cleaning": [
+    25
+  ],
+  "portfolio management and trailing stops": [
+    26
+  ],
+  "emerging markets thesis": [
+    26
+  ],
+  "biotech sector setup": [
+    26
+  ],
+  "day trading vs swing trading vs position trading": [
+    26
+  ],
+  "chat rooms and trading education services": [
+    26
+  ],
+  "earnings season calendar planning": [
+    26
+  ],
+  "gold and silver analysis": [
+    26
+  ],
+  "energy sector and refiners": [
+    27
+  ],
+  "micro-cap stock setups": [
+    27
+  ],
+  "revenue acceleration in ipos": [
+    27
+  ],
+  "portfolio management with many positions": [
+    27
+  ],
+  "biotech sector rotation": [
+    27
+  ],
+  "longer-term facebook entry thesis": [
+    27
+  ],
+  "fuel cell sector thesis": [
+    28
+  ],
+  "position trailing and management": [
+    28
+  ],
+  "market breadth declining": [
+    28
+  ],
+  "reducing aggression in overbought markets": [
+    28
+  ],
+  "refiner setups": [
+    28
+  ],
+  "mean reversion short setups": [
+    28
+  ],
+  "gold and silver relative strength": [
+    28
+  ],
+  "earnings reactions and positioning": [
+    29
+  ],
+  "opening range highs as entry": [
+    29
+  ],
+  "fat-finger trade errors": [
+    29
+  ],
+  "jcpenney squeeze potential": [
+    29
+  ],
+  "managing laggards": [
+    29
+  ],
+  "position sizing and trimming": [
+    31
+  ],
+  "intraday short setups": [
+    31
+  ],
+  "bounce trading on beaten-down stocks": [
+    31
+  ],
+  "biotech sector strength": [
+    31
+  ],
+  "earnings season watch": [
+    31
+  ],
+  "short selling biotech stocks": [
+    32
+  ],
+  "intraday range breaks": [
+    32
+  ],
+  "krtx profitable short series": [
+    32
+  ],
+  "china stocks setup": [
+    32
+  ],
+  "volume analysis on earnings gaps": [
+    32
+  ],
+  "biotech sector frenzy": [
+    33
+  ],
+  "shorting parabolic stocks": [
+    33
+  ],
+  "thanksgiving micro-cap squeezes": [
+    33
+  ],
+  "china and emerging markets macro thesis": [
+    33
+  ],
+  "beaten-down stock bounces": [
+    33
+  ],
+  "risk management on explosive shorts": [
+    33
+  ],
+  "short watchlist review": [
+    34
+  ],
+  "biotech short setups": [
+    34
+  ],
+  "krtx final profit taking": [
+    34
+  ],
+  "ccxi continued short management": [
+    34
+  ],
+  "beaten-down stock bounce thesis": [
+    34
+  ],
+  "jcpenney position management": [
+    34
+  ],
+  "china earnings momentum": [
+    34
+  ],
+  "short day risk management": [
+    34
+  ],
+  "global macro thesis - emerging markets and china": [
+    35
+  ],
+  "beaten-down oil and gas names": [
+    35
+  ],
+  "biotech sector review": [
+    35
+  ],
+  "micro-cap bounce plays": [
+    35
+  ],
+  "earnings momentum growth stocks": [
+    35
+  ],
+  "scanning for setups": [
+    35
+  ],
+  "position management and stop placement": [
+    36
+  ],
+  "beaten-down stock thesis continuation": [
+    36
+  ],
+  "china macro thesis": [
+    36
+  ],
+  "sector rotation - biotech and semiconductors strongest": [
+    36
+  ],
+  "toxic financing warning": [
+    36
+  ],
+  "historical trading losses and psychology": [
+    36
+  ],
+  "peloton as investing vs swing trade": [
+    36
+  ],
+  "mu earnings watch": [
+    36
+  ],
+  "live portfolio review and position management": [
+    37
+  ],
+  "shorting parabolic runners (rad)": [
+    37
+  ],
+  "selling exposure when market momentum weakens": [
+    37
+  ],
+  "fundamental vs technical reasons for holding (baba vs mu)": [
+    37
+  ],
+  "institutional accumulation patterns": [
+    37
+  ],
+  "biotech short candidates and catalyst calendars": [
+    37
+  ],
+  "gold breakout missed opportunity": [
+    37
+  ],
+  "last trading day of the year": [
+    38
+  ],
+  "rad short recap - 2nd or 3rd best trade of the year": [
+    38
+  ],
+  "parabolic short day counting methodology": [
+    38
+  ],
+  "why not to short day one moves": [
+    38
+  ],
+  "fuel cell sector momentum (fcel)": [
+    38
+  ],
+  "beaten-down stock speculation": [
+    38
+  ],
+  "market environment comparison to late 2017/early 2018": [
+    38
+  ],
+  "position sizing and having too many positions as a market top signal": [
+    38
+  ],
+  "new year trading session": [
+    39
+  ],
+  "high tight flag setups across multiple names": [
+    39
+  ],
+  "shorting larw and axsm": [
+    39
+  ],
+  "beaten-down stock speculation strategy": [
+    39
+  ],
+  "fuel cell sector tracking": [
+    39
+  ],
+  "position management with 32 positions": [
+    39
+  ],
+  "scanning methodology and strongest stock scans": [
+    39
+  ],
+  "5g stocks": [
+    39
+  ],
+  "sava long and short - traded both sides for $100k+ each": [
+    40
+  ],
+  "plug major position with gap-up on contract news": [
+    40
+  ],
+  "beating-down stock doubles and triples thesis": [
+    40
+  ],
+  "craziest market environment since 2011": [
+    40
+  ],
+  "second best trading environment (late 2017/early 2018 was best)": [
+    40
+  ],
+  "iran geopolitical catalyst for oil names": [
+    40
+  ],
+  "fcel comparison to plug 2014 pattern": [
+    40
+  ],
+  "position bloat and managing 32 positions": [
+    40
+  ],
+  "rad pullback long setup (clvs analog)": [
+    41
+  ],
+  "market resilience and second strongest market since 2011": [
+    41
+  ],
+  "sava short continuation": [
+    41
+  ],
+  "cei breakout and quick momentum trade": [
+    41
+  ],
+  "too many positions (33) causing stress": [
+    41
+  ],
+  "fundamental data sources (koyfin, market smith)": [
+    41
+  ],
+  "gbt episodic pivot example": [
+    41
+  ],
+  "espm breakout on news": [
+    41
+  ],
+  "sava traded both long and short - six figure trades both ways": [
+    42
+  ],
+  "plug 150k shares position management": [
+    42
+  ],
+  "semi names showing strength (mu breakout after selling)": [
+    42
+  ],
+  "beaten-down stock portfolio management": [
+    42
+  ],
+  "market keeps grinding higher without pullback": [
+    42
+  ],
+  "fpsb short on meaningless biotech news": [
+    42
+  ],
+  "llex volume analysis": [
+    42
+  ],
+  "opening range breakout definition flexibility": [
+    42
+  ],
+  "bull market trading": [
+    43
+  ],
+  "revenue guidance catalysts": [
+    43
+  ],
+  "shorting beyond meat and tesla": [
+    44
+  ],
+  "fuel cell stock trading": [
+    44
+  ],
+  "dangerous extended market environment": [
+    44
+  ],
+  "portfolio trimming": [
+    44
+  ],
+  "interactive brokers restrictions": [
+    44
+  ],
+  "short selling mechanics and difficulties": [
+    44
+  ],
+  "intraday trade management": [
+    44
+  ],
+  "fuel cell bull flag thesis": [
+    45
+  ],
+  "mallinckrodt beaten-down opioid play": [
+    45
+  ],
+  "market almost impossible to lose money": [
+    45
+  ],
+  "portfolio review and trailing stops": [
+    45
+  ],
+  "comparing historical parabolic moves": [
+    45
+  ],
+  "long-term investing vs trading": [
+    45
+  ],
+  "slow trading day management": [
+    46
+  ],
+  "portfolio trailing stops": [
+    46
+  ],
+  "beaten-down stock long ideas": [
+    46
+  ],
+  "tesla short range developing": [
+    46
+  ],
+  "covering beyond meat short": [
+    46
+  ],
+  "market at all-time highs daily": [
+    46
+  ],
+  "position review and scaling out": [
+    46
+  ],
+  "three-day weekend preparation": [
+    46
+  ],
+  "fuel cell earnings disaster and complacency lesson": [
+    47
+  ],
+  "giving back $200k in 15 minutes": [
+    47
+  ],
+  "shorting spce and gsx": [
+    47
+  ],
+  "coronavirus vaccine plays": [
+    47
+  ],
+  "complacency in strong markets": [
+    47
+  ],
+  "position management mistakes": [
+    47
+  ],
+  "stalking short setups": [
+    47
+  ],
+  "spce and tesla short management": [
+    48
+  ],
+  "gsx short thesis on china weakness": [
+    48
+  ],
+  "coronavirus stock plays": [
+    48
+  ],
+  "portfolio cleaning to 19 positions": [
+    48
+  ],
+  "spce gap down handling": [
+    48
+  ],
+  "tesla test drive while short": [
+    48
+  ],
+  "losses on spce and tesla shorts today": [
+    48
+  ],
+  "market showing early signs of potential pullback": [
+    48
+  ],
+  "coronavirus sector plays": [
+    49
+  ],
+  "hedging with sector themes": [
+    49
+  ],
+  "earnings season outlook": [
+    49
+  ],
+  "fat finger trading errors": [
+    50
+  ],
+  "coronavirus plays fading": [
+    50
+  ],
+  "back-testing historical watchlists": [
+    50
+  ],
+  "tesla short thesis": [
+    51
+  ],
+  "bitcoin and gbtc": [
+    51
+  ],
+  "cryptocurrency discussion": [
+    51
+  ],
+  "keeping trading simple": [
+    51
+  ],
+  "gilead coronavirus news killing pump stocks": [
+    52
+  ],
+  "market regime and breakout trading in choppy markets": [
+    52
+  ],
+  "historical watchlist backtesting": [
+    52
+  ],
+  "coronavirus plays continuation": [
+    53
+  ],
+  "vwap trading on tesla": [
+    53
+  ],
+  "fat finger errors": [
+    53
+  ],
+  "sector theme durability": [
+    53
+  ],
+  "nnvc short management": [
+    53
+  ],
+  "weekend holding decisions": [
+    53
+  ],
+  "choppy market psychology": [
+    53
+  ],
+  "tesla short mega trade": [
+    54
+  ],
+  "missed lk short entry": [
+    54
+  ],
+  "order execution speed importance": [
+    54
+  ],
+  "emotional trading psychology": [
+    54
+  ],
+  "oil trade setup": [
+    54
+  ],
+  "position sizing with round numbers": [
+    54
+  ],
+  "front side vs back side trading": [
+    54
+  ],
+  "gap down trading frustration": [
+    55
+  ],
+  "60-minute chart support levels": [
+    55
+  ],
+  "swing trade conviction": [
+    55
+  ],
+  "ethereum trust trade": [
+    55
+  ],
+  "beyond meat flag pattern": [
+    55
+  ],
+  "position management across scenarios": [
+    55
+  ],
+  "shopify earnings anticipation": [
+    56
+  ],
+  "position sizing on illiquid stocks": [
+    56
+  ],
+  "natural gas speculative trade": [
+    56
+  ],
+  "market regime analysis bull vs blow-off": [
+    56
+  ],
+  "technical analysis vs fundamentals": [
+    56
+  ],
+  "tesla 60-minute chart analysis": [
+    57
+  ],
+  "fuel cell sector strength": [
+    57
+  ],
+  "market regime extended but trending": [
+    57
+  ],
+  "macro opinions irrelevant": [
+    57
+  ],
+  "buy and hold vs trading": [
+    57
+  ],
+  "gold miners lagging gold": [
+    57
+  ],
+  "higher lows series pattern": [
+    57
+  ],
+  "china stocks strength despite coronavirus": [
+    57
+  ],
+  "eem long-term thesis": [
+    57
+  ],
+  "overtrading confession": [
+    57
+  ],
+  "shopify earnings buy": [
+    58
+  ],
+  "tesla stock offering news": [
+    58
+  ],
+  "sec large trader registration": [
+    58
+  ],
+  "mercado libre long-term thesis": [
+    58
+  ],
+  "beyond meat earnings uncertainty": [
+    58
+  ],
+  "position management earnings day": [
+    58
+  ],
+  "gap up earnings trading": [
+    58
+  ],
+  "tesla short exit and potential long switch": [
+    59
+  ],
+  "shopify earnings trade loss": [
+    59
+  ],
+  "pushing position size to new levels": [
+    59
+  ],
+  "meili long-term investment thesis": [
+    59
+  ],
+  "lk luckin coffee setup": [
+    59
+  ],
+  "codx coronavirus momentum": [
+    59
+  ],
+  "technical analysis white line support": [
+    59
+  ],
+  "trading size progression psychology": [
+    59
+  ],
+  "comfort zone expansion": [
+    59
+  ],
+  "roku earnings trade": [
+    60
+  ],
+  "ayx breakout trade": [
+    60
+  ],
+  "earnings season mixed results": [
+    60
+  ],
+  "gmpx parabolic short candidate": [
+    60
+  ],
+  "zoom coronavirus play": [
+    60
+  ],
+  "marketsmith vs tradingview software": [
+    60
+  ],
+  "stop methodology by stock type continued": [
+    60
+  ],
+  "fuel cell sector coiling": [
+    60
+  ],
+  "sdc bad news trade": [
+    60
+  ],
+  "morning watchlist review": [
+    61
+  ],
+  "fuel cell stocks momentum": [
+    61
+  ],
+  "tesla opening range breakout": [
+    61
+  ],
+  "spce short setup": [
+    61
+  ],
+  "portfolio management with heavy long exposure": [
+    61
+  ],
+  "inmd earnings play loss": [
+    61
+  ],
+  "slippage on stop orders": [
+    61
+  ],
+  "scalping criticism": [
+    61
+  ],
+  "blow-off top market scenario": [
+    61
+  ],
+  "massive portfolio gap ups": [
+    62
+  ],
+  "risk management using 10-day moving average": [
+    62
+  ],
+  "tesla long swing": [
+    62
+  ],
+  "spce short trade": [
+    62
+  ],
+  "ethereum premium trading": [
+    62
+  ],
+  "enph earnings reaction": [
+    62
+  ],
+  "strongest momentum market ever": [
+    62
+  ],
+  "amd regret from selling too early": [
+    62
+  ],
+  "tesla short setup": [
+    63
+  ],
+  "nio breakout rocket": [
+    63
+  ],
+  "spce removed from short watchlist": [
+    63
+  ],
+  "fuel cell stocks dynamic sector rotation": [
+    63
+  ],
+  "green energy portfolio theme": [
+    63
+  ],
+  "market parabolic potential": [
+    63
+  ],
+  "rising support line on 60-minute chart": [
+    63
+  ],
+  "gbtc stalking": [
+    63
+  ],
+  "workhorse green energy breakout": [
+    64
+  ],
+  "nio stopped out and re-entry": [
+    64
+  ],
+  "tesla short with tight stop": [
+    64
+  ],
+  "spce short setup watching": [
+    64
+  ],
+  "market pullback preparation": [
+    64
+  ],
+  "stgr missed trade regret": [
+    64
+  ],
+  "andp 200-day reclaim setup": [
+    64
+  ],
+  "never buying dips on earnings tanks": [
+    64
+  ],
+  "price action over news": [
+    64
+  ],
+  "codex coronavirus play stalking": [
+    64
+  ],
+  "importance of never taking days off": [
+    64
+  ],
+  "gbtc bitcoin watching": [
+    64
+  ],
+  "coronavirus market gap down": [
+    65
+  ],
+  "tvix volatility trade": [
+    65
+  ],
+  "apt coronavirus mask play": [
+    65
+  ],
+  "ebola 2014 comparison for corona stocks": [
+    65
+  ],
+  "relative strength identification during selloff": [
+    65
+  ],
+  "tesla short adding": [
+    65
+  ],
+  "codx long swing trade": [
+    65
+  ],
+  "nmax breakout": [
+    65
+  ],
+  "selling weaker positions to reduce exposure": [
+    65
+  ],
+  "streaming growth plans": [
+    65
+  ],
+  "minervini criticism for thin stock tweets": [
+    65
+  ],
+  "steve burns twitter criticism": [
+    65
+  ],
+  "momentum trading philosophy": [
+    65
+  ],
+  "no use for rsi macd or bollinger bands": [
+    65
+  ],
+  "mnk settlement breakout": [
+    66
+  ],
+  "andp earnings play": [
+    66
+  ],
+  "nio massive volume breakout": [
+    66
+  ],
+  "tesla 65-period ema breakdown": [
+    66
+  ],
+  "codx coronavirus play management": [
+    66
+  ],
+  "market correction 200-day target": [
+    66
+  ],
+  "tvix adding into selloff": [
+    66
+  ],
+  "ethereum selling into strength": [
+    66
+  ],
+  "opening range breakout entry for mnk": [
+    66
+  ],
+  "cocp high volume corona play": [
+    66
+  ],
+  "selling weaker positions during correction": [
+    66
+  ],
+  "choppy market regime entering": [
+    66
+  ],
+  "coronavirus stocks trading": [
+    67
+  ],
+  "vix/tvix long during market panic": [
+    67
+  ],
+  "backside short selling": [
+    67
+  ],
+  "sector rotation in hot themes": [
+    67
+  ],
+  "tqq swing long for market bounce": [
+    67
+  ],
+  "risk management during extreme volatility": [
+    67
+  ],
+  "best week ever over seven figures": [
+    67
+  ],
+  "pullback caution after big run": [
+    68
+  ],
+  "biggest pullbacks come after biggest runs": [
+    68
+  ],
+  "spce comparison to codx": [
+    68
+  ],
+  "hot sector monitoring": [
+    68
+  ],
+  "d-dog and lk as watchlist favorites": [
+    68
+  ],
+  "tesla mean reversion short": [
+    69
+  ],
+  "tvix short swing positioning": [
+    69
+  ],
+  "stnd ipo base breakout": [
+    69
+  ],
+  "nio and lk as five-star flag setups": [
+    69
+  ],
+  "relative strength reading": [
+    69
+  ],
+  "kweb china etf": [
+    69
+  ],
+  "accumulation and higher lows pattern": [
+    69
+  ],
+  "remote working theme stocks": [
+    69
+  ],
+  "fed rate cut 50 basis points": [
+    69
+  ],
+  "ino breakout textbook trade": [
+    70
+  ],
+  "coronavirus sector monitoring watchlist": [
+    70
+  ],
+  "five-star setups identification": [
+    70
+  ],
+  "hot sector theme trading": [
+    70
+  ],
+  "monitoring 40+ coronavirus stocks": [
+    70
+  ],
+  "trade management and covering into flushes": [
+    70
+  ],
+  "lk long entry": [
+    70
+  ],
+  "tvix short swing": [
+    70
+  ],
+  "broker comparisons for locates": [
+    70
+  ],
+  "coronavirus stocks short management": [
+    71
+  ],
+  "ino trade follow-through": [
+    71
+  ],
+  "tesla long-term short thesis": [
+    71
+  ],
+  "codx spce comparison continues": [
+    71
+  ],
+  "sector strength analysis software solar biotech": [
+    71
+  ],
+  "kweb china etf position": [
+    71
+  ],
+  "tvix short building": [
+    71
+  ],
+  "work from home theme identification": [
+    71
+  ],
+  "overnight position risk": [
+    71
+  ],
+  "tvix long switch from short": [
+    72
+  ],
+  "coronavirus stocks bouncing again": [
+    72
+  ],
+  "choppy market whipsaws": [
+    72
+  ],
+  "codx position management": [
+    72
+  ],
+  "lk trade management": [
+    72
+  ],
+  "work breakout in remote theme": [
+    72
+  ],
+  "billy chinese stock breakout": [
+    72
+  ],
+  "risk per trade 0.2-0.7% typically": [
+    72
+  ],
+  "swing vs day trading advantages": [
+    72
+  ],
+  "scaling up position sizing": [
+    72
+  ],
+  "focus on strong stocks ignore weak ones": [
+    72
+  ],
+  "tvix backside short thesis": [
+    73
+  ],
+  "breakout failures in corrective markets": [
+    73
+  ],
+  "screening tools": [
+    73
+  ],
+  "historical tvix comparisons": [
+    73
+  ],
+  "ino swing trade": [
+    73
+  ],
+  "weekly chart support levels": [
+    73
+  ],
+  "building a setup database": [
+    73
+  ],
+  "tvix overnight loss": [
+    74
+  ],
+  "coronavirus sector trading": [
+    74
+  ],
+  "market circuit breakers": [
+    74
+  ],
+  "tvix premium unwind thesis": [
+    74
+  ],
+  "dwt oil etf trading": [
+    74
+  ],
+  "ino massive short win": [
+    74
+  ],
+  "codx short": [
+    74
+  ],
+  "triple leveraged etf risks": [
+    74
+  ],
+  "market crash psychology": [
+    74
+  ],
+  "position sizing with profit cushion": [
+    74
+  ],
+  "gap reversals frustration": [
+    75
+  ],
+  "no-edge market days": [
+    75
+  ],
+  "market scanning tools": [
+    75
+  ],
+  "pre-market scanning limitations": [
+    75
+  ],
+  "scalping vs swing trading": [
+    75
+  ],
+  "ino halt volatility": [
+    75
+  ],
+  "energy sector bottoming": [
+    75
+  ],
+  "tsla setup analysis": [
+    75
+  ],
+  "tvix relative strength analysis": [
+    76
+  ],
+  "coronavirus bounce plays": [
+    76
+  ],
+  "aytu offering and volume analysis": [
+    76
+  ],
+  "apt fat finger trade": [
+    76
+  ],
+  "tsla short setup stalking": [
+    76
+  ],
+  "remote work/telehealth theme": [
+    76
+  ],
+  "intraday range trading": [
+    76
+  ],
+  "gsx growth analysis": [
+    76
+  ],
+  "patience and waiting for setups": [
+    76
+  ],
+  "million dollar overnight loss on tvix": [
+    77
+  ],
+  "black swan events": [
+    77
+  ],
+  "reframing losses positively": [
+    77
+  ],
+  "recommended trading books": [
+    77
+  ],
+  "trading psychology vs systems": [
+    77
+  ],
+  "market crash analysis": [
+    77
+  ],
+  "tvix premium analysis": [
+    77
+  ],
+  "pyramiding into winners": [
+    77
+  ],
+  "covid beneficiary stocks": [
+    77
+  ],
+  "never averaging down": [
+    77
+  ],
+  "boeing analysis": [
+    78
+  ],
+  "tvix backside short attempt": [
+    78
+  ],
+  "aprn and bntx short setups": [
+    78
+  ],
+  "coronavirus sector rotation": [
+    78
+  ],
+  "spy lower highs on 60-min": [
+    78
+  ],
+  "tc2000 platform lag issues": [
+    78
+  ],
+  "oil reversal watching": [
+    78
+  ],
+  "patience waiting for setups": [
+    78
+  ],
+  "tvix relative strength frustration": [
+    78
+  ],
+  "corona virus stocks": [
+    79
+  ],
+  "shorting halted stocks": [
+    79
+  ],
+  "tvix trading": [
+    79
+  ],
+  "grocery store sector strength": [
+    79
+  ],
+  "fast-moving markets": [
+    79
+  ],
+  "commission costs for new traders": [
+    79
+  ],
+  "tvix epic short trade walkthrough": [
+    80
+  ],
+  "relative weakness trading": [
+    80
+  ],
+  "volatility product premium unwinding": [
+    80
+  ],
+  "million dollar days": [
+    80
+  ],
+  "technical analysis on volatility products": [
+    80
+  ],
+  "bear market bounces": [
+    80
+  ],
+  "marijuana stocks outlook": [
+    80
+  ],
+  "tvix relative weakness continuation": [
+    81
+  ],
+  "toxic financing and warrant sellers": [
+    81
+  ],
+  "indicator philosophy": [
+    81
+  ],
+  "leading stocks in crash": [
+    81
+  ],
+  "china internet strength": [
+    81
+  ],
+  "bottoming signals": [
+    81
+  ],
+  "exponential vs simple moving averages": [
+    81
+  ],
+  "tvix third million dollar day": [
+    82
+  ],
+  "low volatility to high volatility cycles": [
+    82
+  ],
+  "long-term swing positions": [
+    82
+  ],
+  "market bottoming signals": [
+    82
+  ],
+  "breadth analysis": [
+    82
+  ],
+  "opening range lows technique": [
+    83
+  ],
+  "first red 5-minute candle entry": [
+    83
+  ],
+  "relative weakness screening": [
+    83
+  ],
+  "bear market rally shorting": [
+    83
+  ],
+  "fast entry windows": [
+    83
+  ],
+  "patience in bear markets": [
+    84
+  ],
+  "mean reversion short continuation": [
+    84
+  ],
+  "tilray swing trade exit": [
+    84
+  ],
+  "breakout failures in bear markets": [
+    84
+  ],
+  "oversold bounces vs continuation breakouts": [
+    84
+  ],
+  "market cycle awareness": [
+    84
+  ],
+  "being a trader advantages": [
+    84
+  ],
+  "corona_virus_market_impact": [
+    85
+  ],
+  "gap_down_ruined_setups": [
+    85
+  ],
+  "china_fraud_stocks": [
+    86
+  ],
+  "gold_oil_leadership": [
+    86
+  ],
+  "insider_buying": [
+    86
+  ],
+  "corona_stocks": [
+    87
+  ],
+  "tesla_loss": [
+    87
+  ],
+  "market_regime_change": [
+    88
+  ],
+  "building_long_portfolio": [
+    88
+  ],
+  "china_internet_stocks": [
+    88
+  ],
+  "breakout_methodology": [
+    88
+  ],
+  "ipo_scanning": [
+    88
+  ],
+  "heat_pieces": [
+    89
+  ],
+  "short_seller_reports": [
+    89
+  ],
+  "dave_portnoy_trading": [
+    89
+  ],
+  "blog_launch": [
+    89
+  ],
+  "peter_lynch": [
+    89
+  ],
+  "conviction": [
+    89
+  ],
+  "no_conviction": [
+    90
+  ],
+  "relative strength/weakness": [
+    91
+  ],
+  "market euphoria": [
+    92
+  ],
+  "chasing stocks": [
+    92
+  ],
+  "fed front-running": [
+    92
+  ],
+  "micro cap pumps": [
+    92
+  ],
+  "frustrating gap downs": [
+    93
+  ],
+  "tesla shorting": [
+    93
+  ],
+  "relative weakness": [
+    93
+  ],
+  "60-minute chart setups": [
+    93
+  ],
+  "breakout failures in volatile markets": [
+    93
+  ],
+  "gaming during downtime": [
+    93
+  ],
+  "works (wkhs) short": [
+    93
+  ],
+  "cfd vs us etfs": [
+    93
+  ],
+  "tale of two markets": [
+    94
+  ],
+  "bear flags in value stocks": [
+    94
+  ],
+  "triple etf shorting": [
+    94
+  ],
+  "getting shaken out": [
+    94
+  ],
+  "chasing markets": [
+    94
+  ],
+  "peak euphoria": [
+    95
+  ],
+  "micro cap mania as top signal": [
+    95
+  ],
+  "sell the news": [
+    95
+  ],
+  "buy the rumor": [
+    95
+  ],
+  "frustration with shakeouts": [
+    95
+  ],
+  "chasing vs discipline": [
+    95
+  ],
+  "gilead vaccine news": [
+    95
+  ],
+  "reopening plan": [
+    95
+  ],
+  "conviction trading": [
+    95
+  ],
+  "tc2000 features": [
+    95
+  ],
+  "sell the news event": [
+    96
+  ],
+  "spy at 50-day": [
+    96
+  ],
+  "nasdaq at 100-day": [
+    96
+  ],
+  "shorting with conviction and size": [
+    96
+  ],
+  "mrna short setup": [
+    96
+  ],
+  "buying beaten-down names": [
+    96
+  ],
+  "sector rotation to value": [
+    96
+  ],
+  "slippage on nyse stocks": [
+    96
+  ],
+  "bull at heart": [
+    96
+  ],
+  "airlines": [
+    97
+  ],
+  "gap_up_trading": [
+    98
+  ],
+  "bear_flags_morphing": [
+    98
+  ],
+  "bankrupt_stock_bounces": [
+    99
+  ],
+  "bear_flag_to_bull_flag": [
+    99
+  ],
+  "growth_stocks_basing": [
+    99
+  ],
+  "oil_sector_momentum": [
+    99
+  ],
+  "busy_trading_day": [
+    100
+  ],
+  "multiple_positions": [
+    100
+  ],
+  "airline_shorts": [
+    100
+  ],
+  "volatility_halt": [
+    100
+  ],
+  "bear_flags_failing": [
+    101
+  ],
+  "breakout_market_regime": [
+    101
+  ],
+  "growth_stocks": [
+    101
+  ],
+  "short_squeeze": [
+    101
+  ],
+  "margin_usage": [
+    101
+  ],
+  "homerun_trading": [
+    101
+  ],
+  "vwap_trading": [
+    102
+  ],
+  "airline_bear_flags": [
+    102
+  ],
+  "top_money_making_setups": [
+    102
+  ],
+  "trading_background": [
+    102
+  ],
+  "tim_sykes_influence": [
+    102
+  ],
+  "ino_short": [
+    102
+  ],
+  "etsy_short": [
+    102
+  ],
+  "w_short": [
+    102
+  ],
+  "cruise line and airline trades": [
+    103
+  ],
+  "bottom bouncer strategy": [
+    103
+  ],
+  "short selling setups": [
+    103
+  ],
+  "uavs conference call pump and dump": [
+    104
+  ],
+  "speculation trades": [
+    104
+  ],
+  "position trailing": [
+    104
+  ],
+  "cyclical trading performance": [
+    104
+  ],
+  "short management": [
+    105
+  ],
+  "wait and see day": [
+    105
+  ],
+  "market support levels": [
+    105
+  ],
+  "rising 20-day support": [
+    105
+  ],
+  "earnings avoidance": [
+    105
+  ],
+  "setup patience": [
+    105
+  ],
+  "earnings frustration": [
+    106
+  ],
+  "long and short setups simultaneously": [
+    106
+  ],
+  "bankrupt stock trading": [
+    106
+  ],
+  "position sizing into multiple names": [
+    106
+  ],
+  "long-term holds vs swing trades": [
+    106
+  ],
+  "choppy markets": [
+    107
+  ],
+  "big losses day": [
+    107
+  ],
+  "swing vs day trading psychology": [
+    107
+  ],
+  "margin exposure management": [
+    107
+  ],
+  "multiple simultaneous positions": [
+    107
+  ],
+  "heaviest earnings day of year": [
+    108
+  ],
+  "revenue growth deceleration": [
+    108
+  ],
+  "position trades": [
+    108
+  ],
+  "ipo base breakouts": [
+    108
+  ],
+  "spac sympathy trades": [
+    108
+  ],
+  "elon musk livestream trading": [
+    108
+  ],
+  "market digestion needed": [
+    108
+  ],
+  "speculation vs fundamentals": [
+    109
+  ],
+  "theme stocks": [
+    110
+  ],
+  "electric vehicle theme": [
+    110
+  ],
+  "bear flag shorts": [
+    111
+  ],
+  "vaccine stocks": [
+    111
+  ],
+  "level 2 order book": [
+    111
+  ],
+  "big shift in exposure": [
+    111
+  ],
+  "covid-19 vaccine plays": [
+    112
+  ],
+  "fomo trading": [
+    112
+  ],
+  "late cycle chasing": [
+    112
+  ],
+  "electric vehicles": [
+    112
+  ],
+  "speculation market": [
+    112
+  ],
+  "adapting to market": [
+    112
+  ],
+  "pump stock failures": [
+    113
+  ],
+  "late cycle chasing consequences": [
+    113
+  ],
+  "tc2000 platform issues": [
+    113
+  ],
+  "cannabis stocks analysis": [
+    113
+  ],
+  "position sizing mistakes": [
+    113
+  ],
+  "commission costs": [
+    113
+  ],
+  "getting stopped out": [
+    113
+  ],
+  "adapting strategy": [
+    113
+  ],
+  "offering disruptions": [
+    114
+  ],
+  "fraud stocks": [
+    114
+  ],
+  "spac plays": [
+    114
+  ],
+  "thermal cameras": [
+    114
+  ],
+  "nikola vehicles review": [
+    114
+  ],
+  "telehealth comparison": [
+    114
+  ],
+  "spotify analysis": [
+    114
+  ],
+  "china stocks sentiment": [
+    115
+  ],
+  "mean reversion trades": [
+    115
+  ],
+  "position sizing decisions": [
+    115
+  ],
+  "pump stock management": [
+    115
+  ],
+  "market gap up management": [
+    116
+  ],
+  "airline and cruise line trades": [
+    116
+  ],
+  "short selling extended names": [
+    116
+  ],
+  "financial etf trading": [
+    116
+  ],
+  "alert management system": [
+    116
+  ],
+  "relative strength and weakness": [
+    116
+  ],
+  "chuck norris jokes and cameo": [
+    116
+  ],
+  "methodology overview": [
+    117
+  ],
+  "parabolic long (mean reversion bounce)": [
+    117
+  ],
+  "earnings gap breakout": [
+    117
+  ],
+  "high tide flag patterns": [
+    117
+  ],
+  "opening range highs and lows": [
+    117
+  ],
+  "first green/red candle concept": [
+    117
+  ],
+  "evernote database for pattern study": [
+    117
+  ],
+  "position sizing overview": [
+    117
+  ],
+  "portfolio sizing down": [
+    118
+  ],
+  "airline shorts": [
+    118
+  ],
+  "growth stock pullbacks": [
+    118
+  ],
+  "relative weakness signals": [
+    118
+  ],
+  "market euphoria warnings": [
+    118
+  ],
+  "aggressive defense strategy": [
+    118
+  ],
+  "trailing stops with moving averages": [
+    118
+  ],
+  "selling longs into strength": [
+    118
+  ],
+  "methodology video reference": [
+    118
+  ],
+  "spacex launch day": [
+    118
+  ],
+  "rebuilding positions after shakeouts": [
+    119
+  ],
+  "covid-19 pump stocks": [
+    119
+  ],
+  "hot sectors (sports betting, growth software)": [
+    119
+  ],
+  "volume analysis on earnings day": [
+    119
+  ],
+  "scalping vs swing trading critique": [
+    119
+  ],
+  "patience in base building markets": [
+    119
+  ],
+  "follow-up methodology video planning": [
+    119
+  ],
+  "pump stock exit (mark dilution)": [
+    120
+  ],
+  "short setups on extended names": [
+    120
+  ],
+  "nvax short management": [
+    120
+  ],
+  "scanning methodology (episodic pivot)": [
+    120
+  ],
+  "position sizing with hard vs mental stops": [
+    120
+  ],
+  "financial sector trades": [
+    120
+  ],
+  "growth stock base building": [
+    120
+  ],
+  "chuck norris trading jokes": [
+    120
+  ],
+  "cameo endorsement plans": [
+    120
+  ],
+  "opening range breakouts and breakdowns": [
+    121
+  ],
+  "position sizing based on conviction": [
+    121
+  ],
+  "stop placement consistency": [
+    121
+  ],
+  "swing trading vs day trading account size thresholds": [
+    121
+  ],
+  "vwap as key level": [
+    121
+  ],
+  "surfing the rising moving averages": [
+    121
+  ],
+  "car buying discussion": [
+    121
+  ],
+  "market regime - money supply vs market valuation": [
+    122
+  ],
+  "adjusting during underperformance and fomo": [
+    122
+  ],
+  "earnings pivot setups detailed breakdown": [
+    122
+  ],
+  "flag breakout setups detailed breakdown": [
+    122
+  ],
+  "parabolic short timing - wait for day 2-3": [
+    122
+  ],
+  "tc2000 platform outage": [
+    122
+  ],
+  "lvgo breakout trade in real-time": [
+    122
+  ],
+  "swing trading setups summary": [
+    122
+  ],
+  "shorting momentum stocks - timing and patience": [
+    123
+  ],
+  "gnus parabolic short trade in real-time": [
+    123
+  ],
+  "airline and financial short setups": [
+    123
+  ],
+  "penny stock mania as market top indicator": [
+    123
+  ],
+  "vwap rejection entries for shorts": [
+    123
+  ],
+  "high tight flag setups on multiple names": [
+    123
+  ],
+  "shopify short setup": [
+    123
+  ],
+  "market pullback anticipation": [
+    123
+  ],
+  "visl micro-cap pump trade": [
+    123
+  ],
+  "most short setups ever seen simultaneously": [
+    124
+  ],
+  "sector rotation - cyclicals vs growth": [
+    124
+  ],
+  "airline and cruise line short setups": [
+    124
+  ],
+  "nkla high tight flag breakout": [
+    124
+  ],
+  "beyond meat breakout trade": [
+    124
+  ],
+  "mental stops vs hard stops": [
+    124
+  ],
+  "when to hold through earnings": [
+    124
+  ],
+  "market history - never seen this many setups": [
+    124
+  ],
+  "sizing down when things go bad vs going big when things go good": [
+    124
+  ],
+  "trading journey - blowups and compounding": [
+    124
+  ],
+  "gap down frustration on short setups": [
+    125
+  ],
+  "nkla parabolic short - $350k on half size": [
+    125
+  ],
+  "fat finger accident turns profitable": [
+    125
+  ],
+  "secondary setups after gap downs": [
+    125
+  ],
+  "amd breakout trade": [
+    125
+  ],
+  "pton breakout trade": [
+    125
+  ],
+  "mega-cap breakouts prevent major pullbacks": [
+    125
+  ],
+  "workhorse ev speculation": [
+    125
+  ],
+  "locate fees and cost of shorting": [
+    125
+  ],
+  "cat sabotage during trading": [
+    125
+  ],
+  "sector rotation - shorts on cyclicals and longs on growth all working simultaneously": [
+    126
+  ],
+  "impx frustration - 8 losses and 1 tiny gain": [
+    126
+  ],
+  "high tight flag setup mastery": [
+    126
+  ],
+  "short selling importance to overall returns": [
+    126
+  ],
+  "scalping vs swing trading scaling debate": [
+    126
+  ],
+  "warrior trading front-running followers critique": [
+    126
+  ],
+  "day trading to swing trading transition process": [
+    126
+  ],
+  "spac mania explanation": [
+    126
+  ],
+  "annual returns history shared": [
+    126
+  ],
+  "hedging with short positions": [
+    126
+  ],
+  "intermittent fasting": [
+    127
+  ],
+  "trading books": [
+    127
+  ],
+  "moving averages as sell signals": [
+    127
+  ],
+  "opening range breakouts": [
+    128
+  ],
+  "scaling out into strength": [
+    128
+  ],
+  "covid-19 stocks": [
+    128
+  ],
+  "robin hood traders": [
+    128
+  ],
+  "cruise lines and airlines setups": [
+    129
+  ],
+  "institutional quality stocks": [
+    129
+  ],
+  "biotech etfs": [
+    129
+  ],
+  "slow day management": [
+    129
+  ],
+  "startup project": [
+    129
+  ],
+  "best market conditions": [
+    129
+  ],
+  "setup education": [
+    130
+  ],
+  "good vs bad entries": [
+    130
+  ],
+  "adr percentage": [
+    130
+  ],
+  "institutional vs retail stocks": [
+    130
+  ],
+  "biotech etf trading": [
+    130
+  ],
+  "specific entry examples": [
+    130
+  ],
+  "buy close to moving averages": [
+    130
+  ],
+  "security selection": [
+    130
+  ],
+  "chasing vs proper entries": [
+    130
+  ],
+  "best week ever in trading": [
+    131
+  ],
+  "position management with 20+ positions": [
+    131
+  ],
+  "relative strength examples": [
+    131
+  ],
+  "how to study stocks": [
+    131
+  ],
+  "good vs bad setups detailed": [
+    131
+  ],
+  "market froth warning signs": [
+    131
+  ],
+  "risk management on margin": [
+    131
+  ],
+  "moving averages education": [
+    131
+  ],
+  "psychology vs process": [
+    131
+  ],
+  "portfolio construction": [
+    131
+  ],
+  "fastly short trade": [
+    132
+  ],
+  "overtrading lesson": [
+    132
+  ],
+  "dan shapiro mentorship": [
+    132
+  ],
+  "60-minute chart importance": [
+    132
+  ],
+  "acb halt": [
+    132
+  ],
+  "workhorse selling": [
+    132
+  ],
+  "cannabis stocks": [
+    132
+  ],
+  "mini version short setup": [
+    132
+  ],
+  "three main setups": [
+    132
+  ],
+  "options trading opinion": [
+    133
+  ],
+  "60-minute chart for entries": [
+    133
+  ],
+  "position sizing with account growth": [
+    133
+  ],
+  "market complacency warning": [
+    133
+  ],
+  "parabolic short trading live": [
+    134
+  ],
+  "gap down frustration and management": [
+    134
+  ],
+  "ino and nvax short trades": [
+    134
+  ],
+  "vxrt short execution challenges": [
+    134
+  ],
+  "profit-taking asymmetry longs vs shorts": [
+    134
+  ],
+  "market weakness warning signs": [
+    134
+  ],
+  "robin hood traders risk": [
+    134
+  ],
+  "speed of execution on parabolic shorts": [
+    134
+  ],
+  "taser as the perfect stock example": [
+    135
+  ],
+  "10 and 20-day moving averages methodology": [
+    135
+  ],
+  "high tight flag detailed walkthrough": [
+    135
+  ],
+  "sma vs ema preference": [
+    135
+  ],
+  "building a setup database in evernote": [
+    135
+  ],
+  "1000 hours of chart study": [
+    135
+  ],
+  "victor niederhoffer and blow-ups": [
+    135
+  ],
+  "leverage and risk management lessons": [
+    135
+  ],
+  "jesse livermore comparison": [
+    135
+  ],
+  "sector momentum trading": [
+    135
+  ],
+  "momentum leaders vs second-rate stocks": [
+    135
+  ],
+  "sector momentum fuel cells": [
+    136
+  ],
+  "momentum leader identification": [
+    136
+  ],
+  "linearity and clean price action": [
+    136
+  ],
+  "why float doesn't matter much": [
+    136
+  ],
+  "eps and revenue growth criteria": [
+    136
+  ],
+  "bearish finance twitter commentary": [
+    136
+  ],
+  "mrna 50-day bounce setup": [
+    136
+  ],
+  "hot sector awareness for conviction": [
+    136
+  ],
+  "fast vs slow stocks": [
+    136
+  ],
+  "airlines and cruise lines bounce setup": [
+    137
+  ],
+  "bntx pfizer vaccine catalyst": [
+    137
+  ],
+  "frontside vs backside concept": [
+    137
+  ],
+  "why etsy is not a good short": [
+    137
+  ],
+  "nvax technical vs fundamental short thesis": [
+    137
+  ],
+  "momentum leader definition": [
+    137
+  ],
+  "undercut and reclaim pattern": [
+    137
+  ],
+  "stock market is not zero-sum": [
+    137
+  ],
+  "3 main setups and variations": [
+    137
+  ],
+  "tc2000 platform and setup sharing": [
+    137
+  ],
+  "30 stocks in portfolio as warning sign": [
+    137
+  ],
+  "identifying setups before breakouts": [
+    137
+  ],
+  "shorting frustration and lessons": [
+    138
+  ],
+  "workhorse and ino parabolic short pattern": [
+    138
+  ],
+  "20 ema support on 60-minute then rip pattern": [
+    138
+  ],
+  "nikola short with expensive borrow": [
+    138
+  ],
+  "pdd explosive setup": [
+    138
+  ],
+  "risk-reward on swing trades": [
+    138
+  ],
+  "frontside vs backside reinforced": [
+    138
+  ],
+  "mrna 50-day breakdown short setup": [
+    138
+  ],
+  "blog posts on 3 main setups": [
+    138
+  ],
+  "position sizing as percentage of portfolio": [
+    138
+  ],
+  "pdt rule criticism": [
+    138
+  ],
+  "parabolic on daily means parabolic on weekly": [
+    138
+  ],
+  "runaway bull market management": [
+    139
+  ],
+  "trailing stops with 60-minute moving averages for parabolic stocks": [
+    139
+  ],
+  "aggressive stop management on extended positions": [
+    139
+  ],
+  "level 2 is a waste of time for swing traders": [
+    139
+  ],
+  "studying thousands of stocks to find 3-5 setups": [
+    139
+  ],
+  "selling into strength strategy": [
+    139
+  ],
+  "short setups developing in extended names": [
+    139
+  ],
+  "140% net long exposure management": [
+    139
+  ],
+  "nikola short with expensive locates": [
+    139
+  ],
+  "the importance of developing your own expertise": [
+    139
+  ],
+  "institutional quality stocks surf rising 10 and 20-day mas": [
+    140
+  ],
+  "overstock parabolic short setup": [
+    140
+  ],
+  "ayro offering intraday - piece of shit micro caps do this": [
+    140
+  ],
+  "simplicity over complexity in trading": [
+    140
+  ],
+  "nio short attempts and challenges": [
+    140
+  ],
+  "back watchlist tracking methodology": [
+    140
+  ],
+  "scanning for top 1-2% momentum stocks": [
+    140
+  ],
+  "why options are a sucker's game": [
+    140
+  ],
+  "bldp fomo re-buy in runaway market": [
+    140
+  ],
+  "nio multi-attempt short trade management": [
+    141
+  ],
+  "tesla massive short position 4000 shares": [
+    141
+  ],
+  "roku weekly chart breakout - multi-year range": [
+    141
+  ],
+  "fsly and lvgo as main short watches developing": [
+    141
+  ],
+  "momentum leader identification and focus": [
+    141
+  ],
+  "amd as laggard vs semiconductor leaders": [
+    141
+  ],
+  "uavs pump stock trading": [
+    141
+  ],
+  "options are for losers detailed rant": [
+    141
+  ],
+  "scanning for top 1-2% strongest stocks": [
+    141
+  ],
+  "momentum scan criteria details (adr, dollar volume, price growth rank)": [
+    141
+  ],
+  "tesla long entry from short - explosive higher low pattern on 60-min": [
+    142
+  ],
+  "roku monster breakout continuation": [
+    142
+  ],
+  "five-star breakout pattern examples (bntx)": [
+    142
+  ],
+  "momentum leader vs pump stock distinction": [
+    142
+  ],
+  "spaq fisker spac and ev double-theme trade": [
+    142
+  ],
+  "market orders vs limit orders for breakouts": [
+    142
+  ],
+  "why mediocre traders lose money - top 1-3% required": [
+    142
+  ],
+  "equity curve and trading history shared": [
+    142
+  ],
+  "wimi short attempt and halt risk": [
+    142
+  ],
+  "studying stocks 150+ years of patterns": [
+    142
+  ],
+  "cult building jokes": [
+    142
+  ],
+  "tesla approaching million dollar trade": [
+    143
+  ],
+  "selling into strength rules": [
+    143
+  ],
+  "nio sympathy play to tesla breakout": [
+    143
+  ],
+  "wimi lockout rally and short attempt": [
+    143
+  ],
+  "market breadth deteriorating - few stocks going higher": [
+    143
+  ],
+  "vxrt momentum leader vs gopro laggard comparison": [
+    143
+  ],
+  "equity curve and performance history shared": [
+    143
+  ],
+  "crypto mania 2017 q3 account growth $400k to $2.5m": [
+    143
+  ],
+  "sector group movement explanation": [
+    143
+  ],
+  "momentum leader scan example on stream": [
+    143
+  ],
+  "rug pull day - systematic selling and short switching": [
+    144
+  ],
+  "tesla short entry from long - parabolic short setup": [
+    144
+  ],
+  "tqq and fngu triple etf shorts": [
+    144
+  ],
+  "gsx fraud stock short on range breakdown": [
+    144
+  ],
+  "systematic stop management using 20-day ma": [
+    144
+  ],
+  "high correlation selling as red flag": [
+    144
+  ],
+  "finding strength and weakness during selloffs": [
+    144
+  ],
+  "market regime change detection": [
+    144
+  ],
+  "workhorse short on lower highs breakdown": [
+    144
+  ],
+  "listening to the market - stocks communicate through price action": [
+    144
+  ],
+  "relative weakness/strength": [
+    145
+  ],
+  "market digestion after big run": [
+    145
+  ],
+  "following rules vs being smart": [
+    146
+  ],
+  "shakeouts and undercut reclaims": [
+    146
+  ],
+  "growth stocks vs beaten-down names": [
+    146
+  ],
+  "fomo": [
+    146
+  ],
+  "twitter breakout from year-long base": [
+    146
+  ],
+  "stop losses": [
+    147
+  ],
+  "breakout failure rate increasing": [
+    147
+  ],
+  "adr threshold": [
+    147
+  ],
+  "risk per trade percentage": [
+    147
+  ],
+  "chasing vs waiting": [
+    147
+  ],
+  "sector rotation into oils and commodities": [
+    147
+  ],
+  "position switch from short to long": [
+    148
+  ],
+  "shorting overextended covid names": [
+    148
+  ],
+  "breakout buying": [
+    148
+  ],
+  "fat fingering": [
+    148
+  ],
+  "chasing the chase": [
+    148
+  ],
+  "range break buying vs dip buying": [
+    148
+  ],
+  "efficient market hypothesis criticism": [
+    148
+  ],
+  "earnings holding strategy": [
+    149
+  ],
+  "being cautious": [
+    149
+  ],
+  "easy money over": [
+    149
+  ],
+  "select breakouts working": [
+    149
+  ],
+  "position management around earnings": [
+    150
+  ],
+  "following price": [
+    150
+  ],
+  "bitcoin breakout": [
+    150
+  ],
+  "indicators discussion": [
+    150
+  ],
+  "pivot points": [
+    150
+  ],
+  "atr rule": [
+    150
+  ],
+  "shorting_breakdowns": [
+    151
+  ],
+  "netflix_drawdown_example": [
+    151
+  ],
+  "a_b_c_watchlists": [
+    151
+  ],
+  "portfolio_rebalancing": [
+    152
+  ],
+  "suckers_rally": [
+    152
+  ],
+  "fat_finger_trades": [
+    152
+  ],
+  "high_tide_flag_examples": [
+    152
+  ],
+  "selling_strategy": [
+    152
+  ],
+  "growth_stocks_strength": [
+    153
+  ],
+  "airlines_breakdowns": [
+    153
+  ],
+  "scaling_trading": [
+    153
+  ],
+  "biggest_loss_aftermath": [
+    154
+  ],
+  "kodak_short": [
+    154
+  ],
+  "high_tide_flag_teaching": [
+    154
+  ],
+  "workhorse_usps": [
+    154
+  ],
+  "earnings_reactions": [
+    155
+  ],
+  "pinterest_earnings": [
+    155
+  ],
+  "swing_trading_setups": [
+    155
+  ],
+  "nasdaq_high_tide_flag": [
+    155
+  ],
+  "tesla_relative_weakness": [
+    155
+  ],
+  "selling_into_strength": [
+    155
+  ],
+  "kodak_re-short": [
+    155
+  ],
+  "high_tide_flag_deep_dive": [
+    156
+  ],
+  "scanning_basics": [
+    156
+  ],
+  "10_day_moving_average": [
+    156
+  ],
+  "hot_sectors": [
+    156
+  ],
+  "setup_examples": [
+    156
+  ],
+  "leaders_leading": [
+    156
+  ],
+  "pump_stocks_vs_institutional": [
+    156
+  ],
+  "momentum_trading": [
+    157
+  ],
+  "two_year_gainer_scan": [
+    159
+  ],
+  "45_degree_angle": [
+    159
+  ],
+  "opening_range_candles": [
+    160
+  ],
+  "adr_vs_atr": [
+    160
+  ],
+  "setup_variations": [
+    162
+  ],
+  "overstock short trade": [
+    163
+  ],
+  "nvax short trade": [
+    163
+  ],
+  "scanning criteria (adr and dollar volume)": [
+    163
+  ],
+  "fundamentals as fuel for big movers": [
+    163
+  ],
+  "mean reversion longs": [
+    163
+  ],
+  "large cap trading constraints": [
+    163
+  ],
+  "tesla long entry": [
+    164
+  ],
+  "scanning setup walkthrough": [
+    164
+  ],
+  "nvax home run short trade": [
+    164
+  ],
+  "jesse livermore trading rules": [
+    164
+  ],
+  "importance of studying past winners": [
+    164
+  ],
+  "pre-market scan walkthrough": [
+    165
+  ],
+  "research methodology": [
+    165
+  ],
+  "reverse parabolic (bounce setup)": [
+    165
+  ],
+  "market conditions for breakouts": [
+    165
+  ],
+  "studying past winners methodology": [
+    165
+  ],
+  "nvax short setup": [
+    165
+  ],
+  "jd earnings trade": [
+    166
+  ],
+  "cvac short trade": [
+    166
+  ],
+  "multiple positions management": [
+    166
+  ],
+  "breakout follow-through analysis": [
+    166
+  ],
+  "nyc vs nasdaq exchange slippage": [
+    166
+  ],
+  "episodic pivots from long bases": [
+    166
+  ],
+  "failed breakouts can strengthen setups": [
+    166
+  ],
+  "jesse livermore trading rules detailed review": [
+    166
+  ],
+  "fastly bounce setup": [
+    166
+  ],
+  "jd earnings position management": [
+    167
+  ],
+  "cvac short covering": [
+    167
+  ],
+  "spotify/shopify failed breakouts": [
+    167
+  ],
+  "breakout failure analysis": [
+    167
+  ],
+  "airlines/cruise lines rotation": [
+    167
+  ],
+  "high adr stocks for small accounts": [
+    167
+  ],
+  "breakout vs pullback buying": [
+    167
+  ],
+  "walmart street journal kodak trade": [
+    167
+  ],
+  "crypto swing trading special": [
+    168
+  ],
+  "bitcoin setup analysis historical": [
+    168
+  ],
+  "ethereum setup analysis": [
+    168
+  ],
+  "head and shoulders debunked": [
+    168
+  ],
+  "twitter large position": [
+    168
+  ],
+  "shop/spot failed breakouts": [
+    168
+  ],
+  "workhorse vs overstock setup comparison": [
+    168
+  ],
+  "adr indicator for tradingview and thinkorswim": [
+    168
+  ],
+  "stair-step stock movement pattern": [
+    168
+  ],
+  "day trading vs swing trading criticism": [
+    168
+  ],
+  "daily_watchlist_review": [
+    169
+  ],
+  "slow_market_day": [
+    169
+  ],
+  "failed_breakouts": [
+    169
+  ],
+  "momentum_scanning": [
+    169
+  ],
+  "earnings_risk": [
+    170
+  ],
+  "short_selling_overstock": [
+    170
+  ],
+  "study_habits": [
+    170
+  ],
+  "adr_analysis": [
+    171
+  ],
+  "parabolic_short_opportunities": [
+    171
+  ],
+  "ipo_base": [
+    171
+  ],
+  "short_selling_criteria": [
+    171
+  ],
+  "market_strength": [
+    171
+  ],
+  "breakout_follow_through": [
+    172
+  ],
+  "study_methodology": [
+    172
+  ],
+  "database_building": [
+    172
+  ],
+  "linearity": [
+    172
+  ],
+  "long_setups": [
+    172
+  ],
+  "high_volume_episodic_pivots": [
+    173
+  ],
+  "market_extension_risk": [
+    173
+  ],
+  "vwap_entries": [
+    173
+  ],
+  "overstock_short": [
+    173
+  ],
+  "vbiv_trade": [
+    173
+  ],
+  "estonian_newspaper": [
+    173
+  ],
+  "discord_creation": [
+    173
+  ],
+  "stock_split": [
+    174
+  ],
+  "market_euphoria": [
+    174
+  ],
+  "risk_reward": [
+    174
+  ],
+  "day_trading_vs_swing": [
+    174
+  ],
+  "leverage_management": [
+    174
+  ],
+  "parabolic_markets": [
+    174
+  ],
+  "market correction warning": [
+    175
+  ],
+  "position management during pullback": [
+    175
+  ],
+  "market regime study": [
+    175
+  ],
+  "crypto pullback": [
+    175
+  ],
+  "intuition in trading": [
+    175
+  ],
+  "boat purchase": [
+    176
+  ],
+  "front side vs back side": [
+    176
+  ],
+  "moving averages as support/resistance": [
+    176
+  ],
+  "scaling profits": [
+    176
+  ],
+  "tvix story": [
+    176
+  ],
+  "scam awareness": [
+    176
+  ],
+  "market correction psychology": [
+    177
+  ],
+  "learning from losses": [
+    177
+  ],
+  "bear flags in leaders": [
+    177
+  ],
+  "when to avoid breakouts": [
+    177
+  ],
+  "front side vs back side emas": [
+    177
+  ],
+  "scaling out": [
+    177
+  ],
+  "tvix loss story": [
+    177
+  ],
+  "wall street journal interview": [
+    177
+  ],
+  "wall street bets": [
+    177
+  ],
+  "no good long setups": [
+    178
+  ],
+  "dead cat bounce caution": [
+    178
+  ],
+  "dip buying strategy": [
+    178
+  ],
+  "opening range lows for shorts": [
+    178
+  ],
+  "ipo flag setup": [
+    178
+  ],
+  "cvac example": [
+    178
+  ],
+  "market needs washout": [
+    178
+  ],
+  "dead cat bounce": [
+    179
+  ],
+  "potential setups forming": [
+    179
+  ],
+  "high tight flag examples": [
+    179
+  ],
+  "relative strength screening": [
+    179
+  ],
+  "swing trading school reference": [
+    179
+  ],
+  "boating exam": [
+    179
+  ],
+  "bounce setups forming": [
+    180
+  ],
+  "high tight flag watchlist": [
+    180
+  ],
+  "relative strength during correction": [
+    180
+  ],
+  "potential long setups": [
+    180
+  ],
+  "etfs vs individual stocks": [
+    180
+  ],
+  "nightbot commands": [
+    180
+  ],
+  "brandy love mascot": [
+    180
+  ],
+  "gap downs": [
+    181
+  ],
+  "stop losses in pre-market": [
+    181
+  ],
+  "moving average support levels": [
+    181
+  ],
+  "why momentum trading works": [
+    182
+  ],
+  "risk management in choppy markets": [
+    182
+  ],
+  "market correction second leg": [
+    183
+  ],
+  "support level analysis": [
+    183
+  ],
+  "relative strength during selloffs": [
+    183
+  ],
+  "gold/silver correlation": [
+    183
+  ],
+  "ideal correction scenarios": [
+    183
+  ],
+  "tesla battery day": [
+    184
+  ],
+  "crowdstrike loss": [
+    184
+  ],
+  "fastly breakout": [
+    184
+  ],
+  "sector strength analysis": [
+    184
+  ],
+  "opening range highs": [
+    184
+  ],
+  "breakout review": [
+    185
+  ],
+  "breakout examples": [
+    186
+  ],
+  "deep buying vs breakout buying": [
+    186
+  ],
+  "hard penny market": [
+    186
+  ],
+  "relative strength during pullbacks": [
+    187
+  ],
+  "shorting as hedge": [
+    187
+  ],
+  "boredom trading": [
+    188
+  ],
+  "market correction bounce attempts": [
+    188
+  ],
+  "dollar volume vs market cap": [
+    188
+  ],
+  "five-star setups": [
+    188
+  ],
+  "loose stops for longer-term holds": [
+    189
+  ],
+  "gap up management": [
+    189
+  ],
+  "episodic pivot on news": [
+    189
+  ],
+  "lithium sector": [
+    189
+  ],
+  "nio home run trade": [
+    190
+  ],
+  "chart database building": [
+    190
+  ],
+  "dividend investing criticism": [
+    190
+  ],
+  "adr minimum criteria": [
+    190
+  ],
+  "setup patterns repetition": [
+    190
+  ],
+  "position management fully invested": [
+    190
+  ],
+  "parabolic shorts education": [
+    191
+  ],
+  "over-extension identification": [
+    191
+  ],
+  "short setup types": [
+    191
+  ],
+  "sell rules detailed": [
+    191
+  ],
+  "entry timing on breakouts": [
+    191
+  ],
+  "vwap for shorts": [
+    191
+  ],
+  "seasonality patterns": [
+    191
+  ],
+  "strongest stock scan criteria": [
+    191
+  ],
+  "autopilot bull market": [
+    192
+  ],
+  "trimming and trailing": [
+    192
+  ],
+  "breakout method education": [
+    192
+  ],
+  "margin usage": [
+    192
+  ],
+  "pattern recognition deep dive": [
+    192
+  ],
+  "trump covid market reaction": [
+    193
+  ],
+  "algorithmic trading": [
+    193
+  ],
+  "only fans joke": [
+    193
+  ],
+  "momentum measurement": [
+    194
+  ],
+  "market outlook": [
+    194
+  ],
+  "trimming into strength": [
+    195
+  ],
+  "60-minute charts": [
+    195
+  ],
+  "strongest market in 20 years": [
+    196
+  ],
+  "logarithmic vs arithmetic charts": [
+    196
+  ],
+  "short setups on momentum stocks": [
+    197
+  ],
+  "solar sector shorts": [
+    197
+  ],
+  "tesla long setup": [
+    197
+  ],
+  "sector selection": [
+    197
+  ],
+  "down days as opportunity": [
+    197
+  ],
+  "breakout method education deep dive": [
+    198
+  ],
+  "sell rules explained": [
+    198
+  ],
+  "swing trading staircase model": [
+    198
+  ],
+  "win rate vs risk reward": [
+    198
+  ],
+  "anticipation vs breakout": [
+    198
+  ],
+  "buying right not cheap": [
+    198
+  ],
+  "trimming and trailing phase": [
+    199
+  ],
+  "ipo base breakout": [
+    199
+  ],
+  "primary vs continuation breakouts": [
+    199
+  ],
+  "resistance is imaginary": [
+    199
+  ],
+  "round numbers meaningless": [
+    199
+  ],
+  "support levels": [
+    199
+  ],
+  "snow ipo": [
+    199
+  ],
+  "chart pattern database": [
+    199
+  ],
+  "earning setups": [
+    199
+  ],
+  "short setups soxs": [
+    200
+  ],
+  "selling weaker positions": [
+    200
+  ],
+  "tightness requirement": [
+    200
+  ],
+  "adr filter": [
+    200
+  ],
+  "watering flowers pulling weeds analogy": [
+    200
+  ],
+  "sell rules vindication": [
+    201
+  ],
+  "nio higher lows example": [
+    201
+  ],
+  "solar stocks strengthening": [
+    201
+  ],
+  "ttd short potential": [
+    201
+  ],
+  "cudel bounce off 200 day": [
+    201
+  ],
+  "portfolio recovery from gap down": [
+    202
+  ],
+  "moving averages as support levels": [
+    202
+  ],
+  "support by adr speed": [
+    202
+  ],
+  "fastly gap down analysis": [
+    202
+  ],
+  "gap down risk management": [
+    202
+  ],
+  "leading stocks support review": [
+    202
+  ],
+  "scanning methodology tc2000": [
+    202
+  ],
+  "base building phase": [
+    203
+  ],
+  "indices flagging": [
+    203
+  ],
+  "patience in waiting for setups": [
+    203
+  ],
+  "solar stocks extended": [
+    203
+  ],
+  "pen loss lesson": [
+    203
+  ],
+  "waiting is part of trading": [
+    203
+  ],
+  "zoom as potential short candidate": [
+    203
+  ],
+  "sizing down weak positions": [
+    203
+  ],
+  "earnings risk management": [
+    204
+  ],
+  "snapchat earnings setup": [
+    204
+  ],
+  "gold and silver breakouts": [
+    204
+  ],
+  "entries are easy selling is hard": [
+    204
+  ],
+  "market choppy action": [
+    204
+  ],
+  "crypto stocks running": [
+    204
+  ],
+  "livongo add": [
+    204
+  ],
+  "position management late cycle": [
+    204
+  ],
+  "cell rules simplicity": [
+    204
+  ],
+  "leading stocks breaking down": [
+    205
+  ],
+  "position defense": [
+    205
+  ],
+  "short positions": [
+    206
+  ],
+  "patience in bad markets": [
+    206
+  ],
+  "tight base setups": [
+    207
+  ],
+  "corrections as opportunity": [
+    209
+  ],
+  "short selling defense": [
+    210
+  ],
+  "market bottom signals": [
+    210
+  ],
+  "market correction defense": [
+    211
+  ],
+  "short positions management": [
+    211
+  ],
+  "earnings setups": [
+    211
+  ],
+  "short database building": [
+    211
+  ],
+  "election catalyst": [
+    212
+  ],
+  "gap up breakouts": [
+    212
+  ],
+  "market regime transition": [
+    212
+  ],
+  "leveraged etfs": [
+    212
+  ],
+  "earnings season peak": [
+    213
+  ],
+  "metals setup": [
+    213
+  ],
+  "year-end rally thesis": [
+    213
+  ],
+  "earnings momentum": [
+    214
+  ],
+  "parabolic short watching": [
+    214
+  ],
+  "position management overextension": [
+    214
+  ],
+  "flipping long to short": [
+    214
+  ],
+  "day trading extended stocks": [
+    214
+  ],
+  "vaccine news catalyst": [
+    215
+  ],
+  "large drawdown management": [
+    215
+  ],
+  "position liquidation": [
+    215
+  ],
+  "recovery trades": [
+    215
+  ],
+  "nio parabolic short": [
+    216
+  ],
+  "backside vs frontside": [
+    216
+  ],
+  "short selling mechanics": [
+    216
+  ],
+  "slippage costs": [
+    216
+  ],
+  "frontside vs backside identification": [
+    216
+  ],
+  "tight stops": [
+    217
+  ],
+  "ev sector shorting": [
+    218
+  ],
+  "china evs": [
+    218
+  ],
+  "screening criteria": [
+    219
+  ],
+  "pdt rule workaround": [
+    219
+  ],
+  "tesla sp500 inclusion": [
+    220
+  ],
+  "solar sector breakouts": [
+    220
+  ],
+  "ev sector watching": [
+    221
+  ],
+  "futu long": [
+    221
+  ],
+  "vaccine news immunity": [
+    221
+  ],
+  "mass breakouts": [
+    222
+  ],
+  "baba short setup": [
+    222
+  ],
+  "nvidia earnings": [
+    222
+  ],
+  "doku breakout": [
+    222
+  ],
+  "nio short covered": [
+    222
+  ],
+  "bull market psychology": [
+    222
+  ],
+  "earnings growth criteria": [
+    223
+  ],
+  "kcac battery play": [
+    223
+  ],
+  "bull market strategy": [
+    223
+  ],
+  "tesla breakout": [
+    223
+  ],
+  "snap episodic pivot": [
+    224
+  ],
+  "ev parabolic short setup": [
+    224
+  ],
+  "blink short watching": [
+    224
+  ],
+  "short timing rules": [
+    224
+  ],
+  "melt-up warning signs": [
+    224
+  ],
+  "parabolic short day": [
+    225
+  ],
+  "ev sector crack": [
+    225
+  ],
+  "short execution": [
+    225
+  ],
+  "managing multiple shorts": [
+    225
+  ],
+  "parabolic short mechanics": [
+    225
+  ],
+  "missed ev short overnight": [
+    226
+  ],
+  "mstr bitcoin": [
+    226
+  ],
+  "market cycle discussion": [
+    226
+  ],
+  "study methodology": [
+    226
+  ],
+  "parabolic short strategy": [
+    226
+  ],
+  "qs battery stock": [
+    227
+  ],
+  "palantir short": [
+    227
+  ],
+  "appian short": [
+    227
+  ],
+  "melt-up market": [
+    227
+  ],
+  "parabolic shorts week": [
+    227
+  ],
+  "year-end rally peak": [
+    227
+  ],
+  "qs new high": [
+    228
+  ],
+  "mrna parabolic short": [
+    228
+  ],
+  "pltr short": [
+    228
+  ],
+  "market pullback day": [
+    228
+  ],
+  "borrow issues": [
+    228
+  ],
+  "relative strength on down day": [
+    228
+  ],
+  "euphoria market conditions": [
+    229
+  ],
+  "patience in weak setups": [
+    229
+  ],
+  "trading psychology": [
+    230
+  ],
+  "annual return expectations": [
+    230
+  ],
+  "options introduction": [
+    231
+  ],
+  "laser short trade": [
+    232
+  ],
+  "spe mean reversion short": [
+    232
+  ],
+  "qs long": [
+    232
+  ],
+  "interactive brokers outage": [
+    232
+  ],
+  "options learning": [
+    232
+  ],
+  "snow short setup": [
+    232
+  ],
+  "laser parabolic short": [
+    233
+  ],
+  "qs hype trade": [
+    233
+  ],
+  "ib platform outage": [
+    233
+  ],
+  "snow parabolic short setup": [
+    233
+  ],
+  "thcb spac": [
+    233
+  ],
+  "sizing decisions": [
+    233
+  ],
+  "qs quantum scape run": [
+    234
+  ],
+  "laser short management": [
+    234
+  ],
+  "ib outage day 2": [
+    234
+  ],
+  "snow short prep": [
+    234
+  ],
+  "position management in bull market": [
+    234
+  ],
+  "finding relative strength stocks": [
+    235
+  ],
+  "relative strength stocks": [
+    236
+  ],
+  "patience after correction": [
+    236
+  ],
+  "broker comparison": [
+    236
+  ],
+  "gap down recovery": [
+    237
+  ],
+  "laser position management": [
+    237
+  ],
+  "year-end setups": [
+    237
+  ],
+  "adr screening": [
+    237
+  ],
+  "strong bull market open": [
+    238
+  ],
+  "crypto names breakout": [
+    238
+  ],
+  "mrna backside": [
+    238
+  ],
+  "position sizing and margin": [
+    238
+  ],
+  "ib account management": [
+    238
+  ],
+  "ev sector strength": [
+    239
+  ],
+  "mrna backside short": [
+    239
+  ],
+  "dq solar setup": [
+    239
+  ],
+  "gbtc bitcoin bull case": [
+    239
+  ],
+  "bitcoin institutional thesis": [
+    239
+  ],
+  "shopify launch pad": [
+    239
+  ],
+  "bull market continuation": [
+    240
+  ],
+  "dkng breakout": [
+    240
+  ],
+  "qs continuing run": [
+    240
+  ],
+  "bitcoin gbtc": [
+    240
+  ],
+  "crypto mania management": [
+    240
+  ],
+  "draftkings breakout recovery": [
+    240
+  ],
+  "pinterest flag": [
+    240
+  ],
+  "mara/riot management": [
+    240
+  ],
+  "bull market momentum": [
+    241
+  ],
+  "moving average support": [
+    241
+  ],
+  "trader vs investor mindset": [
+    241
+  ],
+  "bull market melt-up": [
+    242
+  ],
+  "moving average trailing stops": [
+    242
+  ],
+  "adr-based stop selection": [
+    242
+  ],
+  "market indices analysis": [
+    242
+  ],
+  "melt-up market conditions": [
+    243
+  ],
+  "when to stop buying breakouts": [
+    243
+  ],
+  "trailing and trimming": [
+    243
+  ],
+  "parabolic short setup timing": [
+    243
+  ],
+  "using 10/20 ema on 60min for parabolic stocks": [
+    243
+  ],
+  "fundamental vs technical shorts": [
+    243
+  ],
+  "position management in extended market": [
+    243
+  ],
+  "parabolic short timing": [
+    244
+  ],
+  "when not to short momentum stocks": [
+    244
+  ],
+  "profit protection": [
+    244
+  ],
+  "sector rotation into value": [
+    244
+  ],
+  "risk management near market tops": [
+    244
+  ],
+  "patience in holding winning trades": [
+    244
+  ],
+  "year-end caution": [
+    245
+  ],
+  "sector rotation identification": [
+    245
+  ],
+  "laggard elimination": [
+    245
+  ],
+  "value vs growth rotation": [
+    245
+  ],
+  "crypto sector momentum": [
+    246
+  ],
+  "opening range high breakouts": [
+    246
+  ],
+  "short setup stalking": [
+    246
+  ],
+  "value sector rotation": [
+    246
+  ],
+  "bitcoin flag setups": [
+    246
+  ],
+  "mixed market action": [
+    247
+  ],
+  "short side bias": [
+    247
+  ],
+  "extended growth stocks": [
+    247
+  ],
+  "value sector leadership": [
+    247
+  ],
+  "when to hold vs sell shorts": [
+    247
+  ],
+  "market transition": [
+    248
+  ],
+  "increasing short exposure": [
+    248
+  ],
+  "value rotation": [
+    248
+  ],
+  "department stores breakout": [
+    248
+  ],
+  "crypto strength": [
+    248
+  ],
+  "mean reversion trade criteria": [
+    248
+  ],
+  "new year 2021": [
+    249
+  ],
+  "bitcoin bull run": [
+    249
+  ],
+  "oil and gas rotation": [
+    249
+  ],
+  "gold breakout": [
+    249
+  ],
+  "qs parabolic trade resolution": [
+    249
+  ],
+  "growth stocks weakness": [
+    249
+  ],
+  "bitcoin mining stocks": [
+    250
+  ],
+  "mean reversion entries": [
+    250
+  ],
+  "oil gas exploration setups": [
+    250
+  ],
+  "nio ev strength": [
+    250
+  ],
+  "position patience": [
+    250
+  ],
+  "parabolic trade management": [
+    250
+  ],
+  "energy sector leadership": [
+    251
+  ],
+  "oil gas breakouts": [
+    251
+  ],
+  "cannabis sector rotation": [
+    251
+  ],
+  "short bias continuation": [
+    251
+  ],
+  "mean reversion setup criteria": [
+    251
+  ],
+  "sector rotation from growth to value/energy": [
+    251
+  ],
+  "sector rotation success": [
+    252
+  ],
+  "cannabis sector explosion on democrat win": [
+    252
+  ],
+  "mean reversion long setup execution": [
+    252
+  ],
+  "bounce play mechanics": [
+    252
+  ],
+  "department store breakouts": [
+    252
+  ],
+  "short exposure reduction": [
+    252
+  ],
+  "gbtc milestone trade": [
+    252
+  ],
+  "position sizing and risk": [
+    252
+  ],
+  "crypto-related stocks": [
+    253
+  ],
+  "clean energy etfs": [
+    253
+  ],
+  "parabolic moves": [
+    253
+  ],
+  "following trading rules": [
+    253
+  ],
+  "bitcoin proxy plays": [
+    254
+  ],
+  "uranium stocks": [
+    254
+  ],
+  "200-day ma bounce setups": [
+    257
+  ],
+  "day count reset": [
+    257
+  ],
+  "plug power analysis": [
+    257
+  ],
+  "biotech setups": [
+    257
+  ],
+  "software sector": [
+    257
+  ],
+  "oil sector breakouts": [
+    257
+  ],
+  "mega cap weakness": [
+    257
+  ],
+  "mrna flag setup": [
+    257
+  ],
+  "interactive brokers login issues": [
+    258
+  ],
+  "vwap short setups": [
+    258
+  ],
+  "position sizing conviction": [
+    258
+  ],
+  "dot-com comparison": [
+    258
+  ],
+  "ndm high tight flag": [
+    258
+  ],
+  "cciv loss lesson": [
+    259
+  ],
+  "cruise lines and airlines": [
+    259
+  ],
+  "position overloading": [
+    259
+  ],
+  "broker access issues": [
+    259
+  ],
+  "qs setup developing": [
+    259
+  ],
+  "weed stock euphoria": [
+    260
+  ],
+  "tilray and aphria trades": [
+    260
+  ],
+  "following cell rules": [
+    260
+  ],
+  "lock-up expiration": [
+    260
+  ],
+  "blackberry historical trade": [
+    260
+  ],
+  "market leaders": [
+    260
+  ],
+  "plug power short management": [
+    261
+  ],
+  "tesla bull flag": [
+    261
+  ],
+  "mara high tight flag": [
+    261
+  ],
+  "bitcoin outlook": [
+    261
+  ],
+  "market getting sluggish": [
+    261
+  ],
+  "netflix episodic pivot": [
+    262
+  ],
+  "fang etf": [
+    262
+  ],
+  "mega cap setups": [
+    262
+  ],
+  "parabolic short plug mrna": [
+    262
+  ],
+  "bitcoin weakness": [
+    262
+  ],
+  "episodic pivot analysis": [
+    262
+  ],
+  "setup quality criteria": [
+    262
+  ],
+  "expa trade analysis": [
+    262
+  ],
+  "plug power continued short": [
+    263
+  ],
+  "bitcoin collapse below 20-day": [
+    263
+  ],
+  "mara and riot shorts": [
+    263
+  ],
+  "airbnb stop out": [
+    263
+  ],
+  "breakout criteria review": [
+    263
+  ],
+  "market cautious phase": [
+    263
+  ],
+  "bntx flag setup": [
+    263
+  ],
+  "eh parabolic short potential": [
+    263
+  ],
+  "nvidia flag breakout": [
+    264
+  ],
+  "cciv high tight flag analysis": [
+    264
+  ],
+  "overstock crypto angle": [
+    264
+  ],
+  "tna triple etf short fail": [
+    264
+  ],
+  "airbnb undercut 20-day bounce": [
+    264
+  ],
+  "gap down digestion": [
+    264
+  ],
+  "bitcoin 50-day bounce": [
+    264
+  ],
+  "meme stock mania": [
+    265
+  ],
+  "risk management during euphoria": [
+    265
+  ],
+  "market regime - retail mania": [
+    265
+  ],
+  "gme short squeeze day 2": [
+    266
+  ],
+  "parabolic short setup rules": [
+    266
+  ],
+  "day one rule for shorting": [
+    266
+  ],
+  "trailing stops 10 vs 20 day": [
+    266
+  ],
+  "fuel cell/ev stocks": [
+    266
+  ],
+  "bear flag intraday patterns": [
+    266
+  ],
+  "meme stock squeeze day 3": [
+    267
+  ],
+  "broker technical issues": [
+    267
+  ],
+  "leaders breaking down": [
+    267
+  ],
+  "vwap as supply/demand indicator": [
+    267
+  ],
+  "growth to meme rotation": [
+    267
+  ],
+  "multiple broker strategy": [
+    267
+  ],
+  "cell rules discipline": [
+    267
+  ],
+  "meme stock aftermath": [
+    268
+  ],
+  "market speculation warning signs": [
+    268
+  ],
+  "fundamental shorting dangers": [
+    268
+  ],
+  "parabolic short levels": [
+    268
+  ],
+  "market pullback signals": [
+    268
+  ],
+  "historical short squeezes": [
+    268
+  ],
+  "gme backside": [
+    269
+  ],
+  "post-mania retail behavior": [
+    269
+  ],
+  "post-earnings drift": [
+    269
+  ],
+  "momentum anomaly": [
+    269
+  ],
+  "china tech stocks": [
+    269
+  ],
+  "buy the bounce vs chase": [
+    269
+  ],
+  "episodic pivot dt": [
+    270
+  ],
+  "pdt rule": [
+    270
+  ],
+  "swing vs day trading recommendation": [
+    270
+  ],
+  "shorting only for experienced traders": [
+    270
+  ],
+  "gme bear flag": [
+    271
+  ],
+  "weed stocks tilray": [
+    271
+  ],
+  "china solar stocks jks": [
+    271
+  ],
+  "trading while small account vs large": [
+    271
+  ],
+  "parabolic short discipline": [
+    271
+  ],
+  "margin calls": [
+    271
+  ],
+  "fat finger mistake": [
+    271
+  ],
+  "sava parabolic short missed": [
+    272
+  ],
+  "gme bounce play thesis": [
+    272
+  ],
+  "snapchat episodic pivot": [
+    272
+  ],
+  "casino stocks dkng penn": [
+    272
+  ],
+  "market environment selectivity": [
+    272
+  ],
+  "data tracking for traders": [
+    272
+  ],
+  "drawdown tolerance": [
+    272
+  ],
+  "risk management 1-2% rule": [
+    272
+  ],
+  "bitcoin going mainstream": [
+    273
+  ],
+  "solar sector setups": [
+    273
+  ],
+  "high tight flag plug": [
+    273
+  ],
+  "episodic pivot nvax missed": [
+    273
+  ],
+  "relative strength in sectors": [
+    273
+  ],
+  "patience in winning trades": [
+    273
+  ],
+  "tilray parabolic long": [
+    274
+  ],
+  "weed stocks third leg": [
+    274
+  ],
+  "gme decline continue": [
+    274
+  ],
+  "parabolic phase in portfolio": [
+    274
+  ],
+  "inflation and money supply": [
+    274
+  ],
+  "short selling mega caps": [
+    274
+  ],
+  "emph biotech ep": [
+    274
+  ],
+  "analyst price targets irrelevance": [
+    274
+  ],
+  "tilray parabolic sale": [
+    275
+  ],
+  "risk/reward flip on parabolics": [
+    275
+  ],
+  "mstr parabolic": [
+    275
+  ],
+  "playing defense when extended": [
+    275
+  ],
+  "warning signs market top": [
+    275
+  ],
+  "when to sell parabolic longs": [
+    275
+  ],
+  "position sizing in extended market": [
+    275
+  ],
+  "stop entry size rules": [
+    275
+  ],
+  "tilray backside short": [
+    276
+  ],
+  "apha short setup": [
+    276
+  ],
+  "gme long watch": [
+    276
+  ],
+  "bingo high tight flag": [
+    276
+  ],
+  "w flagging": [
+    276
+  ],
+  "crypto recovery": [
+    276
+  ],
+  "shorting parabolics complexity": [
+    276
+  ],
+  "stop placement after hours": [
+    276
+  ],
+  "sndl meme stock": [
+    276
+  ],
+  "episodic pivots early trend criteria": [
+    276
+  ],
+  "liquidity considerations": [
+    277
+  ],
+  "gme meme stock analysis": [
+    277
+  ],
+  "crypto momentum stocks": [
+    278
+  ],
+  "broker/platform selection": [
+    278
+  ],
+  "commission comparison": [
+    278
+  ],
+  "position sizing from strength": [
+    278
+  ],
+  "holding into earnings": [
+    278
+  ],
+  "market breadth": [
+    278
+  ],
+  "market correction signals": [
+    279
+  ],
+  "building short exposure": [
+    279
+  ],
+  "crypto stock weakness": [
+    279
+  ],
+  "failed breakouts as warning sign": [
+    279
+  ],
+  "market listening": [
+    279
+  ],
+  "correction environment": [
+    280
+  ],
+  "market breadth deterioration": [
+    280
+  ],
+  "extended stocks reversals": [
+    280
+  ],
+  "patience in choppy markets": [
+    280
+  ],
+  "broker issues": [
+    280
+  ],
+  "fngu short": [
+    280
+  ],
+  "breakout vs ep distinction": [
+    281
+  ],
+  "commission structure": [
+    281
+  ],
+  "liquidity vs volume distinction": [
+    281
+  ],
+  "silver setups": [
+    281
+  ],
+  "correction warning signs identification": [
+    282
+  ],
+  "crypto trust positions": [
+    282
+  ],
+  "short bias": [
+    282
+  ],
+  "position management in downturn": [
+    282
+  ],
+  "pattern of market tops": [
+    282
+  ],
+  "crash/correction in progress": [
+    283
+  ],
+  "bouncing stocks vs bear flags": [
+    283
+  ],
+  "tight vs wide setup analysis": [
+    283
+  ],
+  "pattern quality explanation": [
+    283
+  ],
+  "market indicators": [
+    283
+  ],
+  "being cautious in choppy markets": [
+    283
+  ],
+  "market correction environment": [
+    284
+  ],
+  "tight vs loose patterns": [
+    284
+  ],
+  "oil and gas sector strength": [
+    284
+  ],
+  "reopening trade": [
+    284
+  ],
+  "snap/pinterest as leaders": [
+    284
+  ],
+  "earnings reaction trading": [
+    284
+  ],
+  "gme meme stock trade": [
+    285
+  ],
+  "episodic pivot execution": [
+    285
+  ],
+  "position building technique": [
+    285
+  ],
+  "home run trades": [
+    285
+  ],
+  "trailing stop methodology": [
+    285
+  ],
+  "scan building explained": [
+    285
+  ],
+  "mrna breakdown trade": [
+    285
+  ],
+  "position sizing on momentum": [
+    285
+  ],
+  "rkt ipo base breakout": [
+    286
+  ],
+  "ep candidates review": [
+    286
+  ],
+  "meme stock continuation": [
+    286
+  ],
+  "market in limbo": [
+    286
+  ],
+  "30 position indicator": [
+    286
+  ],
+  "arkk flash crash potential": [
+    286
+  ],
+  "oil and gas sector": [
+    286
+  ],
+  "limbo market period": [
+    287
+  ],
+  "patience in slow markets": [
+    287
+  ],
+  "setups need more time": [
+    287
+  ],
+  "draft kings follow through": [
+    287
+  ],
+  "rkt ipo base": [
+    287
+  ],
+  "position monitoring": [
+    287
+  ],
+  "sos mean reversion": [
+    287
+  ],
+  "hard penny market vs easy dollar market": [
+    288
+  ],
+  "adapting to difficult markets": [
+    288
+  ],
+  "when to sit out": [
+    288
+  ],
+  "episodic pivots in pullback markets": [
+    289
+  ],
+  "overtrading": [
+    289
+  ],
+  "market cycles": [
+    289
+  ],
+  "ark funds": [
+    289
+  ],
+  "crypto bear flags": [
+    289
+  ],
+  "position trading triple digit growers": [
+    290
+  ],
+  "parabolic short risk management": [
+    296
+  ],
+  "covering shorts in volatile pre-market": [
+    296
+  ],
+  "crypto breakouts relative strength": [
+    296
+  ],
+  "day trading vs swing trading": [
+    296
+  ],
+  "short selling risks and mathematics": [
+    296
+  ],
+  "bounce attempts in downtrend": [
+    296
+  ],
+  "relative strength in weak market": [
+    296
+  ],
+  "bouncing off moving averages": [
+    297
+  ],
+  "gme short setup": [
+    297
+  ],
+  "airline and cruise line breakouts": [
+    297
+  ],
+  "crypto relative strength": [
+    297
+  ],
+  "episodic pivot volume requirements": [
+    297
+  ],
+  "pattern recognition via evernote": [
+    297
+  ],
+  "parabolic short study methodology": [
+    297
+  ],
+  "setup occurrence in different market regimes": [
+    297
+  ],
+  "airline and commodity setups": [
+    298
+  ],
+  "uranium sector": [
+    298
+  ],
+  "copper stocks": [
+    298
+  ],
+  "episodic pivot volume criteria": [
+    298
+  ],
+  "gme vwap short setup": [
+    298
+  ],
+  "etf liquidity discovery": [
+    298
+  ],
+  "japanese traders (sis and bnf)": [
+    298
+  ],
+  "mean reversion day trading": [
+    298
+  ],
+  "short float considerations": [
+    298
+  ],
+  "transitioning from short to long": [
+    299
+  ],
+  "tight range focus": [
+    299
+  ],
+  "gme range setup": [
+    299
+  ],
+  "compounding and position sizing": [
+    299
+  ],
+  "risk/reward analysis": [
+    299
+  ],
+  "cutting losses vs letting winners run": [
+    299
+  ],
+  "halt risk assessment": [
+    299
+  ],
+  "ticker quality vs fundamentals": [
+    299
+  ],
+  "ib platform tips": [
+    299
+  ],
+  "nft stocks speculation": [
+    300
+  ],
+  "daylight savings": [
+    300
+  ],
+  "risk of concentration": [
+    300
+  ],
+  "failed breakouts": [
+    301
+  ],
+  "crypto miners setup": [
+    301
+  ],
+  "shorting momentum stocks": [
+    301
+  ],
+  "cutting losses": [
+    301
+  ],
+  "nft micro caps": [
+    302
+  ],
+  "earnings gaps": [
+    302
+  ],
+  "us stock market superiority": [
+    302
+  ],
+  "liquidity constraints": [
+    302
+  ],
+  "choppy market": [
+    303
+  ],
+  "nft speculations": [
+    303
+  ],
+  "parabolic short setup criteria": [
+    303
+  ],
+  "episodic pivot follow-through": [
+    303
+  ],
+  "silver setup": [
+    303
+  ],
+  "market leadership analysis": [
+    303
+  ],
+  "developing patience": [
+    303
+  ],
+  "choppy market patience": [
+    304
+  ],
+  "crypto setups": [
+    304
+  ],
+  "cruise lines": [
+    304
+  ],
+  "semiconductor watch": [
+    304
+  ],
+  "foldable phone review": [
+    304
+  ],
+  "market breakdown": [
+    305
+  ],
+  "semiconductor sector thesis": [
+    305
+  ],
+  "crypto breakdown": [
+    305
+  ],
+  "weed names breakdown": [
+    305
+  ],
+  "tax implications": [
+    305
+  ],
+  "parabolic short tcat": [
+    305
+  ],
+  "concentration risk": [
+    305
+  ],
+  "shorting nft parabolics": [
+    306
+  ],
+  "long vs short in same sector": [
+    306
+  ],
+  "high tide flag teaching": [
+    306
+  ],
+  "market regime choppy": [
+    306
+  ],
+  "nasdaq flag analysis": [
+    306
+  ],
+  "semiconductor sector deep dive": [
+    307
+  ],
+  "china names bounce": [
+    307
+  ],
+  "viac media names crash": [
+    307
+  ],
+  "market recovery signs": [
+    307
+  ],
+  "chip shortage thesis": [
+    307
+  ],
+  "crypto setup development": [
+    307
+  ],
+  "changing your mind quickly": [
+    307
+  ],
+  "base building period patience": [
+    308
+  ],
+  "airline sector strength": [
+    308
+  ],
+  "how to study setups": [
+    308
+  ],
+  "airline sector": [
+    309
+  ],
+  "margin rules": [
+    309
+  ],
+  "prop firms discussion": [
+    309
+  ],
+  "clf earnings ep": [
+    310
+  ],
+  "semiconductor breakouts": [
+    310
+  ],
+  "market recovery confirmation": [
+    310
+  ],
+  "nio weakness": [
+    310
+  ],
+  "weed names setup": [
+    310
+  ],
+  "position rebalancing": [
+    310
+  ],
+  "sector leadership rotation": [
+    310
+  ],
+  "pocket pivot concept": [
+    310
+  ],
+  "mu earnings gap-up ep": [
+    311
+  ],
+  "tsm setup": [
+    311
+  ],
+  "semiconductor heavy positioning": [
+    311
+  ],
+  "market breadth improvement": [
+    311
+  ],
+  "margin on confirmation": [
+    311
+  ],
+  "pocket pivot deep dive": [
+    311
+  ],
+  "account size poll results": [
+    311
+  ],
+  "from small account to large account": [
+    311
+  ],
+  "airline/reopening trade": [
+    312
+  ],
+  "crypto positions": [
+    313
+  ],
+  "solar sector setup": [
+    313
+  ],
+  "oliver kell interview comparison": [
+    313
+  ],
+  "struggling market conditions": [
+    313
+  ],
+  "swing trading philosophy": [
+    313
+  ],
+  "day trading vs swing trading scalability debate": [
+    314
+  ],
+  "position sizing philosophy": [
+    314
+  ],
+  "individual stock setups": [
+    314
+  ],
+  "growth stock analysis": [
+    314
+  ],
+  "biotech episodic pivot": [
+    315
+  ],
+  "bitcoin flag setup": [
+    315
+  ],
+  "inactivity as edge": [
+    315
+  ],
+  "trading rule education": [
+    315
+  ],
+  "account building advice": [
+    315
+  ],
+  "struggling trader review offer": [
+    316
+  ],
+  "semiconductor weakness": [
+    316
+  ],
+  "struggling trader review session 1": [
+    317
+  ],
+  "riot bitcoin position loss": [
+    317
+  ],
+  "setup quality analysis": [
+    317
+  ],
+  "biotech ep discussion": [
+    317
+  ],
+  "ep criteria detailed": [
+    317
+  ],
+  "struggling trader review session 2": [
+    318
+  ],
+  "riot finally breaks out": [
+    318
+  ],
+  "market regime 10/20 day indicator": [
+    318
+  ],
+  "simplicity in trading": [
+    318
+  ],
+  "russell breakout": [
+    318
+  ],
+  "fcx breakout": [
+    318
+  ],
+  "coinbase ipo": [
+    318
+  ],
+  "trading psychology rant": [
+    318
+  ],
+  "large 5m swing day recap": [
+    319
+  ],
+  "struggling trader review session 3": [
+    319
+  ],
+  "riot losses": [
+    319
+  ],
+  "narrow market conditions": [
+    319
+  ],
+  "russell timing": [
+    319
+  ],
+  "growth stock setups": [
+    319
+  ],
+  "parabolic discussion": [
+    320
+  ],
+  "tna re-entry": [
+    320
+  ],
+  "doge/crypto market": [
+    320
+  ],
+  "setup study methodology": [
+    320
+  ],
+  "account building methodology": [
+    320
+  ],
+  "struggling trader review session 4": [
+    321
+  ],
+  "narrow market analysis": [
+    321
+  ],
+  "setup quality emphasis": [
+    321
+  ],
+  "community standards": [
+    321
+  ],
+  "low adr stock discussion": [
+    321
+  ],
+  "futu missed trade": [
+    321
+  ],
+  "struggling trader review session 5": [
+    322
+  ],
+  "upst win": [
+    322
+  ],
+  "struggling trader review session 6": [
+    323
+  ],
+  "upst win recap": [
+    323
+  ],
+  "etf trading": [
+    324
+  ],
+  "stock selection quality vs randomness": [
+    325
+  ],
+  "reverse splits": [
+    326
+  ],
+  "silver etf": [
+    326
+  ],
+  "gap up trading": [
+    327
+  ],
+  "market fading": [
+    327
+  ],
+  "swing trading": [
+    327
+  ],
+  "goal setting": [
+    328
+  ],
+  "day trading setups": [
+    329
+  ],
+  "focus and mastery": [
+    329
+  ],
+  "mean reversion": [
+    329
+  ],
+  "day trading otc stocks": [
+    330
+  ],
+  "etf trading discovery": [
+    330
+  ],
+  "micro cap opportunities": [
+    331
+  ],
+  "bitcoin trading": [
+    332
+  ],
+  "otc parabolic shorts": [
+    332
+  ],
+  "tna setup": [
+    332
+  ],
+  "otc stock trading": [
+    333
+  ],
+  "day trading setup": [
+    333
+  ],
+  "micro cap ep": [
+    333
+  ],
+  "crypto markets": [
+    333
+  ],
+  "market top signals": [
+    334
+  ],
+  "growth stocks dying": [
+    334
+  ],
+  "index shorts": [
+    334
+  ],
+  "post-earnings season": [
+    335
+  ],
+  "commodity stocks": [
+    335
+  ],
+  "recent ipos": [
+    335
+  ],
+  "etf scalability discovery": [
+    336
+  ],
+  "russell setup": [
+    336
+  ],
+  "crypto shorting": [
+    337
+  ],
+  "market volatility": [
+    337
+  ],
+  "flash crash discussion": [
+    337
+  ],
+  "market bounce": [
+    338
+  ],
+  "declining moving averages": [
+    338
+  ],
+  "commodities": [
+    339
+  ],
+  "crypto outlook": [
+    339
+  ],
+  "etf focus": [
+    340
+  ],
+  "airline etf": [
+    340
+  ],
+  "high-tide flag setups": [
+    340
+  ],
+  "gme meme stock": [
+    341
+  ],
+  "flag patterns developing": [
+    341
+  ],
+  "amc short setup": [
+    342
+  ],
+  "druckenmiller philosophy": [
+    342
+  ],
+  "stock volume analysis": [
+    343
+  ],
+  "position sizing lessons": [
+    344
+  ],
+  "trading day one vs later days": [
+    344
+  ],
+  "micro cap setups": [
+    345
+  ],
+  "trailing stop importance": [
+    345
+  ],
+  "small account trading": [
+    345
+  ],
+  "bottom flags": [
+    346
+  ],
+  "growth stocks setting up": [
+    346
+  ],
+  "tna breakout": [
+    346
+  ],
+  "late stage meme stock": [
+    347
+  ],
+  "fomo management": [
+    347
+  ],
+  "amc dynamics": [
+    347
+  ],
+  "clf reddit momentum": [
+    348
+  ],
+  "meme stock short selling strategy": [
+    348
+  ],
+  "day trading flag breaks": [
+    348
+  ],
+  "long to short switching": [
+    348
+  ],
+  "amc shorting": [
+    349
+  ],
+  "episodic pivot follow through": [
+    349
+  ],
+  "small account edge setups": [
+    349
+  ],
+  "weekend holding rules": [
+    349
+  ],
+  "amc/bb dynamics": [
+    350
+  ],
+  "snap breakout": [
+    350
+  ],
+  "shopify setup": [
+    350
+  ],
+  "silver consolidation": [
+    350
+  ],
+  "small account edge": [
+    351
+  ],
+  "otc pump stocks": [
+    351
+  ],
+  "coin ipo": [
+    351
+  ],
+  "amc/gme meme stocks": [
+    352
+  ],
+  "fed meeting impact": [
+    352
+  ],
+  "price action focus": [
+    352
+  ],
+  "clf fundamental analysis": [
+    352
+  ],
+  "amc meme dynamics": [
+    353
+  ],
+  "fed meeting": [
+    353
+  ],
+  "price action vs fundamentals": [
+    353
+  ],
+  "retail vs institutional": [
+    353
+  ],
+  "amc mega squeeze expectations": [
+    354
+  ],
+  "apop reverse merger analysis": [
+    354
+  ],
+  "citadel/market dynamics": [
+    354
+  ],
+  "long position management": [
+    354
+  ],
+  "amc squeeze": [
+    355
+  ],
+  "russell vulnerability": [
+    355
+  ],
+  "brazil etf": [
+    355
+  ],
+  "flag quality assessment": [
+    355
+  ],
+  "bntx/mrna covid setups": [
+    356
+  ],
+  "amc distribution": [
+    356
+  ],
+  "flag quality barcode vs clean": [
+    356
+  ],
+  "five-star setup abundance": [
+    356
+  ],
+  "amc anticipation lesson": [
+    357
+  ],
+  "small cap opportunities": [
+    357
+  ],
+  "five-star setup recognition": [
+    357
+  ],
+  "getting back into shakeouts": [
+    357
+  ],
+  "space stocks ep": [
+    358
+  ],
+  "amc as rocket launch pad": [
+    358
+  ],
+  "beyond meat strength": [
+    358
+  ],
+  "jks earnings": [
+    358
+  ],
+  "amc triangle breakout": [
+    359
+  ],
+  "mrna high-tide flag": [
+    359
+  ],
+  "ntla setup": [
+    359
+  ],
+  "sell rules importance": [
+    359
+  ],
+  "xpev vs nio stock selection": [
+    360
+  ],
+  "amc final phases": [
+    360
+  ],
+  "bntx flag": [
+    360
+  ],
+  "extended market digestion": [
+    360
+  ],
+  "shorting_momo_stocks": [
+    362
+  ],
+  "intraday_trading": [
+    362
+  ],
+  "low_float_runners": [
+    362
+  ],
+  "emerging_markets": [
+    363
+  ],
+  "long_swing_trades": [
+    364
+  ],
+  "profit_taking": [
+    364
+  ],
+  "first_green_day": [
+    364
+  ],
+  "small_caps": [
+    364
+  ],
+  "offerings": [
+    366
+  ],
+  "losses": [
+    369
+  ],
+  "market_overbought": [
+    370
+  ],
+  "microcaps": [
+    370
+  ],
+  "flu_stocks": [
+    371
+  ],
+  "small_cap_momentum": [
+    371
+  ],
+  "cannabis_stocks": [
+    371
+  ],
+  "parabolic_moves": [
+    371
+  ],
+  "tesla": [
+    372
+  ],
+  "intraday_levels": [
+    372
+  ],
+  "trading_education": [
+    374
+  ],
+  "setups": [
+    374
+  ],
+  "compounding": [
+    374
+  ],
+  "gap_ups": [
+    375
+  ],
+  "account_management": [
+    375
+  ],
+  "setup_waiting": [
+    375
+  ],
+  "long_side_bias": [
+    375
+  ],
+  "bull_flag": [
+    376
+  ],
+  "market_psychology": [
+    376
+  ],
+  "volume_clues": [
+    376
+  ],
+  "trading_mistakes": [
+    377
+  ],
+  "orhs_orls": [
+    378
+  ],
+  "mean_reversion_long": [
+    379
+  ],
+  "silver": [
+    379
+  ],
+  "setup_quality": [
+    380
+  ],
+  "stock_selection": [
+    380
+  ],
+  "leverage_risk": [
+    381
+  ],
+  "market_chop": [
+    381
+  ],
+  "earnings_setups": [
+    383
+  ],
+  "account_size_trading_style": [
+    383
+  ],
+  "stop_loss": [
+    384
+  ],
+  "market_stalking": [
+    385
+  ],
+  "sector_strength": [
+    386
+  ],
+  "laggards": [
+    387
+  ],
+  "fundamentals_vs_momentum": [
+    387
+  ],
+  "black_swan_trades": [
+    387
+  ],
+  "backside_trading": [
+    389
+  ],
+  "small_account_edge": [
+    389
+  ],
+  "halted_stocks": [
+    389
+  ],
+  "volatility_etfs": [
+    391
+  ],
+  "crypto_analysis": [
+    391
+  ],
+  "ipo_setups": [
+    393
+  ],
+  "etf_trading": [
+    395
+  ],
+  "small_cap_vs_large_cap": [
+    395
+  ],
+  "high_adr_selection": [
+    395
+  ],
+  "intraday_entries": [
+    396
+  ],
+  "fundamentals_vs_technicals": [
+    397
+  ],
+  "premarket_trading": [
+    397
+  ],
+  "setup_identification": [
+    397
+  ],
+  "chop_avoidance": [
+    399
+  ],
+  "trading_tools": [
+    399
+  ],
+  "recent_ipo_setups": [
+    400
+  ],
+  "market_vulnerability": [
+    401
+  ],
+  "parabolic_short_setup": [
+    401
+  ],
+  "uranium_etfs": [
+    401
+  ],
+  "bear_flag_recognition": [
+    401
+  ],
+  "index_weakness": [
+    401
+  ],
+  "position_sizing_psychology": [
+    401
+  ],
+  "weak_breakout_market": [
+    402
+  ],
+  "scanning_habits": [
+    402
+  ],
+  "parabolic_short_cei": [
+    402
+  ],
+  "triple_etf_shorts": [
+    402
+  ],
+  "swing_trader_patience": [
+    402
+  ],
+  "energy_trade": [
+    403
+  ],
+  "market_regime_poor_for_breakouts": [
+    403
+  ],
+  "position_sizing_regret": [
+    403
+  ],
+  "uranium_breakout": [
+    404
+  ],
+  "adr_and_account_size": [
+    404
+  ],
+  "portfolio_adr_optimization": [
+    404
+  ],
+  "china_education_bounce": [
+    404
+  ],
+  "iwm_range_resolution": [
+    404
+  ],
+  "growth_stock_breakouts": [
+    405
+  ],
+  "mean_reversion_setup": [
+    405
+  ],
+  "alternative_energy": [
+    405
+  ],
+  "sector_rotation_clean_energy": [
+    405
+  ],
+  "iwm_small_cap_breakout": [
+    406
+  ],
+  "institutional_ownership_indicator": [
+    406
+  ],
+  "rs_line_utility": [
+    406
+  ],
+  "parabolic_short_dats": [
+    406
+  ],
+  "year_end_bullish_outlook": [
+    406
+  ],
+  "stock_selection_focus": [
+    406
+  ],
+  "10day_surfing": [
+    406
+  ],
+  "swing_trading_patience": [
+    407
+  ],
+  "margin_management": [
+    407
+  ],
+  "holding_winners": [
+    407
+  ],
+  "earnings_risk_management": [
+    407
+  ],
+  "relative_weakness_selling": [
+    407
+  ],
+  "sector_leadership_selection": [
+    407
+  ],
+  "soros_quote_trading_frequency": [
+    407
+  ],
+  "biotech_gap_down_setup": [
+    408
+  ],
+  "biotech_data_calendar_risk": [
+    408
+  ],
+  "relative_weakness_in_btc_miners": [
+    408
+  ],
+  "adr_origin_story": [
+    408
+  ],
+  "mobile_trading": [
+    408
+  ],
+  "snap_wash_and_recovery": [
+    408
+  ],
+  "sector_knowledge_importance": [
+    409
+  ],
+  "leading_stock_selection": [
+    409
+  ],
+  "parabolic_short_timing": [
+    409
+  ],
+  "influencers_pradeep_zanger_oneil": [
+    409
+  ],
+  "atr_for_stops": [
+    409
+  ],
+  "swing_trading_best_times": [
+    409
+  ],
+  "earnings_and_binary_events": [
+    409
+  ],
+  "coin_entry_analysis": [
+    409
+  ],
+  "hut_5star_setup": [
+    409
+  ],
+  "episodic_pivot_dwac": [
+    410
+  ],
+  "hard_to_get_filled_on_winners": [
+    410
+  ],
+  "parabolic_short_hx": [
+    410
+  ],
+  "sell_rules_discipline": [
+    410
+  ],
+  "imagination_vs_discipline": [
+    410
+  ],
+  "crypto_miners_relative_weakness": [
+    410
+  ],
+  "laggard_identification": [
+    410
+  ],
+  "pull_weeds_water_flowers": [
+    410
+  ],
+  "market_opportunity": [
+    411
+  ],
+  "simplicity_in_trading": [
+    413
+  ],
+  "adr_criteria": [
+    414
+  ],
+  "stock_screening": [
+    414
+  ],
+  "clean_base_breakout": [
+    414
+  ],
+  "ep_quality_rating": [
+    415
+  ],
+  "biotech_ep": [
+    415
+  ],
+  "moving_average_analysis": [
+    415
+  ],
+  "short_timing": [
+    417
+  ],
+  "laggard_trading": [
+    417
+  ],
+  "chasing_laggards": [
+    417
+  ],
+  "uranium_sector": [
+    418
+  ],
+  "market_leader_vs_laggard": [
+    418
+  ],
+  "slippage_as_signal": [
+    418
+  ],
+  "base_breakout": [
+    418
+  ],
+  "study_and_research": [
+    419
+  ],
+  "moving_average_selection": [
+    419
+  ],
+  "negative_ep": [
+    419
+  ],
+  "ep_selection_criteria": [
+    419
+  ],
+  "ep_selection_mastery": [
+    420
+  ],
+  "backup_broker": [
+    420
+  ],
+  "sentiment_indicators": [
+    421
+  ],
+  "market_cycle": [
+    421
+  ],
+  "technical_analysis": [
+    421
+  ],
+  "reading_price_action": [
+    422
+  ],
+  "pullback_days": [
+    422
+  ],
+  "recent_ipos": [
+    422
+  ],
+  "biotech_trading": [
+    423
+  ],
+  "pullback_psychology": [
+    424
+  ],
+  "position_holding": [
+    424
+  ],
+  "momo_trading": [
+    424
+  ],
+  "end_of_year_rally": [
+    424
+  ],
+  "supply_and_demand": [
+    425
+  ],
+  "short_squeezes": [
+    425
+  ],
+  "price_action_vs_media": [
+    425
+  ],
+  "intraday_breakouts": [
+    425
+  ],
+  "parabolic_shorts": [
+    427
+  ],
+  "stop_placement": [
+    427
+  ],
+  "small_account_opportunities": [
+    428
+  ],
+  "float_vs_relative_volume": [
+    429
+  ],
+  "monthly_chart_breakouts": [
+    429
+  ],
+  "sector_leadership": [
+    429
+  ],
+  "narrow_market": [
+    430
+  ],
+  "fundamentals_vs_setups": [
+    430
+  ],
+  "bull_market_strategy": [
+    430
+  ],
+  "breakout_trading": [
+    431
+  ],
+  "earnings_breakouts": [
+    431
+  ],
+  "china_ev_stocks": [
+    431
+  ],
+  "bull_market_tops": [
+    431
+  ],
+  "covid_variant_impact": [
+    432
+  ],
+  "volatility_instruments": [
+    432
+  ],
+  "market_resilience": [
+    433
+  ],
+  "covid_variant": [
+    433
+  ],
+  "gap_fills": [
+    433
+  ],
+  "ev_stocks": [
+    434
+  ],
+  "small_cap_index": [
+    435
+  ],
+  "oil_and_energy_stocks": [
+    435
+  ],
+  "lithium_stocks": [
+    435
+  ],
+  "trendline_support": [
+    435
+  ],
+  "market_corrections": [
+    436
+  ],
+  "mean_reversion_longs": [
+    436
+  ],
+  "historical_performance": [
+    436
+  ],
+  "support_levels": [
+    436
+  ],
+  "washout_bounces": [
+    436
+  ],
+  "market_correction": [
+    437
+  ],
+  "bounce_setups": [
+    437
+  ],
+  "speculative_stocks": [
+    437
+  ],
+  "homebuilding_sector": [
+    437
+  ],
+  "arkk_decline": [
+    437
+  ]
+}

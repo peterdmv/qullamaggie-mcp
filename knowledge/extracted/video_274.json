@@ -1,0 +1,299 @@
+{
+  "video_id": 274,
+  "youtube_url": "https://www.youtube.com/watch?v=ldVGG5t4e14",
+  "topics": [
+    "TILRAY parabolic long",
+    "weed stocks third leg",
+    "GME decline continue",
+    "parabolic phase in portfolio",
+    "inflation and money supply",
+    "sector momentum",
+    "short selling mega caps",
+    "EMPH biotech ep",
+    "analyst price targets irrelevance"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "TILRAY",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Almost double from entry; biggest long trade ever at this point (~$5-6M); up 140% in 3 sessions plus prior 180%"
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Still holding; hopefully goes to $100; testing 20-day"
+    },
+    {
+      "ticker": "MARA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Crypto stock; opening range highs entry; going well"
+    },
+    {
+      "ticker": "RIOT",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Crypto stock; opening range highs entry"
+    },
+    {
+      "ticker": "GME",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Added to short since can't even bounce; bear flag below all MAs; heading to 50-day"
+    },
+    {
+      "ticker": "FCEL",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Fuel cell; up almost triple from entry; should have used 10-day trailing stop"
+    },
+    {
+      "ticker": "EMPH",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "Biotech with 21,000% gain in 4 years; triple digit EPS growth; potential EP on earnings; up 30,000% in ~3 years"
+    },
+    {
+      "ticker": "MSTR",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Going to $1000; relative strength vs bitcoin"
+    },
+    {
+      "ticker": "JKS",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Solar; tight flag getting tighter; reminds of DQ; big flag on weekly"
+    },
+    {
+      "ticker": "TAN",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Solar ETF; bought"
+    },
+    {
+      "ticker": "SCDG",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Solar; bought"
+    },
+    {
+      "ticker": "APHA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Weed stock; flagging; TILRAY merger target"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "High tight flag; barometer for speculation money"
+    },
+    {
+      "ticker": "TME",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "China music; potentially setting up"
+    },
+    {
+      "ticker": "DQ",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Up 53% since sold; should have trailed with 10-day"
+    },
+    {
+      "ticker": "LAC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Lithium; still holding; trailing with 20-day"
+    },
+    {
+      "ticker": "DRAFTKINGS",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Range break breakout; went flat after"
+    },
+    {
+      "ticker": "SNDL",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Weed stock; broke out from yesterday; now going"
+    },
+    {
+      "ticker": "IDEX",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Broke own cell rules, sold next day after EP; now more than double"
+    },
+    {
+      "ticker": "NVAX",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "Gapping down today; still potential for much higher"
+    },
+    {
+      "ticker": "3D_PRINTERS",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "SSYS, DDD starting to set up again like 2012-2013"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Setups trump opinions. Everyone has an opinion but learning a setup gives you an edge over all those people.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Generally recommend 20-day MA in this momentum bull market - you will trade less and less trading is better.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Analyst price targets are useless; analysts just follow the price. Focus on setups not analyst comments.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Financial media gives you zero edge for trading. The more you ignore it, the more money you make.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The less you listen to others, the more you focus on what's actually going on. That's where the money is.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When inflation increases money supply, it goes straight into risk assets (stocks, crypto, real estate).",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "This could be a once-in-a-generation market like 99-2000. Enjoy while it lasts but be careful.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For episodic pivots on small/micro caps: when the stock is up 30,000% in 3 years the expected move on the next EP is much smaller.",
+      "category": "entry",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "When you have multiple parabolic stocks in your portfolio at once, that is a sign to start sizing down.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Look for triple-digit earnings AND revenue growth stocks. These are the stocks that make the biggest moves.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Once you get over 50 million in your account, it becomes difficult to trade like before - liquidity is a constraint.",
+      "category": "position_sizing",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "flag_pattern",
+      "description": "TILRAY: first leg higher, second leg higher, now third leg - high tight flag with day 2-3 of third leg going parabolic",
+      "entry_criteria": "High tight flag break near 10 or 20-day MA; first leg was ideal entry",
+      "exit_criteria": "When in third leg going parabolic, take profits - risk/reward flips to short side",
+      "keywords": [
+        "weed stocks",
+        "third leg",
+        "parabolic",
+        "high tight flag",
+        "risk/reward flip"
+      ]
+    },
+    {
+      "setup_type": "episodic_pivot",
+      "description": "EMPH: stock that has had 21,000-30,000% gains over 3-4 years; earnings gap up with triple-digit EPS growth",
+      "entry_criteria": "Requires massive volume like first or second EP; on later EPs the fail rate is much higher",
+      "exit_criteria": "Trail with 20-day; be careful on extended stocks",
+      "keywords": [
+        "triple digit eps",
+        "revenue growth",
+        "biotech",
+        "long term trend"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "general",
+      "metric": "adr_percent",
+      "threshold": "5+%",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "relative_volume",
+      "threshold": "significantly above average",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "TILRAY",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Biggest long trade ever, ~$5-6M profit. First bought on early high tight flag. This is what you get if you buy early in a trend and use 10 or 20-day trailing stops."
+    },
+    {
+      "ticker": "FCEL",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win_sold_early",
+      "lesson": "Bought on technical breakout when it bounced off 20-day. Everyone else got excited much later. Should have used 10-day trailing stop. Now almost a triple from entry."
+    },
+    {
+      "ticker": "DQ",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win_sold_early",
+      "lesson": "Sold around $75. Now 53% higher. All I had to do was trail with the 10 or 20-day MA. I suck at following my own sell rules."
+    }
+  ],
+  "market_regime_notes": "Mid-February 2021. Market in target-rich environment. Weed stocks (TILRAY, APHA, SNDL, CRON) going parabolic. Crypto names (MSTR, MARA, RIOT, SI) in strong uptrend. Solar sector (TAN, SCDG, JKS) breaking out. Money supply increased 22% in 2020 alone - extreme stimulus driving asset prices. This is potentially once-in-a-generation bull market. Multiple parabolic stocks in portfolio at once = sign to start being more cautious.",
+  "key_quotes": [
+    "Setups trump opinions. When I shorted GME when it was down 82% and it was still an amazing short, that shows what setups do.",
+    "Analyst price targets are completely useless. Analysts just follow the price.",
+    "The less you listen to others, the more money you make. Focus on what the market is telling you.",
+    "This could be a once-in-a-generation market. Like 99-2000. Maybe 10-15-20-30 years before we see this again.",
+    "Financial media gives you zero edge for trading. Throw your TV out the window.",
+    "When you have multiple parabolic stocks in your portfolio at once, that is a sign to start sizing down defensively."
+  ],
+  "video_date": "2021-02-09",
+  "video_title": "Good margin calls vs bad margin calls",
+  "recap_num": 283
+}

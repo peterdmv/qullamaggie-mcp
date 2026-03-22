@@ -1,0 +1,387 @@
+{
+  "video_id": 101,
+  "youtube_url": "https://www.youtube.com/watch?v=BEAQXNtA5ok",
+  "topics": [
+    "portfolio_management",
+    "bear_flags_failing",
+    "fuel_cell_stocks",
+    "mean_reversion_shorts",
+    "breakout_market_regime",
+    "growth_stocks",
+    "cruise_lines",
+    "short_squeeze",
+    "margin_usage",
+    "homerun_trading"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "INO",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "50K shares located. Waiting for lower highs and VWAP rejection signs. Can go to 20 easily - easy to get chopped on front side. Will wait for mid/late day weakness. Shorted starter on opening range lows. Added on VWAP fail."
+    },
+    {
+      "ticker": "SPR",
+      "direction": "short",
+      "setup_type": "bear_flag",
+      "outcome": "stopped_out",
+      "notes": "Short from Friday. Free trade (stop below entry). Gapping up. Eventually stopped out for small profit - bear flag failed."
+    },
+    {
+      "ticker": "BA",
+      "direction": "short",
+      "setup_type": "bear_flag",
+      "outcome": "stopped_out",
+      "notes": "Free trade. Gapping up but not much. Eventually got stopped out right at open."
+    },
+    {
+      "ticker": "FCEL",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Up 30% from entry. Sold some in premarket. Straight up. Textbook flag break on weekly - up almost 40% from range break. First target high $2s."
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Not performing as well as BLDP. Set stop on it. Took out highs of day. Bought some more."
+    },
+    {
+      "ticker": "BLDP",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Stopped him out yesterday then gapped higher. Rebought."
+    },
+    {
+      "ticker": "XLE",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Keeps grinding higher. Nearing 20%+ gain from entry."
+    },
+    {
+      "ticker": "COUPE",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Bought. Tipping up. Took out highs. Not super excited - choppy name. Half sized. Later sold for break-even when market reversed."
+    },
+    {
+      "ticker": "TLRY",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Bought starter as it broke out of range. Needs big volume. Gapping up. Average 7.12-7.20. Selling 5% at a time every 50 cents. First target $9, second $10, third $11. Homerun trade. Free trade now."
+    },
+    {
+      "ticker": "CHK",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Gapping lower 15%. Used Friday's lows as stop. About quarter size left. Beast of a trade. Got halted - partial fill on sale. Then gapped down to 26 - equity worthless realization. Lost last shares."
+    },
+    {
+      "ticker": "W",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Up 400%+ in a month. Large cap. Watching for entry. Need red 60-minute candle or break of previous 60-minute candle. Shorted starter on opening range lows. Added on lows of yesterday's last candle. First target $100. Thinks 20-30% pullback coming. Up 500% - first time in history good short setup."
+    },
+    {
+      "ticker": "CCL",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Bought a bunch. Breaking out of bottom flag on 60-minute chart. Saudi 20% stake. Risk 40 cents to potentially make $8. Took out highs of day. Big position. Up ~100K on both CCL and RCL."
+    },
+    {
+      "ticker": "RCL",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Bought on 60-minute range break. Tight for two weeks. Previously looked like bear flag but resolved upside. Big position. Risk was 50K on it. Thinks just getting started."
+    },
+    {
+      "ticker": "LVGO",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Sold some. Gapping higher. Straight up since bought. Up 40%. Sold about 20%. Wouldn't be surprised if it makes a big move later this year."
+    },
+    {
+      "ticker": "SC",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "loss",
+      "notes": "Reminds him of ZM setup - surfing rising 10-day. Had feeling it could go to 200. But didn't have stop set - lost 10K extra because of no stop. Total loss 20K."
+    },
+    {
+      "ticker": "ETSY",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Shorted on weakness. Chased entry a bit. Extended name reversing."
+    },
+    {
+      "ticker": "NAT",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Tanker/shipping stock. Leading the sector. Looks like it wants to go to $10. Potential short later."
+    },
+    {
+      "ticker": "AMD",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Reporting tomorrow. Taken off watchlist - won't buy day before earnings."
+    },
+    {
+      "ticker": "SAVE",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Bought. Risk 80 cents to make $5. Airline."
+    },
+    {
+      "ticker": "ALK",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Better looking airline short than others but holding up. Thinking about buying."
+    },
+    {
+      "ticker": "SEDG",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Solar name. Strong. Looks very good."
+    },
+    {
+      "ticker": "MGM",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Looks like it wants to go to 50-day at least. Nice candle on 60-minute chart."
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Flagging. Could have big move either way when it breaks range. Potential short tomorrow if breaks $47 area."
+    },
+    {
+      "ticker": "VXRT",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Someone in chat bought the flag break weeks ago - up 100%. Great play."
+    },
+    {
+      "ticker": "CVNA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Intriguing. Up many hundreds of percent from lows. Like W, lots of shorts. Watching for short setup."
+    },
+    {
+      "ticker": "DKNG",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "May crack. Buy the rumor sell the news. Could go red."
+    },
+    {
+      "ticker": "NCLH",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Going higher. Hopes they double/triple for another short opportunity."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "There's no such thing as being stuck in a trade - just stop yourself out. No excuses.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Wait for lower highs and VWAP rejection before shorting a strong stock - easy to get chopped on the front side",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When bear flags start failing (not breaking down), they're morphing into bull flags - adjust your bias",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't buy a stock the day before earnings - take it off watchlist if earnings are within a day",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For a mean reversion short on the 60-minute chart, wait for red 60-minute candle or a break of the previous 60-minute candle lows",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "ALWAYS set stops - not having a stop cost 10K on SC. Missing a stop is unacceptable sloppiness.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When using margin, don't go from zero positions to margin in one day or even one week - it takes many weeks or months to build a portfolio on margin",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Sell 5% of position at a time every 50 cents or $1 up to keep exposure while locking in profits on homerun trades",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When you see trash/beaten-down stocks rallying after a prolonged market rally, it's usually a sign of a late-stage rally - rug pull may be coming",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Risk 40 cents to make $8 - that's 20:1 risk/reward on a cruise line breaking out of a bottom flag",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For the 60-minute chart, look for stocks that have recently made big moves, then look for tight ranges, and buy/sell the range break",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The big money is in homeruns - there's no money in scalping. Catching a big move with size is where the big money is. But homeruns come infrequently.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Experience gives you gut feeling about market reversals - when everything goes straight up including trash stocks, it doesn't feel right. Size down on mediocre positions.",
+      "category": "psychology",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "When declining volume accompanies a flag pattern, it's bullish. Low volume is bullish in general - the whole bull market of the past 10 years has been mostly on low volume.",
+      "category": "screening",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "flag_pattern",
+      "description": "Bottom flag on 60-minute chart. Cruise lines (CCL, RCL) that were in tight ranges for two weeks that initially looked like bear flags but resolved upside.",
+      "entry_criteria": "Buy the range break on 60-minute chart once it resolves upside. Risk the distance to recent lows (e.g., 40 cents).",
+      "exit_criteria": "Hold for retest of previous highs. Could be 30-50% movers.",
+      "keywords": [
+        "bottom_flag",
+        "60_minute",
+        "cruise_lines",
+        "tight_range",
+        "range_break"
+      ]
+    },
+    {
+      "setup_type": "parabolic_short",
+      "description": "Stock up 400-500% in a month (like W). Large cap with heavy short interest. Wait for backside. Use 60-minute chart.",
+      "entry_criteria": "Wait for red 60-minute candle. Short the break of previous 60-minute candle lows. Don't short front side.",
+      "exit_criteria": "First target at round number (e.g., $100 on W). Expect 20-30% pullback.",
+      "keywords": [
+        "parabolic",
+        "short_squeeze",
+        "500_percent",
+        "60_minute",
+        "backside",
+        "red_candle"
+      ]
+    },
+    {
+      "setup_type": "breakout",
+      "description": "Textbook breakout from flag. Fuel cell stock (FCEL) with higher lows for two months, then range break on weekly chart. Stock up 40% from break. No overhead resistance.",
+      "entry_criteria": "Buy the range break. Higher lows for weeks/months prior. Declining volume in the flag.",
+      "exit_criteria": "Trail stop. Moving stop through price and through time. First target at prior resistance.",
+      "keywords": [
+        "textbook",
+        "range_break",
+        "higher_lows",
+        "weekly",
+        "declining_volume",
+        "no_resistance"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "flag_pattern",
+      "metric": "days_in_base",
+      "threshold": "14",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "parabolic_short",
+      "metric": "daily_move_percent",
+      "threshold": "400",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "FCEL",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Textbook flag break on weekly chart. Higher lows for two months. No overhead resistance. Up almost 40% from range break. Can't get more textbook than this. Moving stop through price and time."
+    },
+    {
+      "ticker": "TLRY",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Bought the range break with size. Average 7.12-7.20. Selling 5% every 50 cents. Multiple targets: $9, $10, $11. Homerun trade. Previous 200% trade on the same stock. Free trade once stop is above entry."
+    },
+    {
+      "ticker": "CCL",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Bottom flag break on 60-minute chart. Saudi 20% stake as catalyst. Risk 40 cents to make $8 (20:1 R/R). Former bear flag that morphed into bull flag. Up 100K combined with RCL."
+    },
+    {
+      "ticker": "SC",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Lost 20K, of which 10K was preventable by having a proper stop set. Not having a stop on a position is unacceptable - cost an extra 10K in unnecessary losses."
+    },
+    {
+      "ticker": "W",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "still_holding",
+      "lesson": "Up 500% in a month, first time in its history it has a good short setup. Wait for backside, use 60-minute chart red candles. Shorted on opening range lows and added on break of previous day's last candle lows. Target $100."
+    }
+  ],
+  "market_regime_notes": "Exciting market environment where breakouts are starting to work again. Low volatility bullish grind is the best environment for making money. Can have many positions and use margin. Best markets: Oct-Nov last year, Feb this year, early May 2019, Nov 2016-Jan 2018. Bear flags failing across many sectors. Beaten-down and bankrupt stocks starting to rally hard - usually a sign of late-stage rally. But right now lots of buying pressure. Have a diversified portfolio with longs and shorts, letting market dictate.",
+  "key_quotes": [
+    "There's no such thing as stuck in a trade - why don't you just stop yourself out?",
+    "It doesn't get better than this - super textbook. I'm excited we got back in a market environment where breakouts are working.",
+    "The big money's in homeruns - there's no money in scalping. It's in catching a big move and size.",
+    "I'm excited like you know it's just my favorite type of market - low volatility bullish grinds. That's where most of my money is made.",
+    "When you see trash starting to rally after a prolonged market rally, it's usually not a great sign.",
+    "When I had a smaller account I consistently risked one to two percent per trade. Nowadays I rarely risk more than half a percent."
+  ],
+  "video_date": "2020-04-27",
+  "video_title": "Beaten down names 50-100% upside",
+  "recap_num": 108
+}

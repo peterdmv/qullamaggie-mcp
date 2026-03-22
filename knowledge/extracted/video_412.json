@@ -1,0 +1,180 @@
+{
+  "video_id": 412,
+  "video_date": "2021-10-25",
+  "video_title": "You gotta be so fast",
+  "recap_num": 395,
+  "source": "fewmoredays.io",
+  "youtube_url": null,
+  "topics": [
+    "episodic_pivot",
+    "parabolic_short",
+    "flag_pattern",
+    "breakout",
+    "portfolio_management",
+    "market_regime"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "BE",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "win",
+      "notes": "Breaking a range on daily; on weekly hitting 50-weekly; on monthly hitting 10-monthly. High volume ~15M shares. Bought on dip when it reclaimed vwap after missing ORHs. Now above 200-day, 50-weekly, and 10-monthly — all confirming signals."
+    },
+    {
+      "ticker": "DWAC",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "stopped_out",
+      "notes": "Short biased, needed low risk entry. Building HLs on 60-min. Said 'a few seconds of lack of reaction time cost me millions' — had to be extremely fast on entries. Bouncing back toward VWAP/low 100s."
+    },
+    {
+      "ticker": "PHUN",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "watching",
+      "notes": "Still up 600% even after big fade. Bounced exactly where it should have — confirming the setup. Missed shares that were restricted by broker after borrowing."
+    },
+    {
+      "ticker": "MARK",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "stopped_out",
+      "notes": "Needed low risk entry. Missed — Wedbush restricted shares after he borrowed them, a major frustration with that broker."
+    },
+    {
+      "ticker": "GUSH",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Bought breakout."
+    },
+    {
+      "ticker": "TAN",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "watching",
+      "notes": "Big flag on monthly, been going sideways essentially almost a year. Could be interesting later in the week or next week."
+    },
+    {
+      "ticker": "KROS",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "Kinda good but the stock trades weird."
+    },
+    {
+      "ticker": "HX",
+      "direction": "watching",
+      "setup_type": "mean_reversion",
+      "outcome": "watching",
+      "notes": "Now down 70% from entry. Could be interesting as a mean reversion play soon."
+    },
+    {
+      "ticker": "DVAX",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "watching",
+      "notes": "Wicked off the 50-day — powerful signal. Would prefer a tighter setup."
+    },
+    {
+      "ticker": "TWLO",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "watching",
+      "notes": "Weekly looks good, building HLs for over a year, nice range. If it gaps up over the range with high volume on earnings, similar to the base it had the prior year. Exactly the type of earnings EP setup to watch for."
+    },
+    {
+      "ticker": "BKKT",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "watching",
+      "notes": "Described as a tertiary sympathy play in the DWAC chain: DWAC primary → PHUN/CRTD secondary → BKKT and others tertiary. 'Digging into the gutter to find these things.'"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "To confirm an EP entry, look for the stock to be above the 200-day MA, 50-weekly MA, and 10-monthly MA simultaneously — triple timeframe confirmation.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When you miss ORHs, buy on the dip when the stock reclaims VWAP — that's an acceptable alternative entry.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "In momo markets, having 19-30 positions happens naturally as you accumulate partials over several weeks of bullrun — size down some, buy new setups, and rotate money.",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a bullrun produces 30 positions in your portfolio, that is typically a signal of a short-term top — use it as a warning indicator.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Avoid brokers that restrict short shares after borrowing — use brokers with reliable locate systems (e.g., avoid Wedbush for short borrows).",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On extreme momo sympathy plays, recognize the cascade: primary play → secondary plays → tertiary plays. Tertiary plays are lowest quality and highest risk.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Focus on setups — you need an edge in this game; avoid trading random stocks with no clear setup.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For earnings EP: look for the setup to be similar to the prior year's base when it broke out on earnings — gap up out of range on very high volume.",
+      "category": "entry",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "episodic_pivot",
+      "description": "Stock breaking a range on daily, hitting 50-weekly and 10-monthly simultaneously, on high volume with a catalyst (contract, earnings, news).",
+      "entry_criteria": "Buy at ORHs or on dip when price reclaims VWAP. Confirm above 200-day, 50-weekly, and 10-monthly.",
+      "exit_criteria": "Not explicitly stated.",
+      "keywords": ["200day", "50weekly", "10monthly", "volume", "range_break", "vwap_reclaim"]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "volume",
+      "threshold": "~15M shares on a stock with lower avg daily volume",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "BE",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Missed ORHs due to many things happening simultaneously but bought on dip when it reclaimed VWAP — acceptable alternative entry. Stock confirmed above all major MAs across three timeframes."
+    },
+    {
+      "ticker": "MARK",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "stopped_out",
+      "lesson": "Broker (Wedbush) restricted short shares after he borrowed them — technical/broker issues are a real cost. Having a backup broker matters."
+    }
+  ],
+  "market_regime_notes": "Still in the DWAC/momo aftermath in late October 2021. Multiple sympathy plays cascading from primary to tertiary. Clean energy (QCLN, TAN) setting up on weekly/monthly. Running 4/4 on trades at time of recording — classic bullrun with partials accumulating across many positions. Noted that many laggards were getting pumped as the momo spread outward.",
+  "key_quotes": [
+    "A few seconds of lack of reaction time cost me millions.",
+    "These are the worst type of trading halts — it feels like you're gambling because you have so little control over your entries and exits.",
+    "PHUN bouncing exactly where it should have bounced — very good.",
+    "They're just digging into the gutter to find these things (on tertiary sympathy plays).",
+    "When you have a multi-month bull run that's when I can end up with like 30 positions and that's usually a short-term top.",
+    "Focus on setups — if you wanna make it in this game you need an edge."
+  ]
+}

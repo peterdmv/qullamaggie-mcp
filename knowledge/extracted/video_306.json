@@ -1,0 +1,315 @@
+{
+  "video_id": 306,
+  "youtube_url": "https://www.youtube.com/watch?v=xoxsJrn7UPM&t=2975s",
+  "topics": [
+    "live trading stream",
+    "shorting NFT parabolics",
+    "long vs short in same sector",
+    "semiconductor relative strength",
+    "high tide flag teaching",
+    "drawdowns",
+    "market regime choppy",
+    "NASDAQ flag analysis",
+    "stop management"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "TCAT",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Shorted; added midday when it reclaimed VWAP then failed; target sub-40; down a lot from entry"
+    },
+    {
+      "ticker": "ZKIN",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "stopped_out",
+      "notes": "NFT play, stopped out again; hate this stock"
+    },
+    {
+      "ticker": "HOFV",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "still_holding",
+      "notes": "NFT play, working nicely"
+    },
+    {
+      "ticker": "DLPN",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "stopped_out",
+      "notes": "Shorted, stopped out on intraday spike; location was hard to borrow; NFT play going parabolic"
+    },
+    {
+      "ticker": "AMAT",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "stopped_out",
+      "notes": "Got stopped out; incredible setup but hard market; re-bought to full size later — too good to ignore"
+    },
+    {
+      "ticker": "LRCX",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "stopped_out",
+      "notes": "Got stopped out; gapped up to new highs next day — frustrating"
+    },
+    {
+      "ticker": "FLGT",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "5-star setup; fastest growing stock in US market; surfing 50-day relentlessly; but choppy market"
+    },
+    {
+      "ticker": "NIO",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Short, building lower highs"
+    },
+    {
+      "ticker": "ARK ETFs",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Multiple ARK ETFs shorted (ARKK, TQQQ, SOXS)"
+    },
+    {
+      "ticker": "TESLA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "In short basket"
+    },
+    {
+      "ticker": "TQQQ",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "In short basket"
+    },
+    {
+      "ticker": "BAIDU",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Inside of range, watching for short; still inside range"
+    },
+    {
+      "ticker": "ROKU",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Weak but passed on short"
+    },
+    {
+      "ticker": "SNAP",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Beautiful bear flag on 60 min, breakdown candidate"
+    },
+    {
+      "ticker": "W",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "stopped_out",
+      "notes": "Got stopped out, then reversed and went higher — incredibly frustrating"
+    },
+    {
+      "ticker": "MARA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Crypto miner, potentially setting up for next week"
+    },
+    {
+      "ticker": "RIOT",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Crypto miner, building nice flag"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Flagging, building higher lows; previously stopped out"
+    },
+    {
+      "ticker": "SC",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Beautiful tight days before breakdown; strong setup"
+    },
+    {
+      "ticker": "VIACOM",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "DISC/VIAC — sector pulling back; had a 5-star setup previously"
+    },
+    {
+      "ticker": "NFLX",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Not a great trading stock anymore — all over the place"
+    },
+    {
+      "ticker": "PINTEREST",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Looks good, setting up"
+    },
+    {
+      "ticker": "NVIDIA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Setting up nicely in weekly, big flag"
+    },
+    {
+      "ticker": "AESC",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Esports/NFT adjacent; grinder type, long"
+    },
+    {
+      "ticker": "MU",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Holding 50-day building higher lows; chip shortage thesis"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "You can be long AND short stocks in the same sector simultaneously — they have different setups and don't move tick-for-tick",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "In a sector, one stock runs first then others run, the first takes a breather; that's how momentum works within sectors",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When you get stopped out of many stocks in a compressed time period, it's called a hard penny market — not an easy dollar market",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Even in a choppy market with many shakeouts, there will be at least 2-3 decent bull runs per year — every year, even bear market years",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The best times for breakout swing traders are when both 10 and 20-day MAs are strongly trending higher and 10 is above 20",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Drawdowns are a normal part of trading; when you realize that, you will be fine. New traders panic during drawdowns because they don't know if they'll ever make money again.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "I'm in a 2-3% drawdown from highs — went from up 130% on year to up 100-90% — still good but in a drawdown",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "I will be a lot more aggressive when the Nasdaq starts actually breaking out of its flag — then we'll have breakouts in individual names too",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The stocks in the most momentum and highest ADR in a sector are the ones that will make the biggest moves",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For parabolic shorts: day 2 of second leg is ideal entry; each sideways period resets the count",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You should never have your stop more than the average daily range — aim for stops of a quarter to half the ATR most of the time",
+      "category": "risk_management",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "parabolic_short",
+      "description": "Stock up enormous % on pure hype with no fundamental reason — company even said they don't know why stock is up. Setup counting method: count legs. First leg higher, sideways, second leg higher. Enter short on day 2 of second leg. If third leg, enter on day 2 or 3. Depends on size of move and news story. GME and TCAT used as examples — identical patterns.",
+      "entry_criteria": "Day 2 of second leg higher (after sideways reset); VWAP failure adds to entry; or add at midday VWAP rejection on existing position",
+      "exit_criteria": "Trail with intraday MAs; cover at target (sub-40 for TCAT from 60+); or cover on close if closing strong",
+      "keywords": [
+        "count the days",
+        "second leg",
+        "vwap failure",
+        "lower highs",
+        "hype no news",
+        "company confused about own stock"
+      ]
+    },
+    {
+      "setup_type": "flag_pattern",
+      "description": "FLGT example — 5-star setup; fastest growing stock in US market; relentlessly surfing 50-day; super tight range. In a better market would easily triple from this setup.",
+      "entry_criteria": "Breakout of tight range; had already tripled on previous 4-month flag breakout in same year",
+      "exit_criteria": "Trail with 10 or 20-day",
+      "keywords": [
+        "5 star",
+        "fastest growing",
+        "surfing 50-day",
+        "relentless",
+        "tight range"
+      ]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "TCAT",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Shorted TCAT (long ZKIN simultaneously in same sector) because they had different setups — TCAT parabolic short, ZKIN flagging. TCAT went down a lot, ZKIN went to new highs. You can trade both directions in same sector based on setups."
+    },
+    {
+      "ticker": "FLGT",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "4 months ago this was a 5-star setup that tripled — same setup is here again but market is choppy so it may not work as well. In a good market, 5-star setups from the fastest growing companies go 2-3x."
+    },
+    {
+      "ticker": "W",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Got stopped out, reversed and went much higher — this is the most frustrating part of trading; happens repeatedly in compressed time. This is just how it goes sometimes. The market is an innovative thief."
+    }
+  ],
+  "market_regime_notes": "Chop shop market. Nasdaq flagging in a big flag — ideally one more flush but may not get it. Went from up 130% on year to up ~100% — in a real drawdown but sees multiple bull runs ahead this year. Every year, even worst bear market years, usually has 3-4 bull runs. Semiconductors are standout sector — AMAT/LRCX showing strongest relative strength. Being net short but seeing some things bounce. Planning to flip aggressively long when Nasdaq breaks out of its flag pattern.",
+  "key_quotes": [
+    "The market is the most innovative thief ever — it's gonna take your money. Gotta protect it.",
+    "The best times for breakout traders — when both 10 and 20-day MAs are strongly trending higher and 10 is above 20.",
+    "The market will find a way to take your money. Gotta protect it.",
+    "In a choppy market I get stopped out and then it reverses — this is what the market does to most short-term traders and a lot of them will go broke.",
+    "Drawdowns are a normal part of the market — once you realize it's just a normal part, you'll be fine.",
+    "There will be at least 2-3 more nice bull runs this year because even worst bear market years usually have 3-4 decent bull runs.",
+    "The stocks with the most momentum and highest ADR in a sector are the ones that'll make the biggest moves."
+  ],
+  "video_date": "2021-03-24",
+  "video_title": "Chop chop chop. NFT only game in town",
+  "recap_num": 312
+}

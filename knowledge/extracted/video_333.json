@@ -1,0 +1,145 @@
+{
+  "video_id": 333,
+  "youtube_url": "https://www.youtube.com/watch?v=z6BwSblrVE8",
+  "topics": [
+    "live trading session",
+    "OTC stock trading",
+    "day trading setup",
+    "micro cap EP",
+    "crypto markets"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "ETHG",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Sold two days ago near lows - now more than doubled from sale price"
+    },
+    {
+      "ticker": "CTCG",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "OTC stock had big day Friday (hit 52, caller predicted 50), now unwinding"
+    },
+    {
+      "ticker": "TNA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Small caps firming up, thinking about adding, still at quarter size"
+    },
+    {
+      "ticker": "TMST",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Steel name, not a good setup right now"
+    },
+    {
+      "ticker": "TTD",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Software name completely breaking down"
+    },
+    {
+      "ticker": "NUE",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Steel name getting extended"
+    },
+    {
+      "ticker": "FCX",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Copper name getting extended"
+    },
+    {
+      "ticker": "BTFV",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "Perfect EP last week for micro cap traders - had big numbers, if had small account would have traded it"
+    },
+    {
+      "ticker": "BMTX",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Big move, big retracement, 3-day bounce - potential meaner version back to 10 or 20-day"
+    },
+    {
+      "ticker": "RHE",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "On hourly looks like it wants to go way higher, flagging"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "When micro cap OTC stocks lose the 20-day they are done - don't trade them unless new pump comes",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For OTC parabolic stocks: after big move and retracement, 3-day bounce could be entry for meaner version play back to 10 or 20-day",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Commodity names getting extended after big runs from 1-3 weeks - need sideways time",
+      "category": "market_regime",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Slippage matters more in slow markets - use price alerts and manual exits more than stop-market orders",
+      "category": "exit",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "other",
+      "description": "Mean reversion play on parabolic OTC stock - after 3-day bounce following big decline, short back toward moving averages",
+      "entry_criteria": "After big parabolic move and sharp decline, wait for 2-3 day bounce into declining 10 or 20-day",
+      "exit_criteria": "Cover when bounce exhausts or stock resumes decline",
+      "keywords": [
+        "meaner version",
+        "bounce",
+        "3-day",
+        "declining moving average",
+        "OTC"
+      ]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "ETHG",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Sold near lows then it more than doubled - exiting too early on silver/crypto related ETFs"
+    },
+    {
+      "ticker": "BTFV",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "Micro cap EP with big numbers - perfect EP setup but too thin for large account; small account players have huge edge in these"
+    }
+  ],
+  "market_regime_notes": "Commodities getting extended. Technology names breaking down (TTD). Crypto markets weak. Bitcoin showing relative weakness vs Ethereum. A few micro cap opportunities but broader market slow.",
+  "key_quotes": [
+    "When these micro caps they lose the 20 they're done - don't even think about them",
+    "Slippage in a slow market - it kind of hurts a bit more, makes you think more"
+  ],
+  "video_date": "2021-05-10",
+  "video_title": "ETF insight",
+  "recap_num": 341
+}

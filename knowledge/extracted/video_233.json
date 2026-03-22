@@ -1,0 +1,246 @@
+{
+  "video_id": 233,
+  "youtube_url": "https://www.youtube.com/watch?v=_hA8y2WiujU",
+  "topics": [
+    "LASER parabolic short",
+    "QS hype trade",
+    "IB platform outage",
+    "SNOW parabolic short setup",
+    "THCB SPAC",
+    "sizing decisions"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "LASE",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "100k locates from pre-market; failing at VWAP repeatedly; up 352% - goal to make $1M; adding 50k more shares; eventually close to 500k shares shorted"
+    },
+    {
+      "ticker": "QS",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "win",
+      "notes": "Quantum scape presentation day; stopped out of half on Friday, rebought; strong hype, could go to 100+; low float, hot sector; long from mid-40s"
+    },
+    {
+      "ticker": "SNOW",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Ultra liquid; going parabolic; will set up like PLTR; planning full size; very ridiculously valued at 200 times sales"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "8,500 shares; expected run into S&P 500 inclusion"
+    },
+    {
+      "ticker": "THCB",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "stopped_out",
+      "notes": "50k shares at 12.50, stopped out at open next day; rebought 20k from 14s as chase in IB"
+    },
+    {
+      "ticker": "SPE",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Up 55% in 4-5 sessions; stopped out of starter, then got better entry"
+    },
+    {
+      "ticker": "KOOPA",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Watching 20-day as support; if loses 50-day will sell"
+    },
+    {
+      "ticker": "DQ",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Solar name going straight up from entry; used 20-day as trailing stop"
+    },
+    {
+      "ticker": "MARA",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Stop placed; showing relative weakness vs RIOT"
+    },
+    {
+      "ticker": "RIOT",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Stronger than MARA"
+    },
+    {
+      "ticker": "PLTR",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "On VWAP; ultra liquid could have done 200k shares"
+    },
+    {
+      "ticker": "IIPR",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Very good setup, triggering"
+    },
+    {
+      "ticker": "SQ",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Flagging, if goes sideways one more day with 20-day catching up will be solid"
+    },
+    {
+      "ticker": "PINTEREST",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Bought breakout, failed; market already extended - breakouts work better when market has been going sideways"
+    },
+    {
+      "ticker": "FUBO",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Long from $32, SPAC EV sector"
+    },
+    {
+      "ticker": "CRSR",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Watching, found support on 20-day"
+    },
+    {
+      "ticker": "NVDA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Alert set, watching breakout"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "High-tight flag building"
+    },
+    {
+      "ticker": "FASTLY",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Options going well, stock building flag"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Breakout setups work better when the market has been going sideways or down for a while - not when the market has already gone straight up for weeks",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Use the previous day's low as the initial stop after a breakout entry",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Get locates early on hard-to-borrow stocks to get cheaper rates",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When IB or primary broker is down, can hedge a long position by shorting in alternate account",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Never have 100% of account in one broker - always split between two or more",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When chasing a position (buying higher than ideal entry), use smaller size",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If you have too many small positions that are irrelevant, clean them up - not meaningful enough to track",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When adding to parabolic shorts: don't add while the stock is still showing strength - wait for a clear rejection",
+      "category": "entry",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "parabolic_short",
+      "description": "LASER: variant of parabolic short setup. Stock up 350%+ in 4-5 days. Short on VWAP failures. First support at 10-day (~30% lower), second at 20-day (~additional 20%+).",
+      "entry_criteria": "VWAP failures, opening range lows; stock already up 200%+ in short time; clear rejection at VWAP",
+      "exit_criteria": "Cover toward 10-day moving average (first target), 20-day (second target)",
+      "keywords": [
+        "parabolic",
+        "VWAP failure",
+        "backside",
+        "first support 10-day"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "parabolic_short",
+      "metric": "daily_move_percent",
+      "threshold": "300-400%+ in 4-5 days",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "LASE",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "100k+ locates secured early. VWAP failures key indicator. At peak had almost 500k shares short. Goal $1M+ profit. First stop at 10-day (~30-35% lower), second at 20-day."
+    },
+    {
+      "ticker": "THCB",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "50k shares at 12.50, stopped out at open next day - could not blame single seller of 319k shares. Re-bought chase position of 20k at 14s. Lesson: stops are stops, follow them."
+    },
+    {
+      "ticker": "PINTEREST",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Bought breakout in extended market - breakouts work better when market has been going sideways/down, not when already straight up for weeks. This is why setups fail."
+    }
+  ],
+  "market_regime_notes": "Late 2020 bull market. EV, SPAC, battery, crypto mania. IB platform outage for first time in 5+ years. Market experiencing frothy speculation. Breakouts in extended market tend to fail. Mean reversion shorts on parabolic names are the best setups right now.",
+  "key_quotes": [
+    "These breakout setups work better when the market has been going sideways or down for a while - not when the market has already gone straight up",
+    "SNOW - I think once this market stops going up, speculation money leaves, I think SNOW could be a long-term short at 200 times sales",
+    "Never have 100% of your account in one place - always have at least two brokers",
+    "If IB goes down you can hedge a long by shorting in your other account",
+    "Get locates early on hard to borrow stocks to get cheaper rates"
+  ],
+  "video_date": "2020-12-08",
+  "video_title": "Will QuantumScape $QS change the world",
+  "recap_num": 243
+}

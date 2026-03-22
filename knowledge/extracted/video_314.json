@@ -1,0 +1,351 @@
+{
+  "video_id": 314,
+  "youtube_url": "https://www.youtube.com/watch?v=YtfUYtajbrw&t=6361s",
+  "topics": [
+    "live trading",
+    "earnings season anticipation",
+    "day trading vs swing trading scalability debate",
+    "position sizing philosophy",
+    "market regime analysis",
+    "individual stock setups",
+    "growth stock analysis",
+    "position management"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "PLL",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "surfing 50-day nicely; not sure if ready yet; lithium sector"
+    },
+    {
+      "ticker": "SHOPIFY",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "breaking out on weekly; did buy on this day when took out highs"
+    },
+    {
+      "ticker": "MU",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "beautiful setup; building higher lows; took out opening range highs intraday but stopped out same day"
+    },
+    {
+      "ticker": "GME",
+      "direction": "long",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "parabolic short, channel breakout, and flag breakout; best trading stock this year; possibly 1/3 to 1/2 of all profits"
+    },
+    {
+      "ticker": "TESLA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "best trading stock of 2020; channel breakouts; flag breakouts; setting up again with triangle on weekly"
+    },
+    {
+      "ticker": "UPST",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "still_holding",
+      "notes": "trailing with 50-day; small position giving more room"
+    },
+    {
+      "ticker": "W",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "beautiful flag; building higher lows since March to August last year; could go to 500+"
+    },
+    {
+      "ticker": "CARVANA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "similar setup to Wayfair; made big move then digesting; building higher lows"
+    },
+    {
+      "ticker": "FUTU",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "bought like last week; more momentum and more liquid than TIGR; likes both"
+    },
+    {
+      "ticker": "TIGR",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "setting up nicely; building higher lows since bouncing off 100-day"
+    },
+    {
+      "ticker": "AIRBNB",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "starting to set up; recent IPO; building higher lows"
+    },
+    {
+      "ticker": "FIVERR",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "interesting; likes the company and stock; surfing 150-day"
+    },
+    {
+      "ticker": "RBLX",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "recent IPO; 50k-80k shares bought; building higher lows; not super liquid so couldn't do more"
+    },
+    {
+      "ticker": "SNDL",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "bloated shitty stock; looks like constant selling not accumulation"
+    },
+    {
+      "ticker": "CGC",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "breaking down; pot name; no setup"
+    },
+    {
+      "ticker": "APHA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "breaking down; decent setup previously now breaking down"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "keeping third position; Bitcoin holding its range building higher lows"
+    },
+    {
+      "ticker": "NVCR",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "big earnings; been going up years; mentioned as example of finding setups"
+    },
+    {
+      "ticker": "XOP",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "oil gas ETF; high tight flag breakout; got stopped out but made big move"
+    },
+    {
+      "ticker": "CME",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "eight digit day on it; big winner"
+    },
+    {
+      "ticker": "FCX",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "got stopped out; finding support on rising 50-day again"
+    },
+    {
+      "ticker": "TWTR",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "bought 2 days ago; working fairly well"
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "in few weeks could have setup"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "setting up with triangle on weekly; similar to earlier base; potential great setup next week"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "The best all my best trades on the long side are on stocks that had already doubled or tripled in the past few months; best shorts were also already strong stocks going parabolic",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "I've never in my trading career been this inactive - working on being inactive and waiting for perfect opportunities because that's where the big money is",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Only need a couple of perfect opportunities per quarter - doesn't make sense to do mediocre setups 90% of the time",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "My big money comes from: EPs (earnings gap up over multi-month/year ranges), high tight flags of different types, channel breakouts",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Day trading is for people with small accounts and for cash flow; not scalable above millions/tens of millions; swing and position trading are much more scalable",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Most of your big money as a swing trader comes when the market takes out multi-month range to upside or comes out of multi-month correction",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Darvas's genius - a stock that's gonna go up 1000% has to double first; he built trading methodology around that concept",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Always expect a possible market pullback when you turn on your computer - that's why it's so important to have an exit strategy on all trades",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When in a good market with better setups available, cut positions that aren't performing and rotate into better setups",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Short-term swing trading (3-5 day) is better than longer-term swing trading for compounding because returns are more linear",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "In bear markets: stock keeps finding resistance at declining 10 and 20-day on daily chart - the opposite of uptrend behavior",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Most leading stocks bottom before the major indices",
+      "category": "market_regime",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "episodic_pivot",
+      "description": "Earnings gap up over multi-month or multi-year range with big volume; the stock that had already been building higher lows gaps up on strong earnings and breaks out",
+      "entry_criteria": "Gap up 10%+ on earnings day, big volume, take out opening range highs; earnings must be a big surprise",
+      "exit_criteria": "Trail with moving averages; sell partial after 3-5 days",
+      "keywords": [
+        "EP",
+        "earnings gap",
+        "multi-month range",
+        "big volume",
+        "earnings pivot"
+      ]
+    },
+    {
+      "setup_type": "flag_pattern",
+      "description": "High tight flag - stock already doubled or tripled, then goes sideways building higher lows in a tight flag",
+      "entry_criteria": "Buy breakout when stock takes out the flag's upper boundary with volume",
+      "exit_criteria": "Trail with 10 or 20-day MA",
+      "keywords": [
+        "high tight flag",
+        "channel breakout",
+        "higher lows",
+        "already doubled tripled"
+      ]
+    },
+    {
+      "setup_type": "parabolic_short",
+      "description": "Parabolic short - stock that has gone parabolic, perfect entry on the short side when it starts to break down",
+      "entry_criteria": "Short when stock breaks key support after parabolic move",
+      "exit_criteria": "Cover on reversal or at target",
+      "keywords": [
+        "parabolic",
+        "short",
+        "breakdown",
+        "extended"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "daily_move_percent",
+      "threshold": "10%",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "general",
+      "metric": "adr_percent",
+      "threshold": "5%+",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "GME",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Best trading stock of this year; parabolic short, then channel breakout, then flag breakout - three major setups in one stock; possibly 1/3 to 1/2 of total profits"
+    },
+    {
+      "ticker": "TESLA",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Best trading stock of 2020; went up 90%+ in one move; catching channel breakouts and flag breakouts on mega caps can yield millions; best trading stock not even close"
+    },
+    {
+      "ticker": "XOP",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "High tight flag breakout in oil/gas ETF; got stopped out but the setup was correct - sometimes setups fail"
+    },
+    {
+      "ticker": "CME",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Eight digit day; shows how big positions in the right setup can produce outsized returns"
+    },
+    {
+      "ticker": "MU",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Stopped out same day; MU was never a great setup to begin with - used too tight a stop on not-fast-moving stock"
+    }
+  ],
+  "market_regime_notes": "Not a great market for breakouts currently - semiconductors still leading but weakening. Reopening and airline trades very weak. Earnings season starting in couple weeks - anticipating big opportunity. A lot of stocks still need base building. The 10-day and 20-day moving averages: when 10-day above 20-day and both rising, good conditions for long breakouts. When 10-day below 20-day, don't buy breakouts. Currently in cautious mode with very few trades (2 trades in 3 days - unprecedented inactivity).",
+  "key_quotes": [
+    "I know what type of stocks where my big money comes from - EPs, high tied flags, channel breakouts, all on stocks that had already doubled or tripled",
+    "Day trading is for people with small accounts; it's not scalable - you're not going to make 300% a year on a 50 million dollar account day trading",
+    "Darvas's genius - a stock that's gonna go up 1000% has to double first; he built the trading methodology around that concept",
+    "Always expect a possible market pullback every morning you turn on your computer",
+    "The best time to buy is after multi-month corrections or when the market takes out the multi-month range to the upside",
+    "I've never in my trading career been this inactive - I'm actively working on being inactive",
+    "Most leading stocks bottom before the major indices"
+  ],
+  "video_date": "2021-04-08",
+  "video_title": "Portfolio strong, most things need a few weeks more to set up",
+  "recap_num": 320
+}

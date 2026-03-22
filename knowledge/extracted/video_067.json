@@ -1,0 +1,234 @@
+{
+  "video_id": 67,
+  "youtube_url": "https://www.youtube.com/watch?v=e5Cc6XHg-7E",
+  "topics": [
+    "coronavirus stocks trading",
+    "VIX/TVIX long during market panic",
+    "Tesla short",
+    "backside short selling",
+    "sector rotation in hot themes",
+    "TQQ swing long for market bounce",
+    "risk management during extreme volatility",
+    "best week ever over seven figures"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "APT",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Short 45,000 shares at ~$36 avg. Lost $150k on earlier short attempts but positioned for move to $25. Building lower highs on 60-min chart. Super strong but fading."
+    },
+    {
+      "ticker": "CODX",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Short position, keeps getting rejected at VWAP. Weakening volume compared to prior days."
+    },
+    {
+      "ticker": "AHPI",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Missed entry, got halted on first 1-min candle. Very thin stock. Down 43% from open at one point."
+    },
+    {
+      "ticker": "VIR",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Short 5,000 shares, covered 4,000 into flush. Down 46% from opening. Had to short in first minute or no entry."
+    },
+    {
+      "ticker": "TVIX",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Long 13,000 shares, went from 13k to 5k on a flush candle giving back ~$100k in profits. Best week ever over seven figures. Potential for 1987-like scenario."
+    },
+    {
+      "ticker": "TQQ",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Long 6,000 shares starter for swing trade. Building higher lows. Similar setup to Jan/Feb 2018 bounce. Wouldn't hold over weekend if market closes weak."
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Short position, hitting new lows. Found support on rising 50-day."
+    },
+    {
+      "ticker": "LK",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Building higher lows, looks like it wants to take out 39.50 range. Very interested in it."
+    },
+    {
+      "ticker": "IQ",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Very interested, reports early March."
+    },
+    {
+      "ticker": "SPCE",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Holding really well, building higher lows, needs to break 31.40 range."
+    },
+    {
+      "ticker": "ZM",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "On its own planet, building higher lows on 60-min chart, relentless buying."
+    },
+    {
+      "ticker": "DXCM",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Incredible strength, still holding above rising 20-day."
+    },
+    {
+      "ticker": "BABA",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Still holding position."
+    },
+    {
+      "ticker": "LAKE",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Sold at $19-20, went up another 100% after selling."
+    },
+    {
+      "ticker": "PALL",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Got stopped out on crash candle - 33% one-minute candle."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Don't be too early on shorting momentum stocks - that's the number one rule of short selling. Better to wait until they're down 10-15-20% and then wait for a backside setup.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On a 25k account, never risk more than 1% on any trade. Most trades risk 0.2-0.5% of account.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "It's not about the share size, it's about the position size and the risk.",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Trade primarily the primary names in a hot sector, not the tertiary bottom-of-barrel ones. Primary names have cleaner breakouts and more volume.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "These tertiary pump names can work but they're more day trading names - not breaking out of nice bases like the primary names.",
+      "category": "screening",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "If holding a long volatility position (TQQ) over a weekend where market closed weak, don't hold - protect your sleep and mental state.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When stocks on the backside are building lower highs on the 60-minute chart, wait for VWAP fail and range break to the downside for short entry.",
+      "category": "entry",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "After best week ever, don't do anything crazy the next week just because you had a good week.",
+      "category": "psychology",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "parabolic_short",
+      "description": "Shorting coronavirus stocks on the backside after multi-day parabolic run. Wait for stocks to build lower highs, fail at VWAP, and break key support ranges.",
+      "entry_criteria": "Lower highs on 60-min chart, VWAP rejection, break below key support range",
+      "exit_criteria": "Trail stops, cover into flushes",
+      "keywords": [
+        "lower highs",
+        "VWAP fail",
+        "backside",
+        "parabolic",
+        "coronavirus"
+      ]
+    },
+    {
+      "setup_type": "other",
+      "description": "TQQ swing long after waterfall selloff. Similar to Jan/Feb 2018 where market found support on rising 200-day and bounced 55% in less than two months.",
+      "entry_criteria": "Market at significant support (200-day), building higher lows intraday",
+      "exit_criteria": "Don't hold over weekend if market closes weak",
+      "keywords": [
+        "TQQ",
+        "market bounce",
+        "waterfall selloff",
+        "200-day support"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "parabolic_short",
+      "metric": "daily_move_percent",
+      "threshold": "10-15-20%",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "APT",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Lost $150k on early short attempts before nailing the trade. Don't be too early - the number one rule of short selling momentum stocks."
+    },
+    {
+      "ticker": "VIR",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Had to short in the first minute or you missed the entry. Went down 46% from opening. Shows how fast these parabolic stocks can crash."
+    },
+    {
+      "ticker": "TVIX",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Best week ever, over seven figures. Gave back $100k on a single flush candle going from 13k to 5k shares."
+    }
+  ],
+  "market_regime_notes": "Extreme market volatility with coronavirus panic. Market had waterfall selloff, Nasdaq near 200-day support. Best week ever for Qullamaggie - over seven figures. Expects multi-day or multi-week bounce from these levels. Major support levels hit. Market needed this reset.",
+  "key_quotes": [
+    "Don't be too early on some of these, it may be better to wait until they're down 10, 15, 20 percent and then wait for some backside setup.",
+    "It's not about the share size, it's about the position size.",
+    "On a 25k account I would never risk more than 1% of my account on any trade. Most of my trades I risk like 0.2 to 0.5% of my account.",
+    "I trade mostly primary names. I don't go long the tertiary names, the bottom of the barrel ones.",
+    "By far my best week ever, over seven figures. Unbelievable.",
+    "Next week is a new week. I'm not gonna do anything crazy just because I had a good week this week."
+  ],
+  "video_date": "2020-02-26",
+  "video_title": "Covid / Corona stocks going nuts! I’m long a bunch",
+  "recap_num": 74
+}

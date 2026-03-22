@@ -1,0 +1,231 @@
+{
+  "video_id": 63,
+  "youtube_url": "https://www.youtube.com/watch?v=EijLXzBCJDU",
+  "topics": [
+    "Tesla short setup",
+    "NIO breakout rocket",
+    "SPCE removed from short watchlist",
+    "fuel cell stocks dynamic sector rotation",
+    "green energy portfolio theme",
+    "market parabolic potential",
+    "rising support line on 60-minute chart",
+    "GBTC stalking"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "SPCE",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Taken off short watchlist. Coming out of 2-day consolidation. No edge on short side. Hopes it goes to $50. Later bought 10K shares on opening range highs on higher lows pattern on 1-min chart. Building higher lows intraday, highest volume ever for the stock."
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "stopped_out",
+      "notes": "Sold everything pre-market, took starter short. Covering if goes green. Looking for double top or lower highs. Got stopped out."
+    },
+    {
+      "ticker": "NIO",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Took tiny starter yesterday. Broke out like a rocketship. Had 30K shares from yesterday, added 20K today, wanted 50K. Going straight up. Target $5-7. Higher lows for 3 months, descending triangle breakout. Risk 10 cents to make $1-2."
+    },
+    {
+      "ticker": "BLDP",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Had 15% pullback pre-market. Bounced off rising 20-period line on 60-min chart. Raised stop."
+    },
+    {
+      "ticker": "FCEL",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Pulled back a little bit pre-market. Bounced off rising 20-period line on 60-min chart."
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Actually green pre-market, above yesterday's highs. Was laggard 2 days ago, now the leader. Sector plays are very dynamic. Raised stop."
+    },
+    {
+      "ticker": "SCDG",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "Monster earnings. Really good."
+    },
+    {
+      "ticker": "ZM",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Mentioned in portfolio."
+    },
+    {
+      "ticker": "LK",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Went green on the day."
+    },
+    {
+      "ticker": "LABU",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "stopped_out",
+      "notes": "Faded. Selling it today. Market getting too extended."
+    },
+    {
+      "ticker": "VSTM",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Looks like it wants to break out."
+    },
+    {
+      "ticker": "TLRY",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Triggered. Interesting."
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Stalking in case people get momentum. Missed 10.30-10.45 break on weekly chart. Nice flag, maybe next week. Can actually buy some size."
+    },
+    {
+      "ticker": "SQM",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Lithium producer, very strong over past few months."
+    },
+    {
+      "ticker": "ALB",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Leading lithium stock. Very strong. Green energy/batteries theme."
+    },
+    {
+      "ticker": "ETHE",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Ethereum trust. Pulled back yesterday. Closed green interesting."
+    },
+    {
+      "ticker": "ETHC",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Another ethereum name."
+    },
+    {
+      "ticker": "KARMD",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Nice looking breakout yesterday. Textbook flag breakout - higher lows with nice range. Totally untradable due to thin volume."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Sector plays are very dynamic - yesterday's laggard can become today's leader within the same sector",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For extreme momentum stocks with extreme volume, you can trade off the 1-minute chart for entry (normally doesn't trade off 1-min except first 5 minutes)",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Use the rising 20-period moving average on the 60-minute chart as support for fuel cell / momentum stocks",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Use the rising 65-period EMA on the 60-minute chart as key support level",
+      "category": "entry",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "When market gets too extended, start reducing long exposure even if not stopped out",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "NIO setup: up 360% then pulled back 37%, sideways for month and half with higher lows - risk 10 cents to make $1-2. That's the key - the risk/reward ratio",
+      "category": "entry",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "flag_pattern",
+      "description": "Textbook flag breakout: higher lows building into a nice range, then breakout on volume",
+      "entry_criteria": "Stock with prior big run, pulls back 30-40%, builds higher lows for 1-3 months, tightening range. Buy breakout. Risk is tiny relative to potential.",
+      "exit_criteria": "Trail stop. Raise stops as stock moves higher.",
+      "keywords": [
+        "flag",
+        "higher_lows",
+        "tight_range",
+        "breakout",
+        "risk_reward"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "flag_pattern",
+      "metric": "daily_move_percent",
+      "threshold": "360",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "flag_pattern",
+      "metric": "days_in_base",
+      "threshold": "45-90",
+      "operator": "range",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "NIO",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Perfect flag setup - 360% prior run, 37% pullback, sideways with higher lows for months. Risk 10 cents to make dollars. Only got 50K shares instead of desired amount because it went straight up - take what you can get."
+    },
+    {
+      "ticker": "SPCE",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "Extreme momentum stock with highest volume day ever (projected 100M+ shares). Used 1-minute chart for entry with higher lows pattern. On extreme momentum stocks, intraday patterns on 1-min chart are valid."
+    }
+  ],
+  "market_regime_notes": "Markets getting too extended. Half the portfolio is green energy stocks. Incredibly strong market - thinks there's a chance it goes parabolic to 11,000+ without a pullback. Sector rotation happening dynamically within fuel cell group. Lithium producers also strong. Green energy has been THE theme of the year so far.",
+  "key_quotes": [
+    "Sector plays are very dynamic - PLUG was the laggard yesterday and now it's the leader.",
+    "I really think there's a chance we go parabolic - to 11,000 or maybe even higher without any kind of pullback. That would be super epic.",
+    "The best part about NIO - this is the type of stock where you risk like ten cents to make a dollar or two dollars. That's the main part.",
+    "This thing has the highest volume candle ever for this stock - it's just incredible volume. At this rate it's gonna trade over 100 million shares today."
+  ],
+  "video_date": "2020-02-20",
+  "video_title": "$SPCE going to space",
+  "recap_num": 70
+}

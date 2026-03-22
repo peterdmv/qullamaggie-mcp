@@ -1,0 +1,247 @@
+{
+  "video_id": 46,
+  "youtube_url": "https://www.youtube.com/watch?v=AAs9-ZO33eA&t=8s",
+  "topics": [
+    "slow trading day management",
+    "portfolio trailing stops",
+    "beaten-down stock long ideas",
+    "Tesla short range developing",
+    "covering Beyond Meat short",
+    "market at all-time highs daily",
+    "position review and scaling out",
+    "three-day weekend preparation"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "FCEL",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "225K shares, gapping down slightly, building higher lows on 60-min, wants it to go sideways more and build higher lows, targets $3-5"
+    },
+    {
+      "ticker": "YUME",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Bought yesterday on article saying no more financing needed, Africa tech play, broke out of base with high volume, 20K shares at 6.87 avg, thinks $10-12 easily"
+    },
+    {
+      "ticker": "MNK",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Sold some yesterday, sold some premarket, keeps going straight up, up 60%, need to put more sell orders higher"
+    },
+    {
+      "ticker": "LK",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Probably sell in low fifties or scale out"
+    },
+    {
+      "ticker": "BYND",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Covered all remaining shares, building higher lows on 60-min, not holding over weekend, 1800 shares left when covered"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "2800 shares short, range developing for potential add, 507 area resistance with declining 20-period on 60-min, risking $30-35 to make $35+ then potentially $50 more"
+    },
+    {
+      "ticker": "TLRY",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "watching",
+      "notes": "Building flat flag, set alert, thinks 30-40% on next leg higher, scraping bottom of barrel for long ideas"
+    },
+    {
+      "ticker": "DIS",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "watching",
+      "notes": "Entry was months ago on Disney+ pricing news, slow investing stock not trading stock"
+    },
+    {
+      "ticker": "AXSM",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Covered yesterday, showing higher lows pattern, too risky short when market too strong"
+    },
+    {
+      "ticker": "ESPV",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Covered 2-3 sessions ago when saw higher lows developing in the 36s"
+    },
+    {
+      "ticker": "APPS",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Building higher lows since latest pullback"
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Holding up well considering fuel cell weakness"
+    },
+    {
+      "ticker": "OCTN",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Gapping up to new highs from flag, building higher lows"
+    },
+    {
+      "ticker": "TLRD",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "still_holding",
+      "notes": "Beaten-down retail stock with news, bought some, risking 20 cents to make $2-3, similar to DVD/RAD type beaten-down plays"
+    },
+    {
+      "ticker": "YNDX",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "watching",
+      "notes": "New highs, favorite stock, Russian internet company, monopoly status in several areas"
+    },
+    {
+      "ticker": "SC",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Nearing a double, still has most shares, no resistance until $150s"
+    },
+    {
+      "ticker": "NIO",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "watching",
+      "notes": "Setting up, maybe later this week or next week at $7-8"
+    },
+    {
+      "ticker": "AMPI",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "watching",
+      "notes": "Triggering but too thin to buy meaningful position, similar to KRTX which he passed on and regretted"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "On slow days, don't force trades - scale out, trail stops, and wait for next opportunity",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a stock goes from declining 20-period moving average as support to declining 20-period as resistance on 60-min chart, that's a bearish signal for potential short add",
+      "category": "entry",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "When markets are extended, not much to buy - be patient and manage existing positions",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Beaten-down retail stocks with catalysts can make big moves - risk small to make large (20 cents risk for $2-3 reward)",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Cover shorts when they start building higher lows - the signal that market is too strong",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't hold expensive borrows over three-day weekends",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Put in sell orders at higher prices proactively when stocks are running - don't miss selling into strength",
+      "category": "exit",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Apple and Microsoft at new highs calling them tops is wrong - they haven't even started speeding up yet",
+      "category": "market_regime",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "parabolic_short",
+      "description": "Range developing on Tesla short - 20-period moving average on 60-min turning from support to resistance",
+      "entry_criteria": "Short when stock fails to reclaim declining 20-period MA on 60-min, tight stop above range highs",
+      "exit_criteria": "Target previous support levels, potential $50+ move down over next few weeks",
+      "keywords": [
+        "declining 20-period",
+        "range break",
+        "resistance flip",
+        "60-minute chart"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "parabolic_short",
+      "metric": "daily_move_percent",
+      "threshold": "TSLA up 200% in 6 months from large base",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "base_breakout",
+      "metric": "days_in_base",
+      "threshold": "multiple years of higher lows before breakout",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "BYND",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Covered all before weekend - building higher lows on 60-min was signal. When a short starts building higher lows, exit regardless of further downside potential."
+    },
+    {
+      "ticker": "TLRD",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "Beaten-down retail with news catalyst - risk 20 cents to make $2-3. These beaten-down stocks have been working lately."
+    },
+    {
+      "ticker": "AMPI",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "Similar to KRTX which was passed on and is already up 35% from pivot - thin stocks force you to pass on setups you'd otherwise take"
+    }
+  ],
+  "market_regime_notes": "Market going higher every single day with no volatility. Really scraping bottom of barrel for long ideas. Long watch list is empty. Everything is extended. Nothing good to buy. Doesn't mean market can't keep going higher for weeks or months. Down to 23 positions. Three-day weekend ahead.",
+  "key_quotes": [
+    "There's really nothing to complain about in this market - everything is good, pretty damn good",
+    "This is a market you don't even have to work that hard, all you have to do is not screw things up",
+    "So funny everyone calling the top on these stocks like Apple and Microsoft - it hasn't even started speeding up",
+    "Don't overtrade, don't do anything stupid"
+  ],
+  "video_date": "2020-01-17",
+  "video_title": "Another week of GREAT trading opportunities",
+  "recap_num": 51
+}

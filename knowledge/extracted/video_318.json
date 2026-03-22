@@ -1,0 +1,412 @@
+{
+  "video_id": 318,
+  "youtube_url": "https://www.youtube.com/watch?v=uOuFauQ6MJY&t=4973s",
+  "topics": [
+    "live trading",
+    "struggling trader review session 2",
+    "riot finally breaks out",
+    "market regime 10/20 day indicator",
+    "simplicity in trading",
+    "russell breakout",
+    "fcx breakout",
+    "position management",
+    "coinbase ipo",
+    "trading psychology rant"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "RIOT",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "finally worked; lost 600-700k getting stopped out 3 times before it broke out; need it to go to 70 to break even"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "gapping up; holding; sold third position; trailing with 10-day"
+    },
+    {
+      "ticker": "FCX",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "beautiful setup; surfing 50-day; bought starter + tried to add 100k shares on pullback; went straight to 36.40"
+    },
+    {
+      "ticker": "IWM",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "five-star setup; flagging beautifully; 10-day, 20-day, 50-day all tightly bunched"
+    },
+    {
+      "ticker": "TNA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "bought full size; triple leveraged russell; looking for 20-30 point move"
+    },
+    {
+      "ticker": "NVX",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "made big move; should sell partial; missed bigger position"
+    },
+    {
+      "ticker": "SHOPIFY",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "sold 80% of position (~80M position); not performing well; too close to entry after a week"
+    },
+    {
+      "ticker": "CARVANA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "had pocket pivot yesterday; building higher lows; looks okay"
+    },
+    {
+      "ticker": "W",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "strong; going higher"
+    },
+    {
+      "ticker": "FUTU",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "setting up really nicely for later this week or next week"
+    },
+    {
+      "ticker": "COIN",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "coinbase IPO; wants more sideways; need few more days"
+    },
+    {
+      "ticker": "BNTX",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "in hindsight good setup; surfing rising 150 then tight consolidation; dropped the ball; up 30%"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "should have done instead of mu; set up perfectly again"
+    },
+    {
+      "ticker": "GS",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "beautiful setup; had earnings; strong bank"
+    },
+    {
+      "ticker": "NMR",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Nomura; bad risk management; lost billions from Archegos"
+    },
+    {
+      "ticker": "CS",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Credit Suisse; lost 6B; fired head of risk management"
+    },
+    {
+      "ticker": "WFC",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "banks are strong"
+    },
+    {
+      "ticker": "ALB",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "surfing 100-day; building higher lows; pocket pivot type; slow stock"
+    },
+    {
+      "ticker": "TSM",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "still holding; 2.8 ADR slow mover; flagging nicely; earnings tomorrow"
+    },
+    {
+      "ticker": "SOXS",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "had a triple; building higher lows; same day bought AMAT/LRCX"
+    },
+    {
+      "ticker": "USO",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "oil fund; beautiful breakout; surfing 50-day; breaking out of tight range"
+    },
+    {
+      "ticker": "PLL",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "five star; surfing 50-day; building big triangle; starting to perk up"
+    },
+    {
+      "ticker": "KOPN",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "looks pretty good; finding support on 50-day; building higher low"
+    },
+    {
+      "ticker": "CLF",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "finding support on rising 20 nice"
+    },
+    {
+      "ticker": "IWN",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "small cap ETF; beautiful breakout; high tight flag; all Russell ETFs breaking out"
+    },
+    {
+      "ticker": "AMAT",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "semiconductor; trailing with moving averages"
+    },
+    {
+      "ticker": "DNA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "now is the time; should have done more size - bought 100k shares and wish had done 400k"
+    },
+    {
+      "ticker": "MSTR",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "in struggling trader review - entry was yesterday when first bought; no good setup - just random"
+    },
+    {
+      "ticker": "NMM",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "struggling trader review - GOOD example: momentum stock pulls back to 20-day then has breakout candle off rising MA - this is an edge"
+    },
+    {
+      "ticker": "SOXX",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "in struggling trader review - triple ETF of SMH; 5-star setup; pulled back to 100-day; found support; broke out of range"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "The 10/20 day indicator: when 10-day is rising, 20-day is rising, and 10-day is above 20-day = good time to buy breakouts; when 10-day below 20-day or declining = don't buy breakouts",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Keep it in majority of good periods and out of majority of bad periods - simple indicator not perfect but good enough",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The big money as a swing trader is in multi-month runs; easy money vs hard money: straight up = easy money, choppy market = hard money",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Things that are not performing need to go - anything you're feeling unsure about giving you nervousness needs to go, especially when trading on margin",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When in RISK-ON mode and taking margin positions, anything not performing should be cut to raise cash for better setups",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Going full size on stop and re-entering on stop is sometimes necessary with really good setups - RIOT: lost 600-700k getting stopped out 3 times before it finally broke out",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The financial industry, medicine, fitness industry - all built around unnecessary complexity. You need to figure out the 3-5 simple concepts that everything revolves around",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "99% of trading services are not honest - they're just happy you paid money. There is that 1% that is legit but 99% are not",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When you have too much in margin and the market is short-term extended, size down on things not performing even if they are technically still on a buy signal",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Struggling trader review theme: 90% of submitted setups were shitty; people trade broken stocks and random setups; need to study what good setups look like; spend at least a few hundred hours",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Paper trading is useless if you don't know how stocks move - it doesn't matter if you're trading real money or paper money if you don't understand patterns",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The most important thing: follow price action not useless opinions - 'if I just followed the price action I would make much more money'",
+      "category": "psychology",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "flag_pattern",
+      "description": "Russell 2000 / IWM five-star setup: 10-day, 20-day, 50-day all tightly bunched; flagging beautifully below all-time highs; if breaks out 223 could get a big move",
+      "entry_criteria": "Buy breakout above the flag's upper boundary when 10-day above 20-day both rising",
+      "exit_criteria": "Trail with 20-day; take partial after 3-5 days",
+      "keywords": [
+        "IWM",
+        "russell",
+        "tight flag",
+        "all moving averages",
+        "five-star"
+      ]
+    },
+    {
+      "setup_type": "flag_pattern",
+      "description": "NMM example - good setup: momentum stock pulls back to key moving average (20-day), builds tight range, then has a breakout candle off rising MA. This is linear, orderly, and an edge",
+      "entry_criteria": "Buy when breaks out of tight range built above key rising moving average",
+      "exit_criteria": "Follow cell rules",
+      "keywords": [
+        "momentum stock",
+        "20-day bounce",
+        "tight range",
+        "breakout candle",
+        "linear",
+        "orderly"
+      ]
+    },
+    {
+      "setup_type": "other",
+      "description": "The 10/20 day market regime indicator: watch whether 10-day is above 20-day on major index. When 10-day above and both rising = buy breakouts. When 10-day below 20-day = sit on hands",
+      "entry_criteria": "Only buy breakouts when 10-day above 20-day and both rising",
+      "exit_criteria": "Reduce exposure when 10-day starts declining below 20-day",
+      "keywords": [
+        "10-day",
+        "20-day",
+        "market regime",
+        "buy breakouts",
+        "sit on hands"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "general",
+      "metric": "adr_percent",
+      "threshold": "5%+",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "general",
+      "metric": "dollar_volume",
+      "threshold": "20M+ daily",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "flag_pattern",
+      "metric": "relative_volume",
+      "threshold": "above average volume in breakout session",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "RIOT",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Lost 600-700k getting stopped out 3 times before it finally broke out. Need it to go to 70 just to break even. Sometimes good setups need multiple tries - patience and conviction required"
+    },
+    {
+      "ticker": "SHOPIFY",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "Had an ~80M position; sold 80% because not performing after a week and market extended. When in margin, anything not performing needs to go"
+    },
+    {
+      "ticker": "FCX",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Beautiful setup surfing 50-day; went straight to 36.40 without giving pullback to add. Was talking and missed the breakout moment - sometimes you miss because you're talking"
+    },
+    {
+      "ticker": "NMM",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Perfect example of what a good setup looks like - momentum stock, pulled back to 20-day, tight range, then breakout. This is how you trade with an edge"
+    },
+    {
+      "ticker": "MSTR_REVIEW",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Struggling trader entry was random - no setup. Good MSTR entry was when it showed relative strength vs bitcoin while bitcoin pulled back to 50-day. Need relative strength"
+    },
+    {
+      "ticker": "IWN",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "All Russell ETFs breaking out with beautiful high tight flags - when a sector all breaks out together it's a strong signal; these are the setups you want to see"
+    }
+  ],
+  "market_regime_notes": "Market regime improving with Russell 2000 breaking out strongly. All Russell ETFs in beautiful high tight flag breakouts. Large caps (semiconductors, software, internet names) still strong but extended. Key insight: 10/20 day moving average crossover on major indexes is a reliable (not perfect) indicator of whether to buy breakouts. When 10-day above 20-day and both rising: good conditions. Important comparison: free money periods (March 2020 to Aug 2020, Nov 2020 to Feb 2021) vs struggle periods (mid Sep to late Oct 2020, May 2019, Aug-Oct 2019). Now in improving conditions with Russell leading.",
+  "key_quotes": [
+    "I lost about six or seven hundred thousand by getting stopped out like three times before it finally broke out - awesome",
+    "The 10/20 day indicator: when 10-day is above 20-day and both rising, that's when you should be buying breakouts",
+    "If I just followed the price action I would make much more money than following my useless opinions",
+    "The financial industry medicine fitness industry - all built around unnecessary complexity",
+    "Easy money: straight up. Hard money: choppy market",
+    "Things that are not performing need to go - anything giving you nervousness needs to go",
+    "Paper trading is useless because if you don't know how stocks move it doesn't matter if you're trading with real money or paper money"
+  ],
+  "video_date": "2021-04-14",
+  "video_title": "If you don’t watch this, delete your trading account! Struggling trader feedback starts 16.05 deskto",
+  "recap_num": 324
+}

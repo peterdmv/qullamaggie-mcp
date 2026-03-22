@@ -1,0 +1,188 @@
+{
+  "video_id": 10,
+  "youtube_url": "https://www.youtube.com/watch?v=MFew0xR3iv0",
+  "topics": [
+    "SCS missed trade frustration",
+    "VWAP rejection shorts",
+    "borrow fees",
+    "day trading risk reward",
+    "scaling out on day trades",
+    "contrarian thinking",
+    "covering with the crowd"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "SCS",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "loss",
+      "notes": "Got shaken out near close on short squeeze, covered with the crowd. Stock gapped down huge next day. Spent $10K on locates for 20K shares that went unused. Would have been $100K+ trade. Biggest mistake was covering when everyone else covered - being part of the crowd."
+    },
+    {
+      "ticker": "BYND",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Beyond Meat - couldn't get locates. Had perfect setup - VWAP fail would have been entry. Could have been $200K trade."
+    },
+    {
+      "ticker": "RDSA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "loss",
+      "notes": "Reader/Reata Pharmaceuticals. Shorted anticipating VWAP fail. Was up big 3 days into news. Stopped out for $15K loss when it bounced strong. Mid-cap $3B stock, easy to borrow."
+    },
+    {
+      "ticker": "TTD",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "The Trade Desk - having nice follow-through. Sold 10% into strength at ~5% profit. Raising stops."
+    },
+    {
+      "ticker": "TWLO",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Twilio - up 3%, sold a little into strength. Raising stops."
+    },
+    {
+      "ticker": "JCP",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "JCPenney still building higher lows almost every single day for over a month. Looks like it wants to go higher. Has 50K shares, willing to add another 50K on volume breakout. Base-in-a-base pattern."
+    },
+    {
+      "ticker": "IPH",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Nice and strong, building higher lows for a month. Thinks it goes to 75 easily when it breaks out."
+    },
+    {
+      "ticker": "RLND",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "SCS sympathy play. Only went up because SCS went up 300% yesterday. Took out opening range lows."
+    },
+    {
+      "ticker": "SLV",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Silver ETF. Tiny size, stopped out on gap down."
+    },
+    {
+      "ticker": "DVIS",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Infinity squeeze not materializing. Still holding."
+    },
+    {
+      "ticker": "AR",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Beaten down natural gas stock. Watching."
+    },
+    {
+      "ticker": "RRC",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Beaten down natural gas stock. Looking interesting."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Never cover when everyone else covers - that's the way you lose money. You have to be a little bit of a contrarian.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "I do not short on day one - never short a stock on its first big move day",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For day trading: sell at least a third or half when you have 1:1 risk reward. Keep the rest for potential bigger move - creates a free trade.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Looking at too small timeframes can be very toxic - almost had heart attack looking at 1-min chart when 60-min was fine",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Watch for VWAP fail on extended momentum shorts - if stock fails at VWAP after being up big for multiple days, short with stop above VWAP",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If you can't get at least 1:1 risk reward, you shouldn't take the trade",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Some days the market pisses in your face. You have to take it, say thank you, and come back stronger next day.",
+      "category": "psychology",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "parabolic_short",
+      "description": "Stock up big for multiple days (like SCS up 300%), watch for VWAP rejection. On the back side, look for lower highs and VWAP fails as short entry.",
+      "entry_criteria": "Fail at VWAP after multi-day run. Stop above VWAP or above lower high.",
+      "exit_criteria": "Cover into weakness. Don't cover with the crowd on late-day short squeezes.",
+      "keywords": [
+        "VWAP",
+        "lower highs",
+        "extended",
+        "momentum",
+        "short squeeze"
+      ]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "SCS",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "Never cover when everyone else covers. Got squeezed out late day with the crowd, stock gapped down 40% the next day. Being part of the crowd is how you lose money. Also wasted $10K on unused locates."
+    },
+    {
+      "ticker": "RDSA",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "$15K loss. The VWAP fail setup was correct but the stock bounced hard. Sometimes the right setup doesn't work."
+    },
+    {
+      "ticker": "BYND",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "unknown",
+      "lesson": "Had perfect setup identified but couldn't get locates/shares to borrow. Infrastructure (borrow access) matters as much as analysis."
+    }
+  ],
+  "market_regime_notes": "Very frustrating period. $100K+ trades flying around but unable to capture them due to being shaken out (SCS, ROKU) or lacking locates (BYND). Some holdings working (TTD, TWLO, JCP, IPH) but not as fast as desired. Indices going higher but action below surface not as strong - narrow rally, not a great sign.",
+  "key_quotes": [
+    "You never want to cover when everyone else covers - that's the way you lose money in the markets.",
+    "You have to be a little bit of a contrarian.",
+    "Some days the market pisses in your face and you have to take it. You say thank you and next day you come back stronger.",
+    "I do not short on day one.",
+    "Looking at too small timeframes can be very toxic.",
+    "If you start locking in trades that are up half times your risk it doesn't make any sense - at least one to one is when you start locking in.",
+    "Between SCS and ROKU, that's $200K I dropped the ball on easily."
+  ],
+  "video_date": "2019-10-16",
+  "video_title": "Great trading… Not",
+  "recap_num": 10
+}

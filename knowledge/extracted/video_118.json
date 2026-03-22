@@ -1,0 +1,328 @@
+{
+  "video_id": 118,
+  "youtube_url": "https://www.youtube.com/watch?v=1GUt-E5lNps",
+  "topics": [
+    "live trading session",
+    "portfolio sizing down",
+    "airline shorts",
+    "growth stock pullbacks",
+    "relative weakness signals",
+    "market euphoria warnings",
+    "aggressive defense strategy",
+    "trailing stops with moving averages",
+    "selling longs into strength",
+    "covering shorts into weakness",
+    "methodology video reference",
+    "SpaceX launch day"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "UAL",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "25k shares starter short on opening range lows, airline up 80% in 2 weeks"
+    },
+    {
+      "ticker": "LUV",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Up 60% in 2 weeks, shorted 28k shares opening range lows, running into resistance"
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Opening range highs was stop, sized down to 2k shares, thinks goes to mid-40s. Bounce play potential tomorrow if gaps down. Insiders cashing out, CMO sold all shares."
+    },
+    {
+      "ticker": "NVAX",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Shorted 12.5k shares opening range lows, bit of a chase, showing relative weakness"
+    },
+    {
+      "ticker": "MARK",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Sized down aggressively from 380k to 50k shares - sold 100k, 100k, 50k as market weakened. Speculation money running out."
+    },
+    {
+      "ticker": "W",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Shorted when closing below rising 20-day, gapping down with markets up"
+    },
+    {
+      "ticker": "NCLH",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "About 40% size remaining, trailing stop, if goes to 20 that would be nice swing target"
+    },
+    {
+      "ticker": "ACB",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Weak with market strong, volume died, decided not to trade it"
+    },
+    {
+      "ticker": "SC",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Sold some anticipating pullback, extended from 10-day. Trailing with 20-day."
+    },
+    {
+      "ticker": "PDD",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Extended from 10-day, should have sized down earlier. If closes below 10-day selling half or third."
+    },
+    {
+      "ticker": "PLNT",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Opening range lows short on gap up reversal, thinks growth story is over with COVID"
+    },
+    {
+      "ticker": "FAS",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "loss",
+      "notes": "Sold opening range lows, now 6% lower. Quick clean overnight trade."
+    },
+    {
+      "ticker": "CCL",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "loss",
+      "notes": "Got stopped out opening range lows, quick overnight profit"
+    },
+    {
+      "ticker": "FSLY",
+      "direction": "long",
+      "setup_type": "earnings_gap",
+      "outcome": "unknown",
+      "notes": "If closes below 10-day selling a third"
+    },
+    {
+      "ticker": "SHAK",
+      "direction": "long",
+      "setup_type": "earnings_gap",
+      "outcome": "unknown",
+      "notes": "If closes below 20-day selling half"
+    },
+    {
+      "ticker": "LVGO",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "If closes below 20-day selling all, small position"
+    },
+    {
+      "ticker": "MELI",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "If closes below 10-day selling a third or half"
+    },
+    {
+      "ticker": "PEN",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Bouncing off rising 20 EMA on 60min, showing strength"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Bounced off rising 20-day. If loses this week, will short. Air pocket below - risk $5 to make $100."
+    },
+    {
+      "ticker": "BLDP",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Accidentally sold all by putting stop on wrong price. Unintended exit."
+    },
+    {
+      "ticker": "IRBT",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Potential swing short, straight up"
+    },
+    {
+      "ticker": "ARCT",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "loss",
+      "notes": "Took 22k loss"
+    },
+    {
+      "ticker": "NVAX",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Using today's highs as stop for entire position"
+    },
+    {
+      "ticker": "SHOP",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Missed opportunity yesterday on opening range lows short - extended name had nasty reversal"
+    },
+    {
+      "ticker": "HTZ",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Announced bankruptcy, could bounce like LK - bankruptcy announcement out of the way, reduced headline risk"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "When you start seeing warning signs (leaders pulling back, laggards rallying), play aggressive defense - sell longs into strength, build short book",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Use trailing stops based on daily closes: if closes below 10-day sell a third, below 20-day sell half or all depending on position age",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Sell down to a point where you're not scared holding through the pullback - that's the best advice for position sizing",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "It's happened so many times that I'm heavily long and the market pulls back and I give back a lot of profits - refuse to go through that again",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When speculation money starts running out and the market euphoria fades, sell pump stocks aggressively",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If you're aiming for 8-20% profit targets, you need to actually sell when stock is up that much - use trailing stops",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't pay attention to Fed numbers and employment data - let price action dictate",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Swing trading is just so much easier than day trading - you don't have to work as hard",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For short-term trades on extended names (airlines up 60-80% in 2 weeks), these are mean reversion shorts, not complicated thesis shorts",
+      "category": "entry",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Emotions are a very important part of trading - channel them rather than suppress them. The emotionless trading advice comes from people who don't trade.",
+      "category": "psychology",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "parabolic_short",
+      "description": "Airlines and beaten-down stocks that have rallied 60-80% in 2 weeks running into resistance, showing mean reversion short opportunity",
+      "entry_criteria": "Opening range lows on gap up day, VWAP fail, relative weakness to market",
+      "exit_criteria": "Cover into weakness, trail stops, risk about $1 to make $4-6",
+      "keywords": [
+        "mean reversion",
+        "airlines",
+        "opening range lows",
+        "gap up fade",
+        "relative weakness"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "parabolic_short",
+      "metric": "daily_move_percent",
+      "threshold": "60-80%",
+      "operator": "range",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "earnings_gap",
+      "metric": "relative_volume",
+      "threshold": "average daily volume in first 5 minutes",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "MARK",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "Sized down from 380k to 50k shares when speculation money started running out. Aggressive defense to protect profits."
+    },
+    {
+      "ticker": "FAS",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Sold opening range lows, now 6% lower. Quick clean overnight trade - selling into weakness on the first signs of trouble."
+    },
+    {
+      "ticker": "CCL",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Quick overnight profit, stopped out at opening range lows. Clean trade."
+    },
+    {
+      "ticker": "PLNT",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "unknown",
+      "lesson": "Gap up provided epic short opportunity with opening range lows entry. Growth story potentially over with COVID changing gym behavior."
+    },
+    {
+      "ticker": "TSLA",
+      "setup_type": "flag_pattern",
+      "direction": "watching",
+      "outcome": "unknown",
+      "lesson": "If Tesla breaks the flag to the downside, there's an air pocket - risk $5 to make $100. Amazing risk/reward but setup needs to trigger first."
+    }
+  ],
+  "market_regime_notes": "Seeing clear warning signs of market pullback: leaders pulling back hard while laggards (airlines, cruise lines) rally. Growth stocks showing relative weakness. S&P testing 150-day moving average. Fully hedged with roughly equal long and short exposure. Covered shorts into weakness, sold longs into strength. Extended growth names expected to pull back 10-15% and go sideways for weeks. Speculation money running out of market.",
+  "key_quotes": [
+    "You gotta be aggressively defensive. That's the key.",
+    "Sell down to a point where you are not scared holding through the pullback. That's the best advice I can give you.",
+    "I think emotions are a very important part of trading. I don't buy into the bullshit you should be emotionless. That comes from people who don't even trade or not successful traders.",
+    "Swing trading is just so much easier. You don't have to work as hard. But some people really like to work hard. I'm lazy.",
+    "Doesn't feel good to be hedged? Holy shit, I'm so happy I did what I did the past two sessions.",
+    "All the meditation stuff is okay, but at the end of the day stop being a pussy, just take a loss and don't be a c*nt.",
+    "I think trading psychology without a process and methodology is all bullshit."
+  ],
+  "video_date": "2020-05-27",
+  "video_title": "Millions in profits and how to quickly switch from net long to net short",
+  "recap_num": 125
+}

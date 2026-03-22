@@ -1,0 +1,281 @@
+{
+  "video_id": 237,
+  "youtube_url": "https://www.youtube.com/watch?v=rL2JHZ8TQ3Q",
+  "topics": [
+    "gap down recovery",
+    "waiting for setups",
+    "LASER position management",
+    "year-end setups",
+    "cell rules",
+    "ADR screening"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "LASE",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Made approximately $1M on the trade; covered 55%+ of position; still short ~45% from ~45-46; following technicals"
+    },
+    {
+      "ticker": "PINTEREST",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Need more sideways; wide range yesterday; needs to tighten up for a few more days"
+    },
+    {
+      "ticker": "SQ",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Same as Pinterest - needs more sideways and tightening; 20-day catching up"
+    },
+    {
+      "ticker": "DQ",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Rebought yesterday; surfing 50-day; could go 60-70 into year end; used 50-day as trampoline"
+    },
+    {
+      "ticker": "THCB",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "win",
+      "notes": "Battery SPAC; going higher"
+    },
+    {
+      "ticker": "QS",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "still_holding",
+      "notes": "Rebought tiny position in IB; still thinks goes to 100-120; $12k shares only"
+    },
+    {
+      "ticker": "EMPH",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Solar stock freaking out of range; should have had it"
+    },
+    {
+      "ticker": "SCDG",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Solar name breaking out"
+    },
+    {
+      "ticker": "SPWR",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Solar joining the party - lagging initially"
+    },
+    {
+      "ticker": "XPEV",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Watching EV names setting up"
+    },
+    {
+      "ticker": "FASTLY",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Still very strong; relative strength star"
+    },
+    {
+      "ticker": "SNAP",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Just keep grinding higher; not following cell rules hurt Billy"
+    },
+    {
+      "ticker": "BILI",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "win",
+      "notes": "Straight up; sold too early again"
+    },
+    {
+      "ticker": "CELL",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Building higher lows, getting very tight"
+    },
+    {
+      "ticker": "BLDP",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Fuel cell sector starting to set up"
+    },
+    {
+      "ticker": "BE",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Fuel cell sector setting up"
+    },
+    {
+      "ticker": "FCEL",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Fuel cell building"
+    },
+    {
+      "ticker": "DKNG",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Really nice looking flag on watch list; intriguing"
+    },
+    {
+      "ticker": "PELOTON",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Getting tighter; setting up for next week"
+    },
+    {
+      "ticker": "NIO",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "China EV setting up; flagging"
+    },
+    {
+      "ticker": "KEYA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "EV scooter name; setting up"
+    },
+    {
+      "ticker": "EDIT",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Would like it to go to 75-80 today for a short setup tomorrow; ignoring it for now"
+    },
+    {
+      "ticker": "AI",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Would like it to go to 150+ before setting up as short"
+    },
+    {
+      "ticker": "XP",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Breaking out nicely; those who violated cell rules missed the move"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "A gap down is actually good - it allows more stocks to set up properly by pulling back to consolidate",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "ADR 13.8% stock is what you want to trade vs ADR 2.6% stock - always trade high ADR stocks",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't put hard stops on stocks that are far from stop levels - only use hard stops when close to stop level",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If a stock doesn't go anywhere for 3-5 days, sell it",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Not following cell rules hurts - sold BILI too early; sold SPWR 100-130% too early; sold NVAX too early",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On some stocks use 10-day for trailing stop, on others use 20-day - depends on characteristics",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't add to longs when already maxed out on exposure - wait for better setups and trim existing",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When setting up year-end trades, look for high conviction setups with multiple weeks of sideways consolidation",
+      "category": "entry",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "flag_pattern",
+      "description": "After a shakeout/correction day, stocks that form new tight consolidations above key moving averages are the best year-end setups. Need multiple days of sideways to get high conviction.",
+      "entry_criteria": "Multiple days of sideways consolidation; stock surfing 10 or 20-day MA; getting progressively tighter range",
+      "exit_criteria": "Close below 10-day (faster stocks) or 20-day (slower but stronger trends)",
+      "keywords": [
+        "high conviction",
+        "multiple days sideways",
+        "tightening",
+        "year-end setup"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "stock_filter",
+      "metric": "adr_percent",
+      "threshold": "5%+",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "stock_filter_reject",
+      "metric": "adr_percent",
+      "threshold": "3%",
+      "operator": "max",
+      "direction": "maximum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "LASE",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Made approximately $1M on the trade. Covered 55%+ of position. Still short ~45%. The stock is following technicals exactly as expected - first stop 10-day, then 20-day. This is why you study thousands of charts."
+    },
+    {
+      "ticker": "DQ",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "50-day acted as trampoline - undercut and reclaimed. Rebought on this signal. Expected 60-70 into year end. First time undercut + reclaim on a strong stock is very bullish."
+    }
+  ],
+  "market_regime_notes": "End of week after correction. Gap down is healthy - allows setups to tighten. Solar sector (SCDG, EMPH, SPWR) breaking out. Fuel cell (FCEL, BLDP, BE) starting to set up. Year-end portfolio positioning. Many setups need 1-3 more days of sideways before they're ready.",
+  "key_quotes": [
+    "A gap down is great - more stocks are allowed to set up because I see some really good setups that could go up another 30-50% into year end",
+    "ADR 13.8% is what you want vs ADR 2.6% - that is the difference between a tradeable stock and a waste of time",
+    "My main weaknesses: selling before my trailing stops, selling into strength when I think things are getting extended - instead of just following the simple cell rules",
+    "December PNL is maybe 3-5 million, who cares - let's focus on good setups",
+    "I am probably up a million on LASER"
+  ],
+  "video_date": "2020-12-11",
+  "video_title": "Lots of stocks still setting up",
+  "recap_num": 246
+}

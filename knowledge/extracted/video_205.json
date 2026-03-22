@@ -1,0 +1,269 @@
+{
+  "video_id": 205,
+  "youtube_url": "https://www.youtube.com/watch?v=nI4MRwZwzMM",
+  "topics": [
+    "market regime analysis",
+    "leading stocks breaking down",
+    "short selling",
+    "parabolic short setup",
+    "episodic pivot",
+    "risk management",
+    "position defense"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "CELH",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Celsius called amazing setup, breakout from tight range with momentum; too thin for large accounts"
+    },
+    {
+      "ticker": "JKS",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "stopped_out",
+      "notes": "Missed 2-million-dollar short opportunity; took $84k loss on first attempt at opening range lows; missed vwap-fail re-entry"
+    },
+    {
+      "ticker": "SNAP",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "Passed on episodic pivot; similar to Pinterest setup months prior"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Range-bound; needs to break below for short or above for long"
+    },
+    {
+      "ticker": "ALGN",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "Having episodic pivot; entry via opening range highs"
+    },
+    {
+      "ticker": "PTON",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Short from 127 area; building lower highs; looking for bounce to vwap then fade"
+    },
+    {
+      "ticker": "FTCH",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Good setup with CLH as only two good breakout setups"
+    },
+    {
+      "ticker": "CLH",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Great breakout from tight range, big momentum"
+    },
+    {
+      "ticker": "NIO",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Switched from long to short; sold 200k shares with tight 30-35 cent stop; looking for move to 50-day"
+    },
+    {
+      "ticker": "LI",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "China EV; sold playing defense as market breaks down"
+    },
+    {
+      "ticker": "SC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Biggest long position 19k shares; sold proactively as leading stocks breaking down"
+    },
+    {
+      "ticker": "PENN",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Shorted 35k shares; still up 1400% from March lows; 20% clean downside"
+    },
+    {
+      "ticker": "TTD",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Potential short setup; breaking down on flag; 10 risk to 100 reward to 50-day"
+    },
+    {
+      "ticker": "TWTR",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Sold proactively; social media stocks pulling back"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Bought 50k shares based on Bitcoin chart breakout at 11.57 average"
+    },
+    {
+      "ticker": "LAC",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Position trade trailing with 50-day; in since July; tiny position"
+    },
+    {
+      "ticker": "RIOT",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Small crypto position"
+    },
+    {
+      "ticker": "MARA",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Small crypto position"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "If a breakout position is not at least break-even after 3-5 days, consider selling and moving on",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When you see many leading stocks breaking down at the same time, play defense regardless of individual stock rules",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Never override sell rules when multiple leading stocks break down simultaneously",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For a parabolic short, look for vwap fail as secondary entry after initial failed attempt",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You learn from pain - missing a 5-star setup should hurt so you improve",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When leading stocks break below major moving averages while market is flat or up, that is a very dangerous sign",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Use opening range lows as short entry on parabolic stocks",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When everything in portfolio is breaking down at once, play aggressive defense - sell first, ask questions later",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Best markets show higher lows; bad markets show lower highs on every rally attempt",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When market is bad (10 and 20 EMA declining), stop buying breakouts entirely",
+      "category": "market_regime",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Do your scans after market close or 1-2 hours before open",
+      "category": "screening",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "episodic_pivot",
+      "description": "Stocks that beat earnings with big volume gap up; can day trade or swing trade",
+      "entry_criteria": "Opening range highs on the earnings gap day; wait for first-minute high to be established",
+      "exit_criteria": "Trailing stop on 10-day MA for fast stocks",
+      "keywords": [
+        "earnings gap",
+        "opening range highs",
+        "big volume",
+        "beat earnings",
+        "revenue growth"
+      ]
+    },
+    {
+      "setup_type": "parabolic_short",
+      "description": "Extended stock building lower highs, vwap failing, breaking range to downside",
+      "entry_criteria": "Opening range lows or vwap fail as entries",
+      "exit_criteria": "Cover at opening range highs or trend break to upside",
+      "keywords": [
+        "lower highs",
+        "vwap fail",
+        "opening range lows",
+        "breakdown",
+        "extended"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "dollar_volume",
+      "threshold": "35 million minimum",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "breakout",
+      "metric": "adr_percent",
+      "threshold": "5%+",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "JKS",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "Missed 2-million-dollar opportunity; took $84k loss on first opening range lows entry; hesitated on vwap-fail re-entry despite telling viewers to look for exactly that pattern; emotional difficulty flipping from long to short"
+    },
+    {
+      "ticker": "NIO",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "still_holding",
+      "lesson": "Switched from long to short when EV stocks showing weakness; using tight 30-35 cent stop on 200k shares; look for 50-day as target"
+    }
+  ],
+  "market_regime_notes": "Bearish/cautious market environment. All leading stocks breaking down simultaneously - ETSY, CRWD, SQ, SNAP, TWTR, PINS all below 10/20-day MAs. Market flat or up but growth leaders down is a very bad sign. Transitioning to net short with only small long positions in crypto names. Prefers seeing a shakeout/washout over a few weeks and then year-end rally.",
+  "key_quotes": [
+    "When you see so many leading stocks breaking down at the same time, you know it's a dangerous scenario - you want to play defense",
+    "That's how you learn - you learn from pain, that's how you get better",
+    "The three to five day sell rule - if your position isn't at least break even after three to five days, you should consider selling it",
+    "When the market is flat or up and leading stocks are down, that is a very very dangerous sign",
+    "Sometimes I override my sell rules and just get out before it's too late"
+  ],
+  "video_date": "2020-10-22",
+  "video_title": "Leading stocks breaking down",
+  "recap_num": 215
+}

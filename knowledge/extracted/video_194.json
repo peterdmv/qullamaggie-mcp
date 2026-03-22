@@ -1,0 +1,365 @@
+{
+  "video_id": 194,
+  "youtube_url": "https://www.youtube.com/watch?v=b7FVVWd280g",
+  "topics": [
+    "watchlist review",
+    "relative strength",
+    "momentum leaders",
+    "sell rules",
+    "episodic pivots",
+    "ADR importance",
+    "momentum measurement",
+    "market outlook"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "APT",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Only trade made in past two days. Bought on Friday."
+    },
+    {
+      "ticker": "PEN",
+      "direction": "watching",
+      "setup_type": "high_tight_flag",
+      "outcome": "unknown",
+      "notes": "Setting up a high tight flag. Hopes it goes sideways a few more days so 20-day can catch up. Could go to 100."
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Hitting all-time highs. Very thin stock, wouldn't trade it."
+    },
+    {
+      "ticker": "CZAR",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Caesars looks pretty decent. Five-star setup in the making. Very smooth, surfing 20-day."
+    },
+    {
+      "ticker": "JKS",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Not excited about it. Just grinding higher, not parabolic enough for a short."
+    },
+    {
+      "ticker": "FSLY",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Entry at 86-87. Breaking out nicely."
+    },
+    {
+      "ticker": "TWTR",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Hitting new highs. ADR 3.5 - lowest ADR stock in portfolio."
+    },
+    {
+      "ticker": "LAC",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Up 13%. ADR of 15 - highest in portfolio."
+    },
+    {
+      "ticker": "CRWD",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "About to hit new highs."
+    },
+    {
+      "ticker": "SILO",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "At new all-time highs."
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Getting excited about big bull flag. Enormous run from March lows, pulled back to 50-day twice, getting tighter. Next leg could go to 600."
+    },
+    {
+      "ticker": "BBBY",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "Enormous earnings beat. Analysts expected -29c loss, reported +50c profit. Stock went from 350 to 1550. This was an episodic pivot."
+    },
+    {
+      "ticker": "PTON",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Would consider shorting when it shows relative weakness. Currently grinding higher."
+    },
+    {
+      "ticker": "PLL",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Intriguing but not tight enough."
+    },
+    {
+      "ticker": "SC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Building flag on flag. Very smooth momentum leader surfing 20-day. What a momentum leader looks like."
+    },
+    {
+      "ticker": "BILL",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Bought 35k shares opening range highs. Breaking out of nice base, bounced off rising 100-day, built higher lows."
+    },
+    {
+      "ticker": "FLGT",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Very good setup. Flag breakout. Made big move, pulled back to 50-day, built higher lows, tight range, broke out as 10-day caught up."
+    },
+    {
+      "ticker": "EXPI",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Much better than CHWY. Up 400% in 4-5 months vs CHWY up 10%. More momentum, more linear, surfing 20-day."
+    },
+    {
+      "ticker": "OTRK",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Picture perfect breakout. Five-star setup. Quadrupled in months, pulled back, surfed 20-day, found support on 50-day, built higher lows, tight range, broke out."
+    },
+    {
+      "ticker": "LVNG",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Potential add-on setup if it stays tight. Another potential hot spot later this week."
+    },
+    {
+      "ticker": "BIGC",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Something kind of breakout-ish type of pattern."
+    },
+    {
+      "ticker": "CRSP",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Bouncing off 100-day. Undercut rising 100-day then breakout - failed breakdown at key MA then breakout shows strength."
+    },
+    {
+      "ticker": "SLV",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Silver trying to break out. Looks strong but can't buy more."
+    },
+    {
+      "ticker": "DKNG",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Announced offering but still trying to break out."
+    },
+    {
+      "ticker": "SILK",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Slower mover/grinder but looks good if tightens up."
+    },
+    {
+      "ticker": "TLEO",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "Big upside guidance beat, big volume. Entry was opening range highs on Friday sub 280. Episodic pivot."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "After 3-5 days, sell a third to half. Move stop to break even. Trail the rest with the 10-day moving average.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You want to see your stocks outperform the market after you buy them. Most of them, not all, should show relative strength.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If you have two really good setups you like, trade the one with higher momentum and higher ADR.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When selling into strength, sell 3-5% of position at a time depending on stock ADR. High ADR stocks: sell every 10-15% move up. Low ADR stocks: sell every 4-5% move up.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "I would never go 200 percent in one direction. Usually when on margin I have both longs and shorts and many different positions in different sectors.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Momentum trumps everything. Focus on fast-growing stocks with triple-digit earnings and/or revenue numbers.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When measuring momentum, scan for the 1-2% biggest movers in any time frame: last month, last 3 months, last 6 months.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "A failed breakdown at a key moving average followed by a breakout the day after shows strength. Very good scenario.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Tune out all the noise - news, media, CNBC, politicians. Just follow price action and setups.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Trading is probably one of the hardest things you'll ever do. 99% failure rate. Make it as simple as possible.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "After-market scan takes about 10-15 minutes. Only scan for most liquid stocks - usually 150-200 stocks to go through.",
+      "category": "screening",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "episodic_pivot",
+      "description": "Stock has big earnings beat or news-driven gap. The market already sniffs out the good news by running the stock up beforehand. Best scenario is when the stock hasn't already had a huge run into earnings.",
+      "entry_criteria": "Buy opening range highs on the day of the big earnings surprise or news. Big volume confirmation.",
+      "exit_criteria": "Standard sell rules: 3-5 day partial, trail with 10-day MA.",
+      "keywords": [
+        "earnings beat",
+        "big volume",
+        "gap up",
+        "news catalyst"
+      ]
+    },
+    {
+      "setup_type": "flag_pattern",
+      "description": "Momentum leader makes a big move, pulls back to key MA (50-day), builds higher lows, gets tight. Breaks out when 10 or 20-day catches up to consolidation.",
+      "entry_criteria": "Opening range highs on breakout day when range breaks.",
+      "exit_criteria": "3-5 day partial sell, trail with 10-day MA.",
+      "keywords": [
+        "higher lows",
+        "tight",
+        "50-day support",
+        "20-day catch up"
+      ]
+    },
+    {
+      "setup_type": "breakout",
+      "description": "Picture-perfect: big run, quad in months, pulls back, surfs 20-day, finds 50-day support, builds higher lows, tight range, then breaks out.",
+      "entry_criteria": "Buy as the tight range breaks. Opening range highs.",
+      "exit_criteria": "Standard sell rules.",
+      "keywords": [
+        "picture perfect",
+        "five star",
+        "tight range",
+        "higher lows"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "general",
+      "metric": "adr_percent",
+      "threshold": "3.5",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "general",
+      "metric": "adr_percent",
+      "threshold": "15",
+      "operator": "max",
+      "direction": "maximum"
+    },
+    {
+      "setup_type": "general",
+      "metric": "margin_exposure",
+      "threshold": "130",
+      "operator": "max",
+      "direction": "maximum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "BBBY",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Analysts expected -29c loss, reported +50c profit. Massive beat. Stock went from 350 to 1550. Would have been better if stock hadn't already run 100% into earnings."
+    },
+    {
+      "ticker": "OTRK",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Picture-perfect five-star setup. Quadrupled in months, pulled back, surfed 20-day, found 50-day support, higher lows, tight range, then broke out on Friday."
+    },
+    {
+      "ticker": "EXPI",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Always trade the one with more momentum and higher ADR. EXPI up 400% vs CHWY up 10% in same period. Much more linear, surfing 20-day."
+    },
+    {
+      "ticker": "SC",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Example of what a momentum leader looks like. Very smooth. Every pullback finds support on a major MA - first 10-day, then 20-day. Flag on flag setup."
+    },
+    {
+      "ticker": "FLGT",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Nice momentum stock. Big move, pulled back to 50-day, built higher lows, tight range. As soon as 10-day caught up, broke out. Entry at opening range highs in mid 41s."
+    }
+  ],
+  "market_regime_notes": "Market gapping up after a weak close on Friday. IWM/Russell 2000 strongest, then SPY, NASDAQ lagging slightly. Biotechs (XBI, IBB) very strong. Most portfolio stocks outperforming the market - that's how you know you're in the momentum leaders. Fully invested around 130% long.",
+  "key_quotes": [
+    "If you bought the good looking breakouts over the past two weeks, you really want to see your stocks outperform the market. That's how you know you're in the momentum leaders.",
+    "Momentum trumps everything. I want fast growing stocks with triple digit earnings and/or revenue numbers.",
+    "The louder the trader, the less he makes. That's a general rule, not an absolute rule.",
+    "Trading is probably one of the hardest things you'll ever do. Very few endeavors have a 99% failure rate. That's why you have to make trading as simple as possible.",
+    "If you have two really good setups, you should trade the one with higher momentum and higher ADR. Absolutely.",
+    "All you need to focus on is price action. Tune out all of the stupid indicators and all the news, all of these opinions."
+  ],
+  "video_date": "2020-10-06",
+  "video_title": "This is yesterdays video",
+  "recap_num": 204
+}

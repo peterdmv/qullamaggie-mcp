@@ -1,0 +1,324 @@
+{
+  "video_id": 137,
+  "youtube_url": "https://www.youtube.com/watch?v=6fsq62nKgH0&t=1s",
+  "topics": [
+    "airlines and cruise lines bounce setup",
+    "BNTX Pfizer vaccine catalyst",
+    "frontside vs backside concept",
+    "why Etsy is not a good short",
+    "NVAX technical vs fundamental short thesis",
+    "momentum leader definition",
+    "undercut and reclaim pattern",
+    "swing trading vs day trading",
+    "stock market is not zero-sum",
+    "3 main setups and variations",
+    "TC2000 platform and setup sharing",
+    "30 stocks in portfolio as warning sign",
+    "identifying setups before breakouts"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "SAVE",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Bought 60K shares. Airlines bouncing off 50-day MAs. Took $27K loss. Showing relative strength vs UAL."
+    },
+    {
+      "ticker": "UAL",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Bought 40K shares. Gapping up most of airlines. Took $34K loss."
+    },
+    {
+      "ticker": "BNTX",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "win",
+      "notes": "Collaboration with Pfizer on vaccine, gapping up 6-7%. Already up 40-50% from base breakout. Happy about rebuy after initial stop-out."
+    },
+    {
+      "ticker": "WKHS",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Held 85K shares short overnight from 100K. Target $12. Covered some into flush. Main watch for next week."
+    },
+    {
+      "ticker": "NKLA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Shorted 21.8K shares (all could locate). Borrow 67 cents/share ($14K/night). Warrants exercisable. Big breakdown. Pre-revenue concept company at $24B market cap. Could pull a Volkswagen short squeeze if breaks out."
+    },
+    {
+      "ticker": "NVAX",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "stopped_out",
+      "notes": "Technical reason: backside, below 60-min MAs. Fundamental reason: BNTX/Pfizer and MRNA news makes NVAX less needed. Shorted 20K on pops, lost $37K in 3 minutes."
+    },
+    {
+      "ticker": "PDD",
+      "direction": "long",
+      "setup_type": "high_tight_flag",
+      "outcome": "still_holding",
+      "notes": "Bought 27.5K shares total. Biggest position. Looks explosive, wants to go 110-120. Found support on rising 65 EMA on 60-min."
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Got stopped out, $50K loss. Gapping down on BNTX/Pfizer news."
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Selling down, sold ~20% from $1002. Getting long in tooth. Could go 1200-1300 but sizing down. Pre-announced deliveries news."
+    },
+    {
+      "ticker": "SHOP",
+      "direction": "long",
+      "setup_type": "high_tight_flag",
+      "outcome": "win",
+      "notes": "Almost $1100. Raising stop. Entry was 793-794 on opening range highs. Up since with patience."
+    },
+    {
+      "ticker": "FSLY",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Covered everything, too strong. Keeps finding support on rising 20 EMA on 60-min. Not ready to crack."
+    },
+    {
+      "ticker": "SHLL",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "win",
+      "notes": "Rebought. Kramer bashed it but couldn't bring it down - sign of demand. Added on pullback."
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Going parabolic, will be great short in couple sessions if extends to $15."
+    },
+    {
+      "ticker": "NCLH",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Cruise line, up almost 20% from entry. Sold tiny bit."
+    },
+    {
+      "ticker": "DXCM",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Stopped out, $33K loss with $30 slippage."
+    },
+    {
+      "ticker": "LVGO",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Only long setup excited about. May add if breaks higher."
+    },
+    {
+      "ticker": "SHDY",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "stopped_out",
+      "notes": "Bought 30K shares, stopped out. Too slow moving stock (60 cent risk). $21K loss."
+    },
+    {
+      "ticker": "SQ",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Watching for blow-off move to mid-hundreds."
+    },
+    {
+      "ticker": "FB",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Decent swing trading setup, third day of bounce hitting 10/20 MAs. Horrible news flow but keeps going higher."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Frontside vs backside: Only short stocks that are on the backside (below declining MAs on 60-min chart) or extremely extended. Never short frontside stocks that are above all support levels.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Two times to short: 1) When stocks get really really extended (parabolic), 2) When they are on the backside (below 60-min moving averages).",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Identify stocks before they break out and be ready with alerts. Can't wait for them to go up a bunch and then buy.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "There are really only 3 setups I trade and some variations of those that occur over and over again for 100+ years.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The key to big money is not trading all the time - it's trading right and then waiting.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The stock market is not a zero-sum game like poker. It's a wealth creation mechanism. Companies create free cash flow distributed via buybacks or dividends.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Swing trading beats day trading. Day trading is exhausting. Big moves take weeks and months. It took me two years to figure out.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Undercut and reclaim of rising moving average (10, 20, or 50-day) is a bullish sign in an uptrend. But you don't know it's an undercut vs breakdown until after.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Having 30 stocks in portfolio is a warning sign - last two times that happened, market tanked within 1-2 weeks.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a stock gets bashed publicly (e.g., by Cramer) and doesn't go down, that means there's demand. That's a very good sign.",
+      "category": "entry",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Stops are always opening range lows.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "A momentum leader is a stock among the top 1-2% strongest stocks on any given timeframe (3, 6, 9, 12, 18 months).",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The 10 and 20 EMA on the 60-minute chart and the 10/20-day SMA on daily chart are not imaginary - they work. Sometimes to the penny, sometimes as a general area.",
+      "category": "entry",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "parabolic_short",
+      "description": "Short momentum leaders only when they are on the backside (below declining 60-min MAs) or extremely extended. Need technical AND ideally fundamental reasons. Example: NVAX was backside + BNTX/Pfizer news reducing NVAX's value proposition.",
+      "entry_criteria": "Stock below declining 10/20 EMA on 60-min chart (backside). Opening range lows. Or parabolic extension with tight range breakdown.",
+      "exit_criteria": "High of day as stop. Cover into flushes aggressively.",
+      "keywords": [
+        "backside",
+        "frontside",
+        "60-minute",
+        "declining MAs",
+        "extended",
+        "parabolic"
+      ]
+    },
+    {
+      "setup_type": "undercut_and_reclaim",
+      "description": "In an uptrend, stock undercuts a previous low or the rising 10/20/50-day MA and immediately gets bought back up. Very bullish sign. Problem: you don't know it's an undercut vs breakdown until after.",
+      "entry_criteria": "Price undercuts key level then reclaims and closes above",
+      "exit_criteria": "If it doesn't reclaim, it's a breakdown - exit",
+      "keywords": [
+        "undercut",
+        "reclaim",
+        "higher low",
+        "bullish sign",
+        "uptrend"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "momentum_leader",
+      "metric": "relative_volume",
+      "threshold": "Top 1-2% strongest stocks on any timeframe",
+      "operator": "max",
+      "direction": "maximum"
+    },
+    {
+      "setup_type": "parabolic_short",
+      "metric": "daily_move_percent",
+      "threshold": "NKLA borrow cost 67 cents/share or ~$14K/night for 20K shares",
+      "operator": "max",
+      "direction": "maximum"
+    },
+    {
+      "setup_type": "portfolio_warning",
+      "metric": "position_count",
+      "threshold": "30",
+      "operator": "max",
+      "direction": "maximum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "NVAX",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "Had both technical (backside) and fundamental (BNTX news) reasons. Still lost $37K in 3 minutes. These stocks are extremely volatile on both sides."
+    },
+    {
+      "ticker": "NKLA",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "still_holding",
+      "lesson": "Pre-revenue concept company at $24B market cap. Could also squeeze. Borrow is super expensive. But big breakdown with warrants becoming exercisable."
+    },
+    {
+      "ticker": "SHOP",
+      "setup_type": "high_tight_flag",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Bought opening range highs at 793-794. Someone freaked out when next candle went straight down. But it never took out opening range lows. Patience and proper stops. Now almost $1100."
+    },
+    {
+      "ticker": "SHLL",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Cramer bashed it publicly but stock wouldn't go down. Sign of demand. Rebought and added."
+    },
+    {
+      "ticker": "SHDY",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Too slow moving stock. $21K loss. Even though risk looked low (60 cents), slow stocks don't produce outsized gains."
+    }
+  ],
+  "market_regime_notes": "Market near all-time highs. 30 stocks in portfolio - historically a warning sign of imminent pullback. Airlines bouncing off 50-day MAs. Cruise lines showing relative strength. Growth leaders (SHOP, PDD, BILI) still performing well. Many parabolic names setting up for future short opportunities (WKHS, PLUG, NKLA). Breakouts not as powerful as past 2.5 months. Mixed: longs working but multiple short-side losses. Day trading shorts have been choppy and unprofitable.",
+  "key_quotes": [
+    "There are really only three setups I trade and some variations of those three setups that occur over and over and over again.",
+    "The key to big money is not trading all the time. It's trading right and then waiting.",
+    "Swing trading beats day trading. It took me two years to figure out the big money is in swing trading.",
+    "I went back, looked at thousands of charts over many different decades, and realized the big moves in stocks take weeks and months.",
+    "Markets are not a zero-sum game. It's a wealth creation mechanism.",
+    "Having 30 stocks in my portfolio is a bad omen. Last two times that happened, market tanked within one or two weeks.",
+    "You can either short stocks when they get really extended, or when they are on the backside. This is neither - not a good short candidate.",
+    "If you want to make it in this business, you gotta put in the work. Go through a couple hundred stocks as far back as they have trading history."
+  ],
+  "video_date": "2020-07-01",
+  "video_title": "Feels like markets are tired, BUT, a few parabolic moves in momentum leaders starting",
+  "recap_num": 147
+}

@@ -1,0 +1,239 @@
+{
+  "video_id": 98,
+  "youtube_url": "https://www.youtube.com/watch?v=OKNpuzHF3fQ",
+  "topics": [
+    "gap_up_trading",
+    "bankrupt_stocks",
+    "opening_range_lows",
+    "relative_weakness",
+    "gold_miners",
+    "bear_flags_morphing",
+    "position_management"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "CHK",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Badly beaten down oil name. Bought on reclaim of declining 20 EMA. Selling 500 shares every dollar up. Thinks it goes to 25-30. Up big percentage-wise but small position due to thin stock."
+    },
+    {
+      "ticker": "CHPT",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Cheap natural gas related name. Had big volume at the lows. Weakening late day."
+    },
+    {
+      "ticker": "WLL",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Quadrupled in past few days. Too low priced and illiquid to trade."
+    },
+    {
+      "ticker": "NFLX",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Reported earnings. Up 50% in a month. Numbers great but already known. Not excited."
+    },
+    {
+      "ticker": "TQQ",
+      "direction": "short",
+      "setup_type": "opening_range_breakdown",
+      "outcome": "still_holding",
+      "notes": "Watching for opening range lows to short if gap up fails."
+    },
+    {
+      "ticker": "SPXL",
+      "direction": "short",
+      "setup_type": "opening_range_breakdown",
+      "outcome": "still_holding",
+      "notes": "Weaker than TQQ. Added to short. Covered some late day."
+    },
+    {
+      "ticker": "SHOP",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Showing relative weakness vs QQQ. Went red briefly. Added to short below first red 5-minute candle. Getting rejected at VWAP. Feels heavy."
+    },
+    {
+      "ticker": "NUGT",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Bought at open. GDX at multi-year highs. Annoying candle that took out opening range lows then recovered."
+    },
+    {
+      "ticker": "SNAP",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Up 90% in a month. Right at 200-day. Would be great if it builds a base."
+    },
+    {
+      "ticker": "CCL",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Open to buying if it sets up. Saudi 8.2% stake. Could go up 50%."
+    },
+    {
+      "ticker": "PDD",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Chinese stock, on its own planet. Very strong."
+    },
+    {
+      "ticker": "BLDP",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Fuel cell stock flagging nicely. Could go sideways another week or two."
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Fuel cell stock flagging nicely alongside BLDP."
+    },
+    {
+      "ticker": "TLRY",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Probably the only good-looking bullish setup. In a tight range."
+    },
+    {
+      "ticker": "MGM",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Looked like a bear flag, tried to break lower but found buyers on rising 20-day. Now looks like bull flag."
+    },
+    {
+      "ticker": "RCL",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Also looked like bear flag but not breaking down. Morphing into potential bull flag."
+    },
+    {
+      "ticker": "INO",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Bought starter, got stopped out. Tried twice. Thinks it could double."
+    },
+    {
+      "ticker": "ZM",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "High tight flag. 5000 shares. Wouldn't be surprised if it goes to 200. First target 200."
+    },
+    {
+      "ticker": "WKHS",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Got halted. Fraud exposed. Good that it was halted."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "If a gap up fails and takes out opening range lows, short the weakest triple ETF (compare TQQ, SPXL, TNA)",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When bear flags start morphing into bull flags across many sectors, it signals a potential regime change to bullish",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Bankrupt stocks can make the biggest rallies - it doesn't matter that they're going bankrupt, they can still double or triple before going to zero",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Wait for the 20-day moving average to catch up on extended growth stocks before buying - prefer sideways action so the moving average can catch up",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When you don't see a lot of value to the upside, all the good trades are on the short side - the bear flags",
+      "category": "market_regime",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "For high tight flags, if the stock could be a squeezer, willing to buy opening range highs because it could go straight up",
+      "category": "entry",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Don't fight relative strength - if a stock keeps showing relative strength despite market weakness, don't short it",
+      "category": "entry",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "high_tight_flag",
+      "description": "Stock that has had a massive run up (like 100%+) and goes sideways in a very tight range. Linear and smooth movement with lots of buying pressure.",
+      "entry_criteria": "Buy opening range highs if it looks like a potential squeezer. Prefer stocks that go sideways for a bit longer.",
+      "exit_criteria": "First target at round number resistance levels.",
+      "keywords": [
+        "high_tight_flag",
+        "squeeze",
+        "opening_range_highs",
+        "tight_range",
+        "buying_pressure"
+      ]
+    },
+    {
+      "setup_type": "other",
+      "description": "Beaten-down bankrupt company bounce. Extremely oversold stocks that reclaim their declining 20 EMA after massive selloffs.",
+      "entry_criteria": "Buy when stock reclaims declining 20 EMA on 60-minute chart after extreme selloff. Risk $1 to make $10-15.",
+      "exit_criteria": "Sell in increments on the way up (e.g., 500 shares every dollar up). Use pre-bankruptcy run momentum.",
+      "keywords": [
+        "bankrupt",
+        "beaten_down",
+        "declining_20ema",
+        "reclaim",
+        "momentum_bounce"
+      ]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "CHK",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Beaten-down bankrupt companies that reclaim the declining 20 EMA can produce massive rallies. Risk $1 to make $10-15. Sell incrementally on the way up."
+    },
+    {
+      "ticker": "ZM",
+      "setup_type": "high_tight_flag",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "When a stock goes from 10M to 300M customers quickly and has a high tight flag, it has potential for a massive move. Go for the homerun, don't scalp."
+    }
+  ],
+  "market_regime_notes": "Gap up day but not trusting it. Bear flags in airlines and cruise lines still present but some are morphing into bull flags. Mixed signals - lots of bear flags on watchlist but seeing some sectors (gold miners, Chinese stocks) showing strength. SPY getting rejected at declining 50-day repeatedly. If bear flags across multiple sectors start resolving upside, it's a sign of bullish regime change.",
+  "key_quotes": [
+    "Bankrupt companies are the ones that can make the biggest rallies but obviously eventually they are all zeros but doesn't mean they can't double triple quadruple before that.",
+    "The big money's in going for the homeruns - if you're trading for whiskey you need to make an obscene amount of trades per day.",
+    "If you have a bunch of stocks that previously looked like bear flags and they become bull flags, it's not gonna happen overnight but I'm willing to buy these things."
+  ],
+  "video_date": "2020-04-22",
+  "video_title": "Bear flags starting to break down",
+  "recap_num": 105
+}

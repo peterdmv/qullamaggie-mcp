@@ -1,0 +1,103 @@
+{
+  "video_id": 437,
+  "video_date": "2021-12-06",
+  "video_title": "Small correction or big correction",
+  "recap_num": 420,
+  "source": "fewmoredays.io",
+  "youtube_url": null,
+  "topics": [
+    "market_correction",
+    "short_selling",
+    "bounce_setups",
+    "speculative_stocks",
+    "homebuilding_sector",
+    "arkk_decline"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "TSLA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "May be bouncing off 50-day in premarket. Regrets not having put half the account into the short."
+    },
+    {
+      "ticker": "CFVI",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "watching",
+      "notes": "Decent volume but not sick volume like DWAC had. Could get sick (high volume). Rumble stock (SPAC)."
+    },
+    {
+      "ticker": "DWAC",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "watching",
+      "notes": "Referenced as example of what 'sick volume' looks like - used as benchmark for CFVI comparison."
+    },
+    {
+      "ticker": "SARK",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Inverse ARKK ETF - started at exactly the right time, same day ARKK started breaking down. Noted as having ridiculous timing."
+    },
+    {
+      "ticker": "NET",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "Former leader holding 100-day with wick candles. Would need one more solid day of selling before buying any bounce."
+    },
+    {
+      "ticker": "U",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "Former leader holding 100-day with wick candles. Would need one more solid day of selling before buying any bounce."
+    },
+    {
+      "ticker": "ETSY",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "Former leader holding 100-day with wick candles. Would need one more solid day of selling before buying any bounce."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "When former leaders are bouncing off the 100-day MA with wick candles, wait for one more solid day of selling before buying the bounce - do not trust the initial bounce attempt.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Compare volume in a new speculative breakout to benchmark stocks with known 'sick volume' - if volume is not at that level, the setup is lower probability.",
+      "category": "entry",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "In homebuilding and other strong sectors during a general market correction, note sector strength as potential opportunities when market stabilizes.",
+      "category": "screening",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "TSLA",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "still_holding",
+      "lesson": "In hindsight, the conviction was high enough to have put half the account into the short. When risk/reward is highly favorable on a high-conviction trade, size should be larger."
+    }
+  ],
+  "market_regime_notes": "Market at crossroads - unclear if this is a small correction or big correction. Former leaders (NET, U, ETSY) are bouncing off 100-day MAs but the bounces are not trusted. Homebuilding sector (XHB) is very strong as a divergence. Not convinced by bounces in former leaders - needs more selling before buying.",
+  "key_quotes": [
+    "TSLA oh man, I should have put 1/2 my account in it.",
+    "CFVI decent volume, not sick volume DWAC was sick volume, but it could get sick.",
+    "SARK was started at exactly the right time, I mean the timing on this thing was just ridiculous. Pretty much on the same day ARKK started breaking down.",
+    "I'm not convinced of these bounces, a lot of these former leaders are holding their 100day and looking like they're putting in some wick candles but I don't trust it at all.",
+    "For me to trade any of these bounces I'd like to see one more solid day of selling."
+  ]
+}

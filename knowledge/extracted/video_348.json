@@ -1,0 +1,164 @@
+{
+  "video_id": 348,
+  "youtube_url": "https://www.youtube.com/watch?v=qhzPZM48vJU&t=2339s",
+  "topics": [
+    "live trading session",
+    "CLF reddit momentum",
+    "meme stock short selling strategy",
+    "day trading flag breaks",
+    "long to short switching"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "CLF",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Most mentioned on Reddit right now, good to be long on perfect breakout"
+    },
+    {
+      "ticker": "GME",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Bounced perfectly off 10-day pre-market"
+    },
+    {
+      "ticker": "SMP",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Gearing for move higher, extended on weekly"
+    },
+    {
+      "ticker": "ALB",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Sold - too slow, looking for faster opportunities"
+    },
+    {
+      "ticker": "SNOW",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Sold - would prefer sideways then re-entry"
+    },
+    {
+      "ticker": "HEIQ",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Testing upper range again, silver rocket launch site"
+    },
+    {
+      "ticker": "CLW",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Shorted: intraday bear flags - 3 perfect bear flags, entries at each"
+    },
+    {
+      "ticker": "AMC",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Big range, waiting for resolution"
+    },
+    {
+      "ticker": "BB",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Still holding big flag pattern, defended lower trend line"
+    },
+    {
+      "ticker": "PLAYBOY",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Pricing offering, should find support at offering price"
+    },
+    {
+      "ticker": "SPL",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Broke out yesterday - entry was then"
+    },
+    {
+      "ticker": "AIRLINES",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Interesting - breaking out on weekly too"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Training brain to switch from short to long and long to short is a skill that needs practice",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When stock offered shares, it should find support at offering price",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When took profits on AMC short at 46 (covered), should have switched to long - missed the switch",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Multiple perfect intraday bear flags: 1) opening range lows, 2) retest and fail of VWAP, 3) subsequent flag breaks",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For faster opportunities: when ALB/SNOW are too slow, move capital to faster movers",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "parabolic_short",
+      "description": "Intraday bear flags on parabolic stock - series of lower highs/lower lows with mini consolidations",
+      "entry_criteria": "Short at VWAP retest fail, or on each bear flag break below prior low",
+      "exit_criteria": "Cover when stock shows reversal or reaches target",
+      "keywords": [
+        "bear flag",
+        "VWAP",
+        "opening range lows",
+        "intraday",
+        "short"
+      ]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "CLW",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Three perfect intraday bear flags: entry 1 at opening range lows, entry 2 at VWAP retest/fail, entry 3 at subsequent flag break"
+    },
+    {
+      "ticker": "AMC",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Covered shorts at 46 perfectly but didn't switch to long - need to train brain to switch from short to long"
+    }
+  ],
+  "market_regime_notes": "AMC/BB/GME still active. CLF most mentioned on Reddit. Many stocks in various stages of setup. Playboy offering announced. Airlines/value names breaking out.",
+  "key_quotes": [
+    "I covered my AMC shorts at 46 - that was the perfect time to go long. I need to practice switching from short to long",
+    "Multiple perfect intraday bear flags - daytrader heaven"
+  ],
+  "video_date": "2021-06-10",
+  "video_title": "Meme stonks money going into tertiary names",
+  "recap_num": 360
+}

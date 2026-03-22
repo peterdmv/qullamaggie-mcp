@@ -1,0 +1,292 @@
+{
+  "video_id": 283,
+  "youtube_url": "https://www.youtube.com/watch?v=146r7DqtOXU",
+  "topics": [
+    "crash/correction in progress",
+    "covering shorts",
+    "bouncing stocks vs bear flags",
+    "tight vs wide setup analysis",
+    "pattern quality explanation",
+    "relative strength identification",
+    "market indicators",
+    "being cautious in choppy markets"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "RIOT",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Short from when it lost VWAP; covered some pre-market; keeping rest with trailing stops on 10-day"
+    },
+    {
+      "ticker": "MARA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Closed near lows of day; weak; covered some"
+    },
+    {
+      "ticker": "AMC",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Bought on midday breakout; reversed; should have held stop but overrode it; regrets"
+    },
+    {
+      "ticker": "HEQ",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "stopped_out",
+      "notes": "Silver ETF; stopped out; declined with market"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Sizing down; losing 10-day; sold portion; final stop close below 20-day or $43"
+    },
+    {
+      "ticker": "ETHG",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Sizing down; stopped out eventually"
+    },
+    {
+      "ticker": "FUBO",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Shorted at opening range lows after gap down rallied to 10-day and rejected"
+    },
+    {
+      "ticker": "TESLA",
+      "direction": "short",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Adding; near 100-day target area; perfect setup"
+    },
+    {
+      "ticker": "SOS",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Covered at mid-$7 area; exited due to vision clearing issues"
+    },
+    {
+      "ticker": "CCIV",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Crashed on pipe offering at $15; could have a lot more downside; wait for setup"
+    },
+    {
+      "ticker": "BINGO",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Already down a lot; was not a tight setup; wide and loose; no entry was available"
+    },
+    {
+      "ticker": "CME",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Still getting rejected at declining 10-day; expects epic bounce eventually but can't buy yet"
+    },
+    {
+      "ticker": "GATO",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "NOT a good setup example - wide and loose; already up 30% in 3 days; no range; no edge"
+    },
+    {
+      "ticker": "SAVA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "GOOD setup example vs GATO - very tight 3-week consolidation building higher lows; showing relative strength; 5-star setup"
+    },
+    {
+      "ticker": "ROKU",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Example of tight flag setup during October correction: breakout with higher lows, good relative strength"
+    },
+    {
+      "ticker": "SI",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Example: bought on bounce showing relative strength vs Bitcoin when Bitcoin was down; tight range with higher lows"
+    },
+    {
+      "ticker": "UVXY",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Stalking for potential long if markets accelerate down; looking for big fear spike"
+    },
+    {
+      "ticker": "SNAP",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Pinterest too; social media names very strong; champion stocks holding well"
+    },
+    {
+      "ticker": "SQUARE",
+      "direction": "short",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Still short; showed reversal candle on big volume"
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Vaccine name; also declined dramatically"
+    },
+    {
+      "ticker": "HWC",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Financial stock; financials are strong right now but it is a laggard"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Wide and loose setups are NOT setups - gato up 30% in 3 days with no range has no edge; you want tight setups with defined risk",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The overall pattern quality matters, not individual candles - ignore overshoots on trendlines; look at the overall picture",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Tightness + relative strength combined = 5-star setup; relative strength alone can compensate for slightly looser pattern",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Sometimes relative strength trumps tightness - if a stock is the only one holding up when everything else falls that's a powerful signal",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "With a tight setup you can have a tighter stop loss which gives you better risk/reward",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Always try to trade the leading stocks in the hot sectors - not random stocks that happen to have good chart patterns",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "This is not the time to look at breakouts - this is the time to study setups; amateurs are blowing up, be studying instead",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Do nothing in a choppy market - edge is zero on long breakouts when market is correcting and setups keep failing",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When there is a bouncing stock that gaps down and rallies back to declining 10-day and gets rejected - that is a short entry",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Sentiment indicators are mostly useless - they give false signals constantly; focus on what stocks are actually doing",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Never override your trailing stop with opinion - AMC lesson: broke own sell rules and it went higher; always obey stops",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "This type of market (correction) is when actual skill matters; bull market geniuses will be exposed",
+      "category": "psychology",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "breakout",
+      "description": "Tight setup comparison: GATO (bad) vs SAVA (good). GATO is wide and loose - already up 30% in 3 days with no defined range. SAVA has been going sideways 3 weeks building higher lows, getting tighter, showing relative strength. Buy SAVA-type not GATO-type.",
+      "entry_criteria": "Break of tight range on volume; stock must show tightness (2-3+ weeks of sideways) and higher lows",
+      "exit_criteria": "Close below 10-day or 20-day moving average",
+      "keywords": [
+        "tight",
+        "sideways",
+        "higher lows",
+        "relative strength",
+        "defined range",
+        "not wide and loose"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "breakout",
+      "metric": "days_in_base",
+      "threshold": "14-21+ days",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "breakout",
+      "metric": "adr_percent",
+      "threshold": "3.5%+",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "GATO vs SAVA",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "GATO = wide and loose, up 30% in 3 days, no range = no edge. SAVA = tight 3-week consolidation, higher lows, relative strength = 5-star. Always choose the tight, defined setup."
+    },
+    {
+      "ticker": "ROKU",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "October 2020 correction: first leading stock to break out; building higher lows with relative strength; ignore individual candle overshoots; look at overall pattern."
+    },
+    {
+      "ticker": "SI",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Bought on bounce showing relative strength when Bitcoin was down; tight range with higher lows; relative strength can compensate for slightly looser pattern."
+    }
+  ],
+  "market_regime_notes": "Correction deepening (early March 2021). Qullamaggie portfolio: ~85-100% short position across TSLA, PLUG, RIOT, MARA, FUBO, SQUARE. Only tiny positions in GBTC/ETHG as longs, both being sold. Year up ~100% despite this correction because heavily short. Key point: this is NOT the time to trade breakouts - it's the time to study. Sentiment indicators have been consistently wrong for 12+ months.",
+  "key_quotes": [
+    "Wide and loose is not your friend - let the losing traders trade the wide and loose setups; stick to the tight setups",
+    "The overall pattern quality - not individual candles; look at the overall picture; ignore the overshoots",
+    "Tightness is your friend - with a tight setup you can have a tighter stop loss which gives you better risk/reward",
+    "Sometimes relative strength trumps tightness - if it's the only stock holding up when everything falls that's powerful",
+    "This is not the time to look at breakouts - this is the time to study. Go back and study setups.",
+    "Focus on what the stocks are doing - how are they acting, what's working - everything else is noise"
+  ],
+  "video_date": "2021-02-23",
+  "video_title": "Newbie traders getting schooled again. Trade with rules. Join the stream",
+  "recap_num": 292
+}

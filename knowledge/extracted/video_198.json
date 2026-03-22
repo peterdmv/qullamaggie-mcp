@@ -1,0 +1,369 @@
+{
+  "video_id": 198,
+  "youtube_url": "https://www.youtube.com/watch?v=H89VW5PKYN0",
+  "topics": [
+    "live trading session",
+    "breakout method education deep dive",
+    "sell rules explained",
+    "opening range highs entry",
+    "swing trading staircase model",
+    "win rate vs risk reward",
+    "anticipation vs breakout",
+    "position sizing",
+    "ADR importance",
+    "buying right not cheap"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "ZM",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "10k shares at 488 opening range highs; 5-star setup; was watching for days; risk 3.5 dollars potential 100+ dollar gain; 30x risk reward"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "sold pre-market for profit due to margin concerns; rebought when it took out previous day highs by pennies; incredible setup; 2-month flag; could go to 600"
+    },
+    {
+      "ticker": "EMPH",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "stopped_out",
+      "notes": "took 64k loss on shares not covered intraday; solar stocks going straight up; covered a bit during day"
+    },
+    {
+      "ticker": "JKS",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "hoped to go to 80 next week; very strong solar stock"
+    },
+    {
+      "ticker": "FSLY",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "sold partials going straight up; bought at 88.75 entry when it broke out of range; this is what momentum leaders do"
+    },
+    {
+      "ticker": "LVGO",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "sold 10k shares then rebought; one big flag getting really tight; wants to go to 200"
+    },
+    {
+      "ticker": "DKNG",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "sold yesterday when below 20 day; was up 60% at peak"
+    },
+    {
+      "ticker": "NVDA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "higher lows; trailing with 20 day"
+    },
+    {
+      "ticker": "CRWD",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "ADR 4.1; trailing with 20 day"
+    },
+    {
+      "ticker": "DDOG",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "higher lows"
+    },
+    {
+      "ticker": "TWTR",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "trailing with 20 day"
+    },
+    {
+      "ticker": "NIO",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "trailing with 20 day"
+    },
+    {
+      "ticker": "SC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "trailing with 20 day"
+    },
+    {
+      "ticker": "ESTC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "ADR 3.6; slow; trailing with 20 day"
+    },
+    {
+      "ticker": "TDOC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "trailing with 20 day; slow stock"
+    },
+    {
+      "ticker": "PLL",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "ADR 18; trailing with 10 day"
+    },
+    {
+      "ticker": "LAC",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "20k shares from 6; thinks could go to 30-40"
+    },
+    {
+      "ticker": "SNAP",
+      "direction": "watching",
+      "setup_type": "earnings_gap",
+      "outcome": "unknown",
+      "notes": "watching for potential earnings setup"
+    },
+    {
+      "ticker": "SNOW",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "stopped_out",
+      "notes": "IPO base; took 50k loss on it at some point"
+    },
+    {
+      "ticker": "NVX",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "COVID vaccine sector; surfing 100 day; hot sector; ADR high; could go to 115"
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "COVID vaccine sector; getting tight; hot sector"
+    },
+    {
+      "ticker": "BYON",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "beyond meat; straight up from entry; trailing with 10 day since fast mover"
+    },
+    {
+      "ticker": "GLD",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "gold flagging; potential setup"
+    },
+    {
+      "ticker": "HEQ",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "triple silver ETF; decent setup; silver pulled back, found support on 100 day, building higher lows"
+    },
+    {
+      "ticker": "WKHS",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "loss",
+      "notes": "took 100k loss on August 3rd with 150-200k shares; passed on two good setups after; multiple good setups over weeks"
+    },
+    {
+      "ticker": "SHAK",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "solid range and higher lows into breakout; not a momentum leader but 4.5-star setup"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "The opening range high entry: buy the stock exactly when it starts breaking out of the range; not too high (5% above), not below; the range break is the entry",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Do not buy in anticipation of a breakout; dead money while waiting, risk of it going the other way; let the stock prove itself first",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Swing trading staircase model: stocks move in stairs - leg higher, sideways, leg higher, sideways; buy at the start of the next leg up (just as it breaks out)",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Buy stocks right, not cheap and not expensive; buying cheap guarantees being in weaker stocks; buying right (at breakout) maximizes odds",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Win rate of 25-30% is acceptable with correct risk management; one big winner can cover 10 losses; key is small losses and big winners",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Minimum risk/reward for swing trades: 1 to 10; many will give 20, 30, 50 times your initial risk; scale out on way up",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "ADR of 5%+ for most traded stocks; never trade stocks with ADR under 5% if you want to compound aggressively; even 4.1 ADR (CRWD) is borderline slow for this strategy",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Trail faster moving stocks (ADR 5%+) with 10-day MA; slower stocks (ADR 4%) trail with 20-day; very fast/extended stocks use 10-day regardless",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For trailing stop nuance: if stock closes below 10-day but still above previous day's lows, it's fine; need the combination",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Use only daily charts and 60-minute charts; no need to look at 5-minute or 15-minute charts for swing trading; 1-minute charts never needed",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You only need one bull market to get filthy rich if you know the setups and have solid risk management",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Build a chart pattern database: thousands of examples organized by year/theme; study until you recognize the patterns instantly",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Average returns achievable: 100-200% per year standard; 500-600% in a very good market; 300% on average per year not crazy with solid setups",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Typical losing months: 2-3 per year minimum; always have at least 1-2 losing months per year",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "My risk per trade is between 0.2% and 0.5% of equity; rarely more than 1%; this is how you manage size",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "90% technical trader; sector/theme awareness increases odds but technicals and momentum trump fundamentals",
+      "category": "screening",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "flag_pattern",
+      "description": "The staircase model: every leading stock goes up in stairs. Big leg higher, then goes sideways (consolidates along moving averages building higher lows), then breaks out for next leg. Same pattern for 200 years in the stock market. Buy it just as the next leg starts - not early, not late.",
+      "entry_criteria": "Opening range highs - exactly when stock starts breaking the range; buy full size immediately",
+      "exit_criteria": "Trail with 10-day (ADR 5%+) or 20-day (ADR 3-4%) moving average; sell partial after 3-5 days",
+      "keywords": [
+        "staircase",
+        "higher lows",
+        "flag",
+        "tight range",
+        "breakout",
+        "momentum leader"
+      ]
+    },
+    {
+      "setup_type": "base_breakout",
+      "description": "Stock builds a tight base over multiple weeks/months along rising moving averages; as 20-day or 50-day catches up the range gets tighter and tighter; then breaks out on volume",
+      "entry_criteria": "Buy as soon as it takes out the range; opening range highs",
+      "exit_criteria": "Trail with 20-day for slower stocks; 10-day for faster",
+      "keywords": [
+        "base",
+        "tight",
+        "consolidation",
+        "range break"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "general",
+      "metric": "adr_percent",
+      "threshold": "5%+ for aggressive compounding; 4%+ borderline; below 3.6% too slow for most traders",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "general",
+      "metric": "dollar_volume",
+      "threshold": "10-15 million daily dollar volume minimum",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "ZM",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Perfect 5-star setup; risk 3.5 dollars, potential 110+ dollars = 30x R/R; bought 10k shares at exactly opening range high 488; went straight up; this is the ideal trade"
+    },
+    {
+      "ticker": "FSLY",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Bought at 88.75 when it broke out of range; a bit slow since waited a dollar; should have been faster; this is what momentum leaders do - go straight up from entry"
+    },
+    {
+      "ticker": "WKHS",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Took 100k loss on August 3rd with too many shares; then passed on multiple good setups afterwards; shows that re-trying after loss is important if setups appear"
+    },
+    {
+      "ticker": "EMPH",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "stopped_out",
+      "lesson": "Solar went straight up; 64k loss on shares; shorting up-trending sectors is extremely hard; the higher they go the better for eventual short setup"
+    }
+  ],
+  "market_regime_notes": "Strong bull market; multiple sectors running (software, internet, EV, crypto, solar, biotech/vaccine). Extended into earnings season. Some names getting very extended (FSLY up 60% in 3 weeks). Most of portfolio at or near highs; trimming and trailing phase. Looking for new breakouts selectively. Solar sector very strong - EMPH, JKS, SCDG up 60-200% in weeks.",
+  "key_quotes": [
+    "You want to buy stocks right - not cheap, not expensive, right; like Mark Minervini says it's not about buying them high or buying them low you have to buy them just right",
+    "Forget about resistance - focus on setups and momentum; resistance is imaginary for leading stocks",
+    "You need to spend hundreds, probably thousands of hours studying past leading stocks from past decades - same patterns over and over again",
+    "You only need one bull market to get filthy rich if you know the setups",
+    "Win rate of 25-30% is fine; I can take 10 losses in a row and one stock working will make that back several fold",
+    "The opening range high entry: you see a range, you buy it exactly when it starts breaking out of that range",
+    "Swing trading is superior because so much price movement happens in overnight gaps - 50 years of gains came from overnight moves"
+  ],
+  "video_date": "2020-10-09",
+  "video_title": "A lot of wisdon today the last 50 minutes or so",
+  "recap_num": 208
+}

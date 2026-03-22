@@ -1,0 +1,137 @@
+{
+  "video_id": 337,
+  "youtube_url": "https://www.youtube.com/watch?v=jQ6cjnZpQrY&t=79s",
+  "topics": [
+    "live trading session",
+    "short selling",
+    "crypto shorting",
+    "market volatility",
+    "flash crash discussion"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "IWN",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Not looking great, exited"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Covered all - down 35% in a week, overdone on downside, Bitcoin will likely bounce"
+    },
+    {
+      "ticker": "TESLA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Added short pre-market when broke pre-market range, showing constant relative weakness"
+    },
+    {
+      "ticker": "SPXL",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Went short late day when spies failed to reclaim 20 and 10-day"
+    },
+    {
+      "ticker": "COINBASE",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Gapping down, watching"
+    },
+    {
+      "ticker": "IWM",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Building higher lows still, opened a little too weak"
+    },
+    {
+      "ticker": "ETHG",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Would trade meaner version if it was down all day today, gaps down tomorrow too"
+    },
+    {
+      "ticker": "DQ",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Mentioned as short candidate but prefers larger caps/ETFs for shorting"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "For larger accounts, better to short larger caps and ETFs rather than individual small caps",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When GBTC is down 35% in a week it's likely overdone - cover and let it bounce, then re-evaluate",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Short signal: spies failed to reclaim declining 20 and 10-day and started rolling over - go short",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Be at 0% long and ~50% short when market rolls over - manage the short side actively",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For mean reversion on parabolic OTC: wait for it to be down all day AND gap down next day - not just one day down",
+      "category": "entry",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "parabolic_short",
+      "description": "Index short when major indices fail to reclaim declining moving averages and start rolling over",
+      "entry_criteria": "Spies fail to reclaim declining 10 and 20-day from below, start rolling over",
+      "exit_criteria": "When indices find support or show signs of bounce",
+      "keywords": [
+        "declining moving averages",
+        "failed reclaim",
+        "rolling over",
+        "spies",
+        "index short"
+      ]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "GBTC",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Third size but over $1M position - covered after 35% down in week, Bitcoin will likely bounce - know when to take profits on shorts"
+    },
+    {
+      "ticker": "SPXL",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "still_holding",
+      "lesson": "Short signal: SPY failed to reclaim 10 and 20-day and started rolling over late day"
+    }
+  ],
+  "market_regime_notes": "Market in risk-off mode. Zero percent long, ~50% short. Crypto markets panicking. Spies holding 50-day for now. Need accelerated selling and real washout for reset. Flash crash unlikely due to algo safeguards.",
+  "key_quotes": [
+    "I'm zero percent long and something like 50% short - I don't count HEQ as a market long",
+    "Down 35% in a week - that's I got what I wanted out of this trade, now it's probably gonna bounce back",
+    "Better to short larger caps and ETFs if you really want to get into the shorting game"
+  ],
+  "video_date": "2021-05-19",
+  "video_title": "Higher lows or start of a bigger correction",
+  "recap_num": 346
+}

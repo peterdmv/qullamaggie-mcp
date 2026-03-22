@@ -1,0 +1,138 @@
+{
+  "video_id": 365,
+  "video_date": "2019-11-26",
+  "video_title": "Markets are hot right now",
+  "recap_num": 32,
+  "source": "fewmoredays.io",
+  "youtube_url": null,
+  "topics": ["short_selling", "biotech", "parabolic_short", "stop_management", "swing_trading", "position_management"],
+  "tickers_discussed": [
+    {
+      "ticker": "CCXI",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Up 300% in premarket; shorted some at open; stopped out initially then reshorted 1/2; added multiple times on weakness; 15k shares short by end; looks like a bearflag on daily after big gap up with no support for a while; willing to risk 30-50k total; swinging overnight targeting 25 or lower; has offering reportedly ready"
+    },
+    {
+      "ticker": "LK",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Still long 10k shares; short-term short setup developing but conflicted since mid/long-term still thinks it goes to 50; missed the short entry when it started fading; stock having follow-through to downside"
+    },
+    {
+      "ticker": "KRTX",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Reshorted prior day; held 3500 shares overnight; covering more into decline; approaching $300k total profits on KRTX; LHs confirmed then range breaks; stop moved to 83s; no support until ~72"
+    },
+    {
+      "ticker": "ARWR",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "watching",
+      "notes": "Potentially shortable in low/mid 62.20s with $1.50 stop for potential $5-8 fade; better if it goes higher and closes strong for a setup next day"
+    },
+    {
+      "ticker": "GBT",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Big fade; classic example of what happens when an already-extended stock has irrelevant news"
+    },
+    {
+      "ticker": "IFRX",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "watching",
+      "notes": "Not going away; building HLs intraday; down 90%; buy area was very low 3s, now too high; may look if it sets up later in day"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "On a 300% overnight gap up biotech: the data might be good but the market regime is what drives the magnitude of the move; if the same data had come out 3 weeks earlier it might not have been up even 50%",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On parabolic shorts after a massive gap up: look for a bear flag pattern on the daily chart with no support for a while below current levels; this is a swing short setup with a target back toward pre-gap levels",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a stock has an offering ready after a large gap up move, there is additional downside pressure as the company will likely price the offering at a discount",
+      "category": "entry",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "On short setups: wait for the stock to bounce back to vwap and then fail or be rejected; if it can hold below vwap add to the short",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Stop should be placed where the most recent high is; as the stock makes lower highs, move the stop to the most recent lower high",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When you are conflicted between a short-term short setup and a mid-term long thesis on the same stock, consider holding the long in one account and shorting in another",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Extended stocks with irrelevant news in a hot sector will still fade; GBT type fades are classic examples",
+      "category": "entry",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "bearflag_after_gap",
+      "description": "Stock gaps up 200-300%+ on news; after initial intraday volatility settles into a bearflag pattern on the daily chart with no technical support below for a significant distance",
+      "entry_criteria": "Short when it holds below vwap; add on bounces that fail vwap; add when it breaks below intraday ranges; stop is the most recent high",
+      "exit_criteria": "Target pre-gap levels or first support; cover into weakness; willing to swing overnight if daily pattern is clear",
+      "keywords": ["bearflag", "gap_up", "parabolic", "vwap_rejection", "no_support", "short_swing"]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "parabolic_short",
+      "metric": "gap_up_percent",
+      "threshold": "300%",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "parabolic_short",
+      "metric": "total_risk_dollars",
+      "threshold": "30000-50000",
+      "operator": "max",
+      "direction": "maximum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "CCXI",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "still_holding",
+      "lesson": "300% overnight gap; shorted on vwap rejections and range breaks; willing to risk 30-50k total; swinging overnight targeting 25; bearflag pattern on daily with no support below is a strong short setup"
+    },
+    {
+      "ticker": "KRTX",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Milked on the downside through LH confirmations and range breaks; approaching $300k total profits; example of a stock that keeps giving short entries over multiple days"
+    }
+  ],
+  "market_regime_notes": "Markets are very hot as of late November 2019. Biotech sector particularly strong with stocks moving enormously on data that might not have moved them at all 3 weeks earlier. The hot market regime amplifies news-driven moves significantly.",
+  "key_quotes": [
+    "I have no idea if this is gonna go to 50 or 25 — I will not buy this thing but I may short it.",
+    "If this data had come out 3 weeks ago I don't think this would be up even 50% — this is what happens when the market gets hot.",
+    "I'm taking on some risk on this stock bc I think the potential is big; I'm fully willing to risk 30-50k on this thing.",
+    "I've just been milking this thing on the downside."
+  ]
+}

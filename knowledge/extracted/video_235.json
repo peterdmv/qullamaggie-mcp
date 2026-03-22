@@ -1,0 +1,243 @@
+{
+  "video_id": 235,
+  "youtube_url": "https://www.youtube.com/watch?v=Dl05a1xsArc",
+  "topics": [
+    "market correction day",
+    "sizing down",
+    "MRNA short",
+    "finding relative strength stocks",
+    "no breakout environment",
+    "patience"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "MRNA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Shorted 85k shares at break of 162; was up $1M in 20 minutes; big bounce then covered aggressively; held some overnight; added pre-market; longs also going down so short was just covering losses on longs"
+    },
+    {
+      "ticker": "LASE",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Almost half position left; going to 10-day as target; still dropping"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Shook out by bastards; should have used yesterday's lows as stop not retracement lows"
+    },
+    {
+      "ticker": "QS",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "stopped_out",
+      "notes": "Sold at the lows - should have used yesterday's lows as stop, not retracement lows"
+    },
+    {
+      "ticker": "SNAP",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Showing relative strength; holding up well vs indices; just below all-time highs; still have 80% of position from low-mid 40s"
+    },
+    {
+      "ticker": "RIOT",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Bounced right on 10-day, undercut and reclaimed; showing relative strength"
+    },
+    {
+      "ticker": "FASTLY",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Showing relative strength, almost back to yesterday's highs; options up too"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Sold remaining shares - below 10 and 20 day, still going lower; bought at ~11.57 average, was up 100%+ then sold most on the way down"
+    },
+    {
+      "ticker": "SQ",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Really strong; almost back to yesterday's highs; if goes sideways one more day so 20-day can catch up - five-star setup"
+    },
+    {
+      "ticker": "PLTR",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Showing strength; holding well"
+    },
+    {
+      "ticker": "PEN",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Still building higher lows despite pullback"
+    },
+    {
+      "ticker": "CRWD",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "win",
+      "notes": "All-time highs; best of the best can't keep them down"
+    },
+    {
+      "ticker": "DQ",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Got stopped out; watching to rebuy if goes sideways and 50-day catches up"
+    },
+    {
+      "ticker": "CELSIUS",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Sold because too small a position; made ~35% on it; 24 stocks yesterday, cleaned up to 15"
+    },
+    {
+      "ticker": "SILO",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Strong; holding up well"
+    },
+    {
+      "ticker": "GLSI",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Up 2800% yesterday; bigger squeeze than Kodak (only up 400% that day); didn't touch it"
+    },
+    {
+      "ticker": "PINTEREST",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Flagging; if goes sideways one more day same as SQ - five-star setup"
+    },
+    {
+      "ticker": "CGC",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Cannabis; if tightens up in a few days could be good setup"
+    },
+    {
+      "ticker": "CHWY",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Setting up nicely; watching"
+    },
+    {
+      "ticker": "FUEL_CELL_NAMES",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "BLDP, BE, FCEL all starting to set up and get tight"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "When money starts becoming too easy and everyone is bragging on Twitter/WallStreetBets, danger is around the corner - size down",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a stock goes gap down, sell out of the gate if you have a short-term trade",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "During market pullbacks, look for stocks showing relative strength - these are the leaders to buy when market stabilizes",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Sell everything not acting perfectly during a pullback; clean up portfolio from too many small positions",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Having too many stocks (24) dilutes focus - clean up to 10-15 stronger names",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If a pullback day comes, always play defense first",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't look for breakouts when the market is in a pullback phase - no good setups",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Use yesterday's lows as stop, not retracement lows - learned this lesson after getting shaken out of QS and TSLA",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Stop on short trade: add when stock breaks yesterday's lows on breakdown - key level",
+      "category": "entry",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "parabolic_short",
+      "description": "MRNA short: stock breaking 162 support level - basic technical analysis; 85k shares shorted; was up $1M in 20 minutes on the lows",
+      "entry_criteria": "Break of key support level after parabolic run; opening range lows or break of prior support",
+      "exit_criteria": "Cover aggressively on big moves; use vwap for re-entries",
+      "keywords": [
+        "support break",
+        "162 level",
+        "opening range",
+        "basic technical analysis"
+      ]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "MRNA",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Basic technical analysis - break of 162 support level. 85k shares shorted. Was up $1M in 20 minutes. Big bounce ate some of the gains. Lesson: the short worked but all longs also went down simultaneously so net was break-even on the day - shorts can offset losses on longs in a correction."
+    },
+    {
+      "ticker": "QS",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Should have used yesterday's lows as stop, not retracement lows. Got shaken out at the lows. Classic mistake - stop was too tight and placed at wrong level."
+    }
+  ],
+  "market_regime_notes": "Market correction day - indices testing 20-day. Not a breakout-buying environment. Look for stocks showing relative strength during the dip (SNAP, SQ, FASTLY, RIOT). These are the leaders to re-buy when market stabilizes. Euphoria unwind from previous weeks.",
+  "key_quotes": [
+    "When money starts becoming a little bit too easy, that is when danger is around the corner",
+    "When markets are soft, look for stocks that are holding up well - stocks showing relative strength",
+    "I should have used yesterday's lows as my stop, not the retracement lows - lesson learned",
+    "I had 85,000 shares shorted MRNA, was up over a million bucks in like 20 minutes - but all my longs were going down too so it was just paying for what I gave back",
+    "Play defense always - defense first"
+  ],
+  "video_date": "2020-12-10",
+  "video_title": "Leaders are still leading, shakeout yesterday",
+  "recap_num": 245
+}

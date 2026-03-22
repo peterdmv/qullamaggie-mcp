@@ -1,0 +1,143 @@
+{
+  "video_id": 436,
+  "video_date": "2021-12-03",
+  "video_title": "Give us a good washout! Need some panic for a tradeable bounce",
+  "recap_num": 419,
+  "source": "fewmoredays.io",
+  "youtube_url": null,
+  "topics": [
+    "market_corrections",
+    "short_selling",
+    "mean_reversion_longs",
+    "china_stocks",
+    "drawdowns",
+    "market_regime",
+    "historical_performance",
+    "support_levels",
+    "washout_bounces"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "IWM",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "High green volume candle on prior day - encouraging sign for potential bounce."
+    },
+    {
+      "ticker": "KWEB",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "Been tanking straight down for about 6 months. China ETF under pressure from delisting concerns."
+    },
+    {
+      "ticker": "ASAN",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "Right on the 200-day MA, also on the 40-week and 10-month moving averages. Long mean reversion play - first such play in many months. If it's going to bounce, it will bounce from here."
+    },
+    {
+      "ticker": "DOCU",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "watching",
+      "notes": "Heavy gap down. Back where it was mid-2020. Used as example of stairs up, elevator down. Had big EP 2 quarters ago (47% in 2 months), now gapping down big on earnings."
+    },
+    {
+      "ticker": "F",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "watching",
+      "notes": "Intriguing flag setup showing great relative strength, but not in a buy-the-breakout type market. Would not buy breakout in current conditions."
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Huge short position - approximately 30% of account. Tight stops. Believes risk/reward is very good. Largest percentage short position ever at this account scale."
+    },
+    {
+      "ticker": "ARKK",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "watching",
+      "notes": "No support until around $70, which is 25% below current levels."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "When a stock is at the confluence of multiple major moving averages (200-day, 40-week, 10-month), that is a high-probability bounce level for a mean reversion long.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Do not buy breakouts in a market that is not kind to breakout traders - even good-looking flags should be passed when market conditions don't support breakout trading.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The biggest gains come after market corrections or long consolidations. Being ready to deploy capital aggressively after a washout is key.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You can be in a drawdown 95% of the time even in a year where you make 500% returns - drawdowns are a normal part of momentum trading.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The more the market goes down, the more bullish you should get - corrections create the setups for the next big moves.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Slow corrections are worse than fast waterfall declines - a fast washout/panic creates tradeable bounce opportunities while slow grinding corrections drag on.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When China ADR stocks face delisting risk, the potential upside if they don't delist is enormous. Watch for the outcome and be ready to buy aggressively.",
+      "category": "screening",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "mean_reversion_long",
+      "description": "Stock that has sold off significantly is now sitting at confluence of multiple major moving averages (200-day, 40-week, 10-month). High probability bounce point.",
+      "entry_criteria": "Buy when stock is at the multi-MA confluence level in a quality name.",
+      "exit_criteria": "Not specified",
+      "keywords": ["200 day", "40 week", "10 month", "mean reversion", "confluence", "bounce"]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "TSLA",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "still_holding",
+      "lesson": "Conviction short of ~30% of account. The risk/reward on a high-conviction short can justify a very large position size with tight stops."
+    },
+    {
+      "ticker": "DOCU",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Stairs up, elevator down: DOCU had a big EP 2 quarters ago (+47% in 2 months) and is now gapping down big on earnings, back to mid-2020 levels. Earnings gaps down after extended runs can be enormous."
+    }
+  ],
+  "market_regime_notes": "Markets in correction mode. Dream scenario: QQQ tests mid-300s, waterfall decline, undercuts Oct 2021 lows. Historical pattern: biggest gains have come after corrections or long consolidations. Key periods: Oct-Nov 2021 (+50%), Oct 2020-Feb 2021 (3x accounts), Mar-Sep 2020 (3-4x accounts), Oct 2019-Mar 2020 (big returns), Jan-May 2019 (big returns). China stocks under pressure from potential ADR delisting but represent incredible opportunities if delisting doesn't happen.",
+  "key_quotes": [
+    "The more the market goes down, the more bullish I get.",
+    "The biggest money comes after these corrections, or like long consolidations.",
+    "You're gonna be in a drawdown 95% of the time. Remember that guys, you can 500% a year and be in a drawdown 95% of the time, that's just how it works.",
+    "I really do think we need at least one more washout in the markets, the bigger the better. A dream scenario would be like the QQQs test like mid 300s next week, get a waterfall decline, undercut Oct2021 lows, that would be awesome.",
+    "The worst type of corrections are the slow ones.",
+    "If they don't [delist China ADRs], there's gonna be some incredible opps in these China stocks, just incredible opps.",
+    "At this account scale I don't think I've ever had a 30% short position in anything before."
+  ]
+}

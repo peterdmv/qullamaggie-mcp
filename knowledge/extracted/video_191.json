@@ -1,0 +1,322 @@
+{
+  "video_id": 191,
+  "youtube_url": "https://www.youtube.com/watch?v=oKfvcX-S4M0&t=1s",
+  "topics": [
+    "parabolic shorts education",
+    "over-extension identification",
+    "short setup types",
+    "sell rules detailed",
+    "entry timing on breakouts",
+    "VWAP for shorts",
+    "seasonality patterns",
+    "strongest stock scan criteria"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "DDOG",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Been in for 2 weeks from breakout, had news with Microsoft yesterday"
+    },
+    {
+      "ticker": "RUN",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Needs to go to mid-high 80s, watching from tomorrow for potential short setup"
+    },
+    {
+      "ticker": "XPEV",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Bought yesterday midday, IPO breakout failing today, got stopped out"
+    },
+    {
+      "ticker": "DOKU",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Trying to break out, one of two long setups for today"
+    },
+    {
+      "ticker": "OSTK",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Broke out today, entry was opening range highs in 76-77s, talked about it all morning"
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Broke out a few days ago, grinding higher"
+    },
+    {
+      "ticker": "SILO",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Two entries: classic flag breakout surfing MAs, then added on second flag breakout"
+    },
+    {
+      "ticker": "CRWD",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Needs to tighten up for new entry, had breakout last week"
+    },
+    {
+      "ticker": "TWTR",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Bought on breakout, now going sideways digesting initial move"
+    },
+    {
+      "ticker": "LVGO",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Feels like wants to go to 200, will add if breaks 144 area"
+    },
+    {
+      "ticker": "W",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Setting up, not for today but maybe tomorrow or Monday"
+    },
+    {
+      "ticker": "VSLR",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Not ready yet for short, needs at least one more day of upside"
+    },
+    {
+      "ticker": "HOME",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Insane earnings, surfing 50-day, building higher lows, getting tighter - really like it"
+    },
+    {
+      "ticker": "WIX",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Five-star setup - surfing rising 100-day, building higher lows, very tight range, looks ready"
+    },
+    {
+      "ticker": "NKLA",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Company is done, hope it goes to 35 for short setup, dead cat bounce"
+    },
+    {
+      "ticker": "SHO",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Surfing 50-day, every time finds support there, multiple 30-50% breakouts from 50-day"
+    },
+    {
+      "ticker": "DKNG",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Hitting new highs, home run trade - one of biggest trades ever, almost million dollar profit"
+    },
+    {
+      "ticker": "SDN",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Brazilian stock, building higher lows for 2 months, bit choppy and slower"
+    },
+    {
+      "ticker": "TAN",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Solar ETF hitting new highs, leading sector right now"
+    },
+    {
+      "ticker": "BLL",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "Broker upgrade but upgrades usually don't have much staying power"
+    },
+    {
+      "ticker": "BYND",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "still_holding",
+      "notes": "Still holding, news was rehashed old news so tightened stop"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Sell rules: buy opening range highs of breakout, use lows of breakout day as stop, after 3-5 days sell third to half, move stop to break even, trail with 10-day MA, first close below 10-day sell all",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On breakouts, mostly buy full size immediately - only do starters when shorting momentum stocks",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Never put more than 20-25% of account into one single stock, and risk on trades should be no more than 1% of overall equity",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You never add risk if you don't deserve it - need profits before going on margin",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Going on margin happens gradually over weeks - buy some stocks, they start working, buy more, market shapes up, more setups, buy more. Don't go zero to 100 in one or two days",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The smaller the market cap, the less you should put in - large cap can do 25%, small cap should be 20% or less",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Stop losses don't work in after-hours/pre-market - need to get out manually",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You will guaranteed wake up one day with a stock down 50-60% and one day with a stock up 50-100% - can't control for that, only control position size",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Strongest stock scan criteria: manual watchlist of strongest growth/momentum/recent IPO stocks, then scan for current price > yesterday's high and price change today > 1%",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Always wait for confirmation - don't anticipate breakouts except in very rare scenarios that take years to identify",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Upgrades usually don't have much staying power as catalysts for longer-term moves",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Seasonality: June to October generally sideways, sell in May go away is real but not every year. Bad seasonality ends in about 3-4 weeks from mid-September",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If you haven't made money in the markets without margin, you should never use margin - you'll just blow up faster",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Keep track of earnings and potential FDA dates if trading biotech - risk management for overnight gaps",
+      "category": "risk_management",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "flag_pattern",
+      "description": "Classic flag breakout on strongest stocks - big move up, stock surfs moving averages, builds mini flag in bigger flag, then breaks out",
+      "entry_criteria": "Big prior move, surfing 10/20/50-day MA, building higher lows, tight range, buy on breakout of range",
+      "exit_criteria": "Sell 1/3 to 1/2 after 3-5 days, trail with 10-day MA",
+      "keywords": [
+        "flag",
+        "breakout",
+        "surfing MA",
+        "higher lows",
+        "tight range"
+      ]
+    },
+    {
+      "setup_type": "parabolic_short",
+      "description": "Types of over-extended stocks: 1) Grinders that go up without going parabolic, 2) Grind then go parabolic (like TSLA), 3) Super parabolic up several hundred percent in days",
+      "entry_criteria": "For super parabolics: up 2-3-4 days in a row after several hundred percent move, look for weakness like opening range lows, lower highs, range breaks to downside. Usually day 2 or day 3",
+      "exit_criteria": "Varies by type",
+      "keywords": [
+        "parabolic",
+        "over-extended",
+        "opening range lows",
+        "lower highs",
+        "day 2",
+        "day 3"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "breakout",
+      "metric": "daily_move_percent",
+      "threshold": "1%",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "breakout",
+      "metric": "dollar_volume",
+      "threshold": "10-15 million daily",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "DKNG",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Home run trade - broke out before market bottomed because it showed incredible relative strength. Not a five-star setup but bought on strength. Now almost million dollar profit. Top 5 trade ever. This trade allowed taking more risk on subsequent positions."
+    },
+    {
+      "ticker": "OSTK",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Entry was opening range highs in 76-77s out of tight range. Talked about for multiple days before breakout. Don't chase at 79 - that's way higher than the range break"
+    },
+    {
+      "ticker": "SILO",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "Classic flag breakout - big move up, surfing 20-day then 50-day, built higher lows, mini flag in bigger flag, then broke out. Added on second similar setup. Same patterns over and over"
+    },
+    {
+      "ticker": "WIX",
+      "setup_type": "base_breakout",
+      "direction": "watching",
+      "outcome": "unknown",
+      "lesson": "Five-star setup example: surfing rising 100-day, building higher lows, very tight range. Just needs to break out"
+    }
+  ],
+  "market_regime_notes": "Autopilot market, fully invested ~140% long side. All about trimming and trailing. Markets grinding higher, building positions gradually over past 2-3 weeks since market bottom. Solar sector leading. Seasonality about to improve. If markets rally into election, positioned to make a lot of money. If markets tank, most stops at break-even or profit.",
+  "key_quotes": [
+    "You buy the opening range highs of a breakout. You use the lows of that breakout day as your stop. After 3-5 days you sell a third to half, move stop to break even, then start trailing with 10-day moving average. First close below 10-day you sell it",
+    "Never put more than 20-25 percent of your account into one single stock and your risk on your trades should be no more than 1 percent of your overall equity",
+    "You never add more risk if you don't deserve it. You need to have profits before going on margin",
+    "Going on margin takes weeks. You buy some stocks, they start working, you buy more. You don't go zero to 100 in one or two days",
+    "If you haven't made money in the markets you should never use margin. You'll just blow up faster",
+    "You will guaranteed wake up one day and one of your stocks will be down 50-60 percent. That's why you never put more than 20-25 percent in one single stock"
+  ],
+  "video_date": "2020-09-30",
+  "video_title": "Lack of good setups again",
+  "recap_num": 201
+}

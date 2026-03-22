@@ -1,0 +1,96 @@
+{
+  "video_id": 352,
+  "youtube_url": "https://www.youtube.com/watch?v=PDISUNUn19k&t=97s",
+  "topics": [
+    "live trading session",
+    "AMC/GME meme stocks",
+    "FED meeting impact",
+    "price action focus",
+    "CLF fundamental analysis"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "CLF",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Overweight, most mentioned on Reddit now; consistent high volume since breakout not just one day spike"
+    },
+    {
+      "ticker": "AMC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Still long, watching 60-65 low-mid area as key"
+    },
+    {
+      "ticker": "TESLA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Constant relative weakness 3-5 weeks, went short yesterday"
+    },
+    {
+      "ticker": "STNG",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Not a good setup"
+    },
+    {
+      "ticker": "X",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Steel, laggard to CLF"
+    },
+    {
+      "ticker": "WISH",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Holding up really well"
+    },
+    {
+      "ticker": "SLV",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Bouncing off 10-day"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "99% of the time ignore what the Fed says - what pays is the REACTION to what the Fed says and where money flows",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't need to know what Fed is saying - just pay attention to where money is going and focus on setups",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Consistent high volume since breakout (not just one day) is an important signal of sustained institutional interest",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "CLF has higher market cap than U.S. Steel now - fundamentally driven by meme interest and real growth",
+      "category": "screening",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [],
+  "quantitative_criteria": [],
+  "trade_examples": [],
+  "market_regime_notes": "Fed meeting day - usually ignore but this one apparently more important per Paul Tudor Jones. Oil/gas leading sector but fading. AMC holding up. Growth/meme stocks still active. Market watching Fed reaction.",
+  "key_quotes": [
+    "99% of the time I ignore what the Fed says - what pays is the reaction to what the Fed says",
+    "You don't need to know what the Fed is saying - you need to pay attention to where the money is going",
+    "CLF: consistently high volume since the breakout - not just one day spike - that's worth paying attention to"
+  ],
+  "video_date": "2021-06-16",
+  "video_title": "Meme stocks dying, semis and oil strong. TESLA weak",
+  "recap_num": 364
+}

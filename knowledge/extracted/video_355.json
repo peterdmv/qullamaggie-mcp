@@ -1,0 +1,137 @@
+{
+  "video_id": 355,
+  "youtube_url": "https://www.youtube.com/watch?v=QfbbWss78AI&t=8209s",
+  "topics": [
+    "live trading session",
+    "AMC squeeze",
+    "Russell vulnerability",
+    "Brazil ETF",
+    "flag quality assessment"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "AMC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Getting closer to 2 million price target; 6.5 hours to get to 120"
+    },
+    {
+      "ticker": "TNA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Getting stopped out - Russell on weekly looks super vulnerable"
+    },
+    {
+      "ticker": "BRCU",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Brazil ETF holding really well, four-star flag, may add if goes sideways more and breaks out pocket pivot"
+    },
+    {
+      "ticker": "FASTLY",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "45% off lows, flagging - if tightens would be nice swing candidate"
+    },
+    {
+      "ticker": "CLNE",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Super strong, if spies can't reclaim 50-day it will be bad"
+    },
+    {
+      "ticker": "PRPO",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Broken micro cap - if loses 20 day its done, don't even think about it"
+    },
+    {
+      "ticker": "NET",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Passed on it again - went straight up"
+    },
+    {
+      "ticker": "SHOPIFY",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Went straight up without me"
+    },
+    {
+      "ticker": "NVDA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Went straight up without me"
+    },
+    {
+      "ticker": "SC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Got shaken out but it's been going straight up"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "When micro cap OTC loses the 20-day - it is done, don't even think about it - need new pump to get going",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Flag assessment: 3.5 stars - could have had more momentum but it looks good",
+      "category": "entry",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Spies need to reclaim 50-day - if they can't it's going to be bad for the market",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Russell on weekly looks super vulnerable - getting stopped out of TNA",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When things go straight up without you repeatedly: it's a lesson about not passing on leaders",
+      "category": "psychology",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "NET",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "Passed on it again - went straight up - these leaders that you keep passing on will cost you"
+    },
+    {
+      "ticker": "TNA",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Russell looked vulnerable on weekly - got stopped out; reading broader market weakness is important"
+    }
+  ],
+  "market_regime_notes": "Russell looking super vulnerable on weekly. Spies need to reclaim 50-day. Market feeling tired again. AMC still the main event. Missing leaders like NET, SHOPIFY, NVDA, SC was costly.",
+  "key_quotes": [
+    "Russell on the weekly looks super vulnerable - just incredibly vulnerable",
+    "When micro caps lose the 20-day they're done - don't even think about them",
+    "I dropped the ball this time around - missing leaders like Shopify, NVDA, SC, NET"
+  ],
+  "video_date": "2021-06-18",
+  "video_title": "$SPY super vulnerable, growth names great stength",
+  "recap_num": 366
+}

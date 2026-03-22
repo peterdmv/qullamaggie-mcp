@@ -1,0 +1,219 @@
+{
+  "video_id": 33,
+  "youtube_url": "https://www.youtube.com/watch?v=diApIcC5i-s",
+  "topics": [
+    "biotech sector frenzy",
+    "shorting parabolic stocks",
+    "Thanksgiving micro-cap squeezes",
+    "China and emerging markets macro thesis",
+    "beaten-down stock bounces",
+    "risk management on explosive shorts"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "CCXI",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Covered on Wednesday spike (partial shakeout). Trying to short pre-market. Watching 29-40 range and 28 level. May set up as a long if breaks 31."
+    },
+    {
+      "ticker": "CLVS",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "loss",
+      "notes": "Up 300%+ in a month. Shorted multiple times, kept getting stopped out with 15-cent slippage each time. 'Best loss I ever took' - would have been down 100K if he held. Was up 93% in 6 days. Stock went from big loss history to big respect."
+    },
+    {
+      "ticker": "ICPT",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Building higher lows on pops, shorting on strength."
+    },
+    {
+      "ticker": "BLDP",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "loss",
+      "notes": "Sold half on ads. Weak action. Gapping down."
+    },
+    {
+      "ticker": "JCP",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "loss",
+      "notes": "Sold 50K shares for small loss. Closed weak on Wednesday, sized down. Will add back if breaks 120 again."
+    },
+    {
+      "ticker": "ERWR",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Keeps going higher. Should have shorted it when it lost 68 - risk $1.50 to make $10."
+    },
+    {
+      "ticker": "ASLM",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Up 1200% in 5-6 sessions. Never want to be an early short - this is why you wait after insanity. Halted after 130% move in 20 minutes. Hopes it holds up for Monday setup."
+    },
+    {
+      "ticker": "CLBS",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Up 550% since early October. Holy strong. Building higher lows on 5-min chart. Expects big pullback eventually."
+    },
+    {
+      "ticker": "DTIL",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Biotech name. Very thin, untradable for him. Fading nicely."
+    },
+    {
+      "ticker": "MNK",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Beaten-down stock. Up 50% on it. Believes these beaten-down names can double/triple fast."
+    },
+    {
+      "ticker": "ENDP",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Beaten-down name, going sideways. Bullish if sector moves."
+    },
+    {
+      "ticker": "LK",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Still long a third. Missed the short setup. Weak action."
+    },
+    {
+      "ticker": "CHK",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Perking higher. Holding higher lows."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Never short on day one of a parabolic move. Wait after the stock has gone crazy for 2-3-4 days in a row, after insanity has happened, that's when you short",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Thanksgiving is notorious for micro and small cap stock squeezes - every year stocks go crazy around this holiday",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When you see crazy micro-cap runners after the market has been going up for a couple of months, a pullback is about to come",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On parabolic shorts, slippage on stops can cost significant money ($10K+). Factor this into position sizing",
+      "category": "risk_management",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Being willing to have the 'best loss you ever took' is better than holding and losing 100K. Accept the loss gracefully",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Short on the first red candle break after parabolic move, but use it as a starter position knowing you'll likely get stopped out",
+      "category": "entry",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "The stupid stocks with barely any revenues are the best stocks because those are the ones that can make the biggest moves",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "I'm okay risking 100K overall on a high conviction parabolic short that could be easily a 100K+ trade",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Focus mostly on the long side after learning from painful early short experiences that cost a quarter to third of total account",
+      "category": "psychology",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "parabolic_short",
+      "description": "Wait for a stock to go up multiple days in a row with 300%+ moves before attempting to short. Don't short day one - wait for the exhaustion",
+      "entry_criteria": "Stock up 2-4+ days in a row, 300%+ total move, first red candle break as starter. Add on pops that fail",
+      "exit_criteria": "Cover into weakness, be prepared for massive slippage on stops. Cover some at 15%+ decline from highs",
+      "keywords": [
+        "parabolic",
+        "multi-day run",
+        "first red candle",
+        "starter position",
+        "slippage"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "parabolic_short",
+      "metric": "daily_move_percent",
+      "threshold": "300",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "parabolic_short",
+      "metric": "days_in_base",
+      "threshold": "6",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "CLVS",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "Got stopped out multiple times with 15-cent slippage each time. Called it 'best loss I ever took' because if he had held, would be down 100K. Sometimes the best trade is the one you lose small on. Amazing stock history - up 600% in 2013-14, 630% in 2016, 360% now."
+    },
+    {
+      "ticker": "ASLM",
+      "setup_type": "parabolic_short",
+      "direction": "watching",
+      "outcome": "unknown",
+      "lesson": "Don't short day one. Up 1200% in days. Wait for exhaustion. This is exactly why you never want to be an early short."
+    },
+    {
+      "ticker": "AQXP",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "Historical biggest loss for several years. Lost about 80K (quarter to third of entire account) in a couple of hours shorting a parabolic stock. This is why he now mostly focuses on the long side."
+    }
+  ],
+  "market_regime_notes": "Biotech sector extremely frothy with multiple stocks up 300-1000%+. Thanksgiving holiday driving micro/small cap squeezes. When you see this kind of crazy micro-cap action after months of market gains, a pullback is about to come. Sizing down longs and looking for short setups. Gold and silver stocks holding up better than underlying metals. Market expected to pull back soon.",
+  "key_quotes": [
+    "You never want to be an early short. This is why you don't short on day one. You wait after it has gone crazy, that's when you short these things.",
+    "Best loss I've ever taken. I would literally be down like 100K right now with the size I had.",
+    "Every stock that went up 500 to 1000 percent, I lost money on the short. Every single one of them. It's amazing I'm still here trading.",
+    "This is why I'm mostly focusing on the long side now.",
+    "Thanksgiving is notorious for micro and small cap stock squeezes. Every Thanksgiving there are a bunch of stocks that just go crazy.",
+    "The stupid stocks are the best stocks because those are the ones that can make the biggest moves.",
+    "I'm okay risking 100,000 on this thing. I think it could be a very big trade... easily 100K trade, easily."
+  ],
+  "video_date": "2019-11-27",
+  "video_title": "Markets are hot right now",
+  "recap_num": 33
+}

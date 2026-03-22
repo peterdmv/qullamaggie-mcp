@@ -1,0 +1,210 @@
+{
+  "video_id": 29,
+  "youtube_url": "https://www.youtube.com/watch?v=gqzntxo4DdI",
+  "topics": [
+    "earnings reactions and positioning",
+    "opening range highs as entry",
+    "fat-finger trade errors",
+    "semiconductor sector",
+    "JCPenney squeeze potential",
+    "managing laggards",
+    "mean reversion setups"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "JD",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Largest position. Gapping up 5-6% on earnings. Coming out of a long range, thinks it goes to 50. Not selling, not adding. Hold."
+    },
+    {
+      "ticker": "ATRX",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Down $30K. Got 3-month extension instead of expected BiDoof catalyst. Thesis was shorts would panic cover into Friday. Rising 20-day as stop at $1.52. Sold some after hours, sizing down."
+    },
+    {
+      "ticker": "BLDP",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Up 10% from entry, holding up well."
+    },
+    {
+      "ticker": "TDOC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Breaking out to new highs from earnings day entry. Exploding higher. Great side."
+    },
+    {
+      "ticker": "SC",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "Gapping up. Got shaken out previously. Company filing says they're buying another company with the raised money (not a dilutive offering but strategic). Still interested."
+    },
+    {
+      "ticker": "JCP",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Gapping up on shitty earnings but holding. Coming out of multi-month bull flag. Previously owned about a month ago, got shaken out. Tempted to buy opening range highs with 4-cent risk for potential squeeze. But no buying power."
+    },
+    {
+      "ticker": "NVDA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Break even on earnings. Not great estimates, SOX leader. Resting on rising 20-day, not breaking below base."
+    },
+    {
+      "ticker": "MU",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Stopped out, was going higher after. Weakest of semiconductor stocks while sector was strong. Laggard."
+    },
+    {
+      "ticker": "BABA",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Slightly weaker than JD overall."
+    },
+    {
+      "ticker": "APPS",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Bouncing off rising support on 60-minute chart at declining 50-day MA. Bouncing off both levels from different timeframes - a good sign."
+    },
+    {
+      "ticker": "HRX",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Fat-fingered and accidentally sold at breakeven, then re-entered at half size. Bouncing, using lows of day as stop. Enormous volume."
+    },
+    {
+      "ticker": "LK",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Full size again at same average. Flagging intraday with higher lows. Setup: buy at ~$13.06, risk to ~$12.70 (35-40 cents) to potentially make $1.50+. Day trading setup opportunity."
+    },
+    {
+      "ticker": "AMRN",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Sell the news so far on the approval. Building lower highs intraday - sign of weakness. Could be mean reversion short setup on Monday if goes up strongly today."
+    },
+    {
+      "ticker": "PBR",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Sized down a little yesterday. Resting on rising 20-day."
+    },
+    {
+      "ticker": "MNK",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Building lower highs. Opioid stock. Sized down so much doesn't care about it anymore."
+    },
+    {
+      "ticker": "NDP",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Building lower highs. Same situation as MNK."
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Very strong after yesterday's pullback day. Perfect day trading setup described previously."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "When a stock bounces off both a rising support on the 60-minute chart AND a declining moving average on the daily chart at the same level, it's a confluence signal and a good sign.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't hold laggards within a sector. If a stock (like MU) is the weakest in its group while the sector index is strong, exit the position.",
+      "category": "exit",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Sometimes you don't have a time stop but probably should. Letting price dictate rather than using a time-based exit on positions that haven't moved for weeks.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If you're a long-side trader and the market makes a move higher, you should be up roughly in line with that move. Expects roughly 10% return in a good 4-week period with a strong market.",
+      "category": "risk_management",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Day trading opening range highs (ORH) setup: buy the break of opening range high with a very tight stop (like 4 cents) for potential squeeze plays on beaten-down stocks gapping up.",
+      "category": "entry",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "other",
+      "description": "Opening range high (ORH) breakout on beaten-down stocks gapping up on catalysts. Risk very small amount (few cents below opening range) for potential squeeze move.",
+      "entry_criteria": "Stock in multi-month bull flag, gaps up on news/earnings, buy above opening range high with tight stop below opening range low.",
+      "exit_criteria": "Sell into squeeze strength. If it starts squeezing, it can really squeeze.",
+      "keywords": [
+        "opening range",
+        "squeeze",
+        "gap up",
+        "beaten down",
+        "bull flag"
+      ]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "HRX",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "Fat-fingered and accidentally sold the entire position at breakeven. Had to re-enter at half size. Mechanical errors happen - the key is to get back in if the thesis is still valid."
+    },
+    {
+      "ticker": "MU",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Lagging the semiconductor index badly. Don't hold the weakest name in a strong sector - it signals something is wrong with that specific stock."
+    },
+    {
+      "ticker": "ATRX",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Thesis was shorts would panic cover into binary event (Friday BiDoof). Instead got 3-month extension, stock dropped. Down $30K. Binary event plays carry significant risk when news doesn't go as expected."
+    }
+  ],
+  "market_regime_notes": "Small caps flagging after a decent October run that broke out of the range. Key question is whether they go higher or fall back into the range. Semiconductor sector pretty strong overall but individual names like MU lagging. Market has been in a good stretch - up about 10% over past 4 weeks. September was struggling, October and November have been pretty damn good.",
+  "key_quotes": [
+    "I don't have a time stop. Sometimes I probably should have, but I'm letting the price dictate.",
+    "If you're a long side trader and the market makes a move like this, you should be up. That's how it works.",
+    "For you day traders there is definitely something here. Money-making opportunities almost every single day.",
+    "When a stock bounces off both those levels from different time frames, that's a good sign."
+  ],
+  "video_date": "2019-11-15",
+  "video_title": "Last opportunities of the earnings season",
+  "recap_num": 29
+}

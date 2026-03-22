@@ -1,0 +1,326 @@
+{
+  "video_id": 133,
+  "youtube_url": "https://www.youtube.com/watch?v=J6TJkwrTH6E&t=5365s",
+  "topics": [
+    "portfolio management during pullback",
+    "trailing stops methodology",
+    "relative strength identification",
+    "high tight flag setup",
+    "parabolic short setup",
+    "options trading opinion",
+    "60-minute chart for entries",
+    "position sizing with account growth",
+    "market complacency warning"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "FSLY",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Sold long position and went short 27K shares overnight. Stock was 30% above 10-day MA, 40-50% above 20-day. Looking for 60-minute range to add more."
+    },
+    {
+      "ticker": "NVAX",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Up 60% from entry, trailing stop. Sold to half/third size. 36% above 10-day MA, getting extended. Considering as short setup."
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Bought 20K shares at 65.90, compared setup to NVAX before its run."
+    },
+    {
+      "ticker": "SHOP",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Sizing down, selling into weakness as it pulls back. Big position being reduced."
+    },
+    {
+      "ticker": "SC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Took out yesterday's low, selling down to quarter position."
+    },
+    {
+      "ticker": "FMCI",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Sold third of position when it broke below rising 10-day MA. Using 20-day as final stop."
+    },
+    {
+      "ticker": "IPHI",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "watching",
+      "notes": "Called 'beautiful short setup'."
+    },
+    {
+      "ticker": "WKHS",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Entry at 3.60, stop at 3.18-3.19. Up 100%+. Free trade. Van presentation with VP Pence."
+    },
+    {
+      "ticker": "NKLA",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Bought on 60-minute chart breakout of higher lows range. Added more on daily breakout. Bouncing off rising 20 EMA on 60-min."
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Close to breaking below rising 10-day. Plans to sell half if closes below 10-day."
+    },
+    {
+      "ticker": "BYND",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Closed right at 10-day yesterday. Planning to sell third if takes out lows."
+    },
+    {
+      "ticker": "LVGO",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Sold 7K of 22K shares as it broke below 10 and 20 EMA on 60-min chart."
+    },
+    {
+      "ticker": "PDD",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Green on down day, showing relative strength. Extended stock barely down."
+    },
+    {
+      "ticker": "DKNG",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Shorted 20K shares. Below 10 and 20-day MAs, building lower highs on 60-min. Rising 50-day is 21% lower."
+    },
+    {
+      "ticker": "MRVL",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Clean stock, good setup surfing rising 20-day with relative strength. ADR only 3.6% - too slow to trade."
+    },
+    {
+      "ticker": "OPUS",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "loss",
+      "notes": "Sold half at 10-day violation. Thin stock with slippage."
+    },
+    {
+      "ticker": "TDOC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Riding rising 20 EMA on 60-minute chart. Funds stepping in at support."
+    },
+    {
+      "ticker": "APT",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Faster moving micro-cap, using 10-day as trailing stop."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "When a momentum stock starts breaking support areas (10-day MA), size down. If it closes below the 10-day, sell more. Use the 20-day as the final stop.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Down days in a big uptrend are golden - they reveal which stocks are strong and which are weak. This is when big money is made by identifying the strong names.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Use trailing stops because no matter how high you think a stock has gone, it can always go higher.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The only way you learn trading is the hard way - from the pain of doing the wrong thing. You will never learn trading from a book alone.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Only rebuy stocks if they set up again properly. No problem rebuying but only on a valid setup.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Use mental stops when price is far from stop level. Only set hard stops when price is close to exit point.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "There is no such thing as stop fishing. No one cares about your stops. Algos play around but always obey your stops regardless.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Setups can trigger on the 60-minute chart before the daily chart. Use both timeframes.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Go through thousands of charts going back to the 90s and 2000s. The same patterns repeat over and over.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't buy dips/tips. Only buy breakouts.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Tune out financial media - it's all entertainment and noise. You'll find out the important stuff anyway.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't trade options. It's a sucker's game with too many moving parts. If you haven't made millions buying and selling stocks, you have no business trading options.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When getting complacent and lazy, that's a warning sign. Stay disciplined even in great markets.",
+      "category": "psychology",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "When the market pulls back, the first goal is to get off margin. Size down longs and short the technically weak names.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For very extended stocks, don't trail with the 10-day - it's too far away. Use intraday levels or day's lows as stops.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Trading is not about rocket science, it's about gardening - pull the weeds and water the flowers. Hold winners, sell losers.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On shorts, volume is very important. Only short very liquid stocks.",
+      "category": "entry",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "high_tight_flag",
+      "description": "Stock makes a big move, goes sideways/flags while surfing the rising 10 or 20-day MA, builds higher lows, then breaks out of the tight range on volume.",
+      "entry_criteria": "Break above the flag/range with volume confirmation",
+      "exit_criteria": "Close below the 10-day or 20-day MA depending on stock quality",
+      "keywords": [
+        "high tight flag",
+        "surfing",
+        "rising 10-day",
+        "rising 20-day",
+        "higher lows",
+        "tight range"
+      ]
+    },
+    {
+      "setup_type": "parabolic_short",
+      "description": "Stock becomes very extended above moving averages (30%+ above 10-day, 40-50%+ above 20-day). Look for 60-minute chart range to form, then short the break below.",
+      "entry_criteria": "60-minute chart range breakdown after extreme extension",
+      "exit_criteria": "Use rising 10-day as first target (could be 20% lower)",
+      "keywords": [
+        "parabolic",
+        "extended",
+        "60-minute range",
+        "backside"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "parabolic_short",
+      "metric": "daily_move_percent",
+      "threshold": "30%+ above 10-day MA",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "general",
+      "metric": "adr_percent",
+      "threshold": "3.6",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "screening",
+      "metric": "dollar_volume",
+      "threshold": "60 million",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "FSLY",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "When a stock goes from $11 to $80+ in 3 months and is 30% above 10-day MA, it's a perfect parabolic short setup. Sold long and flipped to short."
+    },
+    {
+      "ticker": "WKHS",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Entry at 3.60 from long range breakout with EV theme momentum. Position became free trade (stop above entry). Up 100%+."
+    },
+    {
+      "ticker": "NKLA",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "Setup triggered on 60-minute chart (higher lows, range break) before daily chart. Added more on daily breakout."
+    },
+    {
+      "ticker": "NVAX",
+      "setup_type": "high_tight_flag",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Power of high tight flag - up 60% from entry. Trail with stops, don't cap upside."
+    }
+  ],
+  "market_regime_notes": "Market showing follow-through selling after strongest 3-month S&P 500 rally ever. Starting to see weakness signals - most portfolio stocks going red for first time in months. Entering base-building period. Sizing down longs aggressively, getting off margin, and initiating short positions on technically weak names (DKNG). Still see relative strength in many leaders (PDD, BILI, etc.) as a positive sign.",
+  "key_quotes": [
+    "Trading is not about rocket science, it's about gardening. You don't need to be very smart, you just don't have to be dumb.",
+    "Pull the weeds and water the flowers, like Peter Lynch once said. Hold the winners, sell the losers.",
+    "The only way you learn is the hard way. You will never learn trading from a book.",
+    "Down days are golden. The down days will tell you which one of your stocks are weak and which ones are not. It's a gift.",
+    "There is no such thing as stop fishing. No one cares about your stops.",
+    "No matter how high you think a stock has gone, it can always go higher. That's why I always trail.",
+    "If you haven't made millions just simply buying and selling stocks, you don't have any business trading options.",
+    "I'd rather nail the big picture than be obsessed over the tiny details.",
+    "We are now entering a base building period in the markets and that's a good thing."
+  ],
+  "video_date": "2020-06-24",
+  "video_title": "Watch this if you want to learn to play defense when you are heavily long and the market pulls back",
+  "recap_num": 143
+}

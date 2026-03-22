@@ -1,0 +1,225 @@
+{
+  "video_id": 48,
+  "youtube_url": "https://www.youtube.com/watch?v=B1TCCDizExQ&t=1425s",
+  "topics": [
+    "SPCE and Tesla short management",
+    "GSX short thesis on China weakness",
+    "coronavirus stock plays",
+    "portfolio cleaning to 19 positions",
+    "SPCE gap down handling",
+    "Tesla test drive while short",
+    "losses on SPCE and Tesla shorts today",
+    "market showing early signs of potential pullback"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "SPCE",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "loss",
+      "notes": "Short 45K shares total, gapped down which was bad for the short - would have preferred green open, took ~$35K loss as it refused to break down, no support until $16 but stock too strong"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "loss",
+      "notes": "Short 3700 shares at open range lows at 561, added 2000 shares from $585 late day prior, stopped out on adds for $20K+ in losses, still has core from $585. Up 240% in 6 months."
+    },
+    {
+      "ticker": "GSX",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "15K shares at $35.50, gapping down on China coronavirus weakness, covering slowly, first target $30, if closes over $35 won't hold overnight"
+    },
+    {
+      "ticker": "FCEL",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Gapping down below range, was hoping for sideways then breakdown tomorrow without SSR"
+    },
+    {
+      "ticker": "ACMR",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "watching",
+      "notes": "Secondary watch, having follow-through from opening range, but way too thin - can't trade more than 5-6K shares"
+    },
+    {
+      "ticker": "APT",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Coronavirus protective gear play, bought some, was stopped out yesterday, rebought, showing strength near highs while LAKE lagging"
+    },
+    {
+      "ticker": "CODX",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "China virus play gapping up, on watch but didn't buy"
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Holding up well, kind of flagging, could be fun opportunity if goes sideways more with higher lows"
+    },
+    {
+      "ticker": "TLRY",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Still building higher lows on 60-min, went green, setting up for potential breakout"
+    },
+    {
+      "ticker": "LK",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Sizing down, slicing position smaller"
+    },
+    {
+      "ticker": "BABA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Short for obvious China coronavirus reasons, willing to hold for long time"
+    },
+    {
+      "ticker": "MNK",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Selling into strength, sold about 20% so far, if closes below 10-day will sell at least a third"
+    },
+    {
+      "ticker": "TWTR",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "VIX play - if markets pull back, buying VIX would be main play via TVIX, could buy 10-15K shares and see if it hits $50"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "When shorting overextended stocks, a gap down is bad for the short thesis - would prefer a green open or flat open to short into strength",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Portfolio cleaning is important - reduced to 19 positions from higher count by getting rid of everything not loved",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Tesla requires less attention than small caps since it's so liquid - very little slippage on stops compared to small caps",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a stock can't break below VWAP and bounces off rising moving average on intraday chart, that's a sign of strength - bad for shorts",
+      "category": "entry",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "If a short position closes above key level (GSX above $35), don't hold overnight",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For Tesla short, looking at the big picture - when the $100 fade comes, want to be there with size. Accept small losses on starters.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Watch list cleaning - go through each date's breakouts to review what worked, what didn't, identify patterns",
+      "category": "screening",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "When VIX spikes eventually come after prolonged low-volatility rallies, they create huge opportunities in volatility products",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When overextended stocks gap down, they get shock-absorbed by buyers - very difficult to profit from the short side on gap downs",
+      "category": "entry",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "parabolic_short",
+      "description": "Shorting TSLA on late-day breakdown, adding on opening range lows next day, managing with tight stops",
+      "entry_criteria": "Short late-day breakdown from highs, add on opening range lows next morning, use tight $5 risk for $30-40 reward potential",
+      "exit_criteria": "Stop above range highs, target previous support levels in low $400s",
+      "keywords": [
+        "late day breakdown",
+        "opening range lows",
+        "tight stop",
+        "range break"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "parabolic_short",
+      "metric": "daily_move_percent",
+      "threshold": "TSLA up 240% in 6 months - big move for large cap stock",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "parabolic_short",
+      "metric": "daily_move_percent",
+      "threshold": "SPCE no support from current levels until 40% lower at $16",
+      "operator": "range",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "SPCE",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "When overextended stocks gap down, they're shock-absorbed - would have been so much better if it opened green. Lost ~$35K between SPCE and TSLA losses. Over $60K in total losses on the day."
+    },
+    {
+      "ticker": "TSLA",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "Stopped out of adds but keeping core position. Accept small starter losses - looking at big picture of potential $100 move. Two losses over $20K super annoying but part of the game."
+    },
+    {
+      "ticker": "GSX",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "still_holding",
+      "lesson": "Shorted early, took loss, reshorted 50K shares late day - sometimes need to re-enter after being stopped out. First target $30. Won't hold if closes above $35."
+    },
+    {
+      "ticker": "APT",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Stopped out of virus plays multiple times - no luck catching clean moves. Thematic plays are hard when timing is off."
+    }
+  ],
+  "market_regime_notes": "Down over $60K on the day between TSLA and SPCE shorts. Some early signs of potential market weakness - sheet stocks turning lower, getting more cautious overall. Portfolio cleaned to 19 positions. Still strong market but starting to see cracks. Coronavirus creating opportunities in China shorts and virus-related longs. Haven't had volatility in a long time - TVIX could be main play when pullback comes.",
+  "key_quotes": [
+    "Both Tesla and SPCE - it would have been so much better if both of these had gapped up. When overextended stocks gap down they just get shock-absorbed",
+    "I'm trying to look at the big picture - when the hundred-dollar fade comes, if it comes, I want to be there with some size",
+    "Tesla is the stock that has the most fanatical bulls and the most fanatical bears - I'm just trying to trade it",
+    "Between Tesla and SPCE I'm down over 60K today - super annoying, that is super annoying",
+    "I haven't been able to catch any clean moves lately unfortunately"
+  ],
+  "video_date": "2020-01-23",
+  "video_title": "Test driving a Tesla Model X today. Going to manage $TSLA short from mobile",
+  "recap_num": 54
+}

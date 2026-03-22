@@ -1,0 +1,4073 @@
+{
+  "total_criteria": 193,
+  "criteria": [
+    {
+      "setup_type": "general",
+      "metric": "dollar_volume",
+      "threshold": "15-20",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 18,
+      "source_videos": [
+        {
+          "id": 2,
+          "date": "2019-10-01"
+        },
+        {
+          "id": 176,
+          "date": "2020-09-03"
+        },
+        {
+          "id": 179,
+          "date": "2020-09-09"
+        },
+        {
+          "id": 185,
+          "date": "2020-09-22"
+        },
+        {
+          "id": 186,
+          "date": "2020-09-23"
+        },
+        {
+          "id": 192,
+          "date": "2020-10-01"
+        },
+        {
+          "id": 193,
+          "date": "2020-10-02"
+        },
+        {
+          "id": 196,
+          "date": "2020-10-07"
+        },
+        {
+          "id": 197,
+          "date": "2020-10-08"
+        },
+        {
+          "id": 198,
+          "date": "2020-10-09"
+        },
+        {
+          "id": 199,
+          "date": "2020-10-12"
+        },
+        {
+          "id": 200,
+          "date": "2020-10-13"
+        },
+        {
+          "id": 265,
+          "date": "2021-01-25"
+        },
+        {
+          "id": 312,
+          "date": "2021-04-05"
+        },
+        {
+          "id": 318,
+          "date": "2021-04-14"
+        },
+        {
+          "id": 319,
+          "date": "2021-04-15"
+        },
+        {
+          "id": 320,
+          "date": "2021-04-16"
+        },
+        {
+          "id": 321,
+          "date": "2021-04-19"
+        }
+      ]
+    },
+    {
+      "setup_type": "general",
+      "metric": "adr_percent",
+      "threshold": "2.5",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 68,
+      "source_videos": [
+        {
+          "id": 2,
+          "date": "2019-10-01"
+        },
+        {
+          "id": 6,
+          "date": "2019-10-08"
+        },
+        {
+          "id": 133,
+          "date": "2020-06-24"
+        },
+        {
+          "id": 136,
+          "date": "2020-06-30"
+        },
+        {
+          "id": 147,
+          "date": "2020-07-20"
+        },
+        {
+          "id": 151,
+          "date": "2020-07-24"
+        },
+        {
+          "id": 156,
+          "date": "2020-08-03"
+        },
+        {
+          "id": 176,
+          "date": "2020-09-03"
+        },
+        {
+          "id": 177,
+          "date": "2020-09-04"
+        },
+        {
+          "id": 179,
+          "date": "2020-09-09"
+        },
+        {
+          "id": 180,
+          "date": "2020-09-11"
+        },
+        {
+          "id": 181,
+          "date": "2020-09-15"
+        },
+        {
+          "id": 183,
+          "date": "2020-09-17"
+        },
+        {
+          "id": 185,
+          "date": "2020-09-22"
+        },
+        {
+          "id": 186,
+          "date": "2020-09-23"
+        },
+        {
+          "id": 192,
+          "date": "2020-10-01"
+        },
+        {
+          "id": 194,
+          "date": "2020-10-06"
+        },
+        {
+          "id": 195,
+          "date": "2020-10-06"
+        },
+        {
+          "id": 197,
+          "date": "2020-10-08"
+        },
+        {
+          "id": 198,
+          "date": "2020-10-09"
+        },
+        {
+          "id": 199,
+          "date": "2020-10-12"
+        },
+        {
+          "id": 200,
+          "date": "2020-10-13"
+        },
+        {
+          "id": 204,
+          "date": "2020-10-21"
+        },
+        {
+          "id": 241,
+          "date": "2020-12-18"
+        },
+        {
+          "id": 242,
+          "date": "2020-12-21"
+        },
+        {
+          "id": 243,
+          "date": "2020-12-22"
+        },
+        {
+          "id": 244,
+          "date": "2020-12-23"
+        },
+        {
+          "id": 245,
+          "date": "2020-12-24"
+        },
+        {
+          "id": 246,
+          "date": "2020-12-28"
+        },
+        {
+          "id": 248,
+          "date": "2020-12-30"
+        },
+        {
+          "id": 265,
+          "date": "2021-01-25"
+        },
+        {
+          "id": 266,
+          "date": "2021-01-26"
+        },
+        {
+          "id": 269,
+          "date": "2021-02-02"
+        },
+        {
+          "id": 270,
+          "date": "2021-02-03"
+        },
+        {
+          "id": 271,
+          "date": "2021-02-04"
+        },
+        {
+          "id": 272,
+          "date": "2021-02-05"
+        },
+        {
+          "id": 273,
+          "date": "2021-02-08"
+        },
+        {
+          "id": 274,
+          "date": "2021-02-09"
+        },
+        {
+          "id": 275,
+          "date": "2021-02-10"
+        },
+        {
+          "id": 276,
+          "date": "2021-02-11"
+        },
+        {
+          "id": 290,
+          "date": "2021-03-08"
+        },
+        {
+          "id": 295,
+          "date": "2021-03-17"
+        },
+        {
+          "id": 299,
+          "date": "2021-03-12"
+        },
+        {
+          "id": 300,
+          "date": "2021-03-17"
+        },
+        {
+          "id": 308,
+          "date": "2021-03-30"
+        },
+        {
+          "id": 309,
+          "date": "2021-03-30"
+        },
+        {
+          "id": 312,
+          "date": "2021-04-05"
+        },
+        {
+          "id": 313,
+          "date": "2021-04-07"
+        },
+        {
+          "id": 314,
+          "date": "2021-04-08"
+        },
+        {
+          "id": 315,
+          "date": "2021-04-09"
+        },
+        {
+          "id": 316,
+          "date": "2021-04-12"
+        },
+        {
+          "id": 317,
+          "date": "2021-04-13"
+        },
+        {
+          "id": 318,
+          "date": "2021-04-14"
+        },
+        {
+          "id": 319,
+          "date": "2021-04-15"
+        },
+        {
+          "id": 320,
+          "date": "2021-04-16"
+        },
+        {
+          "id": 321,
+          "date": "2021-04-19"
+        },
+        {
+          "id": 322,
+          "date": "2021-04-20"
+        },
+        {
+          "id": 323,
+          "date": "2021-04-20"
+        },
+        {
+          "id": 378,
+          "date": "2020-08-07"
+        },
+        {
+          "id": 387,
+          "date": "2021-05-27"
+        },
+        {
+          "id": 404,
+          "date": "2021-10-13"
+        },
+        {
+          "id": 414,
+          "date": "2021-10-27"
+        }
+      ]
+    },
+    {
+      "setup_type": "general",
+      "metric": "daily_move_percent",
+      "threshold": "ATR from previous close",
+      "operator": "max",
+      "direction": "maximum",
+      "frequency": 4,
+      "source_videos": [
+        {
+          "id": 2,
+          "date": "2019-10-01"
+        },
+        {
+          "id": 148,
+          "date": "2020-07-21"
+        },
+        {
+          "id": 149,
+          "date": "2020-07-22"
+        },
+        {
+          "id": 150,
+          "date": "2020-07-23"
+        }
+      ]
+    },
+    {
+      "setup_type": "momentum_scan",
+      "metric": "dollar_volume",
+      "threshold": "7.5",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 3,
+      "source_videos": [
+        {
+          "id": 5,
+          "date": "2019-10-04"
+        },
+        {
+          "id": 140,
+          "date": "2020-07-08"
+        },
+        {
+          "id": 141,
+          "date": "2020-07-09"
+        }
+      ]
+    },
+    {
+      "setup_type": "momentum_scan",
+      "metric": "daily_move_percent",
+      "threshold": "0.6x ADR",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 5,
+          "date": "2019-10-04"
+        }
+      ]
+    },
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "daily_move_percent",
+      "threshold": "7.5",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 18,
+      "source_videos": [
+        {
+          "id": 5,
+          "date": "2019-10-04"
+        },
+        {
+          "id": 13,
+          "date": "2019-10-21"
+        },
+        {
+          "id": 15,
+          "date": "2019-10-23"
+        },
+        {
+          "id": 16,
+          "date": "2019-10-24"
+        },
+        {
+          "id": 120,
+          "date": "2020-05-29"
+        },
+        {
+          "id": 206,
+          "date": "2020-10-23"
+        },
+        {
+          "id": 208,
+          "date": "2020-10-28"
+        },
+        {
+          "id": 230,
+          "date": "2020-12-03"
+        },
+        {
+          "id": 281,
+          "date": "2021-02-19"
+        },
+        {
+          "id": 284,
+          "date": "2021-02-24"
+        },
+        {
+          "id": 285,
+          "date": "2021-02-25"
+        },
+        {
+          "id": 302,
+          "date": "2021-03-18"
+        },
+        {
+          "id": 313,
+          "date": "2021-04-07"
+        },
+        {
+          "id": 314,
+          "date": "2021-04-08"
+        },
+        {
+          "id": 316,
+          "date": "2021-04-12"
+        },
+        {
+          "id": 317,
+          "date": "2021-04-13"
+        },
+        {
+          "id": 322,
+          "date": "2021-04-20"
+        },
+        {
+          "id": 323,
+          "date": "2021-04-20"
+        }
+      ]
+    },
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "dollar_volume",
+      "threshold": "35",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 8,
+      "source_videos": [
+        {
+          "id": 5,
+          "date": "2019-10-04"
+        },
+        {
+          "id": 13,
+          "date": "2019-10-21"
+        },
+        {
+          "id": 27,
+          "date": "2019-11-12"
+        },
+        {
+          "id": 43,
+          "date": "2020-01-09"
+        },
+        {
+          "id": 120,
+          "date": "2020-05-29"
+        },
+        {
+          "id": 205,
+          "date": "2020-10-22"
+        },
+        {
+          "id": 206,
+          "date": "2020-10-23"
+        },
+        {
+          "id": 213,
+          "date": "2020-11-05"
+        }
+      ]
+    },
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "risk_reward_ratio",
+      "threshold": "30-50",
+      "operator": "range",
+      "direction": "maximum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 8,
+          "date": "2019-10-09"
+        }
+      ]
+    },
+    {
+      "setup_type": "other",
+      "metric": "portfolio_allocation",
+      "threshold": "5-25",
+      "operator": "range",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 9,
+          "date": "2019-10-10"
+        }
+      ]
+    },
+    {
+      "setup_type": "other",
+      "metric": "position_count",
+      "threshold": "15-20",
+      "operator": "range",
+      "direction": "maximum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 9,
+          "date": "2019-10-10"
+        }
+      ]
+    },
+    {
+      "setup_type": "other",
+      "metric": "drawdown_percent",
+      "threshold": "10",
+      "operator": "max",
+      "direction": "maximum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 9,
+          "date": "2019-10-10"
+        }
+      ]
+    },
+    {
+      "setup_type": "flag_pattern",
+      "metric": "first_leg_percent",
+      "threshold": "50",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 11,
+          "date": "2019-10-17"
+        }
+      ]
+    },
+    {
+      "setup_type": "other",
+      "metric": "price_to_sales",
+      "threshold": "10-20",
+      "operator": "range",
+      "direction": "maximum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 12,
+          "date": "2019-10-18"
+        }
+      ]
+    },
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "days_in_base",
+      "threshold": "180",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 2,
+      "source_videos": [
+        {
+          "id": 13,
+          "date": "2019-10-21"
+        },
+        {
+          "id": 62,
+          "date": "2020-02-19"
+        }
+      ]
+    },
+    {
+      "setup_type": "other",
+      "metric": "float",
+      "threshold": "45",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 17,
+          "date": "2019-10-25"
+        }
+      ]
+    },
+    {
+      "setup_type": "breakout",
+      "metric": "dollar_volume",
+      "threshold": "1000000",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 14,
+      "source_videos": [
+        {
+          "id": 18,
+          "date": "2019-10-28"
+        },
+        {
+          "id": 20,
+          "date": "2019-11-01"
+        },
+        {
+          "id": 66,
+          "date": "2020-02-25"
+        },
+        {
+          "id": 70,
+          "date": "2020-03-03"
+        },
+        {
+          "id": 163,
+          "date": "2020-08-12"
+        },
+        {
+          "id": 164,
+          "date": "2020-08-13"
+        },
+        {
+          "id": 166,
+          "date": "2020-08-17"
+        },
+        {
+          "id": 169,
+          "date": "2020-08-20"
+        },
+        {
+          "id": 170,
+          "date": "2020-08-21"
+        },
+        {
+          "id": 188,
+          "date": "2020-09-25"
+        },
+        {
+          "id": 191,
+          "date": "2020-09-30"
+        },
+        {
+          "id": 277,
+          "date": "2021-02-12"
+        },
+        {
+          "id": 286,
+          "date": "2021-02-26"
+        }
+      ]
+    },
+    {
+      "setup_type": "other",
+      "metric": "dollar_volume",
+      "threshold": "100000",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 2,
+      "source_videos": [
+        {
+          "id": 22,
+          "date": "2019-11-05"
+        },
+        {
+          "id": 117,
+          "date": "2020-05-27"
+        }
+      ]
+    },
+    {
+      "setup_type": "screening",
+      "metric": "eps_growth_next_year",
+      "threshold": "20",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 23,
+          "date": "2019-11-06"
+        }
+      ]
+    },
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "eps_growth_next_year",
+      "threshold": "73",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 24,
+          "date": "2019-11-07"
+        }
+      ]
+    },
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "relative_volume",
+      "threshold": "2",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 24,
+      "source_videos": [
+        {
+          "id": 24,
+          "date": "2019-11-07"
+        },
+        {
+          "id": 126,
+          "date": "2020-06-10"
+        },
+        {
+          "id": 173,
+          "date": "2020-08-27"
+        },
+        {
+          "id": 189,
+          "date": "2020-09-28"
+        },
+        {
+          "id": 208,
+          "date": "2020-10-28"
+        },
+        {
+          "id": 213,
+          "date": "2020-11-05"
+        },
+        {
+          "id": 222,
+          "date": "2020-11-19"
+        },
+        {
+          "id": 262,
+          "date": "2021-01-20"
+        },
+        {
+          "id": 269,
+          "date": "2021-02-02"
+        },
+        {
+          "id": 270,
+          "date": "2021-02-03"
+        },
+        {
+          "id": 274,
+          "date": "2021-02-09"
+        },
+        {
+          "id": 276,
+          "date": "2021-02-11"
+        },
+        {
+          "id": 285,
+          "date": "2021-02-25"
+        },
+        {
+          "id": 297,
+          "date": "2021-03-10"
+        },
+        {
+          "id": 298,
+          "date": "2021-03-11"
+        },
+        {
+          "id": 300,
+          "date": "2021-03-17"
+        },
+        {
+          "id": 302,
+          "date": "2021-03-18"
+        },
+        {
+          "id": 303,
+          "date": "2021-03-19"
+        },
+        {
+          "id": 310,
+          "date": "2021-03-31"
+        },
+        {
+          "id": 311,
+          "date": "2021-04-01"
+        },
+        {
+          "id": 315,
+          "date": "2021-04-09"
+        },
+        {
+          "id": 358,
+          "date": "2021-06-28"
+        }
+      ]
+    },
+    {
+      "setup_type": "base_breakout",
+      "metric": "days_in_base",
+      "threshold": "365",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 6,
+      "source_videos": [
+        {
+          "id": 25,
+          "date": "2019-11-08"
+        },
+        {
+          "id": 32,
+          "date": "2019-11-25"
+        },
+        {
+          "id": 35,
+          "date": "2019-12-18"
+        },
+        {
+          "id": 46,
+          "date": "2020-01-17"
+        },
+        {
+          "id": 52,
+          "date": "2020-01-31"
+        },
+        {
+          "id": 159,
+          "date": "2020-08-06"
+        }
+      ]
+    },
+    {
+      "setup_type": "base_breakout",
+      "metric": "dollar_volume",
+      "threshold": "10000000",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 6,
+      "source_videos": [
+        {
+          "id": 26,
+          "date": "2019-11-11"
+        },
+        {
+          "id": 116,
+          "date": "2020-05-26"
+        },
+        {
+          "id": 158,
+          "date": "2020-08-05"
+        },
+        {
+          "id": 159,
+          "date": "2020-08-06"
+        },
+        {
+          "id": 161,
+          "date": "2020-08-10"
+        },
+        {
+          "id": 246,
+          "date": "2020-12-28"
+        }
+      ]
+    },
+    {
+      "setup_type": "flag_pattern",
+      "metric": "days_in_base",
+      "threshold": "5",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 10,
+      "source_videos": [
+        {
+          "id": 27,
+          "date": "2019-11-12"
+        },
+        {
+          "id": 61,
+          "date": "2020-02-18"
+        },
+        {
+          "id": 62,
+          "date": "2020-02-19"
+        },
+        {
+          "id": 63,
+          "date": "2020-02-20"
+        },
+        {
+          "id": 69,
+          "date": "2020-03-02"
+        },
+        {
+          "id": 99,
+          "date": "2020-04-23"
+        },
+        {
+          "id": 101,
+          "date": "2020-04-27"
+        },
+        {
+          "id": 127,
+          "date": "2020-06-12"
+        },
+        {
+          "id": 129,
+          "date": "2020-06-17"
+        },
+        {
+          "id": 131,
+          "date": "2020-06-19"
+        }
+      ]
+    },
+    {
+      "setup_type": "parabolic_short",
+      "metric": "daily_move_percent",
+      "threshold": "100",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 59,
+      "source_videos": [
+        {
+          "id": 28,
+          "date": "2019-11-14"
+        },
+        {
+          "id": 31,
+          "date": "2019-11-19"
+        },
+        {
+          "id": 32,
+          "date": "2019-11-25"
+        },
+        {
+          "id": 33,
+          "date": "2019-11-27"
+        },
+        {
+          "id": 37,
+          "date": "2019-12-27"
+        },
+        {
+          "id": 38,
+          "date": "2019-12-31"
+        },
+        {
+          "id": 39,
+          "date": "2020-01-02"
+        },
+        {
+          "id": 40,
+          "date": "2020-01-06"
+        },
+        {
+          "id": 43,
+          "date": "2020-01-09"
+        },
+        {
+          "id": 44,
+          "date": "2020-01-14"
+        },
+        {
+          "id": 45,
+          "date": "2020-01-16"
+        },
+        {
+          "id": 46,
+          "date": "2020-01-17"
+        },
+        {
+          "id": 47,
+          "date": "2020-01-22"
+        },
+        {
+          "id": 48,
+          "date": "2020-01-23"
+        },
+        {
+          "id": 49,
+          "date": "2020-01-27"
+        },
+        {
+          "id": 52,
+          "date": "2020-01-31"
+        },
+        {
+          "id": 54,
+          "date": "2020-02-05"
+        },
+        {
+          "id": 55,
+          "date": "2020-02-06"
+        },
+        {
+          "id": 59,
+          "date": "2020-02-13"
+        },
+        {
+          "id": 61,
+          "date": "2020-02-18"
+        },
+        {
+          "id": 67,
+          "date": "2020-02-26"
+        },
+        {
+          "id": 74,
+          "date": "2020-03-09"
+        },
+        {
+          "id": 80,
+          "date": "2020-03-20"
+        },
+        {
+          "id": 81,
+          "date": "2020-03-23"
+        },
+        {
+          "id": 82,
+          "date": "2020-03-24"
+        },
+        {
+          "id": 101,
+          "date": "2020-04-27"
+        },
+        {
+          "id": 102,
+          "date": "2020-04-28"
+        },
+        {
+          "id": 106,
+          "date": "2020-05-05"
+        },
+        {
+          "id": 115,
+          "date": "2020-05-21"
+        },
+        {
+          "id": 116,
+          "date": "2020-05-26"
+        },
+        {
+          "id": 117,
+          "date": "2020-05-27"
+        },
+        {
+          "id": 118,
+          "date": "2020-05-27"
+        },
+        {
+          "id": 125,
+          "date": "2020-06-09"
+        },
+        {
+          "id": 132,
+          "date": "2020-06-23"
+        },
+        {
+          "id": 133,
+          "date": "2020-06-24"
+        },
+        {
+          "id": 134,
+          "date": "2020-06-26"
+        },
+        {
+          "id": 135,
+          "date": "2020-06-29"
+        },
+        {
+          "id": 137,
+          "date": "2020-07-01"
+        },
+        {
+          "id": 138,
+          "date": "2020-07-02"
+        },
+        {
+          "id": 139,
+          "date": "2020-07-06"
+        },
+        {
+          "id": 160,
+          "date": "2019-11-06"
+        },
+        {
+          "id": 216,
+          "date": "2020-11-10"
+        },
+        {
+          "id": 218,
+          "date": "2020-11-13"
+        },
+        {
+          "id": 224,
+          "date": "2020-11-23"
+        },
+        {
+          "id": 225,
+          "date": "2020-11-24"
+        },
+        {
+          "id": 227,
+          "date": "2020-11-27"
+        },
+        {
+          "id": 228,
+          "date": "2020-11-30"
+        },
+        {
+          "id": 232,
+          "date": "2020-12-07"
+        },
+        {
+          "id": 233,
+          "date": "2020-12-08"
+        },
+        {
+          "id": 241,
+          "date": "2020-12-18"
+        },
+        {
+          "id": 243,
+          "date": "2020-12-22"
+        },
+        {
+          "id": 244,
+          "date": "2020-12-23"
+        },
+        {
+          "id": 245,
+          "date": "2020-12-24"
+        },
+        {
+          "id": 247,
+          "date": "2020-12-29"
+        },
+        {
+          "id": 258,
+          "date": "2021-01-13"
+        },
+        {
+          "id": 279,
+          "date": "2021-02-17"
+        },
+        {
+          "id": 305,
+          "date": "2021-03-23"
+        }
+      ]
+    },
+    {
+      "setup_type": "parabolic_short",
+      "metric": "days_in_base",
+      "threshold": "6",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 3,
+      "source_videos": [
+        {
+          "id": 33,
+          "date": "2019-11-27"
+        },
+        {
+          "id": 115,
+          "date": "2020-05-21"
+        },
+        {
+          "id": 117,
+          "date": "2020-05-27"
+        }
+      ]
+    },
+    {
+      "setup_type": "flag_pattern",
+      "metric": "daily_move_percent",
+      "threshold": "200",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 5,
+      "source_videos": [
+        {
+          "id": 36,
+          "date": "2019-12-18"
+        },
+        {
+          "id": 45,
+          "date": "2020-01-16"
+        },
+        {
+          "id": 55,
+          "date": "2020-02-06"
+        },
+        {
+          "id": 62,
+          "date": "2020-02-19"
+        },
+        {
+          "id": 63,
+          "date": "2020-02-20"
+        }
+      ]
+    },
+    {
+      "setup_type": "base_breakout",
+      "metric": "daily_move_percent",
+      "threshold": "500",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 5,
+      "source_videos": [
+        {
+          "id": 37,
+          "date": "2019-12-27"
+        },
+        {
+          "id": 64,
+          "date": "2020-02-21"
+        },
+        {
+          "id": 66,
+          "date": "2020-02-25"
+        },
+        {
+          "id": 81,
+          "date": "2020-03-23"
+        },
+        {
+          "id": 217,
+          "date": "2020-11-12"
+        }
+      ]
+    },
+    {
+      "setup_type": "other",
+      "metric": "daily_move_percent",
+      "threshold": "50",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 20,
+      "source_videos": [
+        {
+          "id": 41,
+          "date": "2020-01-07"
+        },
+        {
+          "id": 71,
+          "date": "2020-03-04"
+        },
+        {
+          "id": 72,
+          "date": "2020-03-05"
+        },
+        {
+          "id": 74,
+          "date": "2020-03-09"
+        },
+        {
+          "id": 80,
+          "date": "2020-03-20"
+        },
+        {
+          "id": 82,
+          "date": "2020-03-24"
+        },
+        {
+          "id": 83,
+          "date": "2020-03-25"
+        },
+        {
+          "id": 84,
+          "date": "2020-03-26"
+        },
+        {
+          "id": 99,
+          "date": "2020-04-23"
+        },
+        {
+          "id": 100,
+          "date": "2020-04-24"
+        },
+        {
+          "id": 117,
+          "date": "2020-05-27"
+        },
+        {
+          "id": 248,
+          "date": "2020-12-30"
+        },
+        {
+          "id": 249,
+          "date": "2021-01-04"
+        },
+        {
+          "id": 251,
+          "date": "2021-01-05"
+        },
+        {
+          "id": 252,
+          "date": "2021-01-06"
+        },
+        {
+          "id": 307,
+          "date": "2021-03-26"
+        }
+      ]
+    },
+    {
+      "setup_type": "earnings_breakout",
+      "metric": "days_in_base",
+      "threshold": "180",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 49,
+          "date": "2020-01-27"
+        }
+      ]
+    },
+    {
+      "setup_type": "parabolic_short",
+      "metric": "relative_volume",
+      "threshold": "100000000",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 53,
+          "date": "2020-02-03"
+        }
+      ]
+    },
+    {
+      "setup_type": "bounce_short",
+      "metric": "daily_move_percent",
+      "threshold": "50",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 54,
+          "date": "2020-02-05"
+        }
+      ]
+    },
+    {
+      "setup_type": "earnings_continuation",
+      "metric": "daily_move_percent",
+      "threshold": "40",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 56,
+          "date": "2020-02-10"
+        }
+      ]
+    },
+    {
+      "setup_type": "fuel_cell_starter",
+      "metric": "dollar_volume",
+      "threshold": "high",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 56,
+          "date": "2020-02-10"
+        }
+      ]
+    },
+    {
+      "setup_type": "fuel_cell_base_breakout",
+      "metric": "relative_volume",
+      "threshold": "41000000",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 57,
+          "date": "2020-02-11"
+        }
+      ]
+    },
+    {
+      "setup_type": "gold_miner_comparison",
+      "metric": "daily_move_percent",
+      "threshold": "650",
+      "operator": "max",
+      "direction": "maximum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 57,
+          "date": "2020-02-11"
+        }
+      ]
+    },
+    {
+      "setup_type": "overextended_mega_cap",
+      "metric": "daily_move_percent",
+      "threshold": "150",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 58,
+          "date": "2020-02-12"
+        }
+      ]
+    },
+    {
+      "setup_type": "earnings_gap_continuation",
+      "metric": "daily_move_percent",
+      "threshold": "15",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 58,
+          "date": "2020-02-12"
+        }
+      ]
+    },
+    {
+      "setup_type": "long_base_breakout",
+      "metric": "days_in_base",
+      "threshold": "180",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 59,
+          "date": "2020-02-13"
+        }
+      ]
+    },
+    {
+      "setup_type": "parabolic_short_candidate",
+      "metric": "daily_move_percent",
+      "threshold": "1000",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 60,
+          "date": "2020-02-14"
+        }
+      ]
+    },
+    {
+      "setup_type": "earnings_hold",
+      "metric": "daily_move_percent",
+      "threshold": "10",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 60,
+          "date": "2020-02-14"
+        }
+      ]
+    },
+    {
+      "setup_type": "volatility_trade",
+      "metric": "adr_percent",
+      "threshold": "9.3",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 65,
+          "date": "2020-02-24"
+        }
+      ]
+    },
+    {
+      "setup_type": "coronavirus_sector_trade",
+      "metric": "daily_move_percent",
+      "threshold": "300",
+      "operator": "max",
+      "direction": "maximum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 65,
+          "date": "2020-02-24"
+        }
+      ]
+    },
+    {
+      "setup_type": "breakout",
+      "metric": "relative_volume",
+      "threshold": "above_average",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 3,
+      "source_videos": [
+        {
+          "id": 66,
+          "date": "2020-02-25"
+        },
+        {
+          "id": 70,
+          "date": "2020-03-03"
+        },
+        {
+          "id": 93,
+          "date": "2020-04-15"
+        }
+      ]
+    },
+    {
+      "setup_type": "other",
+      "metric": "market_cap",
+      "threshold": "60x sales",
+      "operator": "max",
+      "direction": "maximum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 71,
+          "date": "2020-03-04"
+        }
+      ]
+    },
+    {
+      "setup_type": "other",
+      "metric": "adr_percent",
+      "threshold": "5%",
+      "operator": "range",
+      "direction": "maximum",
+      "notes": "SPY ADR went from 0.5% to nearly 5%, a 10x increase - indicates extreme volatility environment",
+      "frequency": 5,
+      "source_videos": [
+        {
+          "id": 79,
+          "date": "2020-03-19"
+        },
+        {
+          "id": 102,
+          "date": "2020-04-28"
+        },
+        {
+          "id": 117,
+          "date": "2020-05-27"
+        },
+        {
+          "id": 254,
+          "date": "2021-01-08"
+        },
+        {
+          "id": 303,
+          "date": "2021-03-19"
+        }
+      ]
+    },
+    {
+      "setup_type": "other",
+      "metric": "days_in_base",
+      "threshold": "3-5 days",
+      "operator": "range",
+      "direction": "minimum",
+      "notes": "Stocks up 3-5 days in a row that are his bread and butter short setups",
+      "frequency": 2,
+      "source_videos": [
+        {
+          "id": 82,
+          "date": "2020-03-24"
+        },
+        {
+          "id": 252,
+          "date": "2021-01-06"
+        }
+      ]
+    },
+    {
+      "setup_type": "base_breakout",
+      "metric": "adr_percent",
+      "threshold": "Stock should not be up more than its 20-day ATR when entering",
+      "operator": "max",
+      "direction": "maximum",
+      "frequency": 10,
+      "source_videos": [
+        {
+          "id": 88,
+          "date": "2020-04-06"
+        },
+        {
+          "id": 158,
+          "date": "2020-08-05"
+        },
+        {
+          "id": 159,
+          "date": "2020-08-06"
+        },
+        {
+          "id": 161,
+          "date": "2020-08-10"
+        },
+        {
+          "id": 207,
+          "date": "2020-10-27"
+        },
+        {
+          "id": 208,
+          "date": "2020-10-28"
+        },
+        {
+          "id": 249,
+          "date": "2021-01-04"
+        }
+      ]
+    },
+    {
+      "setup_type": "ipo_scan",
+      "metric": "dollar_volume",
+      "threshold": "30000000",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 88,
+          "date": "2020-04-06"
+        }
+      ]
+    },
+    {
+      "setup_type": "bear_market_rally",
+      "metric": "daily_move_percent",
+      "threshold": "30% in 3 weeks on SPY",
+      "operator": "max",
+      "direction": "maximum",
+      "frequency": 3,
+      "source_videos": [
+        {
+          "id": 91,
+          "date": "2020-04-13"
+        },
+        {
+          "id": 92,
+          "date": "2020-04-14"
+        },
+        {
+          "id": 95,
+          "date": "2020-04-17"
+        }
+      ]
+    },
+    {
+      "setup_type": "bear_market_rally",
+      "metric": "days_in_base",
+      "threshold": "3 weeks for 30% SPY rally",
+      "operator": "max",
+      "direction": "maximum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 92,
+          "date": "2020-04-14"
+        }
+      ]
+    },
+    {
+      "setup_type": "bear_flag",
+      "metric": "daily_move_percent",
+      "threshold": "Risk $1.50 to make $15-20",
+      "operator": "range",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 94,
+          "date": "2020-04-16"
+        }
+      ]
+    },
+    {
+      "setup_type": "position_sizing",
+      "metric": "dollar_volume",
+      "threshold": "1% of average daily volume",
+      "operator": "max",
+      "direction": "maximum",
+      "frequency": 6,
+      "source_videos": [
+        {
+          "id": 95,
+          "date": "2020-04-17"
+        },
+        {
+          "id": 124,
+          "date": "2020-06-08"
+        },
+        {
+          "id": 164,
+          "date": "2020-08-13"
+        },
+        {
+          "id": 220,
+          "date": "2020-11-17"
+        },
+        {
+          "id": 226,
+          "date": "2020-11-25"
+        },
+        {
+          "id": 273,
+          "date": "2021-02-08"
+        }
+      ]
+    },
+    {
+      "setup_type": "vwap_rejection_short",
+      "metric": "daily_move_percent",
+      "threshold": "Risk 70 cents to make 7 dollars (1:10 R/R)",
+      "operator": "range",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 96,
+          "date": "2020-04-20"
+        }
+      ]
+    },
+    {
+      "setup_type": "short_exposure",
+      "metric": "dollar_volume",
+      "threshold": "Almost 4 million in short exposure as sufficient for one trader",
+      "operator": "max",
+      "direction": "maximum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 96,
+          "date": "2020-04-20"
+        }
+      ]
+    },
+    {
+      "setup_type": "opening_range_breakout",
+      "metric": "daily_move_percent",
+      "threshold": "30-50%",
+      "operator": "range",
+      "direction": "maximum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 103,
+          "date": "2020-04-29"
+        }
+      ]
+    },
+    {
+      "setup_type": "bottom_bouncer",
+      "metric": "days_in_base",
+      "threshold": "declining 50-day moving average",
+      "operator": "max",
+      "direction": "maximum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 103,
+          "date": "2020-04-29"
+        }
+      ]
+    },
+    {
+      "setup_type": "speculation_trade",
+      "metric": "daily_move_percent",
+      "threshold": "1000%",
+      "operator": "max",
+      "direction": "maximum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 104,
+          "date": "2020-04-30"
+        }
+      ]
+    },
+    {
+      "setup_type": "relative_weakness_short",
+      "metric": "relative_volume",
+      "threshold": "showing relative weakness vs market",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 104,
+          "date": "2020-04-30"
+        }
+      ]
+    },
+    {
+      "setup_type": "long_term_hold",
+      "metric": "dollar_volume",
+      "threshold": "biggest volume day since IPO",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 106,
+          "date": "2020-05-05"
+        }
+      ]
+    },
+    {
+      "setup_type": "earnings_breakout",
+      "metric": "daily_move_percent",
+      "threshold": "stock made in Q1 as much as entire previous year",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 107,
+          "date": "2020-05-07"
+        }
+      ]
+    },
+    {
+      "setup_type": "ipo_base_breakout",
+      "metric": "relative_volume",
+      "threshold": "biggest volume day since IPO or close to it",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 108,
+          "date": "2020-05-07"
+        }
+      ]
+    },
+    {
+      "setup_type": "revenue_deceleration_warning",
+      "metric": "daily_move_percent",
+      "threshold": "revenue growth decelerating from 100%+ to 23%",
+      "operator": "max",
+      "direction": "maximum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 108,
+          "date": "2020-05-07"
+        }
+      ]
+    },
+    {
+      "setup_type": "screening",
+      "metric": "daily_move_percent",
+      "threshold": "30%",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 4,
+      "source_videos": [
+        {
+          "id": 109,
+          "date": "2020-05-08"
+        },
+        {
+          "id": 221,
+          "date": "2020-11-18"
+        },
+        {
+          "id": 222,
+          "date": "2020-11-19"
+        },
+        {
+          "id": 223,
+          "date": "2020-11-20"
+        }
+      ]
+    },
+    {
+      "setup_type": "screening",
+      "metric": "dollar_volume",
+      "threshold": "45 million",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 12,
+      "source_videos": [
+        {
+          "id": 109,
+          "date": "2020-05-08"
+        },
+        {
+          "id": 127,
+          "date": "2020-06-12"
+        },
+        {
+          "id": 128,
+          "date": "2020-06-15"
+        },
+        {
+          "id": 130,
+          "date": "2020-06-18"
+        },
+        {
+          "id": 133,
+          "date": "2020-06-24"
+        },
+        {
+          "id": 134,
+          "date": "2020-06-26"
+        },
+        {
+          "id": 136,
+          "date": "2020-06-30"
+        },
+        {
+          "id": 165,
+          "date": "2020-08-14"
+        },
+        {
+          "id": 174,
+          "date": "2020-09-01"
+        },
+        {
+          "id": 217,
+          "date": "2020-11-12"
+        },
+        {
+          "id": 219,
+          "date": "2020-11-16"
+        },
+        {
+          "id": 226,
+          "date": "2020-11-25"
+        }
+      ]
+    },
+    {
+      "setup_type": "screening",
+      "metric": "adr_percent",
+      "threshold": "2.2%",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 7,
+      "source_videos": [
+        {
+          "id": 109,
+          "date": "2020-05-08"
+        },
+        {
+          "id": 127,
+          "date": "2020-06-12"
+        },
+        {
+          "id": 130,
+          "date": "2020-06-18"
+        },
+        {
+          "id": 135,
+          "date": "2020-06-29"
+        },
+        {
+          "id": 172,
+          "date": "2020-08-26"
+        },
+        {
+          "id": 180,
+          "date": "2020-09-11"
+        },
+        {
+          "id": 220,
+          "date": "2020-11-17"
+        }
+      ]
+    },
+    {
+      "setup_type": "screening",
+      "metric": "other",
+      "threshold": "94 percentile price growth rank",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 5,
+      "source_videos": [
+        {
+          "id": 109,
+          "date": "2020-05-08"
+        },
+        {
+          "id": 113,
+          "date": "2020-05-15"
+        },
+        {
+          "id": 114,
+          "date": "2020-05-20"
+        }
+      ]
+    },
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "other",
+      "threshold": "Opening range highs entry with stop near lows of day",
+      "operator": "range",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 110,
+          "date": "2020-05-11"
+        }
+      ]
+    },
+    {
+      "setup_type": "earnings_gap",
+      "metric": "relative_volume",
+      "threshold": "average daily volume in first 5 minutes",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 4,
+      "source_videos": [
+        {
+          "id": 117,
+          "date": "2020-05-27"
+        },
+        {
+          "id": 118,
+          "date": "2020-05-27"
+        },
+        {
+          "id": 119,
+          "date": "2020-05-28"
+        },
+        {
+          "id": 120,
+          "date": "2020-05-29"
+        }
+      ]
+    },
+    {
+      "setup_type": "breakout",
+      "metric": "days_in_base",
+      "threshold": "4",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 5,
+      "source_videos": [
+        {
+          "id": 119,
+          "date": "2020-05-28"
+        },
+        {
+          "id": 173,
+          "date": "2020-08-27"
+        },
+        {
+          "id": 283,
+          "date": "2021-02-23"
+        },
+        {
+          "id": 284,
+          "date": "2021-02-24"
+        }
+      ]
+    },
+    {
+      "setup_type": "position_sizing",
+      "metric": "market_cap",
+      "threshold": "20-25%",
+      "operator": "max",
+      "direction": "maximum",
+      "frequency": 3,
+      "source_videos": [
+        {
+          "id": 121,
+          "date": "2020-06-02"
+        },
+        {
+          "id": 174,
+          "date": "2020-09-01"
+        },
+        {
+          "id": 275,
+          "date": "2021-02-10"
+        }
+      ]
+    },
+    {
+      "setup_type": "account_transition",
+      "metric": "dollar_volume",
+      "threshold": "300000-500000",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 121,
+          "date": "2020-06-02"
+        }
+      ]
+    },
+    {
+      "setup_type": "earnings_pivot",
+      "metric": "daily_move_percent",
+      "threshold": "10-15%",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 2,
+      "source_videos": [
+        {
+          "id": 122,
+          "date": "2020-06-03"
+        },
+        {
+          "id": 124,
+          "date": "2020-06-08"
+        }
+      ]
+    },
+    {
+      "setup_type": "earnings_pivot",
+      "metric": "days_in_base",
+      "threshold": "90-180",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 122,
+          "date": "2020-06-03"
+        }
+      ]
+    },
+    {
+      "setup_type": "earnings_pivot",
+      "metric": "relative_volume",
+      "threshold": "average daily volume in first 5-15 minutes",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 122,
+          "date": "2020-06-03"
+        }
+      ]
+    },
+    {
+      "setup_type": "flag_pattern",
+      "metric": "adr_percent",
+      "threshold": "risking 50-70 cents to make $10",
+      "operator": "range",
+      "direction": "minimum",
+      "frequency": 7,
+      "source_videos": [
+        {
+          "id": 125,
+          "date": "2020-06-09"
+        },
+        {
+          "id": 202,
+          "date": "2020-10-16"
+        },
+        {
+          "id": 250,
+          "date": "2021-01-05"
+        },
+        {
+          "id": 312,
+          "date": "2021-04-05"
+        },
+        {
+          "id": 324,
+          "date": "2021-04-22"
+        },
+        {
+          "id": 340,
+          "date": "2021-05-25"
+        },
+        {
+          "id": 360,
+          "date": "2021-06-30"
+        }
+      ]
+    },
+    {
+      "setup_type": "intraday_scan",
+      "metric": "daily_move_percent",
+      "threshold": "7.5",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 130,
+          "date": "2020-06-18"
+        }
+      ]
+    },
+    {
+      "setup_type": "intraday_scan",
+      "metric": "dollar_volume",
+      "threshold": "15000000",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 130,
+          "date": "2020-06-18"
+        }
+      ]
+    },
+    {
+      "setup_type": "etf_scan",
+      "metric": "dollar_volume",
+      "threshold": "30000000",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 130,
+          "date": "2020-06-18"
+        }
+      ]
+    },
+    {
+      "setup_type": "etf_scan",
+      "metric": "adr_percent",
+      "threshold": "6",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 130,
+          "date": "2020-06-18"
+        }
+      ]
+    },
+    {
+      "setup_type": "weekend_scan",
+      "metric": "dollar_volume",
+      "threshold": "60000000",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 130,
+          "date": "2020-06-18"
+        }
+      ]
+    },
+    {
+      "setup_type": "weekend_scan",
+      "metric": "adr_percent",
+      "threshold": "3.5",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 130,
+          "date": "2020-06-18"
+        }
+      ]
+    },
+    {
+      "setup_type": "biggest_gainers_scan",
+      "metric": "daily_move_percent",
+      "threshold": "25",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 130,
+          "date": "2020-06-18"
+        }
+      ]
+    },
+    {
+      "setup_type": "biggest_gainers_scan",
+      "metric": "dollar_volume",
+      "threshold": "60000000",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 130,
+          "date": "2020-06-18"
+        }
+      ]
+    },
+    {
+      "setup_type": "portfolio",
+      "metric": "market_cap",
+      "threshold": "diversify across 20+ positions on margin",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 131,
+          "date": "2020-06-19"
+        }
+      ]
+    },
+    {
+      "setup_type": "parabolic_short",
+      "metric": "adr_percent",
+      "threshold": "high",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 6,
+      "source_videos": [
+        {
+          "id": 132,
+          "date": "2020-06-23"
+        },
+        {
+          "id": 142,
+          "date": "2020-07-10"
+        },
+        {
+          "id": 255,
+          "date": "2021-01-11"
+        },
+        {
+          "id": 256,
+          "date": "2021-01-11"
+        },
+        {
+          "id": 266,
+          "date": "2021-01-26"
+        },
+        {
+          "id": 268,
+          "date": "2021-01-29"
+        }
+      ]
+    },
+    {
+      "setup_type": "high_tight_flag",
+      "metric": "daily_move_percent",
+      "threshold": "Stock surfing 10-day or 20-day MA",
+      "operator": "range",
+      "direction": "minimum",
+      "frequency": 2,
+      "source_videos": [
+        {
+          "id": 135,
+          "date": "2020-06-29"
+        },
+        {
+          "id": 282,
+          "date": "2021-02-22"
+        }
+      ]
+    },
+    {
+      "setup_type": "growth_criteria",
+      "metric": "eps_growth_percent",
+      "threshold": "40",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 136,
+          "date": "2020-06-30"
+        }
+      ]
+    },
+    {
+      "setup_type": "growth_criteria",
+      "metric": "revenue_growth_percent",
+      "threshold": "40",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 136,
+          "date": "2020-06-30"
+        }
+      ]
+    },
+    {
+      "setup_type": "momentum_leader",
+      "metric": "relative_volume",
+      "threshold": "Top 1-2% strongest stocks on any timeframe",
+      "operator": "max",
+      "direction": "maximum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 137,
+          "date": "2020-07-01"
+        }
+      ]
+    },
+    {
+      "setup_type": "portfolio_warning",
+      "metric": "position_count",
+      "threshold": "30",
+      "operator": "max",
+      "direction": "maximum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 137,
+          "date": "2020-07-01"
+        }
+      ]
+    },
+    {
+      "setup_type": "position_sizing",
+      "metric": "position_pct_portfolio",
+      "threshold": "7-10",
+      "operator": "range",
+      "direction": "maximum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 138,
+          "date": "2020-07-02"
+        }
+      ]
+    },
+    {
+      "setup_type": "position_sizing_large",
+      "metric": "position_pct_portfolio",
+      "threshold": "15",
+      "operator": "max",
+      "direction": "maximum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 138,
+          "date": "2020-07-02"
+        }
+      ]
+    },
+    {
+      "setup_type": "momentum_scan",
+      "metric": "adr_percent",
+      "threshold": "3.5%",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 3,
+      "source_videos": [
+        {
+          "id": 140,
+          "date": "2020-07-08"
+        },
+        {
+          "id": 141,
+          "date": "2020-07-09"
+        },
+        {
+          "id": 142,
+          "date": "2020-07-10"
+        }
+      ]
+    },
+    {
+      "setup_type": "momentum_scan",
+      "metric": "relative_volume",
+      "threshold": "top 7% price gain over 6 months",
+      "operator": "max",
+      "direction": "maximum",
+      "frequency": 2,
+      "source_videos": [
+        {
+          "id": 140,
+          "date": "2020-07-08"
+        },
+        {
+          "id": 141,
+          "date": "2020-07-09"
+        }
+      ]
+    },
+    {
+      "setup_type": "general",
+      "metric": "risk_per_trade_percent",
+      "threshold": "0.3-0.5%",
+      "operator": "range",
+      "direction": "maximum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 147,
+          "date": "2020-07-20"
+        }
+      ]
+    },
+    {
+      "setup_type": "swing_short",
+      "metric": "daily_move_percent",
+      "threshold": "20-30%",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 153,
+          "date": "2020-07-28"
+        }
+      ]
+    },
+    {
+      "setup_type": "position_sizing",
+      "metric": "risk_per_trade_percent",
+      "threshold": "0.3-0.5%",
+      "operator": "range",
+      "direction": "maximum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 154,
+          "date": "2020-07-30"
+        }
+      ]
+    },
+    {
+      "setup_type": "general",
+      "metric": "risk_reward_minimum",
+      "threshold": "10x",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 154,
+          "date": "2020-07-30"
+        }
+      ]
+    },
+    {
+      "setup_type": "entry_timing",
+      "metric": "adr_percent",
+      "threshold": "stock should be up less than 1 ATR on the day for ideal entry",
+      "operator": "max",
+      "direction": "maximum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 154,
+          "date": "2020-07-30"
+        }
+      ]
+    },
+    {
+      "setup_type": "bear_flag_short",
+      "metric": "risk_reward",
+      "threshold": "Risk 15 cents to make 3-4 dollars",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 155,
+          "date": "2020-07-31"
+        }
+      ]
+    },
+    {
+      "setup_type": "entry_timing",
+      "metric": "daily_move_percent",
+      "threshold": "should be less than 1 ATR intraday for ideal entry, preferably only 1/3 to 1/2 of ATR",
+      "operator": "max",
+      "direction": "maximum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 156,
+          "date": "2020-08-03"
+        }
+      ]
+    },
+    {
+      "setup_type": "position_sizing_small",
+      "metric": "max_positions",
+      "threshold": "4",
+      "operator": "max",
+      "direction": "maximum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 156,
+          "date": "2020-08-03"
+        }
+      ]
+    },
+    {
+      "setup_type": "position_sizing_medium",
+      "metric": "max_positions",
+      "threshold": "5",
+      "operator": "max",
+      "direction": "maximum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 156,
+          "date": "2020-08-03"
+        }
+      ]
+    },
+    {
+      "setup_type": "position_sizing_small",
+      "metric": "max_position_pct",
+      "threshold": "25%",
+      "operator": "max",
+      "direction": "maximum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 156,
+          "date": "2020-08-03"
+        }
+      ]
+    },
+    {
+      "setup_type": "position_sizing_medium",
+      "metric": "max_position_pct",
+      "threshold": "20%",
+      "operator": "max",
+      "direction": "maximum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 156,
+          "date": "2020-08-03"
+        }
+      ]
+    },
+    {
+      "setup_type": "scanning",
+      "metric": "dollar_volume",
+      "threshold": "20-50x account size",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 2,
+      "source_videos": [
+        {
+          "id": 159,
+          "date": "2020-08-06"
+        },
+        {
+          "id": 162,
+          "date": "2020-08-10"
+        }
+      ]
+    },
+    {
+      "setup_type": "scanning",
+      "metric": "adr_percent",
+      "threshold": "5-6%",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 2,
+      "source_videos": [
+        {
+          "id": 162,
+          "date": "2020-08-10"
+        }
+      ]
+    },
+    {
+      "setup_type": "breakout",
+      "metric": "adr_percent",
+      "threshold": "5",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 16,
+      "source_videos": [
+        {
+          "id": 163,
+          "date": "2020-08-12"
+        },
+        {
+          "id": 164,
+          "date": "2020-08-13"
+        },
+        {
+          "id": 166,
+          "date": "2020-08-17"
+        },
+        {
+          "id": 167,
+          "date": "2020-08-18"
+        },
+        {
+          "id": 170,
+          "date": "2020-08-21"
+        },
+        {
+          "id": 171,
+          "date": "2020-08-24"
+        },
+        {
+          "id": 172,
+          "date": "2020-08-26"
+        },
+        {
+          "id": 188,
+          "date": "2020-09-25"
+        },
+        {
+          "id": 190,
+          "date": "2020-09-29"
+        },
+        {
+          "id": 205,
+          "date": "2020-10-22"
+        },
+        {
+          "id": 277,
+          "date": "2021-02-12"
+        },
+        {
+          "id": 278,
+          "date": "2021-02-16"
+        },
+        {
+          "id": 283,
+          "date": "2021-02-23"
+        }
+      ]
+    },
+    {
+      "setup_type": "breakout",
+      "metric": "market_cap",
+      "threshold": "10000000000",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 163,
+          "date": "2020-08-12"
+        }
+      ]
+    },
+    {
+      "setup_type": "scanning",
+      "metric": "daily_move_percent",
+      "threshold": "93",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 164,
+          "date": "2020-08-13"
+        }
+      ]
+    },
+    {
+      "setup_type": "reverse_parabolic_long",
+      "metric": "daily_move_percent",
+      "threshold": "50",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 165,
+          "date": "2020-08-14"
+        }
+      ]
+    },
+    {
+      "setup_type": "sell_rule",
+      "metric": "days_in_base",
+      "threshold": "3-5",
+      "operator": "range",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 166,
+          "date": "2020-08-17"
+        }
+      ]
+    },
+    {
+      "setup_type": "small_account_breakout",
+      "metric": "adr_percent",
+      "threshold": "12",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 167,
+          "date": "2020-08-18"
+        }
+      ]
+    },
+    {
+      "setup_type": "pre_market_scan",
+      "metric": "dollar_volume",
+      "threshold": "10000000",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 168,
+          "date": "2020-08-19"
+        }
+      ]
+    },
+    {
+      "setup_type": "pre_market_scan",
+      "metric": "daily_move_percent",
+      "threshold": "7",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 168,
+          "date": "2020-08-19"
+        }
+      ]
+    },
+    {
+      "setup_type": "trailing_stop_high_adr",
+      "metric": "adr_percent",
+      "threshold": "5-6",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 168,
+          "date": "2020-08-19"
+        }
+      ]
+    },
+    {
+      "setup_type": "trailing_stop_low_adr",
+      "metric": "adr_percent",
+      "threshold": "5",
+      "operator": "max",
+      "direction": "maximum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 168,
+          "date": "2020-08-19"
+        }
+      ]
+    },
+    {
+      "setup_type": "risk_management",
+      "metric": "daily_move_percent",
+      "threshold": "1",
+      "operator": "max",
+      "direction": "maximum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 174,
+          "date": "2020-09-01"
+        }
+      ]
+    },
+    {
+      "setup_type": "breakout",
+      "metric": "daily_move_percent",
+      "threshold": "1%",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 191,
+          "date": "2020-09-30"
+        }
+      ]
+    },
+    {
+      "setup_type": "general",
+      "metric": "margin_exposure",
+      "threshold": "100",
+      "operator": "max",
+      "direction": "maximum",
+      "frequency": 2,
+      "source_videos": [
+        {
+          "id": 193,
+          "date": "2020-10-02"
+        },
+        {
+          "id": 194,
+          "date": "2020-10-06"
+        }
+      ]
+    },
+    {
+      "setup_type": "flag_pattern",
+      "metric": "dollar_volume",
+      "threshold": "80 million minimum (raising to 100 million soon)",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 2,
+      "source_videos": [
+        {
+          "id": 202,
+          "date": "2020-10-16"
+        },
+        {
+          "id": 336,
+          "date": "2021-05-18"
+        }
+      ]
+    },
+    {
+      "setup_type": "flag_pattern",
+      "metric": "relative_volume",
+      "threshold": "Top 90% of 6-month price gainers",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 2,
+      "source_videos": [
+        {
+          "id": 202,
+          "date": "2020-10-16"
+        },
+        {
+          "id": 318,
+          "date": "2021-04-14"
+        }
+      ]
+    },
+    {
+      "setup_type": "position_sizing",
+      "metric": "relative_volume",
+      "threshold": "Never be more than 1% of average daily share volume in any one stock",
+      "operator": "max",
+      "direction": "maximum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 204,
+          "date": "2020-10-21"
+        }
+      ]
+    },
+    {
+      "setup_type": "screening",
+      "metric": "market_cap",
+      "threshold": "larger cap = harder to go parabolic; smaller cap = easier to extend further",
+      "operator": "range",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 218,
+          "date": "2020-11-13"
+        }
+      ]
+    },
+    {
+      "setup_type": "earnings_gap",
+      "metric": "daily_move_percent",
+      "threshold": "5-10% gap up on earnings ideal; 15-20%+ gap reduces probability of follow through",
+      "operator": "range",
+      "direction": "minimum",
+      "frequency": 2,
+      "source_videos": [
+        {
+          "id": 219,
+          "date": "2020-11-16"
+        },
+        {
+          "id": 290,
+          "date": "2021-03-08"
+        }
+      ]
+    },
+    {
+      "setup_type": "stock_filter",
+      "metric": "adr_percent",
+      "threshold": "5%+",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 4,
+      "source_videos": [
+        {
+          "id": 230,
+          "date": "2020-12-03"
+        },
+        {
+          "id": 234,
+          "date": "2020-12-09"
+        },
+        {
+          "id": 237,
+          "date": "2020-12-11"
+        },
+        {
+          "id": 239,
+          "date": "2020-12-15"
+        }
+      ]
+    },
+    {
+      "setup_type": "long_filter",
+      "metric": "dollar_volume",
+      "threshold": "sufficient to take meaningful size",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 232,
+          "date": "2020-12-07"
+        }
+      ]
+    },
+    {
+      "setup_type": "stock_filter",
+      "metric": "dollar_volume",
+      "threshold": "sufficient for meaningful position sizing",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 234,
+          "date": "2020-12-09"
+        }
+      ]
+    },
+    {
+      "setup_type": "stock_filter_reject",
+      "metric": "adr_percent",
+      "threshold": "3%",
+      "operator": "max",
+      "direction": "maximum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 237,
+          "date": "2020-12-11"
+        }
+      ]
+    },
+    {
+      "setup_type": "fuel_cell_stocks",
+      "metric": "adr_percent",
+      "threshold": "20%",
+      "operator": "range",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 239,
+          "date": "2020-12-15"
+        }
+      ]
+    },
+    {
+      "setup_type": "general",
+      "metric": "market_cap",
+      "threshold": "43B",
+      "operator": "range",
+      "direction": "maximum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 241,
+          "date": "2020-12-18"
+        }
+      ]
+    },
+    {
+      "setup_type": "high_tight_flag",
+      "metric": "adr_percent",
+      "threshold": "9.6",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 242,
+          "date": "2020-12-21"
+        }
+      ]
+    },
+    {
+      "setup_type": "base_breakout",
+      "metric": "relative_volume",
+      "threshold": "above normal",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 250,
+          "date": "2021-01-05"
+        }
+      ]
+    },
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "adr_percent",
+      "threshold": "10+%",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 271,
+          "date": "2021-02-04"
+        }
+      ]
+    },
+    {
+      "setup_type": "risk_management",
+      "metric": "adr_percent",
+      "threshold": "stop = 1/3 to 2/3 of ADR",
+      "operator": "range",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 272,
+          "date": "2021-02-05"
+        }
+      ]
+    },
+    {
+      "setup_type": "any",
+      "metric": "relative_volume",
+      "threshold": "1% of ADV",
+      "operator": "max",
+      "direction": "maximum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 277,
+          "date": "2021-02-12"
+        }
+      ]
+    },
+    {
+      "setup_type": "silver_etf_comparison",
+      "metric": "adr_percent",
+      "threshold": "SLV=2.5 vs HEQ=5.0",
+      "operator": "range",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 277,
+          "date": "2021-02-12"
+        }
+      ]
+    },
+    {
+      "setup_type": "any",
+      "metric": "dollar_volume",
+      "threshold": "100M+",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 6,
+      "source_videos": [
+        {
+          "id": 278,
+          "date": "2021-02-16"
+        },
+        {
+          "id": 279,
+          "date": "2021-02-17"
+        },
+        {
+          "id": 281,
+          "date": "2021-02-19"
+        },
+        {
+          "id": 282,
+          "date": "2021-02-22"
+        },
+        {
+          "id": 284,
+          "date": "2021-02-24"
+        },
+        {
+          "id": 324,
+          "date": "2021-04-22"
+        }
+      ]
+    },
+    {
+      "setup_type": "any",
+      "metric": "adr_percent",
+      "threshold": "3.5%",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 3,
+      "source_videos": [
+        {
+          "id": 279,
+          "date": "2021-02-17"
+        },
+        {
+          "id": 281,
+          "date": "2021-02-19"
+        },
+        {
+          "id": 287,
+          "date": "2021-03-01"
+        }
+      ]
+    },
+    {
+      "setup_type": "short",
+      "metric": "adr_percent",
+      "threshold": "36% downside to 10-day for RIOT vs 18% for MARA",
+      "operator": "range",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 280,
+          "date": "2021-02-18"
+        }
+      ]
+    },
+    {
+      "setup_type": "short",
+      "metric": "daily_move_percent",
+      "threshold": "down 25% from day high",
+      "operator": "range",
+      "direction": "maximum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 280,
+          "date": "2021-02-18"
+        }
+      ]
+    },
+    {
+      "setup_type": "any",
+      "metric": "float",
+      "threshold": "47M for GME (reference)",
+      "operator": "range",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 285,
+          "date": "2021-02-25"
+        }
+      ]
+    },
+    {
+      "setup_type": "short",
+      "metric": "float",
+      "threshold": "38% short float for RKT as notable",
+      "operator": "range",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 286,
+          "date": "2021-02-26"
+        }
+      ]
+    },
+    {
+      "setup_type": "base_breakout",
+      "metric": "float",
+      "threshold": "38% short float (RKT) as notable high short interest",
+      "operator": "range",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 287,
+          "date": "2021-03-01"
+        }
+      ]
+    },
+    {
+      "setup_type": "position_trade_growth",
+      "metric": "daily_move_percent",
+      "threshold": "triple digit EPS and revenue growth (100%+)",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 4,
+      "source_videos": [
+        {
+          "id": 291,
+          "date": "2021-03-08"
+        },
+        {
+          "id": 292,
+          "date": "2021-03-08"
+        },
+        {
+          "id": 293,
+          "date": "2021-03-08"
+        },
+        {
+          "id": 294,
+          "date": "2021-03-08"
+        }
+      ]
+    },
+    {
+      "setup_type": "gap_and_go",
+      "metric": "daily_move_percent",
+      "threshold": "10-30%",
+      "operator": "range",
+      "direction": "minimum",
+      "frequency": 2,
+      "source_videos": [
+        {
+          "id": 327,
+          "date": "2021-04-29"
+        },
+        {
+          "id": 358,
+          "date": "2021-06-28"
+        }
+      ]
+    },
+    {
+      "setup_type": "gap_and_go",
+      "metric": "relative_volume",
+      "threshold": "2x ADR minimum",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 327,
+          "date": "2021-04-29"
+        }
+      ]
+    },
+    {
+      "setup_type": "parabolic_short",
+      "metric": "prior_day_gain_percent",
+      "threshold": "300%+",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 362,
+          "date": "2019-10-14"
+        }
+      ]
+    },
+    {
+      "setup_type": "opening_range_breakout_daytrade",
+      "metric": "stop_size_dollars",
+      "threshold": "0.20-0.30",
+      "operator": "max",
+      "direction": "maximum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 362,
+          "date": "2019-10-14"
+        }
+      ]
+    },
+    {
+      "setup_type": "first_green_day",
+      "metric": "prior_decline_percent",
+      "threshold": "40-50%",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 364,
+          "date": "2019-11-25"
+        }
+      ]
+    },
+    {
+      "setup_type": "first_green_day",
+      "metric": "stop_size_dollars",
+      "threshold": "0.10",
+      "operator": "equals",
+      "direction": "maximum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 364,
+          "date": "2019-11-25"
+        }
+      ]
+    },
+    {
+      "setup_type": "general",
+      "metric": "reward_to_risk_ratio",
+      "threshold": "5",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 364,
+          "date": "2019-11-25"
+        }
+      ]
+    },
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "gap_percent",
+      "threshold": "8%",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 364,
+          "date": "2019-11-25"
+        }
+      ]
+    },
+    {
+      "setup_type": "parabolic_short",
+      "metric": "gap_up_percent",
+      "threshold": "300%",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 365,
+          "date": "2019-11-26"
+        }
+      ]
+    },
+    {
+      "setup_type": "parabolic_short",
+      "metric": "total_risk_dollars",
+      "threshold": "30000-50000",
+      "operator": "max",
+      "direction": "maximum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 365,
+          "date": "2019-11-26"
+        }
+      ]
+    },
+    {
+      "setup_type": "parabolic_short",
+      "metric": "prior_run_percent",
+      "threshold": "600%",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 366,
+          "date": "2019-12-19"
+        }
+      ]
+    },
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "float",
+      "threshold": "10000000",
+      "operator": "max",
+      "direction": "maximum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 366,
+          "date": "2019-12-19"
+        }
+      ]
+    },
+    {
+      "setup_type": "parabolic_short",
+      "metric": "risk_to_reward_ratio",
+      "threshold": "5c risk / 50c target",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 369,
+          "date": "2020-01-13"
+        }
+      ]
+    },
+    {
+      "setup_type": "general",
+      "metric": "total_risk_dollars",
+      "threshold": "20000",
+      "operator": "max",
+      "direction": "maximum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 370,
+          "date": "2020-01-15"
+        }
+      ]
+    },
+    {
+      "setup_type": "general",
+      "metric": "risk_per_trade",
+      "threshold": "10c",
+      "operator": "max",
+      "direction": "maximum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 371,
+          "date": "2020-01-21"
+        }
+      ]
+    },
+    {
+      "setup_type": "general",
+      "metric": "avg_volume",
+      "threshold": "500000",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 373,
+          "date": "2020-05-06"
+        }
+      ]
+    },
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "volume_first_5min_vs_avg",
+      "threshold": "50% of daily average volume",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 376,
+          "date": "2020-06-22"
+        }
+      ]
+    },
+    {
+      "setup_type": "parabolic_short",
+      "metric": "days_up_before_short",
+      "threshold": "2",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 379,
+          "date": "2021-01-28"
+        }
+      ]
+    },
+    {
+      "setup_type": "general",
+      "metric": "max_position_risk_percent",
+      "threshold": "1",
+      "operator": "max",
+      "direction": "maximum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 379,
+          "date": "2021-01-28"
+        }
+      ]
+    },
+    {
+      "setup_type": "general",
+      "metric": "swing_trade_hold_time_days",
+      "threshold": "3-10",
+      "operator": "equals",
+      "direction": "target",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 380,
+          "date": "2021-03-02"
+        }
+      ]
+    },
+    {
+      "setup_type": "archegos_liquidation",
+      "metric": "wick_size_percent",
+      "threshold": "40%",
+      "operator": "equals",
+      "direction": "target",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 381,
+          "date": "2021-03-29"
+        }
+      ]
+    },
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "volume_vs_average",
+      "threshold": "3-4x",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 383,
+          "date": "2021-04-23"
+        }
+      ]
+    },
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "intraday_volume_in_first_5_10_min",
+      "threshold": "full average daily volume",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 386,
+          "date": "2021-05-21"
+        }
+      ]
+    },
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "volume_vs_float",
+      "threshold": "100% of float",
+      "operator": "equals",
+      "direction": "target",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 387,
+          "date": "2021-05-27"
+        }
+      ]
+    },
+    {
+      "setup_type": "parabolic_short",
+      "metric": "distance_from_10day",
+      "threshold": "39%",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 389,
+          "date": "2021-07-07"
+        }
+      ]
+    },
+    {
+      "setup_type": "general",
+      "metric": "pullback_size_percent",
+      "threshold": "30-50%",
+      "operator": "equals",
+      "direction": "target",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 389,
+          "date": "2021-07-07"
+        }
+      ]
+    },
+    {
+      "setup_type": "parabolic_short",
+      "metric": "price_change_percent",
+      "threshold": "40% in 7 sessions",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 391,
+          "date": "2021-07-20"
+        }
+      ]
+    },
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "volume_increase",
+      "threshold": "from few hundred thousand to 13-14M shares sustained",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 392,
+          "date": "2021-08-17"
+        }
+      ]
+    },
+    {
+      "setup_type": "general",
+      "metric": "compq_stocks_below_52wk_high",
+      "threshold": "35% of COMPQ stocks down 35% from 52-week highs while index looks fine",
+      "operator": "equals",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 397,
+          "date": "2021-09-17"
+        }
+      ]
+    },
+    {
+      "setup_type": "general",
+      "metric": "spx_stocks_below_52wk_high",
+      "threshold": "40% of SPX stocks down 10%+ from 52-week highs while index looks fine",
+      "operator": "equals",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 397,
+          "date": "2021-09-17"
+        }
+      ]
+    },
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "volume_confirmation_time",
+      "threshold": "above average within 30 minutes of open",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 399,
+          "date": "2021-09-21"
+        }
+      ]
+    },
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "projected_daily_volume",
+      "threshold": "30-40M shares",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 399,
+          "date": "2021-09-21"
+        }
+      ]
+    },
+    {
+      "setup_type": "flag_pattern",
+      "metric": "initial_move_before_flag",
+      "threshold": "2-3x",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 400,
+          "date": "2021-09-28"
+        }
+      ]
+    },
+    {
+      "setup_type": "flag_pattern",
+      "metric": "consolidation_duration",
+      "threshold": "a few weeks to a month",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 400,
+          "date": "2021-09-28"
+        }
+      ]
+    },
+    {
+      "setup_type": "general",
+      "metric": "margin_trim_percent",
+      "threshold": "5-10",
+      "operator": "equals",
+      "direction": "target",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 407,
+          "date": "2021-10-18"
+        }
+      ]
+    },
+    {
+      "setup_type": "general",
+      "metric": "atr_multiplier_for_stops",
+      "threshold": "1.5-2",
+      "operator": "equals",
+      "direction": "target",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 409,
+          "date": "2021-10-20"
+        }
+      ]
+    },
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "opening_volume_shares",
+      "threshold": "4000000",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 410,
+          "date": "2021-10-21"
+        }
+      ]
+    },
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "volume",
+      "threshold": "~15M shares on a stock with lower avg daily volume",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 412,
+          "date": "2021-10-25"
+        }
+      ]
+    },
+    {
+      "setup_type": "earnings_gap",
+      "metric": "first_minute_volume_percent_of_adv",
+      "threshold": "10-25%",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 2,
+      "source_videos": [
+        {
+          "id": 414,
+          "date": "2021-10-27"
+        },
+        {
+          "id": 416,
+          "date": "2021-10-29"
+        }
+      ]
+    },
+    {
+      "setup_type": "earnings_gap",
+      "metric": "consolidation_length_months",
+      "threshold": "3-6",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 2,
+      "source_videos": [
+        {
+          "id": 414,
+          "date": "2021-10-27"
+        },
+        {
+          "id": 415,
+          "date": "2021-10-28"
+        }
+      ]
+    },
+    {
+      "setup_type": "base_breakout",
+      "metric": "volume",
+      "threshold": "20M shares",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 417,
+          "date": "2021-11-02"
+        }
+      ]
+    },
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "volume_ratio",
+      "threshold": "2x average daily volume in first 15-20 minutes",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 421,
+          "date": "2021-11-09"
+        }
+      ]
+    },
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "volume_ratio_first_minute",
+      "threshold": "200k+ shares in first 1-min candle; 4-5x average daily volume by ORH breakout",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 425,
+          "date": "2021-11-12"
+        }
+      ]
+    },
+    {
+      "setup_type": "parabolic_short",
+      "metric": "price_move_in_sessions",
+      "threshold": "70-80% in 3-4 sessions for a $100B+ market cap stock",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 427,
+          "date": "2021-11-16"
+        }
+      ]
+    },
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "volume_first_5_minutes",
+      "threshold": "3x average daily volume in first 5 minutes",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 428,
+          "date": "2021-11-17"
+        }
+      ]
+    },
+    {
+      "setup_type": "general",
+      "metric": "float",
+      "threshold": "10M shares",
+      "operator": "max",
+      "direction": "maximum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 429,
+          "date": "2021-11-19"
+        }
+      ]
+    },
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "earnings_growth",
+      "threshold": "triple digit revenue and EPS growth",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 429,
+          "date": "2021-11-19"
+        }
+      ]
+    },
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "base_duration_months",
+      "threshold": "6-7",
+      "operator": "min",
+      "direction": "minimum",
+      "frequency": 1,
+      "source_videos": [
+        {
+          "id": 435,
+          "date": "2021-12-01"
+        }
+      ]
+    }
+  ]
+}

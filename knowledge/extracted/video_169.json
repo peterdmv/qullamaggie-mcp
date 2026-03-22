@@ -1,0 +1,299 @@
+{
+  "video_id": 169,
+  "youtube_url": "https://www.youtube.com/watch?v=FTSL0y3Jk_E",
+  "topics": [
+    "daily_watchlist_review",
+    "slow_market_day",
+    "position_management",
+    "failed_breakouts",
+    "momentum_scanning"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "DKNG",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Watching for bounce after tiny gap down, fading back into range which he doesn't like. Wanted immediate bounce which it got."
+    },
+    {
+      "ticker": "SHDY",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Digesting its big move"
+    },
+    {
+      "ticker": "VIR",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Pulled back a bit, trading the 50 day"
+    },
+    {
+      "ticker": "SLV",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Looks good"
+    },
+    {
+      "ticker": "TWLO",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Watching for break of lows for sell signal, got stopped out"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Gapping down but still tight, needs to take out yesterday's lows to sell. May size down."
+    },
+    {
+      "ticker": "PDD",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Looks great"
+    },
+    {
+      "ticker": "PINS",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Tried to go but pulled back into range. Still holding higher lows. 20 day needs to catch up."
+    },
+    {
+      "ticker": "W",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Looks great"
+    },
+    {
+      "ticker": "TWTR",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Pulling back from breakout attempt"
+    },
+    {
+      "ticker": "RKT",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "IPO breakout traded on 60-minute chart. Bought high 19s. Gapping up, selling some pre-market."
+    },
+    {
+      "ticker": "AMD",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Now on the rising 20 day, watching for bounce back into 81 range"
+    },
+    {
+      "ticker": "FSLY",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Top momentum stock found support on rising 50 day, building higher lows. Watching as both potential long and short depending on direction of break."
+    },
+    {
+      "ticker": "GRWG",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Hoping for gap up to 24 area but gapping down. One of fastest earnings growers, no reason to go down. Needs to get overextended to short."
+    },
+    {
+      "ticker": "BABA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Positive earnings but stock down. Good doesn't always equal up."
+    },
+    {
+      "ticker": "REDFIN",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Broke out yesterday, relentlessly building higher lows. Triple digit earnings and revenue growth."
+    },
+    {
+      "ticker": "CUTE",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "One of the potential buys along with FSLY"
+    },
+    {
+      "ticker": "RUN",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Looks good for tomorrow if stays tight today"
+    },
+    {
+      "ticker": "ENPH",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Solar name setting up"
+    },
+    {
+      "ticker": "EBS",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Looks good, really tight"
+    },
+    {
+      "ticker": "SHOP",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Looks decent"
+    },
+    {
+      "ticker": "SPOT",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Setting up"
+    },
+    {
+      "ticker": "NFLX",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Setting up"
+    },
+    {
+      "ticker": "DXCM",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Setting up"
+    },
+    {
+      "ticker": "TTD",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Setting up"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "When a stock gaps down and immediately bounces with buyers, that's exactly what you want to see - shows institutional support",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Before a breakout you want tightness, not loose action like a megaphone pattern",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Failed breakouts over past month indicate choppy market conditions",
+      "category": "market_regime",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "On slow days, only spend a few hours on screens. On busy days up to 8-9 hours including pre-market and after hours",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Use a 5 million or 10 million dollar volume cutoff to filter out illiquid stocks from scans",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Triple digit earnings and revenue growth is a good sign for a stock setup",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Top momentum stocks that find support on the rising 50 day and build higher lows make good long setups",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Stocks with high ADR can break in both directions dramatically - 20-40% moves possible",
+      "category": "risk_management",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Use trailing 10-day moving average as stop for position trades with earnings approaching",
+      "category": "exit",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "ipo_breakout",
+      "description": "IPO stocks that have initial pop, pull back, build higher lows, then take out range",
+      "entry_criteria": "Stock builds higher lows after IPO pullback and breaks out of range",
+      "exit_criteria": "Not specified",
+      "keywords": [
+        "ipo",
+        "higher_lows",
+        "range_break",
+        "60_minute_chart"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "breakout",
+      "metric": "dollar_volume",
+      "threshold": "5000000",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "breakout",
+      "metric": "dollar_volume",
+      "threshold": "10000000",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "RKT",
+      "setup_type": "ipo_breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "IPO breakouts can be traded on 60-minute chart with shorter base patterns. Big pop out of IPO pricing, pullback, higher lows, then range break."
+    },
+    {
+      "ticker": "DKNG",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "Gap down with immediate bounce shows institutional demand - exactly the price action you want to see."
+    },
+    {
+      "ticker": "FSLY",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "Top momentum stock finding support on rising 50 day and building higher lows is a valid long setup. Same stock could also be a short if it breaks below the flag."
+    }
+  ],
+  "market_regime_notes": "Slow day expected with not many setups triggering. Many potential setups but lacking follow-through. A lot of failed breakouts over the past month indicating choppy conditions. Many decent-looking setups building but market not ready to trigger them yet.",
+  "key_quotes": [
+    "There's been a lot of failed breakouts past month.",
+    "Before a breakout you want tightness, not loose action.",
+    "Good doesn't mean equal up and bad doesn't always equal down. Sometimes bad means up and good means down.",
+    "You should expect the unexpected.",
+    "Top momentum stock that found support on the rising 50 day and now it's building higher lows - that's why I like it as a long."
+  ],
+  "video_date": "2020-08-20",
+  "video_title": "A few good setups… but will they follow through",
+  "recap_num": 179
+}

@@ -1,0 +1,249 @@
+{
+  "video_id": 289,
+  "youtube_url": "https://www.youtube.com/watch?v=zizbhpz0S3c",
+  "topics": [
+    "high tight flag",
+    "bear market psychology",
+    "episodic pivots in pullback markets",
+    "overtrading",
+    "market cycles",
+    "ARK funds",
+    "crypto bear flags"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "GME",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "High tight flag identified; textbook setup"
+    },
+    {
+      "ticker": "RKT",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Wished had sold all and gone short; gap down means no confidence for short"
+    },
+    {
+      "ticker": "DKNG",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Went from decent gainer to breakeven; stopped out in volatile market"
+    },
+    {
+      "ticker": "PEN",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Sold and took awesome profit"
+    },
+    {
+      "ticker": "FSR",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Fisker still a long; tiny position"
+    },
+    {
+      "ticker": "GMBL",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "One of only two longs; tiny position less than half percent of account"
+    },
+    {
+      "ticker": "MSTR",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Potential bear flag breaking down"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "short",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Added short when broke below bear flag; opened range lows entry"
+    },
+    {
+      "ticker": "FNGU",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Triple ETF short; added when broke down the bear flag"
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Picture perfect bear flag breakdown; wished had added"
+    },
+    {
+      "ticker": "ROKU",
+      "direction": "short",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Shorted when started breaking down below bear flag formation"
+    },
+    {
+      "ticker": "MARA",
+      "direction": "short",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Re-shorted; could go down to 50-day, another 25% downside"
+    },
+    {
+      "ticker": "RIOT",
+      "direction": "short",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Re-added to short; could go down to 50-day, 30% downside"
+    },
+    {
+      "ticker": "DISK",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Four legs higher in four months, day four reversal candle; variation of parabolic setup"
+    },
+    {
+      "ticker": "ARKK",
+      "direction": "short",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Building lower highs; lots of fund money came in at highs; could go to 50 or 30"
+    },
+    {
+      "ticker": "NVAX",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Potential long meaner version setup but too careful in this market"
+    },
+    {
+      "ticker": "CCIC",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Potential better base trade, watching for better conditions"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "A high tight flag does not have to be at all-time highs or 52-week highs. The important thing is the recent momentum.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "There are many definitions of high tight flags; most mediocre definitions will make you miss the best setups. Look at the overall pattern and recent momentum.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "This is a hard penny market: many breakout attempts are failing. Be super selective and sell more aggressively.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Shorting triple ETFs is mathematically much better than going long them because of how they are structured.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Good episodic pivots require a big surprise to the market. If it is already at expected levels, the answer is no.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "To avoid overtrading: shut off the trading platform. Study setups, go back 20-30 years and thousands of stocks to learn when setups work and when they don't.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Keep a screenshot-based journal in Evernote or similar tool; paste screenshots and notes for every trade.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "In a pullback market buy breakouts with more aggressive profit taking on the first pop instead of waiting for multi-week moves.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The slow bleeds are the worst kind of pullbacks; you always want the market to go down fast so the froth washes out quickly.",
+      "category": "market_regime",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "When Wall Street Bets gets suicidal, that is when the next bull run starts.",
+      "category": "market_regime",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "high_tight_flag",
+      "description": "Stock with extreme recent momentum that pulls back and consolidates; does not need to be at all-time highs",
+      "entry_criteria": "Break of consolidation range with momentum confirmation",
+      "exit_criteria": "Tight stop below the flag lows",
+      "keywords": [
+        "high tight flag",
+        "recent momentum",
+        "consolidation",
+        "breakout"
+      ]
+    },
+    {
+      "setup_type": "parabolic_short",
+      "description": "Stock with multiple legs higher over 3-4 months that shows a reversal candle on day 4 or later",
+      "entry_criteria": "Opening range lows or break of small bear flag; never day one",
+      "exit_criteria": "Target 20-day moving average; trailing stop",
+      "keywords": [
+        "parabolic",
+        "four legs higher",
+        "day four",
+        "reversal candle",
+        "backside"
+      ]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "DKNG",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Good setups in bad markets get slammed; went from decent gainer to breakeven quickly"
+    },
+    {
+      "ticker": "RIOT",
+      "setup_type": "flag_pattern",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "30% downside potential to 50-day on bear flag breakdown in momentum crypto names"
+    },
+    {
+      "ticker": "DISK",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "unknown",
+      "lesson": "Four legs higher in four months; day four reversal candle is a variation of parabolic setup even if the move is not huge"
+    }
+  ],
+  "market_regime_notes": "Hard penny market with majority of positions short. 5% long (DKNG and GMBL), 50-60% short. Very boring earnings season - stocks gapping up just fade. Bounce attempts failing. Market is gap-down-and-straight-down, no froth washout yet. Would like Nasdaq to undercut 200-day for real washout and tradeable bottom. Then get new bases and resume bull run.",
+  "key_quotes": [
+    "The high tight flag doesn't have to be at all-time highs or 52-week highs. The important thing is the recent momentum.",
+    "There are many definitions of high tight flags; most of the definitions are gonna make you miss some of the best setups because mediocre traders came up with those definitions.",
+    "Every day is not an opportunity to make money. Every day is an opportunity to lose money.",
+    "Trading is not like a regular job. On a regular job you always have to do something. Not the case in trading.",
+    "The fastest sell-offs are the best sell-offs. When Wall Street Bets gets suicidal, that is when the next bull run will start.",
+    "If you can stay break-even or lose only very little during hard markets, next bull run you are going to double, triple, quadruple your money again."
+  ],
+  "video_date": "2021-03-04",
+  "video_title": "Bear flags follow through",
+  "recap_num": 299
+}

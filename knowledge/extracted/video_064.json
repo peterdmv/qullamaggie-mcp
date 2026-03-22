@@ -1,0 +1,300 @@
+{
+  "video_id": 64,
+  "youtube_url": "https://www.youtube.com/watch?v=v57-ET009qU",
+  "topics": [
+    "workhorse green energy breakout",
+    "NIO stopped out and re-entry",
+    "Tesla short with tight stop",
+    "SPCE short setup watching",
+    "market pullback preparation",
+    "STGR missed trade regret",
+    "ANDP 200-day reclaim setup",
+    "never buying dips on earnings tanks",
+    "price action over news",
+    "codex coronavirus play stalking",
+    "importance of never taking days off",
+    "GBTC Bitcoin watching"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "WKHS",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Bought 30K shares at $3.70 late day. Breaking out of 6-month base with higher lows for 3-4 months. Green energy/EV theme hot. Forward event March 4th launching two new vans. Had big run last year 90 cents to $5.50."
+    },
+    {
+      "ticker": "NIO",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Got stopped out midday on weird dip, bought back in the $4.20s. Would add today. Chart looks really good. Still watching."
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Short 3500 shares yesterday, went down 40 points from entry but grinded back. Added 800 more to get 3000 shares short with $7-10 stop. Covered some into late day flush. Looking at 880 yellow support line - if fails, add more."
+    },
+    {
+      "ticker": "SPCE",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Short 10K shares. Building range on 60-min chart between 33.20 and 34.30. Wants lower highs and range break below. Thinks could pull back $5-7 from these levels. Short float irrelevant. Looking for late day setup."
+    },
+    {
+      "ticker": "STGR",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Missed from opening range highs. Really strong, couldn't dip, reclaimed VWAP. Wanted it at $70. Another missed trade."
+    },
+    {
+      "ticker": "AYX",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Got stopped out. Wasn't at computer when big move happened - went from 155 to 143 in 30 minutes. Should have been stopped at 147.50 but wasn't there."
+    },
+    {
+      "ticker": "AVLR",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Undercut rising 20-day but stopped above it. Flagging nicely. Sold quarter on yesterday's lows break. Sizing down."
+    },
+    {
+      "ticker": "SC",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Straight up. Didn't even dip yesterday."
+    },
+    {
+      "ticker": "ZM",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Pulling back. Size down if closes below 101.49."
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Pulled back, found support on rising 10-day."
+    },
+    {
+      "ticker": "BLDP",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Had like 15% pullback pre-market two days ago. Now looking decent from the opening dip."
+    },
+    {
+      "ticker": "FCEL",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Also pulled back a little bit."
+    },
+    {
+      "ticker": "BABA",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Had a little dip but still intact, building higher lows."
+    },
+    {
+      "ticker": "PALL",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Should have bought SHNO (Shano) instead. SHNO up 20% from trigger while PALL only up 6% from entry."
+    },
+    {
+      "ticker": "ANDP",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "About to reclaim 200-day MA. Last two times it reclaimed 200-day: 2016 up 33% in weeks, 2018 up 70% in 1-2 months. Thinks could double from current levels. Flagging below 200-day."
+    },
+    {
+      "ticker": "CODX",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Still not going away. Hanging in there for over a month. Needs to take out yesterday's highs. Had big volume on late day pump PR - capitalizing on coronavirus. Their only business is selling stock and enriching management."
+    },
+    {
+      "ticker": "VXRT",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Volume dried up. Was long 200K shares three weeks ago. If volume returns, would buy 100K shares."
+    },
+    {
+      "ticker": "KWEB",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "China internet ETF breaking down."
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Looking really strong. Missed 10.20-10.30 break. Wants to buy on next flag setup."
+    },
+    {
+      "ticker": "STND",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Was long for 3 months, sold last week at the lows out of boredom. Everything was going up except this. Sold at the literal lowest print and it bounced after."
+    },
+    {
+      "ticker": "MNK",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Earnings on the 25th. Would buy breakout above 535-550 area whether on earnings or not."
+    },
+    {
+      "ticker": "ETHE",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Looks good."
+    },
+    {
+      "ticker": "ETHC",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Ethereum name. Looks good."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Pay attention to price action - less news, less opinions, more price action. That's the biggest lesson learned over the years.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Never take a day off - haven't taken a day off since 2013. Doesn't mean trade every day but be there to follow the action and get a feel for the market.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Even in summer, check in every hour for 10 minutes - look at positions, watchlist, scans. Don't have to sit in front of computer constantly.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't buy dips - especially wouldn't buy the dip if it tanked on earnings. That's a big no-no.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "I draw red trend lines - if stock breaks above this trendline I buy, I set a stop, if it breaks below this white line I sell. That's it.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "One week could make your whole year in trading. If you're on vacation that week, you miss it. You just never know.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When stocks go sideways while everything else is going up, they are lagging and it's frustrating to hold them - often sell at worst time out of boredom",
+      "category": "psychology",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Use 60-minute chart range breaks for short entries: wait for tight range with lower highs, then break below range",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Watch which stocks hold up best during pullbacks - those are the ones that go the most when market heaviness lifts",
+      "category": "screening",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "base_breakout",
+      "description": "Stock flags below declining 200-day MA then reclaims it. Historical precedent shows 33-70% moves after 200-day reclaim.",
+      "entry_criteria": "Stock flagging just below 200-day with higher lows. Buy on break above 200-day MA.",
+      "exit_criteria": "Trail stop below key support",
+      "keywords": [
+        "200_day",
+        "reclaim",
+        "flag",
+        "higher_lows",
+        "mean_reversion"
+      ]
+    },
+    {
+      "setup_type": "parabolic_short",
+      "description": "Short setup on intraday 60-min chart: stock builds tight range, puts in lower highs, then breaks below range",
+      "entry_criteria": "Tight range on 60-min chart between defined levels, lower highs, break below range support",
+      "exit_criteria": "Cover into flushes, stop above range highs",
+      "keywords": [
+        "60_minute",
+        "range_break",
+        "lower_highs",
+        "tight_range",
+        "short"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "base_breakout",
+      "metric": "daily_move_percent",
+      "threshold": "33-70",
+      "operator": "range",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "STND",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Sold after 3 months of sideways action out of boredom - sold at the literal lows and it bounced right after. Frustration from laggards in a hot market leads to bad exits."
+    },
+    {
+      "ticker": "AYX",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Wasn't at computer when stock dropped 155 to 143 in 30 minutes. Should have been stopped at 147.50 but took worse exit. Importance of being present or having proper stops set."
+    },
+    {
+      "ticker": "TSLA",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "mixed",
+      "lesson": "Short 3500 shares, stock went down 40 points from entry but grinded back. Added more with tight $7-8 stop. Following price action on both sides - was long two days ago, now short."
+    }
+  ],
+  "market_regime_notes": "Getting concerned about being too extended on long side. Market could very easily undercut below rising 50-day. Most fuel cell stocks holding up really well. Only down about 2% from highs and everyone freaking out. Interesting to see which stocks hold up best during pullback - those will be the leaders when market bounces. Green energy has been the dominant theme.",
+  "key_quotes": [
+    "Pay attention to price action really - the biggest lesson I've learned over the years is less news and more price action, less news less opinions and more price action.",
+    "I really never take a day off. I haven't taken a day off since 2013.",
+    "One week could make your whole year and if you're on vacation that week, well, congrats, hope you enjoyed your vacation.",
+    "I don't buy dips. Especially wouldn't want to buy the dip if it tanked on earnings - that's a big no-no.",
+    "I draw these red trend lines - if stock breaks above this trendline I buy, I set a stop, and if it breaks below this white line I sell. That's it. I really don't know anything about anything.",
+    "It's important to pay attention to all these small details - just get a feel for the market. This is why I really never take a day off."
+  ],
+  "video_date": "2020-02-21",
+  "video_title": "$SPCE coming back to earth soon",
+  "recap_num": 71
+}

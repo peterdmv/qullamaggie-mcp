@@ -1,0 +1,108 @@
+{
+  "video_id": 339,
+  "youtube_url": "https://www.youtube.com/watch?v=GmVnX_-YQCk&t=82s",
+  "topics": [
+    "live trading session",
+    "sector rotation",
+    "energy sector",
+    "commodities",
+    "crypto outlook"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "XLE",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Energy ETF consolidating nicely after big moves, needs more time"
+    },
+    {
+      "ticker": "XOP",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Energy ETF, needs more time to digest, 20-day needs to catch up"
+    },
+    {
+      "ticker": "AGQ",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Silver ETF, looking very strong"
+    },
+    {
+      "ticker": "SOXL",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Semiconductor ETF, looks good and strong overall"
+    },
+    {
+      "ticker": "SNAP",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Showed relative weakness, can't reclaim declining 10-day"
+    },
+    {
+      "ticker": "TESLA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Weak - can't reclaim declining 10-day, keeps showing weakness"
+    },
+    {
+      "ticker": "FINANCIALS",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Weak today while semis strong"
+    },
+    {
+      "ticker": "BITCOIN",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Broken chart, will probably chop around for months like early 2017"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Energy sector: needs at least a little more time to digest - let 10 and 20-day moving averages catch up",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Like gold and silver sectors - both looking very strong as sector plays",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "After huge rally (biggest since 1950s), expect to shop around for many months before next directional move",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Crypto markets: broken chart will likely chop around for many months - bounce then fade, bounce then fade",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Blow-off top scenario is dream but unlikely - don't trade the dream, trade the reality",
+      "category": "psychology",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [],
+  "quantitative_criteria": [],
+  "trade_examples": [],
+  "market_regime_notes": "Sector rotation clear: energy, commodities, gold/silver strong. Tech weak. Semis resilient. Crypto broken. After biggest post-war rally, expecting months of choppy consolidation. Russell/small caps setting up five-star flag on weekly.",
+  "key_quotes": [
+    "I like the energy sector, gold and silver, semiconductors - everything is building higher lows relentlessly",
+    "Crypto: they'll bounce and gonna fade again, bounce and fade - like early 2017",
+    "Russell/small caps - this is a five star flag on the weekly"
+  ],
+  "video_date": "2021-05-24",
+  "video_title": "Give us some big trends",
+  "recap_num": 349
+}

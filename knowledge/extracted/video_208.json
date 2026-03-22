@@ -1,0 +1,353 @@
+{
+  "video_id": 208,
+  "youtube_url": "https://www.youtube.com/watch?v=eeV2c2_75AY",
+  "topics": [
+    "earnings season",
+    "episodic pivots",
+    "market correction",
+    "risk management",
+    "position sizing",
+    "market regime filter",
+    "cell rules",
+    "patience"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "TUP",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "Massive earnings beat; 43M shares volume; 1600% from lows; continuation EP"
+    },
+    {
+      "ticker": "FSLR",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "loss",
+      "notes": "Big earnings beat, enormous beat on guidance; entered opening range highs but stopped out twice; took ~$215k loss total; poor market made it hard to hold"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Short 20-23k shares; building lower highs; added several times; target 100-day; potential multi-million dollar trade"
+    },
+    {
+      "ticker": "PTON",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Building higher lows recently - bullish; still short from higher; may cover"
+    },
+    {
+      "ticker": "NIO",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Above yesterday's lows; incredibly strong; building base"
+    },
+    {
+      "ticker": "SQ",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Still holding at support; holding above 50-day"
+    },
+    {
+      "ticker": "SHOP",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Bought yesterday; disappointed earnings reaction; stopped out; bouncing off 100-day"
+    },
+    {
+      "ticker": "AVLR",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Still holding up; leaders that held up to be watched"
+    },
+    {
+      "ticker": "ROKU",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Showing relative strength"
+    },
+    {
+      "ticker": "NET",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Strong relative strength; hitting new highs"
+    },
+    {
+      "ticker": "SNAP",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "win",
+      "notes": "Big gap up 20%; 5x average daily range; clear episodic pivot; went straight up"
+    },
+    {
+      "ticker": "PINS",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "win",
+      "notes": "Incredible earnings; episodic pivot; went straight up"
+    },
+    {
+      "ticker": "FVRR",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Bouncing off 50-day on earnings; very bullish"
+    },
+    {
+      "ticker": "EMPH",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Solar stock; reported today; strong setup"
+    },
+    {
+      "ticker": "ZM",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Short position; target 50-day then 100-day"
+    },
+    {
+      "ticker": "UVXY",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "VIX product; bought 50k shares as hedge; regrets not buying more"
+    },
+    {
+      "ticker": "AMZN",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Gapped down on good earnings - bad sign; possible short if breaks down"
+    },
+    {
+      "ticker": "CDNA",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "Reporting after close; potential setup at 52 area"
+    },
+    {
+      "ticker": "MNTA",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "win",
+      "notes": "Biotech data; 40% in 70 minutes off opening range highs; phase 2 data"
+    },
+    {
+      "ticker": "LAC",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Lost 50-day; sold"
+    },
+    {
+      "ticker": "LVGO",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Insane looking flag; higher lows on weekly chart; reports tomorrow"
+    },
+    {
+      "ticker": "TDOC",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Same as LVGO; reports tomorrow after hours"
+    },
+    {
+      "ticker": "ETSY",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Incredible earnings; bouncing off 50-day; could be new long setup in weeks"
+    },
+    {
+      "ticker": "SRRK",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "stopped_out",
+      "notes": "Biotech; took $70k loss; too thin despite good volume; parabolic setup"
+    },
+    {
+      "ticker": "SNAP",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Great short setup the day after EP; 4th day up; opening range lows or first red 5-min; vwap fails"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "If your account is more than 80% long when market has been acting poorly for 3 weeks, that is a mistake",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Simple market filter: if 10-day MA is above 20-day MA and both slope higher = good market; 10-day below 20-day = cautious; both sloping down = don't buy breakouts",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Tight stops are the key to the game - not wide stops",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If stop would be 8% or more, the setup is too wide - pass",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "To use 10-day MA trailing stop, the stock must have ADR of 5%+; slower stocks use 20-day",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You should aim for at least 100% return per year as a trader; less than that is underperforming",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Never hold earnings events without significant profit cushion unless you intentionally want event exposure",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Patience is the hardest part - more so than finding setups or entry points",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Once you stop trying to outsmart the market, that's when money starts coming",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Trading is not a zero-sum game - it is a wealth-creating mechanism",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Episodic pivots: wait for opening range highs as entry; never buy right at the open - wait 1 minute minimum",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Only 10% of traders who attempt to build a short database actually put in 100+ hours of work - that's what separates successful traders",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Sell a third to half of position on day 3-5 of a move",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Episodic pivots: want gap up showing strength; snap 20% gap = 5x ADR = perfect",
+      "category": "entry",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "parabolic_short",
+      "description": "Extended momentum stock that has had multiple days up, then shows lower highs, vwap fails, and breaks range to downside",
+      "entry_criteria": "Opening range lows; first red 5-minute candle; vwap fail and lower high pattern; 3rd-5th day of move",
+      "exit_criteria": "Cover when stock takes out opening range highs; reclaims vwap on strength",
+      "keywords": [
+        "extended",
+        "lower highs",
+        "vwap fail",
+        "3rd day",
+        "4th day",
+        "opening range lows",
+        "breakdown"
+      ]
+    },
+    {
+      "setup_type": "episodic_pivot",
+      "description": "Stock gaps up significantly on earnings beat or news surprise with very high volume; starts a new major move",
+      "entry_criteria": "Opening range highs after at least 1 minute; want to see big volume quickly (ideally 20%+ of ADV in first minute)",
+      "exit_criteria": "10-day MA trailing stop; sell into overextension on 3rd-5th day",
+      "keywords": [
+        "gap up",
+        "earnings beat",
+        "big volume",
+        "ADV in first minutes",
+        "opening range highs",
+        "surprise guidance"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "daily_move_percent",
+      "threshold": "7.5% minimum gap up",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "relative_volume",
+      "threshold": "Reach ADV in first 5-15 minutes ideally",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "base_breakout",
+      "metric": "adr_percent",
+      "threshold": "5% for 10-day stop usage",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "FSLR",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Big earnings beat but poor market made it fail; stopped out twice for ~$215k total loss. If stop would be 8% to get back in, the setup is too wide - must pass. Slippage from order routing cost extra."
+    },
+    {
+      "ticker": "SNAP",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "unknown",
+      "lesson": "4th day up, big move - classic setup for opening range lows or first red 5-minute candle short. Vwap fails are the key entries. This is how first half-million was made - shorting extended stocks."
+    },
+    {
+      "ticker": "MNTA",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Biotech data release; 40% in 70 minutes from opening range highs. Phase 2 proof of concept data can be some of best episodic pivots."
+    }
+  ],
+  "market_regime_notes": "Difficult mixed market. Market is in correction with 10-day below 20-day and both sloping lower on NASDAQ. Best leaders like AMZN, SHOP, FSLR not following through. Exception: strongest stocks like NET, SNAP, PINS going higher. Correction may be approaching end based on undercut of 100-day and higher lows. S&P down 8% from highs = approaching normal 10% correction range. Next week will be peak earnings for growth stocks - expecting major episodic pivot opportunities.",
+  "key_quotes": [
+    "You should be aiming to make at least 100% per year - everything below 100% is pretty shitty if you're a short-term trader",
+    "The key to this game is tight stops, not wide stops",
+    "Once you stop trying to outsmart things, that's when the money comes",
+    "Patience is the hardest part - more than finding setups, more than finding entry points",
+    "The mental part of this game, the patience part is the hardest part - anyone can learn setups",
+    "Trading is incredibly hard - there's a reason 99% of people who attempt trading fail",
+    "You need to be able to manage bad periods - even the best traders have drawdowns"
+  ],
+  "video_date": "2020-10-28",
+  "video_title": "Finally getting some fear back in the markets",
+  "recap_num": 218
+}

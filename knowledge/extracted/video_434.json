@@ -1,0 +1,121 @@
+{
+  "video_id": 434,
+  "video_date": "2021-11-30",
+  "video_title": "Very few sectors working",
+  "recap_num": 417,
+  "source": "fewmoredays.io",
+  "youtube_url": null,
+  "topics": [
+    "crypto_stocks",
+    "ev_stocks",
+    "sector_rotation",
+    "short_selling",
+    "moving_average_support",
+    "position_sizing_mistakes"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "RIOT",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "watching",
+      "notes": "Coming out of big base. Was lagging relative to MARA (up only 75% vs MARA 335%). Reason for lagging identified as heavy dilution."
+    },
+    {
+      "ticker": "MARA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "loss",
+      "notes": "Took big loss. Sized in too heavy on what wasn't a great setup. Should have bought half size. Would be better if it went sideways more to form a tighter base."
+    },
+    {
+      "ticker": "LI",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "stopped_out",
+      "notes": "Got stopped out twice in one day. Super annoying. Stock keeps trying to go higher."
+    },
+    {
+      "ticker": "BLNK",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "watching",
+      "notes": "Found support on rising 20-day. Hot EV charging sector. Has history of making big moves."
+    },
+    {
+      "ticker": "LCID",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "Described as slow mover, like a boomer stock. But noted it's up 100% in a month."
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "loss",
+      "notes": "Shorted when it lost VWAP around $360. Covered too early due to intraday consolidation thinking it would take out HODs. Should have used HODs as stop and held the short."
+    },
+    {
+      "ticker": "ADGI",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "watching",
+      "notes": "Buying opening range highs was the right play."
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "Looks interesting, just not going away. Keeps holding up."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Do not size in too heavy on setups that aren't high quality. If the setup is not great (stock needs more time to consolidate), buy half size or skip.",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When shorting a stock that has lost VWAP, use the high of day as the stop rather than covering on intraday consolidations.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a stock is lagging its sector peers significantly, investigate the reason - heavy dilution is one cause that can explain underperformance versus sector leaders.",
+      "category": "screening",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Watch the COMPQ 10-day and 20-day moving averages as market health indicators - inability to get above these MAs signals a weak market.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "MARA",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Sized in too heavy on a setup that wasn't fully formed (needed more sideways consolidation). Should have bought half size. Aggressive sizing on mediocre setups leads to big losses."
+    },
+    {
+      "ticker": "MRNA",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "Covered a short too early when stock showed intraday consolidation, fearing it would take out HODs. Should have used HODs as the stop and held. Exiting on intraday consolidations is a mistake."
+    }
+  ],
+  "market_regime_notes": "Very few sectors working. COMPQ can't get above 10/20-day moving averages - a bearish signal. Market is narrow with few working sectors. EV names and crypto stocks remain active themes.",
+  "key_quotes": [
+    "I got stopped out of it twice yday, super annoying.",
+    "I sized in too heavy, wasn't that good of a setup, would be better if it goes sideways a big more. I was a bit too aggressive, should have bought half size.",
+    "I should have kept it, but I looked at this intraday consolidation like nah it's gonna take out hods so I covered up but should have just used hods stop.",
+    "I don't like that the COMPQ can't get above the 10/20day."
+  ]
+}

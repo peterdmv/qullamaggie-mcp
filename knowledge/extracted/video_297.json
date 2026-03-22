@@ -1,0 +1,338 @@
+{
+  "video_id": 297,
+  "youtube_url": "https://www.youtube.com/watch?v=4NWSjDX9plk",
+  "topics": [
+    "bouncing off moving averages",
+    "GME short setup",
+    "airline and cruise line breakouts",
+    "crypto relative strength",
+    "episodic pivot volume requirements",
+    "pattern recognition via Evernote",
+    "parabolic short study methodology",
+    "setup occurrence in different market regimes"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "GME",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Two perfect trades: bought breakout at 47 range, then re-bought at 130 area; now on short watch; sold pre-market; up almost 50% from entry yesterday"
+    },
+    {
+      "ticker": "AMC",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "On short watch if GME craters; impossible to borrow in most accounts"
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Only real bounce play besides crypto; watching if can reclaim 20-day"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Running into declining 20-day; watching for action at resistance"
+    },
+    {
+      "ticker": "PEN",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Palantir; beast going straight up; wishes had bought; five-star momentum"
+    },
+    {
+      "ticker": "DKNG",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Gapping up; whole sector strong again"
+    },
+    {
+      "ticker": "FSR",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Fisker; building higher lows during correction; showed relative strength; broke out of flag; got stopped out later in the day"
+    },
+    {
+      "ticker": "CAN",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Crypto play; extreme relative strength during correction; breaking out; not five-star chart but context makes it five-star"
+    },
+    {
+      "ticker": "MSTR",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Bought like 2 months ago along with SCI; both doubled+; now watching again"
+    },
+    {
+      "ticker": "GMBL",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Building high tide flag; needs to tighten up; still holding"
+    },
+    {
+      "ticker": "NORI",
+      "direction": "watching",
+      "setup_type": "earnings_gap",
+      "outcome": "unknown",
+      "notes": "1000%+ EPS growth, 144% revenue growth; barely at average daily volume after 50 minutes - not ideal; good EPs trade average daily volume in first 5-10 minutes"
+    },
+    {
+      "ticker": "SNAPCHAT",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Showed strength in correction; showed average daily volume quickly after open on earlier EP"
+    },
+    {
+      "ticker": "PINTEREST",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Historical: came out of long base; traded average daily volume very quickly after open; this is what you want"
+    },
+    {
+      "ticker": "MELI",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "win",
+      "notes": "Traded last year; sold too early; example of strong EP that traded average daily volume quickly"
+    },
+    {
+      "ticker": "CCIV",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Right on 50-day, below 10-day; could bounce but not screaming setup; not five-star"
+    },
+    {
+      "ticker": "TDC",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Was a good setup yesterday; orderly pullback, relative strength, broke out of tight range"
+    },
+    {
+      "ticker": "IQ",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Good setup yesterday; passed on it"
+    },
+    {
+      "ticker": "SPCE",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Potential setup for next week if holds"
+    },
+    {
+      "ticker": "SPLK",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Good setup mentioned by others"
+    },
+    {
+      "ticker": "DSX",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Shipper sector; decent setup"
+    },
+    {
+      "ticker": "APHA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Good find alongside TLRY for potential setup tomorrow"
+    },
+    {
+      "ticker": "TLRY",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "20-day coming down; could be ready setup for tomorrow"
+    },
+    {
+      "ticker": "UAL",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Airline; watching for breakout; whole airline sector looking good"
+    },
+    {
+      "ticker": "CCL",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Cruise line; watching for breakout"
+    },
+    {
+      "ticker": "NCLH",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Cruise line sector looking good"
+    },
+    {
+      "ticker": "RCL",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Cruise line; watching for breakout"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "A good episodic pivot trades its average daily volume in the first 5-10-15 minutes. If it barely reaches average volume 50 minutes after the open, it is not ideal.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Volume is key for episodic pivots; outlier volume in first few minutes signals a major market realization event.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a whole sector looks very good simultaneously, it is a good sign to pay attention to that sector.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Do not short above VWAP most of the time; a momentum stock has to show persistent weakness and that means trading below VWAP.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Study parabolic shorts from late 90s through present; mark each occurrence on the Nasdaq to understand when these setups occur (uptrends vs downtrends vs sideways).",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If you know your setup only occurs in uptrends, you will have the confidence to not trade it in downtrends or sideways markets.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Build pattern recognition through your own Evernote database; you have to do the work yourself, not passively look at someone else's work.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Sell the first big pop more aggressively in choppy markets; you cannot expect stocks to go straight up; fewer home runs.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The opening range (first 1-5 minute candle) needs to be established before you have a range to trade against for your stop.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For a stock showing incredible relative strength up 1000%+ and not going down in market selloff, that context can make a so-so chart into a five-star setup.",
+      "category": "entry",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "episodic_pivot",
+      "description": "Stock gaps up big on earnings with outlier EPS and revenue numbers; trades average daily volume in first 5-10-15 minutes",
+      "entry_criteria": "Opening range highs (one or five minute); volume must confirm with outlier turnover in first few minutes",
+      "exit_criteria": "Sell partial into first move; trail remaining with moving average",
+      "keywords": [
+        "episodic pivot",
+        "average daily volume",
+        "first 5 minutes",
+        "gap up",
+        "outlier volume",
+        "earnings"
+      ]
+    },
+    {
+      "setup_type": "flag_pattern",
+      "description": "Airline/cruise line sector building tight flags after multi-week sideways; whole sector acting well simultaneously",
+      "entry_criteria": "Opening range highs when sector breaks out; tight base preferred; at least 2-3 days of sideways tightening",
+      "exit_criteria": "Stop below flag lows",
+      "keywords": [
+        "airline",
+        "cruise line",
+        "tight flag",
+        "sector breakout",
+        "sector rotation"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "relative_volume",
+      "threshold": "Average daily volume in first 5-10 minutes",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "GME",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Two perfect trades: bought the 47 range breakout and the 130 breakout; up almost 50% from entry; now flipping to short watch"
+    },
+    {
+      "ticker": "NORI",
+      "setup_type": "earnings_gap",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "1000% EPS but barely at average daily volume 50 minutes after open; the best EPs trade average daily volume in first 5-10 minutes"
+    },
+    {
+      "ticker": "MELI",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Sold too early; example of strong EP with high volume from the open"
+    },
+    {
+      "ticker": "TDC",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Orderly pullback, relative strength to selloff, broke out of tight range; textbook momentum setup"
+    },
+    {
+      "ticker": "CAN",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Extreme relative strength while other momentum stocks down 50-70%; context made it five-star despite so-so chart"
+    }
+  ],
+  "market_regime_notes": "Market bouncing after correction; stocks running into declining moving averages. Many things starting to fade again. Some sectors (airlines, cruise lines, crypto names) showing relative strength. GME flipping from long to short watch. Short sellers like RKT hope to reclaim easier conditions after multi-week correction. Range-bound choppy market.",
+  "key_quotes": [
+    "A good episodic pivot trades its average daily volume in the first 5-10-15 minutes. If barely reaching average volume after 50 minutes it is not ideal.",
+    "Volume is key for episodic pivots.",
+    "When a whole sector looks very good simultaneously, that is a good sign.",
+    "Do not short above VWAP most of the time; a momentum stock has to show persistent weakness first.",
+    "If you know your setup only occurs in uptrends you will have the confidence to not trade it in other conditions.",
+    "You have to do the work yourself building your own database; you cannot passively look at someone else's work and learn.",
+    "It is only a casino if you don't know what you're doing. If you understand your odds, it is not a casino."
+  ],
+  "video_date": "2021-03-10",
+  "video_title": "Will this bounce stick",
+  "recap_num": 303
+}

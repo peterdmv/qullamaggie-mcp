@@ -1,0 +1,181 @@
+{
+  "video_id": 28,
+  "youtube_url": "https://www.youtube.com/watch?v=sUU3mXKLgok",
+  "topics": [
+    "fuel cell sector thesis",
+    "position trailing and management",
+    "market breadth declining",
+    "reducing aggression in overbought markets",
+    "refiner setups",
+    "mean reversion short setups",
+    "gold and silver relative strength"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "HRX",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Bought 35K shares as starter position. Planning to add another 35K if volume holds up. Bouncing so far, using lows of day as stop."
+    },
+    {
+      "ticker": "FCEL",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Doubled from entry. Sold a third so far. At resistance from early July highs. Now trailing stop. With this volume, could go to $1.50."
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Sector leader. Very liquid. Pullback to low $3s would be a big buy. Featured in Exxon Mobil commercial video which is driving interest. Compared to marijuana stocks summer 2018 and crypto stocks - could be first inning of a big sector move."
+    },
+    {
+      "ticker": "BLDP",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Part of fuel cell sector exposure. Holding up."
+    },
+    {
+      "ticker": "VLO",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Refiner. Looks the best in the group but slowest moving. Surfing 10-day MA, 20-day catching up. Pattern mirrors Sept-Oct 2017 which led to breakout. Expected record profitable year. Risk $1 to make $20+."
+    },
+    {
+      "ticker": "MPC",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Refiner, expected record earnings next year."
+    },
+    {
+      "ticker": "PBF",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Refiner, more volatile earnings."
+    },
+    {
+      "ticker": "PING",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Complete reversal, crapped out."
+    },
+    {
+      "ticker": "DDS",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Very thin, was hoping for push to $16 for short but not performing."
+    },
+    {
+      "ticker": "BABA",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Bouncing nicely."
+    },
+    {
+      "ticker": "TDOC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Closed slightly weak yesterday but popped at open. Not selling as long as it holds above stop."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "When market breadth has been declining for the past week or so, it's not the time to be aggressive on the long side. Be happy with current portfolio and trail/manage positions.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Micro-cap pump names don't care about what the market is doing - they move on their own. These are exceptions to the market regime rule.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For parabolic shorts: wait for 2+ days of sharp gains, then look for a gap up followed by an opening range low break (ORB low) to short. Need at least a dollar of upside before it becomes interesting.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "A stock that probably will go bankrupt can still run a couple hundred percent before that. Don't short it prematurely based on fundamentals.",
+      "category": "psychology",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "When a whole sector lights up with multiple micro/small cap stocks doubling and tripling, it could be the first inning. Compare to prior sector moves (marijuana, crypto) that doubled then doubled then doubled again over weeks to months.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "parabolic_short",
+      "description": "Stock goes up multiple days in a row (5+ days), gaps up on the extended day, then breaks opening range lows and fades. A perfect day trading short setup.",
+      "entry_criteria": "Wait for stock to be up 5+ days in a row, gap up on the extended day, then short below opening range lows.",
+      "exit_criteria": "Cover intraday for day trade. Can swing if willing to risk more.",
+      "keywords": [
+        "parabolic",
+        "opening range",
+        "fade",
+        "gap up",
+        "extended"
+      ]
+    },
+    {
+      "setup_type": "other",
+      "description": "Mean reversion play on a stock down 55% in 3 sessions. Look for a weak close followed by a gap down next day for entry, expecting a $2-3 intraday bounce.",
+      "entry_criteria": "Stock down 50%+ in few sessions, closes weak, gaps down next day. Buy the gap down.",
+      "exit_criteria": "Sell on the intraday bounce of $1.50-3.00.",
+      "keywords": [
+        "mean reversion",
+        "bounce",
+        "oversold",
+        "gap down"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "parabolic_short",
+      "metric": "daily_move_percent",
+      "threshold": "100",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "FCEL",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Doubled on the position. Selling in tranches (a third) at resistance levels and trailing the rest. In a hot sector, leaders can make much bigger moves than expected."
+    },
+    {
+      "ticker": "PLUG",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "Perfect day trading short setup example: up 5 days in a row, gapped up on 5th day, took out opening range lows and faded. For day traders, these are money-making opportunities almost every single day."
+    }
+  ],
+  "market_regime_notes": "Markets getting a little overbought with declining breadth over the past week. Not the time to be aggressive on the long side. Happy with current portfolio, focusing on trailing positions. Exception for micro-cap pump names which move independently of markets. Fuel cell sector potentially in first inning of a major move comparable to marijuana stocks (summer 2018) or crypto stocks (Dec 2017-Feb 2018). Gold and silver names showing relative strength to underlying metals.",
+  "key_quotes": [
+    "I don't think this is the time to be aggressive on the long side. I'm very happy with my portfolio and I'm just gonna try to trail and trade my positions.",
+    "This could be like the marijuana stocks last year or the crypto stocks. They could double and then double and then double again.",
+    "I think a lot of shorts are gonna be in for an unpleasant surprise.",
+    "These micro-cap pump names don't care what the market is doing. These things move on their own."
+  ],
+  "video_date": "2019-11-14",
+  "video_title": "100% in 2 days on $FCEL! Can it go more",
+  "recap_num": 28
+}

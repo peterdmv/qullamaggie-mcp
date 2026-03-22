@@ -1,0 +1,384 @@
+{
+  "video_id": 310,
+  "youtube_url": "https://www.youtube.com/watch?v=i-FvQ9bD9S8",
+  "topics": [
+    "live trading stream",
+    "CLF earnings EP",
+    "semiconductor breakouts",
+    "covering shorts",
+    "market recovery confirmation",
+    "NIO weakness",
+    "weed names setup",
+    "position rebalancing",
+    "sector leadership rotation",
+    "pocket pivot concept"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "CLF",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "still_holding",
+      "notes": "Steel company; almost 5-star EP; huge guidance beat; multi-month flag breakout; traded 1M shares in first minute; 2M+ in first 2-3 minutes; 25% average daily volume in 13 minutes; similar setup to Celsius earnings breakout"
+    },
+    {
+      "ticker": "AMAT",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Semiconductor; taking out daily highs; could easily go to 150-160"
+    },
+    {
+      "ticker": "LRCX",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Semiconductor; straight up from entry; could easily go to 700-800"
+    },
+    {
+      "ticker": "TSM",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Chip maker; chip shortage beneficiary; fundamentally incredible; low ADR concern"
+    },
+    {
+      "ticker": "SMH",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Semiconductor ETF; big high tide flag on entire sector; beautiful; planning to buy SOXL (triple) on breakout"
+    },
+    {
+      "ticker": "SOXL",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Triple semiconductor ETF; went in big size"
+    },
+    {
+      "ticker": "TQQ",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Triple Nasdaq ETF; switched from short to long; holding rising 100-day building higher lows; surfing 100-day"
+    },
+    {
+      "ticker": "SCI",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Semi name; broke out yesterday; wants to buy dip to mid-130s"
+    },
+    {
+      "ticker": "MU",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "Earnings today after close; going to wait for gap-up EP if it happens tomorrow"
+    },
+    {
+      "ticker": "MARA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Crypto miner; strong move; holding"
+    },
+    {
+      "ticker": "RIOT",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Had earnings; sold before earnings; lost 100k by not checking earnings date before buying"
+    },
+    {
+      "ticker": "NIO",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Last remaining short; getting rejected on declining 10-day; weak"
+    },
+    {
+      "ticker": "ARKK",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "stopped_out",
+      "notes": "Covered; market showing strength"
+    },
+    {
+      "ticker": "TESLA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "stopped_out",
+      "notes": "Covered half; kept half; then covered other half; reclaiming declining 10-day"
+    },
+    {
+      "ticker": "ZOOM",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "stopped_out",
+      "notes": "Covered all of zoom; market showing strength"
+    },
+    {
+      "ticker": "CGC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Cannabis, bouncing off 100-day"
+    },
+    {
+      "ticker": "APHA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Cannabis, setting up"
+    },
+    {
+      "ticker": "PINTEREST",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Pocket pivot type — inside of range breaking out of mini range; building higher lows"
+    },
+    {
+      "ticker": "NTLA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Gene editing; beautiful follow-through from yesterday; went straight up — perfect example of how good setup should work"
+    },
+    {
+      "ticker": "UPST",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "still_holding",
+      "notes": "Setting up again; surfing 10-day; building higher lows violently"
+    },
+    {
+      "ticker": "PELATON",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Surfing 200-day; building higher lows; might be setup"
+    },
+    {
+      "ticker": "ALB",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Lithium; bought for diversification; slow mover"
+    },
+    {
+      "ticker": "MELEE",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Surfing 200-day building higher lows"
+    },
+    {
+      "ticker": "UBER",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Building higher lows for 5-6 months; nice looking"
+    },
+    {
+      "ticker": "ROBLOX",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Future blue chip company potential; building range; needs to tighten up"
+    },
+    {
+      "ticker": "VIAC",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Mean reversion play; getting stopped out; not holding above rising 150"
+    },
+    {
+      "ticker": "OXY",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Oil; getting really tight; setting up"
+    },
+    {
+      "ticker": "FANG",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Oil; flagging"
+    },
+    {
+      "ticker": "X",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Steel; alternative to CLF; more liquid but CLF looked better setup"
+    },
+    {
+      "ticker": "CELSIUS",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "win",
+      "notes": "Historical example — broke out of big base on earnings with big volume; similar to CLF setup"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "When you see lots of different sectors showing strength simultaneously (semiconductors, steel, airlines, cannabis, crypto, oil) — that is a character change in the market; it's different than one or two sectors",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Go long 30M and cover 30M of shorts in one day when the market confirms the turn — make big decisive moves when the signal is clear",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When on margin, everything has to act perfectly — if it doesn't immediately follow through, size down or sell; zero tolerance for non-performing margin positions",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When you use margin, you cannot hesitate — if a stock doesn't act well, get out immediately",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You don't need to go full-size in everything in one day — I already moved $60M in one day, that's enough",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't buy breakouts during earnings days for stocks reporting that day — I lost 100k selling RIOT before earnings by not checking the date first",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Always check earnings dates before buying any stock; sell before earnings if you're swing trading momentum",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For EPs on large caps: two to three times average daily volume is still a great EP signal — don't require 10x+ like you would for micro/small caps",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For EP entry: by the time it takes out opening range highs it should have traded 20-25% of average daily volume already",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "A stop should never be more than the average daily range — aim for a quarter to half of ATR",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Always increase exposure when things are going well; reduce when things go against you; never the opposite",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For momentum stocks there are two types that make the biggest moves: global leaders and hype/pump stocks",
+      "category": "screening",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "episodic_pivot",
+      "description": "CLF steel company: had been surfing rising 100-day building higher lows. Multi-month flag breakout combined with massive earnings guidance beat. Traded 1M shares in first minute (25% of daily volume in 13 minutes). Similar to Celsius which broke out of multi-month flag on big earnings volume and ran huge.",
+      "entry_criteria": "Opening range highs on the EP day; must trade 20-25%+ of average daily volume by the time it takes out opening range highs; big guidance surprise is the catalyst",
+      "exit_criteria": "Trail with 10-day; sell partials into strength",
+      "keywords": [
+        "multi-month flag",
+        "huge guidance beat",
+        "25% daily volume in 13 min",
+        "opening range highs",
+        "1M shares first minute"
+      ]
+    },
+    {
+      "setup_type": "other",
+      "description": "Pocket pivot — breakout inside a range; stock already in a base, breaks out of a mini tight range inside the larger base. Pinterest example: building higher lows, had a range and broke out of the tight mini range = early anticipation breakout. Different from full base breakout.",
+      "entry_criteria": "Stock breaks out of tight mini-range INSIDE the larger base; must have higher lows leading into it",
+      "exit_criteria": "If it closes weak, reevaluate; trail with 20-day",
+      "keywords": [
+        "pocket pivot",
+        "inside range",
+        "mini range breakout",
+        "early anticipation",
+        "higher lows inside base"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "relative_volume",
+      "threshold": "20-25% of average daily volume by the time opening range highs are taken out",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "relative_volume",
+      "threshold": "large caps need only 2-3x average daily volume for strong EP signal (vs 10x+ for micro caps)",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "CLF",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Almost 5-star EP. Multi-month flag + huge guidance beat + 25% daily volume in 13 minutes. Similar to Celsius EP. Previous trend + multi-month flag + higher lows + monster guidance = perfect storm. Up 25% since bought."
+    },
+    {
+      "ticker": "RIOT",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Bought RIOT without checking earnings date; had to sell before earnings; lost 100k. Always check earnings dates before buying."
+    },
+    {
+      "ticker": "NTLA",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Straight up from entry — went immediately, violently. This is how the best setups work. Reminds of DQ setup bought in December which tripled."
+    },
+    {
+      "ticker": "CELSIUS",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Broke out of big base on earnings with big volume — similar to CLF setup. Multi-month flag breakout on catalyst with high volume = very high probability trade."
+    },
+    {
+      "ticker": "DQ",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Bought in December, similar to NTLA setup; went straight up and tripled. Used as reference for how good setups should behave immediately."
+    }
+  ],
+  "market_regime_notes": "Significant market character change. Covered ~$30M in short exposure and went long ~$30M in one day — the most decisive single-day rebalancing described. Multiple sectors showing strength simultaneously: semiconductors, steel (CLF), airlines, cannabis (CGC/APHA), crypto (MARA), gene editing (NTLA/DLA), oil names. This is exactly what a good market looks like — not one or two stocks in one or two sectors, but hundreds across many sectors breaking out. NIO is the only short remaining. The Nasdaq is surfing rising 100-day building higher lows.",
+  "key_quotes": [
+    "When on margin, everything has to act perfectly — zero tolerance for non-performing positions.",
+    "Always check earnings dates before buying any stock.",
+    "For EPs on large caps: 2-3x average daily volume is still a great signal — don't require 10x like micro caps.",
+    "When you see many sectors showing strength simultaneously, that is a character change in the market.",
+    "Never more than the average daily range for a stop — aim for quarter to half of ATR.",
+    "The best setups go immediately — straight up from entry. That's how good setups are supposed to work.",
+    "Increase exposure when things go well; reduce when things go against you. Never the opposite."
+  ],
+  "video_date": "2021-03-31",
+  "video_title": "NASDAQ is tightening up, lots of strength",
+  "recap_num": 316
+}

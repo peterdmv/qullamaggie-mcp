@@ -1,0 +1,358 @@
+{
+  "video_id": 192,
+  "youtube_url": "https://www.youtube.com/watch?v=ab4Xi3onywQ",
+  "topics": [
+    "live trading session",
+    "autopilot bull market",
+    "trimming and trailing",
+    "position management",
+    "portfolio building",
+    "breakout method education",
+    "margin usage",
+    "risk management",
+    "pattern recognition deep dive",
+    "moving averages"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "DDOG",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "in for two weeks from flag breakout; needs to go to mid-high 80s"
+    },
+    {
+      "ticker": "DOCU",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "only one possibly breaking out on this day"
+    },
+    {
+      "ticker": "OSTK",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "looks more like a bear flag than bull flag; don't trust it"
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "broke out a few days ago, grinding higher"
+    },
+    {
+      "ticker": "SILO",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "classic flag breakout; first entry on classic flag, second add on tighter flag; building mini flag in bigger flag"
+    },
+    {
+      "ticker": "VSLR",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "watching for short potential; not ready yet; needs one more day of upside"
+    },
+    {
+      "ticker": "RUN",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "watching for short potential; not ready yet"
+    },
+    {
+      "ticker": "SHOEI",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "surfing 50 day; had 30% breakout from 50 day, 50% run; now on 50 day again; potential next leg 20-40%"
+    },
+    {
+      "ticker": "WIX",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "surfing rising 100 day, building higher lows, tight range; five-star setup just needs to break out"
+    },
+    {
+      "ticker": "CRWD",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "finally following through from breakout last week"
+    },
+    {
+      "ticker": "LVGO",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "want to add to it if breaks out of 144 area; looks very powerful; could go to 200"
+    },
+    {
+      "ticker": "HOME",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "insane looking stock; surfing 50 day, building higher lows, getting tighter; five stars"
+    },
+    {
+      "ticker": "OSTK",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "broke out at 76-77; one of two breakout setups for the day; could go back to 100+"
+    },
+    {
+      "ticker": "W",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "setting up, not for today but maybe tomorrow or Monday"
+    },
+    {
+      "ticker": "EXPI",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "broke out 3 days ago, good follow through"
+    },
+    {
+      "ticker": "DKNG",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "win",
+      "notes": "biggest trade of the year; showed relative strength when market was down; bought before market bottomed; up almost million dollars; home run trade"
+    },
+    {
+      "ticker": "NIO",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "straight up from entry"
+    },
+    {
+      "ticker": "SC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "straight up from entry"
+    },
+    {
+      "ticker": "FSLY",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "straight up"
+    },
+    {
+      "ticker": "ESTC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "higher lows, going up"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "same patterns as shown in portfolio; flag after big run"
+    },
+    {
+      "ticker": "NVDA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "bought last week; higher lows pattern"
+    },
+    {
+      "ticker": "NIKOLA",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "dead cat bounce; thinks company is done; watch for short setup if goes up more"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "crypto sector waking up; mentioned as episodic pivot type"
+    },
+    {
+      "ticker": "UTZ",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "had solid breakout 2 days ago"
+    },
+    {
+      "ticker": "BEYOND",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "still_holding",
+      "notes": "news + took out range; momentum is king"
+    },
+    {
+      "ticker": "SDGR",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "stopped_out",
+      "notes": "shorted starter; shaken out for 67k loss; then went straight down 200k+ potential missed"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "In an autopilot bull market, do not make many trades; focus on trimming and trailing existing positions",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Go 'on margin' gradually: buy some stocks, they start working, buy more, market shapes up, more setups appear, buy more; never go 0 to 100 in 1-2 days",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You deserve to use margin only when you have profits; margin is deserved not entitled; never use margin if in a drawdown or if account has been sideways",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Never put more than 20-25% of account into one single stock; smaller cap = even less",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Risk on any single trade should be no more than 0.2-0.5% of overall equity (rarely more than 1%)",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Use 'stronger scan' criteria: current price over yesterday's high AND price percent change today at least 1%",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Sell weakest positions first when sizing down portfolio; do not hold losers",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "To identify strong stocks in a downturn: stocks building higher lows and not breaking support are the keepers",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The only thing you need to succeed on the long side is a good bull market, good risk management, and pattern recognition of the strongest stocks",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Position sizing method: determine how wide your stop is, calculate shares needed to risk 0.2-0.5% of equity",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Mostly buy full size immediately on breakouts on the long side; only do starters when shorting momentum stocks",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The stock always tells you when it's ready; buy at the breakout, not in anticipation of it",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Do not trade micro cap stocks as a main strategy; the simple breakout system is much harder to blow up with",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Sell rules are for a reason: follow them even when you feel shaken out; a stock undercut the 10 day then reclaimed shows exactly why you follow rules",
+      "category": "exit",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "flag_pattern",
+      "description": "Classic flag breakout: stock has a big move, surfs a moving average building higher lows, creates a mini-flag (tight range) within a bigger flag, then breaks out. Same pattern over and over in all leading stocks across 100 years.",
+      "entry_criteria": "Buy at opening range highs when stock breaks the tight range; full size immediately",
+      "exit_criteria": "3-5 day rule: sell third to half, trail with 10-day MA; slower stocks trail with 20-day",
+      "keywords": [
+        "flag",
+        "higher lows",
+        "tight range",
+        "momentum leader",
+        "surfing moving average"
+      ]
+    },
+    {
+      "setup_type": "breakout",
+      "description": "Strong stock building higher lows into a tight breakout area; only needs to buy the primary breakout not continuation; best entries are from tight ranges",
+      "entry_criteria": "Stock starts breaking out of range on opening range highs; buy immediately as it breaks",
+      "exit_criteria": "3-5 day rule then 10-day MA trailing stop",
+      "keywords": [
+        "range break",
+        "tight",
+        "opening range highs",
+        "primary breakout"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "general",
+      "metric": "dollar_volume",
+      "threshold": "10-15 million minimum daily dollar volume",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "general",
+      "metric": "adr_percent",
+      "threshold": "5%+ for most setups",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "DKNG",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Bought before market bottomed on relative strength; kept building higher lows while market had 2nd leg down; held for a month; one of top 5 trades ever showing 60%+ gain"
+    },
+    {
+      "ticker": "SDGR",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "Took 67k loss on starter from shakeout; then went straight down; shorting momentum stocks requires extreme speed; even 5 seconds late can mean missing entire move"
+    },
+    {
+      "ticker": "OSTK",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Broke out at opening range highs 76-77 area; entry was clear and available for several minutes; now heading to 100+; don't chase after it's already moved"
+    }
+  ],
+  "market_regime_notes": "Autopilot bull market; market going higher into election. Just trimming and trailing; very few new setups needed. Leaders breaking out daily. Best time to profit from earlier entries - not the time to aggressively build new positions. Market may surprise to upside into election. 140% net long exposure via margin justified by large unrealized profits in portfolio.",
+  "key_quotes": [
+    "In an autopilot market you really don't need to do much - it's all about trimming and trailing now",
+    "You always have to deserve taking on more risk; you never add more risk if you don't deserve it",
+    "Margin is something you deserve, not something you're entitled to",
+    "You don't want some piece of crap random stock; you want buyers coming in after you",
+    "The simple breakout method is the easiest way - it's so much harder to blow up",
+    "It's the same patterns over and over again - triangles, channels, high tight flags; anyone who tries to sell you rocket science, just unfollow them",
+    "You literally need five things to succeed: risk management, portfolio management, patterns, sit-out power when market is bad - that's all you need"
+  ],
+  "video_date": "2020-10-01",
+  "video_title": "What if we get a big rally into elections",
+  "recap_num": 202
+}

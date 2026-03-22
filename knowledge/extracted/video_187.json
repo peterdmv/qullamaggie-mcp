@@ -1,0 +1,311 @@
+{
+  "video_id": 187,
+  "youtube_url": "https://www.youtube.com/watch?v=28vQw4v_YfQ",
+  "topics": [
+    "market correction",
+    "relative strength during pullbacks",
+    "portfolio management",
+    "shorting as hedge",
+    "swing trading vs day trading",
+    "seasonality"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "TSLA",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Short 14000 shares as hedge, covered some in pre-market, tesla short about 600k profit so far"
+    },
+    {
+      "ticker": "TWTR",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Holding up well during correction, showing relative strength, but started hitting new lows later"
+    },
+    {
+      "ticker": "DKNG",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Bought a couple weeks ago, went up 40% in a week, holding up well"
+    },
+    {
+      "ticker": "CRWD",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Holding up well during correction"
+    },
+    {
+      "ticker": "LAC",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Tanking but meaningless position ~1% of equity, thinks could go to 20-30-40"
+    },
+    {
+      "ticker": "UVXY",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Bought as hedge for portfolio, took $16k loss when stopped out"
+    },
+    {
+      "ticker": "FVRR",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Sold yesterday for small profit on ugly close, tiny position"
+    },
+    {
+      "ticker": "SQ",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Screaming to go higher, showing incredible relative strength, thinks it goes to 200 once correction ends"
+    },
+    {
+      "ticker": "LVGO",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Needs to tighten up, thinks it could go to 200"
+    },
+    {
+      "ticker": "JD",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Bought instead of SC, felt tighter setup"
+    },
+    {
+      "ticker": "SPI",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Halted, up 4000% yesterday, tried to get 50k shares locate but only got 16k so passed"
+    },
+    {
+      "ticker": "ZM",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Holding up well but could pull back if market takes another leg lower"
+    },
+    {
+      "ticker": "SHOP",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Surfing 100-day, undercut and reclaimed, building higher lows in channel, getting tight"
+    },
+    {
+      "ticker": "SILO",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Bounced perfectly off rising 10-day, showing incredible strength"
+    },
+    {
+      "ticker": "BILL",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Holding up really well, building base"
+    },
+    {
+      "ticker": "HZMP",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Holding up well"
+    },
+    {
+      "ticker": "NET",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Holding up well"
+    },
+    {
+      "ticker": "ROKU",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Building base"
+    },
+    {
+      "ticker": "DDOG",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Building base"
+    },
+    {
+      "ticker": "PTON",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Building base"
+    },
+    {
+      "ticker": "PINS",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Holding up well"
+    },
+    {
+      "ticker": "SC",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Main watch going forward, needs a few more days tightening"
+    },
+    {
+      "ticker": "VIVA",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Setting up, needs a few more days"
+    },
+    {
+      "ticker": "MDB",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "stopped_out",
+      "notes": "Got stopped out yesterday, looking for re-entry"
+    },
+    {
+      "ticker": "NVDA",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Riding 100-day, setting up"
+    },
+    {
+      "ticker": "AMD",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Breaking opening range highs, showing incredible relative strength"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Swing trading is much easier than day trading",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You don't have to trade every day. Every day is an opportunity to lose money but not necessarily to make money",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Down markets is where the fun stuff happens - after 10-15% correction odds are high you get an upward move, that's the time to pay attention",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Now is the time to see which stocks hold up best during correction - those are the ones that will go once correction ends",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Shorting gives you smoother returns as a hedge alongside longs",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Drawdowns are a feature not a bug - the key is to keep them as small as possible",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The key is to make much more than the market when it turns up - if market is down 12-13%, when it goes up 10-15% you should make 20-30-50%",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "September and October are historically the hardest months, seasonality improves from mid-October",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Everything else is noise - all that matters is the price action",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If stocks fail their bounces, size down positions by a third or even half - you never know how low markets can go",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Really want a panic flush/washout for a more durable bottom - marginal breakdowns followed by rallies are tricky",
+      "category": "market_regime",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "relative_strength_during_correction",
+      "description": "Identify stocks that hold up best during market corrections - they will lead when market recovers",
+      "entry_criteria": "Stocks holding above 50-day MA, building higher lows while market declines",
+      "exit_criteria": "Standard trailing stop rules",
+      "keywords": [
+        "relative strength",
+        "correction",
+        "50-day",
+        "higher lows",
+        "leaders"
+      ]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "TSLA",
+      "setup_type": "other",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Shorting as hedge for long portfolio during correction, covered some and kept most"
+    },
+    {
+      "ticker": "DKNG",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Bought during correction, went up 40% in a week - good setups still work during pullbacks"
+    },
+    {
+      "ticker": "UVXY",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Hedge position with $16k loss - small hedges can fail but protect overall portfolio"
+    },
+    {
+      "ticker": "SPI",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "unknown",
+      "lesson": "Could not get enough shares to locate (wanted 50k, only got 16k) so passed entirely"
+    }
+  ],
+  "market_regime_notes": "Market in correction, SPY near 100-day, NASDAQ down ~12-14% from highs. Wants a panic flush for durable bottom but not getting it. Marginal breakdowns followed by rallies back to 20/65 EMA on 60-min chart. Leading stocks holding up well on relative basis. September/October historically worst months. Up about $15M on the year, made money first leg down from TSLA/TQQ shorts.",
+  "key_quotes": [
+    "Down markets is where the fun stuff happens because after you've had a correction of 10-15 percent the odds are pretty high you're gonna get an upward move",
+    "Now is the time to see which stocks are holding up the best - those are the ones that are gonna go once this correction ends. All you have to do is pay attention and listen",
+    "Drawdowns are a feature not a bug. The key is to keep the drawdowns as small as possible",
+    "Every day is not an opportunity to make money. Every day is an opportunity to lose money",
+    "All that matters is the price action. Everything else is noise",
+    "Swing trading is much easier than day trading"
+  ],
+  "video_date": "2020-09-24",
+  "video_title": "Need a panic flush for a bottom",
+  "recap_num": 197
+}

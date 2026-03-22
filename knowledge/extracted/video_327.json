@@ -1,0 +1,151 @@
+{
+  "video_id": 327,
+  "youtube_url": "https://www.youtube.com/watch?v=x2N8LwQr9fw&t=3249s",
+  "topics": [
+    "live trading session",
+    "earnings season",
+    "gap up trading",
+    "market fading",
+    "swing trading"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "SNAP",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Looks great on weekly, bought half size, would have bought more if tighter before breakout"
+    },
+    {
+      "ticker": "OVERSTOCK",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Got filled on dip, stock fading from gap up open, eventually sold near lows"
+    },
+    {
+      "ticker": "AMRN",
+      "direction": "watching",
+      "setup_type": "gap_and_go",
+      "outcome": "unknown",
+      "notes": "Historical example - 2018 gapped 235% then went up another 123% over next 2 months"
+    },
+    {
+      "ticker": "X",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Reports after close, if closes weak will sell, not gambling on earnings"
+    },
+    {
+      "ticker": "ARK",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Bought ARK ETF, couldn't get above declining 50-day, admitted boredom trade and mistake"
+    },
+    {
+      "ticker": "OST",
+      "direction": "watching",
+      "setup_type": "gap_and_go",
+      "outcome": "unknown",
+      "notes": "Only gapped 17% - not a huge gap, barely 2x ADR"
+    },
+    {
+      "ticker": "RVLV",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Looks good, needs to tighten, earnings next week potential breakout"
+    },
+    {
+      "ticker": "TEADOG",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Company liked but very weak, about to break down on weekly"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "For large caps, 10-20-30% gap ups are usually the sweet spot - not too big, not too small",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Gap ups over 100% can still work in smaller caps - seen them go up another 100%+ after",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Never gamble on earnings - stock needs to close strong to hold into earnings report",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Avoid boredom trades - buying something random just to have something to do is a mistake",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When everything fades from gap up opens it's not a good sign for the market",
+      "category": "market_regime",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "gap_and_go",
+      "description": "Earnings gap up that shows strength and continues higher from the opening gap",
+      "entry_criteria": "Buy when stock proves strength after gap, not just blindly on gap",
+      "exit_criteria": "Fails to hold gap level or shows weakness",
+      "keywords": [
+        "gap up",
+        "earnings",
+        "relative strength",
+        "volume"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "gap_and_go",
+      "metric": "daily_move_percent",
+      "threshold": "10-30%",
+      "operator": "range",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "gap_and_go",
+      "metric": "relative_volume",
+      "threshold": "2x ADR minimum",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "AMRN",
+      "setup_type": "gap_and_go",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "2018 gapped 235% then went up another 123% over next 2 months - extreme gaps can still work in small caps"
+    },
+    {
+      "ticker": "ARK",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Boredom trade - went down in quality looking for something to do, ended up buying something that couldn't get above declining 50-day"
+    }
+  ],
+  "market_regime_notes": "Everything fading from gap up opens. Feels like late last year/early this year when 60 and 70 year olds are running the markets - slow and steady. Financials grinding higher. Growth stocks moving very slowly.",
+  "key_quotes": [
+    "I went down in quality in my quest to find something to do - boredom trade",
+    "For large caps 10-20-30% gap up is usually kind of the sweet spot",
+    "I've seen gap ups over 100% that have worked in smaller cap names - AMRN 2018 gapped 235% then went up another 123%"
+  ],
+  "video_date": "2021-04-29",
+  "video_title": "Whack a mole",
+  "recap_num": 334
+}

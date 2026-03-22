@@ -1,0 +1,319 @@
+{
+  "video_id": 243,
+  "youtube_url": "https://www.youtube.com/watch?v=wLYBzP4qRjY",
+  "topics": [
+    "melt-up market conditions",
+    "when to stop buying breakouts",
+    "trailing and trimming",
+    "parabolic short setup timing",
+    "using 10/20 EMA on 60min for parabolic stocks",
+    "fundamental vs technical shorts",
+    "sector rotation",
+    "position management in extended market"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "FUBO",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "double from entry; up 5 days in a row; sold most, kept a third; could go to 100; potential short setup tomorrow if gaps up"
+    },
+    {
+      "ticker": "QS",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "win",
+      "notes": "nailed entry 3 times; went to 111+ pre-market; 10 bagger from Oct lows; using 10 EMA on 60min as stop"
+    },
+    {
+      "ticker": "MARA",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "up 135% since re-entry; sized down"
+    },
+    {
+      "ticker": "SBE",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "nice follow-through; same shakeout/re-entry pattern as before"
+    },
+    {
+      "ticker": "PLTR",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "stopped_out",
+      "notes": "bought 150K shares but didn't buy full 300K as wide candle; failed; if breaks out to upside goes to 40"
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "short",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "5-star breakdown; bearish flag on 60min; similar to bullish flag but inverted"
+    },
+    {
+      "ticker": "PINS",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "only large cap with actual good setup; 5-star if broken out weeks earlier; risky now as laggard"
+    },
+    {
+      "ticker": "DQ",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "over 50% from flag breakout on weekly; 5-star high tight flag; China EV name"
+    },
+    {
+      "ticker": "PELOTON",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "stopped_out",
+      "notes": "bought at 121; stopped out later in extended market"
+    },
+    {
+      "ticker": "DKNG",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "stopped_out",
+      "notes": "DraftKings; sold - laggard; up only 1-2% while others up 50-100%"
+    },
+    {
+      "ticker": "SNAP",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "holding well; ultra strong"
+    },
+    {
+      "ticker": "GROW",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "GrowGeneration; mid-November buy; small position"
+    },
+    {
+      "ticker": "TQQQ",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "late November buy"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "initial buy early October; re-buy mid-December"
+    },
+    {
+      "ticker": "FCEL",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "slow start but eventually up 25% from entry; needed patience"
+    },
+    {
+      "ticker": "NIU",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Chinese EV; small position bought today"
+    },
+    {
+      "ticker": "FUV",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "EV name; small position"
+    },
+    {
+      "ticker": "CIIC",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "stopped_out",
+      "notes": "EV SPAC; stopped out; bought with NIU and FUV as small positions"
+    },
+    {
+      "ticker": "NVDA",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "incredibly tight - cannot get above 50 day"
+    },
+    {
+      "ticker": "AMZN",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "super tight - watching"
+    },
+    {
+      "ticker": "BLINK",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "keeps going; big short eventually in high double digits"
+    },
+    {
+      "ticker": "BNGO",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "going parabolic; hope it goes to 5-6+ for short entry"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Fundamental shorts vs technical shorts: valuation shorts get squeezed; technical shorts wait for the stock to peak before shorting - that's where the edge is",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't buy breakouts after prolonged 6-7 week run of non-stop breakouts - that train has left the station; the time was 4-6 weeks earlier",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When you only have 1-2 good setups, they tend to not work well; you want many setups for a healthy market",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Trail and trim - raise stops as positions become extended; protect profits above buying back in aggressively",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Get rid of laggards - if a stock is only up 1-2% while others are up 50-100%, sell it",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For parabolic movers, use 10 and 20 EMAs on the 60-minute chart as trailing stop",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "After selling down extended positions, wait for new setups - there will always be new setups if the market keeps going up",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Never add to a losing short on a momentum stock - you will get blown up",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Wait for early shorts to get squeezed completely before initiating short on parabolic stock",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Stocks that are up 95% of the past sessions refusing to go down - that's real demand",
+      "category": "screening",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "If you feel like a genius in the market, bad things are coming - be careful",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You can make your year in a few weeks during melt-up conditions",
+      "category": "market_regime",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "parabolic_short",
+      "description": "Stock goes straight up 4-5+ days, all early shorts squeezed out, then it starts showing weakness; short when everyone who shorted early has been squeezed - that's where your edge is",
+      "entry_criteria": "Stock is very extended (4-5+ days straight up), early shorts squeezed out, stock starts losing VWAP or shows first signs of weakness",
+      "exit_criteria": "Trail with 10 EMA on 60-minute",
+      "keywords": [
+        "parabolic",
+        "early shorts squeezed",
+        "extended",
+        "backside",
+        "momentum short"
+      ]
+    },
+    {
+      "setup_type": "flag_pattern",
+      "description": "Bearish flag on 60-minute - exact opposite of bullish flag; stock breaks down out of range similar to how bullish flag breaks out upside",
+      "entry_criteria": "Break below range/support on 60-minute chart after building lower highs",
+      "exit_criteria": "Trail with 10 EMA on 60-minute",
+      "keywords": [
+        "bearish flag",
+        "60 minute",
+        "range break",
+        "lower highs",
+        "breakdown"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "parabolic_short",
+      "metric": "daily_move_percent",
+      "threshold": "4-5 consecutive days up",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "general",
+      "metric": "adr_percent",
+      "threshold": "11+",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "QS",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Nailed the entry 3 times; using 10 EMA on 60min as trailing stop for hyper movers with 20%+ ADR"
+    },
+    {
+      "ticker": "MRNA",
+      "setup_type": "flag_pattern",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "5-star bearish flag breakdown missed while distracted - must stay focused near the close"
+    },
+    {
+      "ticker": "FUBO",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Up 5 days in a row from entry - this is what a good breakout looks like in hot sector; 950% revenue growth"
+    },
+    {
+      "ticker": "DKNG",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Laggard - only up 1-2% while other positions up 50-100%; sell laggards quickly, especially when market at risk"
+    }
+  ],
+  "market_regime_notes": "Late December 2020 - extreme melt-up. Nasdaq grinding higher. Small cap stocks and speculative names outperforming. Many stocks up 50-200% in 6 weeks. Warning signals: fewer good setups, some names failing breakouts, only mega caps holding indices up. Similar to 1999 internet mania. Advice: don't buy aggressive breakouts now; this is a time to trail/trim and protect profits. The 5% of time when trading is actually fun.",
+  "key_quotes": [
+    "We [technical shorts] shorted when the stock has peaked because we actually want to make money and not just be right",
+    "The best time to buy breakouts is when the market is coming out of a correction or a long sideways",
+    "When you only have one or two good setups, the success rate is usually lower - you want a lot of good setups",
+    "This is a dangerous time because a lot of traders feel like geniuses right now - including me",
+    "You can make your year in a few weeks in melt-up conditions",
+    "I started with 3.5 million this year - I'm up 800-900% - any idiot can do this if they learn how the market works and stick to rules",
+    "Trail and trim - that's all you can do"
+  ],
+  "video_date": "2020-12-22",
+  "video_title": "Markets are giving away free money (for now)",
+  "recap_num": 252
+}

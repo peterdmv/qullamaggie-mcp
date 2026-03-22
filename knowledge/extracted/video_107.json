@@ -1,0 +1,282 @@
+{
+  "video_id": 107,
+  "youtube_url": "https://www.youtube.com/watch?v=Feyk4S1vVRk&t=169s",
+  "topics": [
+    "earnings reactions",
+    "choppy markets",
+    "position management",
+    "big losses day",
+    "swing vs day trading psychology",
+    "margin exposure management",
+    "multiple simultaneous positions"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "NCLH",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Had an offering, looks terrible, range at $11, could go to $5 if breaks. Did not cover."
+    },
+    {
+      "ticker": "APT",
+      "direction": "long",
+      "setup_type": "earnings_gap",
+      "outcome": "loss",
+      "notes": "Reported earnings, impressive EPS/revenue - made in Q1 as much as whole 2019. Bought starter, added more, 25K shares. Got stopped out for $18K loss."
+    },
+    {
+      "ticker": "VAPO",
+      "direction": "long",
+      "setup_type": "earnings_gap",
+      "outcome": "still_holding",
+      "notes": "Great report, respiratory devices sector, held through without knowing they were reporting"
+    },
+    {
+      "ticker": "AXNX",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Insane revenue growth: $200K to $26M. Tempted to buy for fun in smallest account but can't do size."
+    },
+    {
+      "ticker": "BYND",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Right at 20-day, above 200-day which is powerful, passing on it"
+    },
+    {
+      "ticker": "SHOP",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Gapping down on good earnings, extended needs sideways in low 600s"
+    },
+    {
+      "ticker": "MELI",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "loss",
+      "notes": "Bought 2300 shares for $50K risk, major conviction trade. Got stopped out for $40K loss. Previously had big moves - gapped up over long range and went up 65%."
+    },
+    {
+      "ticker": "W",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Range at $162-163, if loses that late day could have another $10 flush. Huge downside once it breaks down."
+    },
+    {
+      "ticker": "EMPH",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Taking out highs of day, hitting new highs, the one he passed on goes up"
+    },
+    {
+      "ticker": "HCMP",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Big blowout earnings, up 24%, setting up"
+    },
+    {
+      "ticker": "SPCE",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Keeps getting rejected at $18.03 area, big seller there"
+    },
+    {
+      "ticker": "SHAK",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Looks good, nearly at all-time highs"
+    },
+    {
+      "ticker": "RCL",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Shorted on rejection of 20-day, got stopped out for $20K loss. Chased the candle instead of waiting for better setup."
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Still in range"
+    },
+    {
+      "ticker": "MARK",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Raised stop by a penny, stop at 54 cents, shaping up"
+    },
+    {
+      "ticker": "ENVI",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Stop at 99 cents, down from 250K to 185K shares, selling 5K every 10 cents higher"
+    },
+    {
+      "ticker": "AAL",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Tanking, weakest airline, nowhere close to stopping out"
+    },
+    {
+      "ticker": "DAL",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "Conservative target $15, could go to $20 today"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Setting up for potential long on 60-min, needs to go sideways 3-5 more days in mid-700s"
+    },
+    {
+      "ticker": "WORK",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Not a good short-term trading stock - too choppy. Need wider stop and longer timeframe. Uses Slack in his company."
+    },
+    {
+      "ticker": "GDX",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "loss",
+      "notes": "Stopped out yesterday, gold miners holding up but need digestion"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Big winners, small losses - lose 75-80 cents on a trade that could have made $8-15 if it worked. That's the secret.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Day trading is better for new traders because you can be more consistent - should never have a losing month as a day trader. Swing trading has periods of multiple small-mid losses without big winners to pay for them.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't hold too much overnight exposure on margin - will get margin calls. Must cover something before close.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "In choppy markets you get screwed in so many ways - shakeouts, failed breakouts, stopped out then it reverses",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The ones you pass on go up, the ones you buy stop you out - that's the market's way of frustrating you",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For choppy stocks like WORK/Slack, use a wider stop (like 25%) and hold for years - not a short-term trading stock",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When you see more bearish setups than bullish ones, it is hard to go heavy on the long side",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Sometimes the best thing to do is stop trading for the day when frustration builds and you have nothing constructive to say",
+      "category": "psychology",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "earnings_breakout",
+      "description": "Buying a stock that has impressive earnings surprise with good chart setup",
+      "entry_criteria": "Big EPS/revenue beat, stock perking above range highs, 60-min chart looks good, big volume",
+      "exit_criteria": "Tight stop below entry candle",
+      "keywords": [
+        "earnings",
+        "EPS beat",
+        "revenue beat",
+        "60-minute chart",
+        "breakout"
+      ]
+    },
+    {
+      "setup_type": "choppy_stock_avoidance",
+      "description": "Identifying stocks that are too choppy for short-term trading and require longer timeframes",
+      "entry_criteria": "Stock that never has clean moves, chops up and down constantly",
+      "exit_criteria": "Wide stop 25%, hold for years",
+      "keywords": [
+        "choppy",
+        "wide stop",
+        "long-term",
+        "not a trading stock"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "earnings_breakout",
+      "metric": "daily_move_percent",
+      "threshold": "stock made in Q1 as much as entire previous year",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "MELI",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "$40K loss. High conviction trade but market shook out. The market knows how to mentally destroy you - your biggest conviction trades stop you out while the ones you pass on fly."
+    },
+    {
+      "ticker": "RCL",
+      "setup_type": "other",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "$20K loss. Chased the candle into the short instead of waiting for a better setup. Should have been more patient."
+    },
+    {
+      "ticker": "APT",
+      "setup_type": "earnings_gap",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "$18K loss. Good earnings already priced in - stock had zero revenue growth for 2 years then spiked. Impressive numbers but the move was already discounted."
+    },
+    {
+      "ticker": "COUPE",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "Sold for small profit/breakeven being proud of the exit, then stock went to $194. Classic shakeout - stocks never go straight up when he buys them."
+    }
+  ],
+  "market_regime_notes": "Choppy, frustrating market. Growth names higher while value names going lower. Seeing more bearish setups than bullish. $7.3M in long exposure, $5.4M in short exposure - heavily on margin both directions. Airlines and cruise lines breaking down, some financials weak. Too much exposure to hold overnight safely. Consecutive losses building frustration.",
+  "key_quotes": [
+    "Big winners, small losses. I lost 75 or 80 cents and if it had worked the stock could have gone $8 or more, $10, $15. Yeah that's the secret.",
+    "The problem is when you get in a period where you take a lot of small mid-sized losses and you don't have any big winners to pay for them - that sucks",
+    "I really don't recommend swing and position trading to new traders. I think day trading is better because you can be more consistent.",
+    "I don't think I have anything more constructive to say",
+    "Sometimes I think I'm the worst trader ever. It really feels like that.",
+    "The market really knows how to frustrate you around mentally"
+  ],
+  "video_date": "2020-05-07",
+  "video_title": "Earnings season opportunities",
+  "recap_num": 115
+}

@@ -1,0 +1,175 @@
+{
+  "video_id": 77,
+  "youtube_url": "https://www.youtube.com/watch?v=kmSFnqIL6Hk",
+  "topics": [
+    "million dollar overnight loss on TVIX",
+    "Black Swan events",
+    "reframing losses positively",
+    "recommended trading books",
+    "trading psychology vs systems",
+    "market crash analysis",
+    "TVIX premium analysis",
+    "position sizing rules",
+    "pyramiding into winners",
+    "COVID beneficiary stocks",
+    "never averaging down"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "TVIX",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "loss",
+      "notes": "Held 6000 shares short over weekend. Lost ~$1 million overnight as TVIX gapped up ~50%. Covered in low 500s pre-market at 3-4 AM. Previously sold long position too early (40s-60s, sold over 100). Still up on the month despite the loss."
+    },
+    {
+      "ticker": "SPY",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Gapped down 10-11% from Friday. Circuit breaker environment. Dow Jones testing rising 200-day support. 7-10% more downside before support on Dow and Nasdaq."
+    },
+    {
+      "ticker": "NUGT",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Up 30% from opening range lows. Should have bought this instead of shorting TVIX. Could be up 100% from opening range highs before day over."
+    },
+    {
+      "ticker": "DUST",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Up 43% from opening range lows. Another missed opportunity."
+    },
+    {
+      "ticker": "ZM",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Most amazing stock in the market. Bull flagging with higher lows all the way. Remote work beneficiary."
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Starting coronavirus vaccine trial with 40-60 people. Will wait months for adverse effects before broader rollout."
+    },
+    {
+      "ticker": "GILD",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Up on the day. Potential COVID treatment play."
+    },
+    {
+      "ticker": "LRN",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Remote learning/education stock profiting from coronavirus. Noted as another missed play."
+    },
+    {
+      "ticker": "BNTX",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Short setup watching. Tripled recently. Thin stock."
+    },
+    {
+      "ticker": "APRN",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Short setup watching. Quadrupled recently. Delivery/food stock."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "You always have to reframe things in a positive way otherwise you're never gonna make it. The only thing guaranteed in financial markets are hardships and setbacks.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Never average down. You should always average up. Pyramid up not down. If you pyramid down you're gonna blow up sooner rather than later.",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Always pyramid into winners. Start small, as it works and you can tighten stops, add more. Never go 100% into a position out of the blue.",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If you have a successful trading methodology and a system that works, you don't need trading psychology books. Focus on the setups and systems.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't overnight crazy triple ETFs. Trust me, I talk from experience.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If you're scared, don't trade. There is absolutely nothing wrong with not trading.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When once the market stops going down on bad news or starts going higher on bad news, that would be a very good sign of bottoming.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "We are not in a breakout buy breakout environment.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Focus on one thing you do well. No point investing in other things when you can compound through trading.",
+      "category": "psychology",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "TVIX",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "Lost $1 million overnight on 6000 shares held over weekend. Black Swan gap up of 50%. Biggest single loss ever but still up on the month. Previously made more in one week than all of last year. Demonstrates the extreme risk of overnight positions in leveraged volatility products."
+    },
+    {
+      "ticker": "TVIX",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Was long from $124-125 area, 5000 shares. Got stopped out late day before it broke out and went up 300%. Sold longs in 40s-60s too early. Left massive profit on the table. Could have been a 10-bagger."
+    },
+    {
+      "ticker": "TILR",
+      "setup_type": "other",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "Historical reference - lost $700K on Tilray over 3 weeks in mid-2018. Current TVIX loss was faster (overnight) but smaller percentage-wise."
+    }
+  ],
+  "market_regime_notes": "Black Swan event - fastest bear market ever, fastest economic shock ever, fastest lockdown of developed world ever. SPY down ~29% in couple weeks. Market circuit breakers triggered. VIX at highest since 2008. No safe havens - gold, silver, palladium, Bitcoin all down. Half of US population can't come up with $500-1000 for emergency. Many companies forcing unpaid leave. Bitcoin may be dead as alternative asset class. Expects COVID to get much worse in US before getting better. Good news about vaccine or medicine could mark the bottom. Remote work stocks (ZM, TDOC), delivery (UBER, LYFT, GRUB, APRN), streaming (NFLX), gaming (WORK) will be big winners post-crisis.",
+  "key_quotes": [
+    "I lost a million dollars just like the title says. But I'm still up on the month. That's the crazy part.",
+    "The only thing that is guaranteed in the financial markets are hardships and setbacks, and it's how you handle those that determine your future success.",
+    "If you have a successful trading methodology, if you have a system that works, you don't need any trading psychology. Just focus on the setups and systems.",
+    "Never average down. You should always average up. If you pyramid down you're gonna blow up sooner rather than later.",
+    "Don't overnight these crazy triple ETFs - don't do it. Trust me, I talk from experience.",
+    "If you're scared, don't trade. There is nothing wrong with not trading.",
+    "We are not in a breakout buy breakout environment.",
+    "I'm still outperforming like 99% of all market participants. I really can't complain."
+  ],
+  "video_date": "2020-03-16",
+  "video_title": "A MILLION DOLLAR LOSS on $TVIX. – still up on the month",
+  "recap_num": 84
+}

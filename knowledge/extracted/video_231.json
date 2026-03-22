@@ -1,0 +1,217 @@
+{
+  "video_id": 231,
+  "youtube_url": "https://www.youtube.com/watch?v=BHe29a_ohbc",
+  "topics": [
+    "episodic pivots",
+    "options introduction",
+    "China EV stocks",
+    "short setups",
+    "earnings breakouts"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "TOKU",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "win",
+      "notes": "Big earnings beat, gapped up, breaking out of multi-month range with higher lows for 6 months - classic EP setup; hit all-time highs"
+    },
+    {
+      "ticker": "SC",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "win",
+      "notes": "Banking license in Singapore news, breaking all-time highs, big volume; bought half size due to wide setup"
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Day 3 bounce, watching VWAP rejection to add short; failing at VWAP multiple times; building lower highs"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Added intraday on break of 5-min flag at 590s, expecting insane run into S&P 500 addition"
+    },
+    {
+      "ticker": "SNDL",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "70 cent stock, $700M daily dollar volume - will trade if setup is perfect, need it at higher price"
+    },
+    {
+      "ticker": "QS",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "Quantum scape - solid state batteries, 60-min high-tight flag; forward-looking presentation event; VW and Bill Gates backed"
+    },
+    {
+      "ticker": "SNOW",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Expecting great short opportunity next week - going parabolic like PLTR; very ridiculously valued"
+    },
+    {
+      "ticker": "PLTR",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Variant of parabolic short; went parabolic, should have held more size"
+    },
+    {
+      "ticker": "RIOT",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Still going, in IB account"
+    },
+    {
+      "ticker": "MARA",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Showing relative weakness vs RIOT, watching"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "High-tight flag building"
+    },
+    {
+      "ticker": "FASTLY",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Bought call options (first options attempt) - Jan 95 and March 120 calls; stock looks great on weekly"
+    },
+    {
+      "ticker": "DQ",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Solar name, undercut 50-day and reclaimed - super bullish; solid flag at 41-42 area"
+    },
+    {
+      "ticker": "BILI",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "win",
+      "notes": "Bought opening range highs on episodic pivot, went straight up"
+    },
+    {
+      "ticker": "SNAP",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Adding today, looking good"
+    },
+    {
+      "ticker": "BE",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Bought on pullback, watching fuel cell sector"
+    },
+    {
+      "ticker": "DKNG",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Really nice flag on watch list"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "You can trade episodic pivots as swing trades, position trades, or day trades - only your imagination sets the limits",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "To learn EP setups: study thousands of examples in TC2000, look at the news, look at what happened - spend hundreds of hours",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On mediocre setups without an edge you get killed - need very specific setups",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Sell one-third to half on day 3-5, then trail the rest with the 10-day moving average",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't try to time parabolic shorts exactly - you can add several times on breakdowns; don't have to find the top",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a stock undercuts a leading moving average on the first time in a strong trend, that is usually very bullish",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Use VWAP as guide for short setups, not a hard rule - it is a guide",
+      "category": "entry",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Don't add to longs when there are too many positions - clean up portfolio by selling anything not acting perfectly",
+      "category": "risk_management",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "episodic_pivot",
+      "description": "TOKU example: great earnings with big beat, big growth, gapped up, breaking out of multi-month range. Been building higher lows for 6 months. Not necessarily very high volume but the fundamentals and technical combine perfectly.",
+      "entry_criteria": "Opening range highs on big earnings gap day. Stock breaking out of multi-week/month consolidation with higher lows.",
+      "exit_criteria": "Sell one-third to half on day 3-5, trail rest with 10-day",
+      "keywords": [
+        "earnings beat",
+        "gap up",
+        "multi-month range",
+        "higher lows",
+        "opening range highs"
+      ]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "TOKU",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Great earnings + big beat + big growth + gapping up + breaking out of 6-month range building higher lows = classic EP. Volume and price action confirmed the setup."
+    },
+    {
+      "ticker": "FASTLY",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "First options trade - bought Jan 95 and March 120 calls. Lesson: options are complicated, many moving parts. Prefer simple over complex. Very confusing for first-time options trader."
+    }
+  ],
+  "market_regime_notes": "Late 2020 bull market. EV, battery, crypto, software all strong. China names (FXI, KWEB) flagging nicely - could make big moves on breakout. Speculation money active. Some individual stocks pulling back (NIO, MRNA) but overall market still bullish.",
+  "key_quotes": [
+    "You can trade episodic pivots as swing trades, position trades, or day trades - only your imagination sets the limits",
+    "On mediocre setups like there was really no setup there - that is what happens, you need very specific setups to have an edge",
+    "Sell one-third to half on day 3-5 and then trail the rest with the 10-day - no need to overthink it",
+    "Snow - I am going to go full size on this short next week, I am not going to screw it up like I did with PLTR",
+    "I tried to trade options a few years ago - I gave up because I didn't understand them and now I remember why I gave up"
+  ],
+  "video_date": "2020-12-04",
+  "video_title": "Starting to trade options! Disaster or success",
+  "recap_num": 241
+}

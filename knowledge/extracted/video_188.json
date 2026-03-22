@@ -1,0 +1,288 @@
+{
+  "video_id": 188,
+  "youtube_url": "https://www.youtube.com/watch?v=LMrz-rWQqac",
+  "topics": [
+    "position management",
+    "boredom trading",
+    "market correction bounce attempts",
+    "relative strength leaders",
+    "dollar volume vs market cap",
+    "five-star setups"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "ZM",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Shorted yesterday, went straight down 25-27 bucks, stopped out at break even today"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Got stopped out of short, covered at break even"
+    },
+    {
+      "ticker": "LVGO",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Bought a starter despite not great setup, relentlessly strong, thinks it goes to 200"
+    },
+    {
+      "ticker": "SC",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Bought 20000 shares, building higher lows, undercut 20-day and reclaimed, barely went down during correction"
+    },
+    {
+      "ticker": "MDB",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "stopped_out",
+      "notes": "Got stopped out at 212 yesterday and stock went straight up since - piece of s*** market"
+    },
+    {
+      "ticker": "VIVA",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Setting up nicely, needs a few more days"
+    },
+    {
+      "ticker": "NVDA",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Setting up, found support on rising 50-day"
+    },
+    {
+      "ticker": "SQ",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Really strong, found support on 50-day"
+    },
+    {
+      "ticker": "NIO",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Holding up, put in another higher low yesterday, bullish"
+    },
+    {
+      "ticker": "PTON",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Could be mother of all high tight flags if goes sideways a few more days"
+    },
+    {
+      "ticker": "SHOP",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Surfing 100-day, building channel, getting really tight"
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Building higher low but wide base, needs ~5 more days to set up"
+    },
+    {
+      "ticker": "RDFN",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Surfing 50-day nicely, could be good setup next week"
+    },
+    {
+      "ticker": "TPAN",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Setting up, building tight chart, nice setup"
+    },
+    {
+      "ticker": "GNRC",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Setting up, slow stock but setting up"
+    },
+    {
+      "ticker": "CMPH",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Setting up"
+    },
+    {
+      "ticker": "RUN",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Incredibly strong"
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Looks pretty decent, in the news a lot"
+    },
+    {
+      "ticker": "TDOC",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Strong, bounced off 50-day"
+    },
+    {
+      "ticker": "GRWG",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Needs more tightness"
+    },
+    {
+      "ticker": "SHLL",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Nice bounce off rising 50-day - magic support"
+    },
+    {
+      "ticker": "W",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "One of strongest stocks, surfing 50-day"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Dollar volume is what matters, not market cap or share volume - market cap is irrelevant",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "There are markets to be aggressive and markets to be very careful - know the difference",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Five-star setup means the best type of setup on a five-star scale",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Boredom trading is a real problem - buying setups out of boredom rather than conviction",
+      "category": "psychology",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "In a choppy market, be more selective - in bear markets you get fewer good setups and the ones you get won't have good follow-through",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Day trading messes up a lot of people for life - they have a hard time holding stocks for days or weeks after",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Volume criteria increase with your account size",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "SC stop would be 3 bucks which is less than half the ATR - well within criteria",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Stocks are always leaving clues - they're always trying to tell us something, you just have to pay attention",
+      "category": "screening",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "five_star_breakout",
+      "description": "The highest quality breakout setup - stock surfing 20-day moving average, building higher lows, barely pulled back during correction, reclaimed moving average",
+      "entry_criteria": "Stock undercuts 20-day, reclaims it, builds higher lows in tight range, stop less than half ATR from entry",
+      "exit_criteria": "Standard trailing stop with 10-day MA",
+      "keywords": [
+        "five-star",
+        "20-day",
+        "higher lows",
+        "tight",
+        "relative strength"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "breakout",
+      "metric": "dollar_volume",
+      "threshold": "dollar volume over share volume",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "breakout",
+      "metric": "adr_percent",
+      "threshold": "stop less than half ATR from entry",
+      "operator": "max",
+      "direction": "maximum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "SC",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "Bought because it barely went down during correction - undercut 20-day, reclaimed, building higher lows - stocks leave clues"
+    },
+    {
+      "ticker": "LVGO",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "Boredom trade - setup not great but stock relentlessly strong, bought as starter knowing likely to get stopped out"
+    },
+    {
+      "ticker": "MDB",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Got stopped out at 212, stock went straight up after - had takeover speculation the day after getting stopped out"
+    },
+    {
+      "ticker": "ZM",
+      "setup_type": "other",
+      "direction": "short",
+      "outcome": "stopped_out",
+      "lesson": "Shorted near end of prior stream, went down 25 bucks, covered most but stopped out rest at break even"
+    }
+  ],
+  "market_regime_notes": "SPY bounced off 100-day, QQQs making higher lows but getting rejected at 20/65 EMA on 60-min chart. Leading stocks all green even when NASDAQ is down - clear relative strength. Thinks next week will have incredible five-star setups. Worried about failed bounces into moving averages. Past two weeks have been down but up on the month from first leg down shorting.",
+  "key_quotes": [
+    "There are markets to be aggressive and there are markets to be very careful - and this is the latter",
+    "Dollar volume is what's relevant. Market cap is irrelevant. All that matters is dollar volume, not share volume but dollar volume",
+    "Day trading messes up a lot of people for life. They have a very hard time to do anything longer term",
+    "Stocks are always trying to tell us, they're always leaving clues",
+    "Five-star means it's the best type of setup on a five-star scale",
+    "Volume criteria increase with your account obviously"
+  ],
+  "video_date": "2020-09-25",
+  "video_title": "5 star setups on their way",
+  "recap_num": 198
+}

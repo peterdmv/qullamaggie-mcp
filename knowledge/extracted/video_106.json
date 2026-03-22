@@ -1,0 +1,339 @@
+{
+  "video_id": 106,
+  "youtube_url": "https://www.youtube.com/watch?v=0381XJA3DBQ",
+  "topics": [
+    "earnings frustration",
+    "long and short setups simultaneously",
+    "bankrupt stock trading",
+    "position sizing into multiple names",
+    "sector analysis",
+    "pump stocks",
+    "long-term holds vs swing trades"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "W",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Up 700% from lows in 6 weeks, classic sell-the-news potential, anticipating opening range lows, rejected at VWAP, similar to TDOC from Oct last year"
+    },
+    {
+      "ticker": "AAL",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Still short, gapping up into resistance in mid-high teens"
+    },
+    {
+      "ticker": "AFL",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Random short from yesterday, didn't get filled on cover at close, gapping above stop"
+    },
+    {
+      "ticker": "DFS",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Gapping up right into declining 50-day"
+    },
+    {
+      "ticker": "COF",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Same thing, gapping up into declining 50-day area"
+    },
+    {
+      "ticker": "PCRX",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "still_holding",
+      "notes": "Up on forward-looking event tomorrow, already raised stop"
+    },
+    {
+      "ticker": "MARK",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Homerun trade, 200K shares, thermal cameras theme, could go to $2+"
+    },
+    {
+      "ticker": "ENVI",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "win",
+      "notes": "Another homerun, bought at 98 cents, added at 1.05, 250K shares, now at 1.60, similar setup to UAVS - forward-looking event speculation"
+    },
+    {
+      "ticker": "MDB",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "loss",
+      "notes": "Looked amazing, bought, got stopped out for $22K loss"
+    },
+    {
+      "ticker": "OAS",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "loss",
+      "notes": "Tiny starter 60-min flag, thinks could go to $1.50-$2, got stopped out for $1K"
+    },
+    {
+      "ticker": "WLL",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "watching",
+      "notes": "Bankrupt oil name, 60-min chart looks great, could double or triple from these levels"
+    },
+    {
+      "ticker": "SHAK",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Long-term hold, entry at $56 with $3 risk, potential to go to $100+, biggest volume day since IPO"
+    },
+    {
+      "ticker": "SC",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Bought full position"
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Tight range, big move either way on breakout or breakdown, could go to $70 on next leg higher"
+    },
+    {
+      "ticker": "PTON",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Looks like perfect setup but has earnings tomorrow, can't buy - most frustrating thing in trading"
+    },
+    {
+      "ticker": "NCLH",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Heavy bankruptcy candidate, if loses rising 20-day want to be short"
+    },
+    {
+      "ticker": "RIG",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Oil name looks good on 60-min"
+    },
+    {
+      "ticker": "GNPX",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "Huge volume, if takes out $4.34 area could rip to $6-7"
+    },
+    {
+      "ticker": "PDD",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Intriguing hyper-growth Chinese name, had some fraud stuff"
+    },
+    {
+      "ticker": "GSX",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Citron claiming fraud, reporting 6th, Citron releasing new info on 7th - if stock doesn't go down on smoking gun, serious squeeze potential"
+    },
+    {
+      "ticker": "PA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Building huge bear flag, can't rally even when airlines/cruise lines did, could be in big trouble"
+    },
+    {
+      "ticker": "LUV",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Another airline looking really bad"
+    },
+    {
+      "ticker": "TDOC",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Referenced as example of sell-the-news short on large cap up 700% - similar to W"
+    },
+    {
+      "ticker": "DXCM",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Referenced as another example of gap up over base that becomes a short"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Never hold shorts into earnings, especially if the stock hasn't gone down - just gambling at that point",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a large cap stock is up 700% in a month and a half, that is extreme and a reason for profit-taking - sell the news setup",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The best movers are ones that go straight up without a pullback - just buy right here on the breakout",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't go crazy increasing long exposure in one single day - work into the market gradually",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When earnings are about to happen and best setups coincide with earnings dates, you must have patience and pass - the market is designed to frustrate",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When you see both long and short setups simultaneously, be very selective and cautious - hard to get conviction either way",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You only need a few good trades per year - can't catch them all",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "In the current market environment, earnings haven't mattered much with free money and low interest rates, but they will matter eventually",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Price action is always king",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Bankrupt stocks can still bounce and even double/triple - the bankruptcy is already known, not news",
+      "category": "entry",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "parabolic_short",
+      "description": "Shorting a stock that has gone up 700% after it gaps up over a base on a sell-the-news event",
+      "entry_criteria": "Large cap up 700%+ in 6 weeks, gap up, opening range lows break, rejected at VWAP",
+      "exit_criteria": "Stop above highs of day",
+      "keywords": [
+        "sell the news",
+        "parabolic",
+        "700%",
+        "opening range lows",
+        "VWAP rejection"
+      ]
+    },
+    {
+      "setup_type": "forward_looking_event",
+      "description": "Buying ahead of a catalyst event (data readout, partnership announcement) with tight setup",
+      "entry_criteria": "Tight setup late day, enormous volume, forward-looking event next day, speculation about major partnership",
+      "exit_criteria": "Sell into event no matter what, raise stops into event",
+      "keywords": [
+        "forward-looking event",
+        "catalyst",
+        "speculation",
+        "tight setup"
+      ]
+    },
+    {
+      "setup_type": "bear_flag_short",
+      "description": "Shorting a stock building a huge bear flag that can't rally even when its sector rallies",
+      "entry_criteria": "Building lower highs, can't rally with sector, below declining MAs",
+      "exit_criteria": "Cover if reclaims key levels",
+      "keywords": [
+        "bear flag",
+        "relative weakness",
+        "can't rally",
+        "declining MAs"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "parabolic_short",
+      "metric": "daily_move_percent",
+      "threshold": "700%",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "long_term_hold",
+      "metric": "dollar_volume",
+      "threshold": "biggest volume day since IPO",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "W",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "still_holding",
+      "lesson": "Large cap up 700% in 6 weeks - similar to TDOC and DXCM sell-the-news patterns. Anticipated opening range lows."
+    },
+    {
+      "ticker": "SHAK",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "Entry at $56 with $3 risk to potentially make $50+. Biggest volume since IPO. Long-term hold - the best ones go straight up without pullback."
+    },
+    {
+      "ticker": "MDB",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "$22K loss on what looked amazing. Market shook him out then went right back to highs - annoying shakeouts are part of the game."
+    },
+    {
+      "ticker": "ENVI",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Exact same scenario as UAVS - forward-looking event, tight setup late day, picture-perfect entry. Becoming a big trade close to $200K."
+    },
+    {
+      "ticker": "PTON",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "Perfect setup but earnings in 2 days prevented entry. The market frustrates by giving best setups right before earnings. Could have been half million dollar trade."
+    }
+  ],
+  "market_regime_notes": "Seeing both long and short setups simultaneously - hard to get conviction either way. More excited about short side than long side, seeing more short setups developing. Growth stocks already straight up with no great setups. After a big rally, expecting shock/chop. Many best setups coincide with earnings which prevents entry. Airlines and cruise lines look terrible as potential shorts. Overall cautious - can't get super bullish when seeing so many short setups.",
+  "key_quotes": [
+    "This is the reason why you don't hold stuff into earnings especially if you're short or if you're not already in the money - we're not in the gambling business, we're in the trading business",
+    "The stock market really is something. It really knows how to frustrate everyone.",
+    "Just as we start getting great setups after this enormous rally and I can't buy the best ones because they have earnings like the next day - just super annoying",
+    "You only need a few good ones per year - can't catch them all",
+    "Price action is always king",
+    "The best ones are the ones that go straight up without a pullback"
+  ],
+  "video_date": "2020-05-05",
+  "video_title": "Many new long and short setups forming",
+  "recap_num": 113
+}

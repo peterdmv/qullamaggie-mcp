@@ -1,0 +1,406 @@
+{
+  "video_id": 156,
+  "youtube_url": "https://www.youtube.com/watch?v=X9vP9hJY6qM",
+  "topics": [
+    "swing_trading_school",
+    "high_tide_flag_deep_dive",
+    "scanning_basics",
+    "average_true_range",
+    "position_sizing_basics",
+    "trailing_stops",
+    "10_day_moving_average",
+    "hot_sectors",
+    "setup_examples",
+    "portfolio_management",
+    "leaders_leading",
+    "pump_stocks_vs_institutional"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "MARA",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Long 150k shares from couple weeks ago, sold 50k pre-market. Sitting on a double. Bitcoin related, thinks can double from here to $5-6+"
+    },
+    {
+      "ticker": "BA",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Short since last week, keeps going lower building lower highs. Thinks goes sub 150"
+    },
+    {
+      "ticker": "TDOC",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "still_holding",
+      "notes": "Earnings entry last week, looks very good. High 200s coming"
+    },
+    {
+      "ticker": "UAL",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Short from last week, covered some Friday. If closes strong will cover"
+    },
+    {
+      "ticker": "TTD",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Friday entry, gapping higher. Five-star setup on stream. Big move, 20-day support, higher lows, range break"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Had big short Friday, covered some at close, held 2700 shares overnight. Covered for 65k loss. Showed huge relative weakness Wed-Fri"
+    },
+    {
+      "ticker": "DDOG",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Wednesday entry, gapping up nicely. Five-star setup"
+    },
+    {
+      "ticker": "W",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Monster position, selling tiny pieces. Up 900% from March lows. Surfing 10-day"
+    },
+    {
+      "ticker": "PINS",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "still_holding",
+      "notes": "Bought 30k shares late day Friday, built higher lows all day then broke out. Gapping up, sold some pre-market"
+    },
+    {
+      "ticker": "PTON",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Monday or Tuesday entry, nicely up. Keep finding support on rising 20-day"
+    },
+    {
+      "ticker": "ZM",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Bought 10k shares starter at 259. Massive breakout - 'you gotta be on these things, you gotta anticipate'. Reports early September"
+    },
+    {
+      "ticker": "WKHS",
+      "direction": "long",
+      "setup_type": "high_tide_flag",
+      "outcome": "still_holding",
+      "notes": "Bought 100k shares, wants to add 50-100k more. Big flag breakout. Took $200k loss on Thursday (two 150k share positions), now only 100k shares"
+    },
+    {
+      "ticker": "BILI",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Friday entry, capping up. Leaders leading. Pulled back to 50-day, higher lows, breakout on high volume"
+    },
+    {
+      "ticker": "KODK",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Still holding core position from earlier. Chased and overbought 12k shares, sold for penny profit. Now up 30%"
+    },
+    {
+      "ticker": "CMIA",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Pump stock. Amazon/Square/PayPal of Africa. Up 230%. Thinks could go to 20-25-30"
+    },
+    {
+      "ticker": "CAN",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Five-star setup. Chinese bitcoin miner. Hot sector, big move, 60% up, pullback to 10/20-day, sideways 2 weeks, higher lows, range break. Looks exactly like CMIA when bought"
+    },
+    {
+      "ticker": "SRNE",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Sold some Friday, using Friday lows as stop. Has active ATM"
+    },
+    {
+      "ticker": "RIOT",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "stopped_out",
+      "notes": "Stopped out 3 days later for loss. Dilution issue. May re-buy if sector gets momentum"
+    },
+    {
+      "ticker": "ADT",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Google took stake. 745M float, getting halted on a huge float stock. Unusual"
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Found support on rising 50-day, bouncing"
+    },
+    {
+      "ticker": "CRSP",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Decent setup but a bit thin"
+    },
+    {
+      "ticker": "NIO",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Hottest sector (China EVs), needs to take out $13 area. Possible 20-day rejection"
+    },
+    {
+      "ticker": "COST",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Negative example - 1.5% ADR, too slow. Will never make money trading this. Avoid."
+    },
+    {
+      "ticker": "UPS",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Negative example - ADR 2.1%, not a trading stock. Need at least 2-3x that minimum"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "The best stocks are piece of s*** stocks - half of the covid names are frauds and pump stocks, but they make the best moves. Pump stocks are retail driven, institutional quality stocks are fund driven.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Level 2 is a waste of time if you're swing trading. Intraday charts are noise. All you need is the 10, 20, and 50-day moving averages on the daily chart.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The only technical indicators you need are the 10-day, 20-day, and 50-day moving averages. You do not need anything else.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "These moving averages (10, 20, 50, 200) worked for 100 years and will probably work for another 100 years. The biggest momentum stocks obey the same MAs no matter the decade.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Strongest stocks find support on the 10-day, strong ones on the 20-day, and slower ones on the 50-day. Generally.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Sell half after 3-5 days, move stop to breakeven, then trail the rest with close below 10-day MA. This simple method can double your account year in year out.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If you master just this one setup (high tide flag) you will never have to work a day in your life.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Position sizing: less than 100k account = max 4 stocks (25% each). 100k to couple million = max 5 stocks (20% each). Bigger accounts = smaller per stock. No margin for small accounts.",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't buy a stock if it's up more on the day than its average true range. Preferably get in when up only a third or half of ATR.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Average daily range should be at least 4%, maybe 5-6%. Never trade something like Costco (1.5% ADR) or UPS (2.1% ADR). Scan for volatile stocks.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Hot sector = when several stocks in a sector are making big moves (like COVID stocks up 500-1000%+). Buy setups in hot sectors for better follow-through vs random sectors.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Leaders lead. The strongest stocks with best relative strength make the biggest moves. Focus on leaders, not laggard pieces of s*** stocks.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Use stop market orders not limit orders. If limit stop doesn't fill and stock keeps tanking, you lose a lot of money.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Have 24 stocks in portfolio, heavily on margin, plus 3 paper short positions. But for small accounts, max 4-5 positions.",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Sometimes holding a big winner is the hardest thing to do. It's incredibly hard. Using 10-day close trailing stop solves this.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "I had way too many things on my charts, removed the 65 EMA on daily. Sometimes you look at too many things and lose focus on what's important.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "No need for predictions. Doesn't matter what Fed/China/Trump says. Only care about the 10-day moving average. That's it. No rocket science.",
+      "category": "psychology",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "high_tide_flag",
+      "description": "The core swing trading setup taught in swing trading school. Big move up, stock pulls back, finds support on rising 10/20/50-day MAs, builds higher lows getting tighter, then breaks out on high volume. Examples walked through: CES, TDOC, VIR, AVLR, DDOG, LAKE, PTON, CMIA, TSLA, NVAX, WKHS, TTD, ZM, APT, SRNE, W, BILI, KODK.",
+      "entry_criteria": "Buy opening range highs when breaking out of tight consolidation. Stock must be momentum leader in hot sector. Should be up less than 1 ATR for ideal entry. Lows of the day as stop.",
+      "exit_criteria": "Sell half after 3-5 days, move stop to breakeven, trail rest with close below 10-day MA. This one rule captures huge moves (NVAX 185% move, TSLA multi-hundred percent).",
+      "keywords": [
+        "high_tide_flag",
+        "bull_flag",
+        "higher_lows",
+        "surfing_moving_averages",
+        "10_day_trailing_stop",
+        "breakout",
+        "hot_sector",
+        "momentum_leader"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "general",
+      "metric": "adr_percent",
+      "threshold": "4%",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "general",
+      "metric": "adr_percent",
+      "threshold": "5-6%",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "entry_timing",
+      "metric": "daily_move_percent",
+      "threshold": "should be less than 1 ATR intraday for ideal entry, preferably only 1/3 to 1/2 of ATR",
+      "operator": "max",
+      "direction": "maximum"
+    },
+    {
+      "setup_type": "position_sizing_small",
+      "metric": "max_positions",
+      "threshold": "4",
+      "operator": "max",
+      "direction": "maximum"
+    },
+    {
+      "setup_type": "position_sizing_medium",
+      "metric": "max_positions",
+      "threshold": "5",
+      "operator": "max",
+      "direction": "maximum"
+    },
+    {
+      "setup_type": "position_sizing_small",
+      "metric": "max_position_pct",
+      "threshold": "25%",
+      "operator": "max",
+      "direction": "maximum"
+    },
+    {
+      "setup_type": "position_sizing_medium",
+      "metric": "max_position_pct",
+      "threshold": "20%",
+      "operator": "max",
+      "direction": "maximum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "CAN",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "Five-star setup in hot sector. Up 60%, pullback to 10/20-day, sideways 2 weeks, higher lows, range break. But stock already up more than 1 ATR - would wait for pullback. Looks exactly like CMIA when bought."
+    },
+    {
+      "ticker": "NVAX",
+      "setup_type": "high_tide_flag",
+      "direction": "long",
+      "outcome": "partial",
+      "lesson": "Sold at +70% instead of using 10-day trailing stop. Stock doubled after selling. Close below 10-day trailing stop would have caught 185% move. Hardest thing is holding big winners."
+    },
+    {
+      "ticker": "TSLA",
+      "setup_type": "high_tide_flag",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Perfect example of trailing with 10-day MA. Stock gapped down but reclaimed, closed above 10-day. Wouldn't have gotten stopped out until much later. Caught 185% of the move."
+    },
+    {
+      "ticker": "ZM",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "Gotta anticipate breakouts and buy as they happen. Can't look at them the day after. The prepared trader wins. Bought 10k shares at 259."
+    },
+    {
+      "ticker": "WKHS",
+      "setup_type": "high_tide_flag",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "Took $200k loss on two prior attempts (150k shares each). Now in with 100k shares. In choppy market, same perfect setup can fail multiple times before working."
+    },
+    {
+      "ticker": "W",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Up 900% from March lows. Showed incredible relative strength during market weakness. Bought opening range highs, selling tiny pieces daily. Leaders lead."
+    }
+  ],
+  "market_regime_notes": "Strong market day. Growth stocks breaking out one by one. Leaders leading - strongest stocks making biggest moves. China names very strong (PDD, BABA, JD, BILI). Nasdaq in high tide flag pattern itself. Airlines still weak. Heavily invested: $19M+ long, several million short. Cruise lines gapping down. Hot sectors: software/internet, China stocks, crypto/bitcoin, EVs, COVID vaccine names, semiconductors.",
+  "key_quotes": [
+    "If you master just this one setup you will never have to work a day in your life. You're going to be your own boss.",
+    "The only technical indicators you need are the 10-day, 20-day, and 50-day moving averages. You do not need anything else. You don't even need to look at intraday charts.",
+    "There is no reason why you can't double your account year in year out with just this one simple trading method.",
+    "The best stocks are piece of s*** stocks. Half of the COVID names are frauds. But they make the best moves.",
+    "Level 2 is a waste of time for swing trading. Intraday charts are all noise.",
+    "Leaders lead. Focus on the strongest stocks, those are the ones making the biggest moves.",
+    "Sell half after 3-5 days, move stop to breakeven, trail with close below 10-day MA. No predictions needed. Doesn't matter what Fed or China does.",
+    "Position sizing: less than 100k = max 4 stocks. 100k to couple million = max 5 stocks. Don't use margin with small accounts.",
+    "Don't buy a stock if it's up more on the day than its average true range. Preferably get in when up only a third or half of ATR.",
+    "Average daily range should be at least 4-5-6%. Never trade something like Costco at 1.5% ADR.",
+    "These moving averages worked for 100 years and will probably work for another 100 years.",
+    "Sometimes holding a big winner is the hardest thing to do. It's just unbelievably hard."
+  ],
+  "video_date": "2020-08-03",
+  "video_title": "Swing trading school -last 40 minutes",
+  "recap_num": 167
+}

@@ -1,0 +1,153 @@
+{
+  "video_id": 340,
+  "youtube_url": "https://www.youtube.com/watch?v=4KUie6VALR4&t=5873s",
+  "topics": [
+    "live trading session",
+    "ETF focus",
+    "energy sector",
+    "airline ETF",
+    "high-tide flag setups"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "ALB",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Looks like it wants to double on weekly"
+    },
+    {
+      "ticker": "OXY",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Looks great"
+    },
+    {
+      "ticker": "JETS",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Airline ETF breaking out pre-market"
+    },
+    {
+      "ticker": "ERX",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Triple oil ETF, focusing on because higher ADR than XOP/XLE"
+    },
+    {
+      "ticker": "OIH",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Oil ETF with higher ADR than XOP/XLE"
+    },
+    {
+      "ticker": "TIGR",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "Perking higher, possibly had earnings, could go back to 35-40"
+    },
+    {
+      "ticker": "AMC",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Strong meme stock"
+    },
+    {
+      "ticker": "GME",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "If breaks 189 area on weekly, huge move potential"
+    },
+    {
+      "ticker": "IWM",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Wanting to come out of range"
+    },
+    {
+      "ticker": "TNA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Finally starting to move"
+    },
+    {
+      "ticker": "HAAW",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Recent IPO, high-tide flag, super explosive growth - great setup"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Within a sector ETF group, choose the one with the highest ADR for biggest moves (ERX/OIH over XOP/XLE)",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "ETF focus is due to account size - with smaller account would focus on individual stocks, not ETFs",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "High-tide flag on recent IPO with explosive growth - one of the best setups available",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "New edge or setup discovered once or twice a year - when discovered it's amazing like finding gold",
+      "category": "psychology",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "flag_pattern",
+      "description": "High-tide flag on recent explosive IPO - stock makes big move on earnings/news, then consolidates tightly",
+      "entry_criteria": "Recent IPO with explosive growth metrics makes big first move then forms tight flag",
+      "exit_criteria": "Trail with 20-day moving average",
+      "keywords": [
+        "recent IPO",
+        "high-tide flag",
+        "explosive growth",
+        "tight consolidation"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "flag_pattern",
+      "metric": "adr_percent",
+      "threshold": "choose highest ADR ETF in sector",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "HAAW",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "Recent IPO, high-tide flag, super explosive growth - this is the type of setup that can give enormous moves; holy that was a nice one"
+    }
+  ],
+  "market_regime_notes": "Oils/commodities weak while tech/semiconductors strong. Rotation happening. Many things triggering. AMC/GME meme stocks back in play. TNA/Russell finally starting to move.",
+  "key_quotes": [
+    "A few times per year you're gonna find something like a new type of edge that's gonna take your trading to the next level",
+    "Within sector ETFs choose the one with the higher ADR - they're gonna make bigger moves",
+    "With smaller account I wouldn't be doing ETFs - I would be focusing on other stocks"
+  ],
+  "video_date": "2021-05-25",
+  "video_title": "Big moves potentially starting in a few places",
+  "recap_num": 350
+}

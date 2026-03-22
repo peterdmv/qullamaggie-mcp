@@ -1,0 +1,229 @@
+{
+  "video_id": 97,
+  "youtube_url": "https://www.youtube.com/watch?v=TcLLotmFsig",
+  "topics": [
+    "short_selling",
+    "bear_flags",
+    "relative_weakness",
+    "portfolio_management",
+    "cruise_lines",
+    "airlines",
+    "gold_miners",
+    "opening_range_lows",
+    "60_minute_chart"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "SPY",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Right below rising 10-day. Watching for further breakdown."
+    },
+    {
+      "ticker": "SPXL",
+      "direction": "short",
+      "setup_type": "opening_range_breakdown",
+      "outcome": "still_holding",
+      "notes": "Shorted via triple ETF. Weaker than TQQ. Added on opening range lows breakdown."
+    },
+    {
+      "ticker": "TQQ",
+      "direction": "short",
+      "setup_type": "opening_range_breakdown",
+      "outcome": "still_holding",
+      "notes": "Shorted. Still holding but QQQ above rising 10-day. Covered half accidentally via fat-finger market order. Sized down when TQQ took out highs."
+    },
+    {
+      "ticker": "SHOP",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Showing relative weakness vs QQQ. Up 100% in two weeks. Previously covered 60% and added back. Watching for break below VWAP. Got rejected at VWAP multiple times."
+    },
+    {
+      "ticker": "XL",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Long from a few days ago, close was weak. May get stopped out. Has blog post on why it could be a hold for 3-6 months."
+    },
+    {
+      "ticker": "NCLH",
+      "direction": "watching",
+      "setup_type": "bear_flag",
+      "outcome": "unknown",
+      "notes": "Weakest of the cruise lines. Bear flag building for past few weeks. Hit piece by Citron. Preferred short among cruise lines."
+    },
+    {
+      "ticker": "DAL",
+      "direction": "short",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Had tight 20-cent range for hours. Shorted but it ground higher and stopped him out."
+    },
+    {
+      "ticker": "W",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Still showing relative strength. Holding trend lines and moving averages. Passed on it for now."
+    },
+    {
+      "ticker": "NUGT",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Gold miners. GDX breaking out of 7-8 year range. Bought more. Triple ETF of gold miners. Up 12% on day, 16-20% overall."
+    },
+    {
+      "ticker": "GDX",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Multi-year 7-8 year range breakout. Could go to 40. First time gold miners are participating in the gold run."
+    },
+    {
+      "ticker": "CCL",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Saudi took 8.2% stake. Raised money. Could go up 50% with no resistance. Willing to buy if it sets up."
+    },
+    {
+      "ticker": "AAL",
+      "direction": "watching",
+      "setup_type": "bear_flag",
+      "outcome": "unknown",
+      "notes": "Starting to break down. Airlines generally weak."
+    },
+    {
+      "ticker": "BA",
+      "direction": "watching",
+      "setup_type": "bear_flag",
+      "outcome": "unknown",
+      "notes": "Weak, in a big bear flag."
+    },
+    {
+      "ticker": "LUV",
+      "direction": "watching",
+      "setup_type": "bear_flag",
+      "outcome": "unknown",
+      "notes": "Bear flagging for months, super weak."
+    },
+    {
+      "ticker": "LVGO",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Gapping higher. Still long."
+    },
+    {
+      "ticker": "PDD",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Chinese stock on its own planet. Chinese stocks are the only strong ones on scans."
+    },
+    {
+      "ticker": "APT",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Faded just like yesterday. Small loss."
+    },
+    {
+      "ticker": "TLRY",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Short looks good but doesn't trust breakouts currently."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "When markets are technically pulling back, don't want to risk anything on weak longs - tighten stops",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For individual stock shorts, prefer mid or late day entries on tight ranges rather than chasing early",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "To hold shorts overnight, stocks need to close really really weak - have a big fade and then close weak",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When bear flags across many sectors fail to break down and start morphing into bull flags, it signals potential bullish environment change",
+      "category": "market_regime",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "When shorting indices, choose the weakest one (Russell weakest, then S&P, then Nasdaq)",
+      "category": "entry",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Gold miners participating after gold has already been running is a significant signal for the sector",
+      "category": "screening",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "bear_flag",
+      "description": "Stocks that have been unable to rally when the market rallies, building lower highs in tight ranges over weeks. Best visible on 60-minute chart.",
+      "entry_criteria": "Break below the flag/range on the 60-minute chart, ideally mid to late day on a tight range",
+      "exit_criteria": "If stock closes strong or reclaims key levels, exit. Hold overnight only if it closes very weak.",
+      "keywords": [
+        "bear_flag",
+        "lower_highs",
+        "tight_range",
+        "60_minute",
+        "relative_weakness"
+      ]
+    },
+    {
+      "setup_type": "breakout",
+      "description": "Multi-year range breakout in gold miners (GDX) breaking 7-8 year range. Could signal massive move.",
+      "entry_criteria": "Buy the breakout of multi-year range, use leveraged ETF (NUGT) for more volatility",
+      "exit_criteria": "Trail stop as position moves in favor",
+      "keywords": [
+        "multi_year_breakout",
+        "gold_miners",
+        "GDX",
+        "NUGT",
+        "range_breakout"
+      ]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "DAL",
+      "setup_type": "bear_flag",
+      "direction": "short",
+      "outcome": "stopped_out",
+      "lesson": "Even with a tight range for hours, if the stock grinds higher instead of breaking down, accept the stop loss. Don't hold shorts overnight unless they close very weak."
+    },
+    {
+      "ticker": "NUGT",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "When a sector ETF (GDX) breaks a multi-year range, use the leveraged version for more upside. Sell a tiny amount into strength to lock in profits while keeping most for bigger move."
+    }
+  ],
+  "market_regime_notes": "SPY right below rising 10-day. QQQ still above. Market showing mixed signals. Bear flags in cruise lines and airlines but not breaking down. Lots of relative strength in Chinese stocks and gold miners. When you have stocks that can't rally when the market rallies, if market stalls or goes lower, those names will get crushed.",
+  "key_quotes": [
+    "If you have a bunch of stocks that haven't been able to rally when the market rallies, you know what happens if the market stalls or god forbid even starts going lower - they're gonna go lower because the selling pressure is there.",
+    "For me to hold them overnight they need to close really really weak - have a big fade and then close weak.",
+    "No matter what way it breaks I think it's gonna be a good trade eventually."
+  ],
+  "video_date": "2020-04-21",
+  "video_title": "I’M BACK BABY! Finally a huge day after 3 weeks of frustration",
+  "recap_num": 104
+}

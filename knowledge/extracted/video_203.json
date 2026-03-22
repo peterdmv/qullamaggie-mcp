@@ -1,0 +1,302 @@
+{
+  "video_id": 203,
+  "youtube_url": "https://www.youtube.com/watch?v=4jBFYGMGOH0&t=17s",
+  "topics": [
+    "live trading session",
+    "base building phase",
+    "indices flagging",
+    "patience in waiting for setups",
+    "solar stocks extended",
+    "gold and silver setups",
+    "pen loss lesson",
+    "waiting is part of trading",
+    "zoom as potential short candidate",
+    "sizing down weak positions"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "PEN",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "took 88k loss; should have had hard stop; sold a dollar lower than should have; frustrating"
+    },
+    {
+      "ticker": "ZM",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "trailing with 10 day; watching as potential short in few days if starts speeding up to 700"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "earnings coming Wednesday; very tight setup right now; relentlessly building higher lows"
+    },
+    {
+      "ticker": "SCDG",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "solar; stopped out; want it to go sideways 3-5 days to tighten before re-buying"
+    },
+    {
+      "ticker": "SBWR",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "solar; stopped out"
+    },
+    {
+      "ticker": "GRWG",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "holding up nicely; tight again; potential setup"
+    },
+    {
+      "ticker": "CRVNA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "carvana; setting up; nice flag"
+    },
+    {
+      "ticker": "JKS",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "solar; incredibly strong; can't dip; institutional buying visible on 60-min chart"
+    },
+    {
+      "ticker": "DKNG",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "down 30%; on 50 day support; absolutely not a good short setup here"
+    },
+    {
+      "ticker": "W",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "looks good; maybe four stars; bouncing off 20 day; taking out tight range"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "still_holding",
+      "notes": "still in it"
+    },
+    {
+      "ticker": "BYON",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "beyond meat; sized down a little Friday as closed below 10 day; went from 120 to 197 in 3 weeks; trailing with 20 day"
+    },
+    {
+      "ticker": "SC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "trailing well; still intact after sell-off"
+    },
+    {
+      "ticker": "OSTK",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "breaking down now; should have sold Thursday or Friday when closed below 10 day"
+    },
+    {
+      "ticker": "XPEV",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "stopped_out",
+      "notes": "stopped out; EV trade not holding well"
+    },
+    {
+      "ticker": "PTT",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "stopped out"
+    },
+    {
+      "ticker": "NUGT",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "3x gold miner ETF; gold looks great; could double if gold breaks out of range"
+    },
+    {
+      "ticker": "JNUG",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "3x junior gold miner ETF; alerts set; gold flagging"
+    },
+    {
+      "ticker": "CSIQ",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "solar setting up later this week"
+    },
+    {
+      "ticker": "TAN",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "solar ETF; hope it goes sideways another 5-10 days before breakout"
+    },
+    {
+      "ticker": "EMPH",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "solar; want it to go sideways 3-5 days"
+    },
+    {
+      "ticker": "SILO",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "setting up again very similar to earlier setup; trailing 20 day"
+    },
+    {
+      "ticker": "KXIM",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "hope goes to 6-7 today"
+    },
+    {
+      "ticker": "HURTS",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "mentioned as potential short opportunity if extends to 6-7"
+    },
+    {
+      "ticker": "WFR",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Wayfare; setting up really nicely; not volatile"
+    },
+    {
+      "ticker": "FROG",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "JFrog recent IPO; setting up; thin though"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "When indices are flagging, most individual stocks will also be flagging; patience - wait for the breakout",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Waiting is a big part of trading; winners are made by those with the best ability to wait; losers are made by those who feel they need to do something all the time",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Sell the weak positions that stop you out; keep the strong ones that are building higher lows",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If a stock closes below the 10 day: sell it (use as trailing stop trigger); OSTK example shows what happens if you don't",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For solar stocks or any sector in consolidation: want 3-5 days of sideways to tighten before re-entering",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "A stock down 30% from highs sitting on 50-day support is NOT a short setup; need lower highs, failed VWAP, etc.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If you lose on a trade in hindsight you should have had a hard stop; discipline requires hard stops not mental stops",
+      "category": "risk_management",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "After many stops and losing days: size down to solid core positions; water the flowers and pull the weeds; wait for better setups",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Trimming/sizing down: sell the ones that have been on longest, are most extended, or showing relative weakness",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "In base-building phase after a run: indices going sideways creates many stocks going sideways; later when indices break out you will get many setups simultaneously",
+      "category": "market_regime",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "flag_pattern",
+      "description": "In base-building market phase: indices flagging = stocks flagging. Patient waiting for flags to tighten up over 5-10 days. Many setups will appear simultaneously when indices break out.",
+      "entry_criteria": "When index breaks out of its flag, many individual stock flags will also break out; buy at opening range highs",
+      "exit_criteria": "Trail with 10 or 20 day depending on ADR",
+      "keywords": [
+        "flag",
+        "base building",
+        "patience",
+        "indices flagging",
+        "tightness"
+      ]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "PEN",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Took 88k loss; irresponsible in that should have had hard stop not mental stop; sold dollar lower than stop; discipline requires hard stops"
+    },
+    {
+      "ticker": "JKS",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Incredibly strong stock; literally cannot dip; building higher lows on 60-min - this is what institutional demand looks like"
+    },
+    {
+      "ticker": "OSTK",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Should have sold Thursday/Friday when closed below 10 day; delayed selling and now losing more; always follow sell rules on first close below stop"
+    }
+  ],
+  "market_regime_notes": "Base building phase; markets going sideways after run. Many stocks consolidating and building flags. Indices in flags which means many setups will appear when they break out. Sold several weak positions (XPEV, PTT, SBWR, SCDG). Gold and silver sector starting to set up. Solar consolidating - need 5-10 more days. Portfolio sizing down to strongest names only.",
+  "key_quotes": [
+    "The waiting - that's where the winners are made; those who win at this game are the ones who have the best ability to wait",
+    "When indices are flagging you will naturally get a lot of stocks flagging too",
+    "I still have a solid portfolio - I sized down and sold the weakest ones; keep the strongest ones - water the flowers and pull the weeds",
+    "JKS - look at this thing - literally it cannot dip - it's impossible; this is what buying looks like",
+    "A stock down 30% sitting on the 50-day is absolutely not a short setup - never short something just because it came down a lot"
+  ],
+  "video_date": "2020-10-19",
+  "video_title": "Solar stocks still the strongest",
+  "recap_num": 213
+}

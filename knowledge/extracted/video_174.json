@@ -1,0 +1,399 @@
+{
+  "video_id": 174,
+  "youtube_url": "https://www.youtube.com/watch?v=QyFTLOZ-4zs",
+  "topics": [
+    "tesla_short",
+    "stock_split",
+    "position_management",
+    "market_euphoria",
+    "win_rate_discussion",
+    "risk_reward",
+    "day_trading_vs_swing",
+    "leverage_management",
+    "parabolic_markets"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "TSLA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "stopped_out",
+      "notes": "Shorted pre-market after split announcement. 3500 shares avg 510. Added 7000 more shares to 14000 total. Short signals: lost VWAP, building lower highs on chart with pre-market data, rejected 65 EMA. Got stopped out. Lost 350k on prior short from Friday. Up 450% from March lows as mega cap."
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Was long from 305 (third size), felt like chasing. Strongest stocks feel like chasing then go straight up. Sold longs in 440s. Also bought 2013 previously."
+    },
+    {
+      "ticker": "ATM",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Watching for potential short, standard rules opening range lows and 60-min range breaks"
+    },
+    {
+      "ticker": "PDD",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Bought 2.9M position, 31k shares avg 91. Early on it. Straight up but fading intraday. China stocks acting really well. Undercut rising 50 day, made higher low, reclaimed."
+    },
+    {
+      "ticker": "LVGO",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Top momentum stock surfing 20 day. $2M position. Not a 5-star setup, would prefer more sideways and tightness. Top momentum stocks surfing 20 day may go parabolic."
+    },
+    {
+      "ticker": "TDOC",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Good setup, same trade as LVGO since TDOC is buying LVGO"
+    },
+    {
+      "ticker": "ZS",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Bought at 88.46, had 3 dollar risk. Now up 70 dollars - 20+ times initial risk. Example of why swing trading with low win rate works."
+    },
+    {
+      "ticker": "SQ",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Breaking out today, top momentum stock surfing 20 day. Should have done this instead of other picks."
+    },
+    {
+      "ticker": "CS",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Going straight up. Trailing stop hard, up 75% from entry."
+    },
+    {
+      "ticker": "JD",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "New all-time highs. Fund sold on earnings day, stock now up 30% since. Nobody knows anything, follow price action."
+    },
+    {
+      "ticker": "OSTK",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Watching for add spots. Starting to show backside."
+    },
+    {
+      "ticker": "NVX",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Short from 1-2 weeks ago"
+    },
+    {
+      "ticker": "UVXY",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Bought 75k shares. VXX rising while market rises = danger sign."
+    },
+    {
+      "ticker": "FTCH",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Top momentum stock surfing 20 day for months. Looks good."
+    },
+    {
+      "ticker": "FUTU",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "In watch list, prefers 1-2 more days sideways for MAs to pinch"
+    },
+    {
+      "ticker": "VIX",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Breaking out, so many breakouts but fully invested"
+    },
+    {
+      "ticker": "BLDP",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Took 24k loss"
+    },
+    {
+      "ticker": "LABU",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Bought after seeing XBI/IBB ETF breakouts. Took 76k loss."
+    },
+    {
+      "ticker": "AMD",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Bought at 82, bounced off 20 day, took out 60-min range. Maybe 3.5-4 star setup. If made less than 1M, no need for intraday charts."
+    },
+    {
+      "ticker": "ZM",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Up 43% in a day. If keeps going another couple days could be insane shorting opportunity. Too late to get long."
+    },
+    {
+      "ticker": "ROKU",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Should have bought last week on upgrade/breakout. Shopping chart is the problem."
+    },
+    {
+      "ticker": "BBBY",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Pretty decent setup, flagging and breaking out. A little late."
+    },
+    {
+      "ticker": "FNGU",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Stalking for potential short once pullback comes. Needs to go parabolic first."
+    },
+    {
+      "ticker": "TQQ",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Stalking for short, needs specific entry points. Sharp pullback coming, question is when."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "If you haven't made money going long, you have no business shorting. Tesla could go to 1000 tomorrow.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Win rate of 25% is fine for swing trading. Can potentially make money with even 10% win rate. Day trading needs 40-50%+ win rate.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Swing/position trading allows 1:10, 1:20, 1:50 risk reward which is impossible in day trading - that's why lower win rate works",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If you need a 70-80% win rate to make money, your edge is bad. Big edge = low win rate with huge risk/reward.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The longer your time frames, the lower your win rate can be",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Never more than 15-25% of account in any single stock or ETF",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Account risk on most trades around 0.25-2.5% of account, rarely risk more than 1%",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For Tesla short signal: lost VWAP on chart with pre-market data, building lower highs, rejected off 65 EMA",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If you're going to use leverage, do it smartly - build positions over multi-month market runs. Some positions held for months then add new ones.",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Almost never buy pullbacks - if a good breakout is pulling back to your entry, you probably don't want it. Best breakouts don't give you a chance to get back in.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "New traders building bad habits in euphoric markets - everything going up doesn't mean stocks never go down. Market pullback will wipe them out.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If you've made less than one million, you shouldn't be looking at intraday charts for the breakout method. Just use daily charts.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Exponential vs non-exponential moving averages doesn't really matter",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "No one should have less than 10 million dollar cutoff in their scans",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "It's better to short after some weakness than try to anticipate the top",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "To make tens of millions with a small account: double your account, double your size. That's how you make parabolic returns. Don't take money out.",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Everything needs to be process-based. All longs and shorts need very specific levels for both entries and exits.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Sell down to sleeping point - shouldn't be too uncomfortable with position size overnight",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You buy when stocks trigger, doesn't matter what time of day. But mostly stocks trigger the first couple of hours.",
+      "category": "entry",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "parabolic_short",
+      "description": "Using VWAP and pre-market data to identify short entries on extended momentum stocks",
+      "entry_criteria": "Stock loses VWAP on chart including pre-market data, builds lower highs, rejected off key EMA (e.g. 65 EMA). Opening range lows and 60-min range breaks as triggers.",
+      "exit_criteria": "Hard stops. Cover slowly in tranches on the way down.",
+      "keywords": [
+        "vwap",
+        "pre_market_data",
+        "lower_highs",
+        "65_ema",
+        "opening_range_lows"
+      ]
+    },
+    {
+      "setup_type": "breakout",
+      "description": "Top momentum stocks surfing 20-day MA looking to go parabolic",
+      "entry_criteria": "Stock is top momentum leader, surfing 20 day MA for months, gets sideways and tight, breaks out",
+      "exit_criteria": "Trail with 10 day MA, sell third/half on day 3-5",
+      "keywords": [
+        "surfing_20day",
+        "momentum_leader",
+        "parabolic_potential"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "screening",
+      "metric": "dollar_volume",
+      "threshold": "10000000",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "position_sizing",
+      "metric": "market_cap",
+      "threshold": "15",
+      "operator": "max",
+      "direction": "maximum"
+    },
+    {
+      "setup_type": "risk_management",
+      "metric": "daily_move_percent",
+      "threshold": "1",
+      "operator": "max",
+      "direction": "maximum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "TSLA",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "stopped_out",
+      "lesson": "Short signals: VWAP loss, lower highs on pre-market chart, 65 EMA rejection. Got stopped out. Previously lost 350k shorting Friday-Monday. Shows difficulty of top-picking even with signals."
+    },
+    {
+      "ticker": "TSLA",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Went long at 305, third size because felt like chasing. Best stocks feel like chasing and then go straight up. Don't let them go without you - if you don't take the entry they're not gonna let you in."
+    },
+    {
+      "ticker": "ZS",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Bought at 88.46 with $3 risk, now up $70 = 20+ times risk. This is why 25% win rate works in swing trading. Day trading can't produce this risk/reward."
+    },
+    {
+      "ticker": "JD",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Fund sold on earnings day at open, stock now up 30%. Nobody knows anything - follow price action. Those fund managers should get fired."
+    },
+    {
+      "ticker": "PDD",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "Undercut 50 day, made higher low, reclaimed, started building higher lows of 50-day. Exactly what you want to see. Was really early at avg 91."
+    },
+    {
+      "ticker": "LABU",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Bought on XBI/IBB breakout sympathy. Took 76k loss. Sometimes sector ETF breakouts don't work."
+    },
+    {
+      "ticker": "LVGO",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "Not a 5-star setup - would prefer more sideways and tightness. But top momentum stocks surfing 20 day may go parabolic. Sometimes you take imperfect setups in strong markets."
+    }
+  ],
+  "market_regime_notes": "Best swing trading market since late 90s but getting very dangerous. Select leaders going parabolic (ZOOM, TSLA, AAPL, SQ). Nasdaq 100 could go to 350 without pullback but very vulnerable. Market straight up since March lows. New traders building terrible habits - everything going up making people think stocks never go down. 10-15% pullback getting close. VXX/UVXY perking while market rises = danger sign. Could go heavily short if action turns. A lot of people will get wiped out when pullback comes.",
+  "key_quotes": [
+    "If you haven't made money going long, you have no business shorting.",
+    "I bet you can make money with a 10% win rate. The longer your time frames, the lower your win rate can be.",
+    "If you need a 70-80% win rate to make money, your edge is bad.",
+    "Almost never buy pullbacks. If a good breakout is pulling back to your entry, you probably don't want it. The best ones don't give you a chance to get back in.",
+    "Everything needs to be process-based. All my longs and shorts have very specific levels for both entries and exits.",
+    "A lot of people believe stocks never go down. Then we get a market pullback and all these people gonna get wiped out because they've been building bad habits.",
+    "To make parabolic returns: double your account, double your size. Don't take money out.",
+    "Sell down to sleeping point - you shouldn't be too uncomfortable.",
+    "It's better to short after some weakness than try to anticipate the top.",
+    "Nobody knows anything. All you can do is follow the price action. Obviously you should be aware of the news but price action is the most important thing.",
+    "If you've made less than one million you shouldn't be looking at intraday charts. All you need is a daily chart."
+  ],
+  "video_date": "2020-09-01",
+  "video_title": "How far will the market go without a pullback",
+  "recap_num": 184
+}

@@ -1,0 +1,197 @@
+{
+  "video_id": 75,
+  "youtube_url": "https://www.youtube.com/watch?v=TDBSryudRno",
+  "topics": [
+    "gap reversals frustration",
+    "no-edge market days",
+    "CODX short management",
+    "market scanning tools",
+    "pre-market scanning limitations",
+    "scalping vs swing trading",
+    "INO halt volatility",
+    "energy sector bottoming",
+    "TSLA setup analysis",
+    "patience in trading"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "DWT",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Took a loss. Closed at highs then big gap down. Frustrating reversal."
+    },
+    {
+      "ticker": "TVIX",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Held 2000 shares short overnight. Super frustrating - had 16-17K shares intraday yesterday. Shorted some pre-market but likely to get stopped out."
+    },
+    {
+      "ticker": "CODX",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Still has 30K shares from Friday. Broke below rising 20-day. Playing out like SPCE breakdown - down 30% from range break. Target $5."
+    },
+    {
+      "ticker": "INO",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Made about $500K long side and $400K short side in 5-6 sessions. Incredible trade. Down 38% from highs in 15 minutes. Halted 3 times in one day."
+    },
+    {
+      "ticker": "AYTU",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Up 300% and halted. 4th halt of the day. Impossible to trade with constant halts."
+    },
+    {
+      "ticker": "IBIO",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Wanted to short - clean breakdown setup with room back to $1. Couldn't get borrows (only 11K shares)."
+    },
+    {
+      "ticker": "SPY",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Could go any way. Gapped up above yesterday's highs. Could go down to 275 or up to 295."
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "In no-man's land. Short below 605-608 area - air pocket between 605 and 500. If takes out 500, target 400. A lot of downside but needs a few more days."
+    },
+    {
+      "ticker": "APT",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Covered. Was very afraid of gap down but instead gapped up."
+    },
+    {
+      "ticker": "OPK",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Down a lot. Coronavirus name fading."
+    },
+    {
+      "ticker": "PDD",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Trying to come out of range. Has earnings tomorrow."
+    },
+    {
+      "ticker": "NMAX",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Flagging. If goes sideways one more day, builds higher low and tight day, could be bullish setup."
+    },
+    {
+      "ticker": "USO",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Energy sector potential bottom. Fairly good chance yesterday was bottom. Play with risk to yesterday's lows but needs more ranges."
+    },
+    {
+      "ticker": "ERX",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Up 11% but leverage issues. Up less on day than non-leveraged ETF - bad sign."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Scalping is a waste of time. Focus on swinging and position trading.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Every day is not created equal in the markets. After insane periods, wait for things to settle. Don't do anything stupid out of boredom.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When triple leveraged ETFs are up less on the day than their non-leveraged counterparts, that's not great - bad sign for the sector.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For a market bottom in a sector, need to see ranges build over a few more days before getting involved.",
+      "category": "market_regime",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "When a stock can't be borrowed for shorting, it's not worth forcing with tiny size.",
+      "category": "position_sizing",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Prefer US markets over emerging markets (like Brazil) for trading - US in much stronger position, still in uptrend.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "other",
+      "description": "Range break to downside after holding in range for over a week (CODX comparison to SPCE)",
+      "entry_criteria": "Stock builds range for a week+, then breaks down below range support",
+      "exit_criteria": "Cover into flushes. SPCE went down 40% in 2 sessions after range break. Target similar for CODX.",
+      "keywords": [
+        "range break",
+        "breakdown",
+        "short",
+        "consolidation"
+      ]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "INO",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Down 38% from highs in 15 minutes. Insane ranges. Made ~$900K total (long + short) in 5-6 sessions on one stock."
+    },
+    {
+      "ticker": "CODX",
+      "setup_type": "other",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Range break to downside played out like SPCE. Down 30% from range break. Hard trade - took profits then gave back profits multiple times before finally nailing it."
+    },
+    {
+      "ticker": "IBIO",
+      "setup_type": "other",
+      "direction": "short",
+      "outcome": "unknown",
+      "lesson": "Clean breakdown setup with room to $1 but couldn't get borrows. Only 11K shares available - not worth it for his size."
+    }
+  ],
+  "market_regime_notes": "First day in 2.5 weeks with no exciting opportunities. Gapped up reversing previous day's lows close. Middle of nowhere - SPY could go up or down 10 points equally. No edge. Corona names generally lower or fading gaps. Oil gapping up. Energy sector possibly bottoming but needs more time. Market Chameleon discovered as backup pre-market scanning resource.",
+  "key_quotes": [
+    "Scalping is a waste of time. I'm mostly swinging and position trading.",
+    "After two and a half weeks of insanity and literally three to five really good opportunities every day, now is the time to wait for things to settle.",
+    "Don't do anything stupid out of boredom.",
+    "These things are so violent. INO went down 38% in 15 minutes of trading. Incredible. Absolutely incredible.",
+    "I've never seen this many halts in my life as I've seen the past two weeks."
+  ],
+  "video_date": "2020-03-10",
+  "video_title": "$TVIX still has 50% of downside",
+  "recap_num": 82
+}

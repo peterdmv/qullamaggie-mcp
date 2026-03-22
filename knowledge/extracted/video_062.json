@@ -1,0 +1,291 @@
+{
+  "video_id": 62,
+  "youtube_url": "https://www.youtube.com/watch?v=AG226y4hi1E",
+  "topics": [
+    "massive portfolio gap ups",
+    "risk management using 10-day moving average",
+    "selling into strength",
+    "Tesla long swing",
+    "SPCE short trade",
+    "Ethereum premium trading",
+    "ENPH earnings reaction",
+    "strongest momentum market ever",
+    "opening range breakout entries",
+    "AMD regret from selling too early"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "TSLA",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Long since yesterday at 854-855, 1000 shares. Got stopped out but re-added late day on higher lows pattern. Added more today. Thinks could go to 1000-1200+. Up close to six figures on tiny position."
+    },
+    {
+      "ticker": "FCEL",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Gapping up. Sold 5-10% into strength. Part of fuel cell portfolio."
+    },
+    {
+      "ticker": "BLDP",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Gapping up. Sold 5-10% pre-market."
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Sold 5-10%. Near lows of day while FCEL and BLDP at highs - interesting divergence within sector."
+    },
+    {
+      "ticker": "PALL",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Sold 5-10% pre-market."
+    },
+    {
+      "ticker": "LK",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Sold some pre-market. Later went green on the day."
+    },
+    {
+      "ticker": "ZM",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Sold some. Near all-time highs."
+    },
+    {
+      "ticker": "ETHE",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Bought at $102-103. Ethereum ETF/trust trades at incredible premium to underlying. Has momentum. Short-term premium doesn't matter."
+    },
+    {
+      "ticker": "ENPH",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "Favorite stock from last year but missed recent run. Up 50% in 3 months. Amazing report. Thinks needs pullback for 1-2 months. Holy shit buying frenzy - thinks going to 300 or 100 in next few weeks."
+    },
+    {
+      "ticker": "SPCE",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Took loss on starter, reshorted later. Made back loss and then some - about $30K profit. Had 40K shares located, only shorted 10K both times. Covered before close."
+    },
+    {
+      "ticker": "LABU",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "loss",
+      "notes": "Triple biotech ETF. Bought with white stop at 57.50. Faded from entry."
+    },
+    {
+      "ticker": "NIO",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Stalking for breakout. Could go to $5-6-7. Building powerful flag pattern - up 365% then pulled back 37%, sideways for month and half with higher lows. Risk 10 cents to make $1-2."
+    },
+    {
+      "ticker": "SCDG",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "Up on ENPH earnings report sympathy. Has report tonight."
+    },
+    {
+      "ticker": "BYND",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Gapping up. Entry was yesterday, today is just chasing."
+    },
+    {
+      "ticker": "FVRR",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Very thin name. Higher lows for 5-6 months. Looks good but way too illiquid to trade."
+    },
+    {
+      "ticker": "GSX",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "Big move since report yesterday. Thinks will go to 100+."
+    },
+    {
+      "ticker": "AMD",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Had 20% of account at $40-50. Sold last position at $49-50. Should have just held and trailed stop. Holding is so hard."
+    },
+    {
+      "ticker": "BII",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Fuel cell name. Bought at 6.67-6.74, sold in the 9s for quick 50%. Little patience would have helped."
+    },
+    {
+      "ticker": "KWEB",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "China Internet ETF. Looks really good."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Use the 10-day moving average as risk line for the overall market - if Nasdaq starts violating rising 10-day, size down significantly",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Sell 5-10% of each position into strength/gap-ups to lock in profits",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Throw a dart and you'll make money - that's the kind of market we are in right now",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Sometimes the biggest moves come after big moves - that's how it works but you never know which ones",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On the upside, always underestimate how far stocks can go; on the downside, always underestimate how low they can go",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If stock builds higher lows for several hours into a range break - anticipate the break and buy before it triggers",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Short float is irrelevant - the biggest moves in the stock market are not because a stock is highly shorted, it's usually because a lot of organic buyers want to get in. High short float is a negative.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Holding is so hard - just holding a stock and trailing a stop is incredibly difficult",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "I'm an optimist in all of my trades - longs and shorts. Doesn't pay to be a pessimist.",
+      "category": "psychology",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "flag_pattern",
+      "description": "Stock runs up 300-365%, pulls back 37%, goes sideways for 1-2 months building higher lows, getting tight. Ultra liquid with extreme momentum.",
+      "entry_criteria": "Buy breakout of tightening range. Risk 10 cents to make $1-2. Higher lows getting really tight.",
+      "exit_criteria": "Trail stop below support",
+      "keywords": [
+        "flag",
+        "higher_lows",
+        "tight_range",
+        "momentum",
+        "pullback"
+      ]
+    },
+    {
+      "setup_type": "intraday_higher_lows",
+      "description": "Stock builds higher lows on 1-minute chart for several hours then breaks out of range",
+      "entry_criteria": "Anticipate break above range after clear pattern of higher lows on intraday chart. Works especially on extreme momentum stocks with extreme volume.",
+      "exit_criteria": "Stop below the last higher low, about 80 cents risk",
+      "keywords": [
+        "higher_lows",
+        "intraday",
+        "one_minute",
+        "range_break",
+        "momentum"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "flag_pattern",
+      "metric": "daily_move_percent",
+      "threshold": "300-365",
+      "operator": "range",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "flag_pattern",
+      "metric": "days_in_base",
+      "threshold": "30-60",
+      "operator": "range",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "days_in_base",
+      "threshold": "30-60",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "SPCE",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Took loss on first attempt, reshorted on better setup later. Made back loss and $30K profit. Don't give up on thesis after initial loss."
+    },
+    {
+      "ticker": "AMD",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Had 20% of account at $40-50, sold at $49-50. Massive regret - holding and trailing stop is the hardest part of trading. Would have been huge winner."
+    },
+    {
+      "ticker": "BII",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Bought at 6.67, sold in 9s for 50% gain but it kept going. A little patience would have helped tremendously."
+    },
+    {
+      "ticker": "TSLA",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Got stopped out, saw higher lows building intraday, re-entered at 854-855. Key insight: use higher lows pattern on intraday chart to time re-entry after shakeout."
+    }
+  ],
+  "market_regime_notes": "Strongest momentum market ever seen. Up $150-200K overnight from gap-ups. Using 10-day MA as risk line for the whole market. Thinks market could go parabolic over next few weeks/months. If Tesla keeps going, market won't go down - Tesla is the risk-on barometer. Almost at milestone of $1M unrealized profits in trading account. Throw a dart and make money environment.",
+  "key_quotes": [
+    "Short float is irrelevant. The biggest moves in the stock market are not because a stock is highly shorted - it's usually because a lot of organic buyers want to get in.",
+    "Holding is so hard. Just holding a stock and trailing a stop is so hard.",
+    "Sometimes the biggest moves come after big moves - that's how it works but you never know which ones it's going to be. That's the hard part.",
+    "I'm an optimist in all of my trades - doesn't matter if it's a long or a short.",
+    "I just imagine being one of these hedge funds that are short Tesla because of fundamentals and they're short from like 300 and maybe they haven't covered yet.",
+    "Making money in the stock market is anticipating moves before they happen."
+  ],
+  "video_date": "2020-02-19",
+  "video_title": "Tesla going to $1500",
+  "recap_num": 69
+}

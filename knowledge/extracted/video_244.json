@@ -1,0 +1,320 @@
+{
+  "video_id": 244,
+  "youtube_url": "https://www.youtube.com/watch?v=yhF78G6YFmU",
+  "topics": [
+    "parabolic short timing",
+    "when not to short momentum stocks",
+    "profit protection",
+    "sector rotation into value",
+    "position sizing",
+    "risk management near market tops",
+    "patience in holding winning trades"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "FUBO",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "stopped_out",
+      "notes": "shorted opening range lows, stopped out; perfect short entry missed yesterday at 55-56; could go to 100"
+    },
+    {
+      "ticker": "QS",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "stopped_out",
+      "notes": "biggest long ever - nearly doubled on third buy; shorted mid-day when failing VWAP; kept stopping out - wants to go to 200"
+    },
+    {
+      "ticker": "OCGN",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "traded 700M+ shares; hope it goes to 5-8 for short; low price stock needs to go higher"
+    },
+    {
+      "ticker": "MARA",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "bitcoin related; not extended yet, no reason to short; could go to mid-teens"
+    },
+    {
+      "ticker": "PINS",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Pinterest; failed breakout - this is what happens when you buy breakouts late in a run"
+    },
+    {
+      "ticker": "PLTR",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "still building higher lows; bought 150K shares; if breaks out goes to 40"
+    },
+    {
+      "ticker": "CRWD",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "stopped_out",
+      "notes": "shorted opening range lows; stopped out again; large cap parabolic"
+    },
+    {
+      "ticker": "TTD",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "The Trade Desk; stalking for short; large cap up 500-600% since March"
+    },
+    {
+      "ticker": "PELOTON",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "stopped_out",
+      "notes": "large cap up 37% in 6-7 sessions; stopped out; protecting profits"
+    },
+    {
+      "ticker": "SNAP",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "holding well; still strong"
+    },
+    {
+      "ticker": "SPR",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Spirit AeroSystems; 5-star setup in beaten-down rotation play; thin stock"
+    },
+    {
+      "ticker": "ALK",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Alaska Air; 5-star setup; 3.9 ADR; value rotation"
+    },
+    {
+      "ticker": "VFF",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "cannabis stock; 4-star setup; big run, orderly pullback to 20-day, building higher lows, two tight days"
+    },
+    {
+      "ticker": "CLF",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Cleveland Cliffs; steel name breaking out; 5-star setup"
+    },
+    {
+      "ticker": "NIO",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "building flag nicely; needs to tighten up; 50-day needs to catch up"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "starter position; best risk/reward in market; tight flag; could go to 1000"
+    },
+    {
+      "ticker": "CNK",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Cinemark; cinema stock; if tightens up could be good setup"
+    },
+    {
+      "ticker": "JKS",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "solar name; setup in right sector"
+    },
+    {
+      "ticker": "HMHC",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "HIMX; flagging nicely; 4.5-star setup if closes like this"
+    },
+    {
+      "ticker": "MGNI",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Magnite; classic setup: big run, pullback to 10-day, built higher lows, re-bought at 66.50; 21.5% ADR"
+    },
+    {
+      "ticker": "LASER",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "up 360% in 2 weeks; 4-5 days up in row - that's when to short it"
+    },
+    {
+      "ticker": "BLINK",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "keeping going; big short eventually if goes to 70-90s"
+    },
+    {
+      "ticker": "DQ",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "do or die at 10-day; if closes below 10-day selling"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "When you feel euphoric and invincible in the market, that's usually when bad things happen",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Never short a momentum stock early - you get squeezed; wait for the stock to peak then short; being too early means you're broke",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Short when every early short has been squeezed - that is where your edge is on parabolic shorts",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Prioritize protecting profits over making more money when you've had a big run",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "I'd rather miss 2 million of profits than give back 2 million on existing profits",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Breakouts bought late in extended markets are likely to fail - buy breakouts early when many are setting up",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When only a few mega-caps are propping indices, the underbelly is weak - be cautious",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Sell laggards first - stocks up only 5-7% when others up 50-100% should be first to go",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Study market leaders from every market cycle - look at daily charts to learn repeating patterns",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For parabolic large caps, you can risk 1-2% to make 15-20%; for small caps, you can risk 5-8% to make 40-50%",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You are not supposed to be up if stocks in your trading portfolio haven't gone up in the past week - those positions are likely bad",
+      "category": "screening",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "flag_pattern",
+      "description": "Classic 4-star setup: big momentum stock makes big run (50-150%), pulls back orderly to rising 20-day, builds higher lows around the 20-day, has 1-2 tight days before breaking out",
+      "entry_criteria": "Break out of flag on volume; opening range high is entry point",
+      "exit_criteria": "Trail with 10-day for fast movers; use 20-day for slower names",
+      "keywords": [
+        "flag",
+        "pullback to 20 day",
+        "higher lows",
+        "tight days",
+        "volume",
+        "orderly"
+      ]
+    },
+    {
+      "setup_type": "parabolic_short",
+      "description": "Large cap stock up 50-60% in less than a month; risk 1-2% to make 15-20%; target is 50-day or 100-day on the way down",
+      "entry_criteria": "Stock starts losing 20-day; building lower highs on 60-minute; break below range on high volume",
+      "exit_criteria": "Cover at 50-day or 100-day target; trail with declining moving averages",
+      "keywords": [
+        "large cap parabolic",
+        "losing 20-day",
+        "lower highs",
+        "range break",
+        "high volume candle"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "parabolic_short",
+      "metric": "daily_move_percent",
+      "threshold": "50-60 in less than a month",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "general",
+      "metric": "adr_percent",
+      "threshold": "21.5",
+      "operator": "range",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "QS",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "stopped_out",
+      "lesson": "Shorted mid-day when failing VWAP - keeps stopping out; this thing wants to go to 200; don't fight the strongest stock in the market"
+    },
+    {
+      "ticker": "VFF",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "4-star setup: cannabis stock big run, orderly pullback to 20-day, higher lows, two tight days then breakout - textbook"
+    },
+    {
+      "ticker": "MGNI",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "ADR 21.5; big momentum run, pullback to 10-day, built higher lows, re-bought at 66.50 after initial stop; proper re-entry after shakeout"
+    },
+    {
+      "ticker": "PINS",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Laggard in extended market - was only setup while everything else already ran; lone setups in extended markets tend to fail"
+    }
+  ],
+  "market_regime_notes": "December 23, 2020 - Christmas Eve Eve. Market at risk of rotation. Russell still leading but getting extended. Growth names stalling, beaten-down value names (steel, airlines, oil, department stores, cruise lines) starting to show setups. Only one or two mega-caps propping indices. Warning signs: euphoric feeling, many stocks extended 50-100%. Time to trail/trim and protect profits, not buy aggressively.",
+  "key_quotes": [
+    "I'd rather miss 2 million in profits than give back 2 million on existing profits",
+    "Rule number one of a momentum short seller: you don't add to a loser - you just don't",
+    "When you feel invincible in the stock market, things can only go downhill",
+    "The best time to buy breakouts is when the market is coming out of a correction or long sideways - that was November",
+    "Identifying setups is the easiest thing; the hard part is knowing what kind of market you're in",
+    "Study market leaders from every market cycle - look at daily charts - it's the same patterns over and over again"
+  ],
+  "video_date": "2020-12-23",
+  "video_title": "Gap down ruined my short setups",
+  "recap_num": 253
+}

@@ -1,0 +1,279 @@
+{
+  "video_id": 219,
+  "youtube_url": "https://www.youtube.com/watch?v=9xOfbSGecQs&t=615s",
+  "topics": [
+    "vaccine news impact",
+    "earnings plays",
+    "episodic pivot",
+    "solar sector",
+    "EV sector",
+    "MRNA short",
+    "screening criteria",
+    "PDT rule workaround"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "MRNA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Short 30000 shares on opening range highs; up 50% in 2 weeks before vaccine announcement; covered 5000 shares"
+    },
+    {
+      "ticker": "NIO",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Still short 80000 shares from mid-52s; earnings after hours; holding with profit cushion"
+    },
+    {
+      "ticker": "UBER",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "win",
+      "notes": "Missed EP on vaccine Monday (pfizer day); broke out of year-long range on Wednesday after tight range"
+    },
+    {
+      "ticker": "BLDP",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "win",
+      "notes": "Bought 30000 shares; looks great on weekly - big flag building higher lows since June; hot sector"
+    },
+    {
+      "ticker": "TQQQ",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Late day starter on Friday, wider stop; target 200 on year-end rally"
+    },
+    {
+      "ticker": "CELH",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Building higher lows 60-min chart; still holding small position"
+    },
+    {
+      "ticker": "SPWR",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "High tight flag forming, sector heating up"
+    },
+    {
+      "ticker": "EMPH",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "High tight flag forming"
+    },
+    {
+      "ticker": "CSIQ",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Flagging nicely"
+    },
+    {
+      "ticker": "TAN",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "About to break out; solar ETF high tight flag"
+    },
+    {
+      "ticker": "JD",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Sold off on earnings, on 20-day; may need another week"
+    },
+    {
+      "ticker": "SNAP",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Looks great; could go 50-60 if breaks 41"
+    },
+    {
+      "ticker": "AMD",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Building base, looks good"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Crypto ETF; bought at low 1157; still have 42000 shares; up 63%+"
+    },
+    {
+      "ticker": "RIOT",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "win",
+      "notes": "Bought 3 days ago; finally starting to go with crypto run"
+    },
+    {
+      "ticker": "MARA",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "win",
+      "notes": "Bought yesterday; gapping up; crypto play"
+    },
+    {
+      "ticker": "JKS",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "High momentum solar, earnings tomorrow; 100 target"
+    },
+    {
+      "ticker": "GRWG",
+      "direction": "watching",
+      "setup_type": "earnings_gap",
+      "outcome": "unknown",
+      "notes": "Had great earnings setup"
+    },
+    {
+      "ticker": "KOOPA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Been going sideways 3-4 months; almost ready"
+    },
+    {
+      "ticker": "DOKU",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Could break 215 and go to 300+"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Earnings growth, revenue growth, and next year's estimates are the key fundamental criteria to look for",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "A stock up 70% in 2 weeks going into earnings is gambling to buy - it's too extended",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a stock has an episodic pivot, it breaks out of a long range with strong volume; this is the highest probability entry",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Use offshore broker or switch to professional account to get around PDT rule when account is small",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Wait for vaccine/macro news reactions to fade before re-entering; surprise factor already priced in after first announcement",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "First million is the hardest; took 4-5 years from start to first million; after that gets progressively easier",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Sell half after 3-5 days and trail the rest with 10-day moving average",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't trade stocks with less than $10-15M daily dollar volume - plenty of opportunity in liquid stocks",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Hot sector breakouts on earnings where stock only gaps up 5-10% (not 20-30%) are among the best setups",
+      "category": "entry",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "episodic_pivot",
+      "description": "Stock breaks out of long consolidation (1 year range) on catalyst; opens strong, builds tight opening range, then breaks out",
+      "entry_criteria": "Buy on opening range highs after confirmed EP; catalyst must exist (earnings, macro event)",
+      "exit_criteria": "Trail with 10 and 20 day moving averages",
+      "keywords": [
+        "year-long range",
+        "catalyst",
+        "opening range highs",
+        "volume"
+      ]
+    },
+    {
+      "setup_type": "base_breakout",
+      "description": "Stock flagging on weekly chart after big move; higher lows building for months",
+      "entry_criteria": "Buy when stock breaks out of the weekly flag with above average volume",
+      "exit_criteria": "Trail with 10 and 20 day moving averages",
+      "keywords": [
+        "weekly flag",
+        "higher lows",
+        "sector heat",
+        "volume"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "screening",
+      "metric": "dollar_volume",
+      "threshold": "10-15 million minimum daily dollar volume",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "earnings_gap",
+      "metric": "daily_move_percent",
+      "threshold": "5-10% gap up on earnings ideal; 15-20%+ gap reduces probability of follow through",
+      "operator": "range",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "MRNA",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Mimicked BNTX/Pfizer setup - ran up 50% in 2 weeks then sold off hard on vaccine announcement; short opening range highs"
+    },
+    {
+      "ticker": "UBER",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Perfect EP on Pfizer vaccine day - missed it; broke out of year-long range with tight opening range; 5-star setup"
+    },
+    {
+      "ticker": "JD",
+      "setup_type": "earnings_gap",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Broke out of perfect flag on earnings with only 5-10% gap; went straight up - these hot sector earnings base breakouts are most powerful"
+    }
+  ],
+  "market_regime_notes": "Second vaccine Monday (MRNA) - same dynamic as first (Pfizer/BNTX). Tech selling off less than first time. Market absorbing vaccine news better. Many growth stocks flagging and building higher lows for months. Crypto stocks (MARA, RIOT, GBTC) starting big run. Solar sector heating up (SPWR, EMPH, CSIQ, TAN all flagging). Year-end rally potential building.",
+  "key_quotes": [
+    "Earnings growth, revenue growth, next year's estimates - I've been telling you guys like 10 times",
+    "A stock up 70% in 2 weeks into earnings - if you buy it opening range size today, that's gambling",
+    "First million is the hardest; after that you're gonna rack up million after million",
+    "Hot sector breakouts on earnings that don't gap up 20-30% but only 5-10% - those are so good",
+    "Sure Trader was sketchy but it worked - you do what you have to do to get around the PDT rule"
+  ],
+  "video_date": "2020-11-16",
+  "video_title": "Juicy long setups are developing",
+  "recap_num": 229
+}

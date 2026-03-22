@@ -1,0 +1,354 @@
+{
+  "video_id": 299,
+  "youtube_url": "https://www.youtube.com/watch?v=5-Y6oXm32OE",
+  "topics": [
+    "transitioning from short to long",
+    "tight range focus",
+    "GME range setup",
+    "compounding and position sizing",
+    "risk/reward analysis",
+    "cutting losses vs letting winners run",
+    "halt risk assessment",
+    "ticker quality vs fundamentals",
+    "IB platform tips",
+    "scaling accounts"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "GME",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Watching 280-250 range; if takes out 280 highs will cover starter short; if loses 250s will triple/quadruple short; bounced on 10-day; tight range is key signal"
+    },
+    {
+      "ticker": "SNAP",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Bought under 50-day again; building higher lows; breakout candle; one of strongest large cap stocks pre-correction; showing strength"
+    },
+    {
+      "ticker": "FCX",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Copper; bought; holding up nicely; flagging"
+    },
+    {
+      "ticker": "UBER",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Holding up nicely"
+    },
+    {
+      "ticker": "BUMBLE",
+      "direction": "long",
+      "setup_type": "earnings_gap",
+      "outcome": "stopped_out",
+      "notes": "EP but big fade into close; got stopped out; was up nicely at one point"
+    },
+    {
+      "ticker": "JETS",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Airline ETF; at/near new highs"
+    },
+    {
+      "ticker": "MSTR",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Super strong; almost back to yesterday's highs; crypto play"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Strong; crypto play"
+    },
+    {
+      "ticker": "UAL",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "stopped_out",
+      "notes": "Bought but faded back into range; got stopped out"
+    },
+    {
+      "ticker": "CHATS",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Going nicely; ETF"
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Right on declining 20-day; watching; coming back"
+    },
+    {
+      "ticker": "SC",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "stopped_out",
+      "notes": "Bought breakout then gap down and tanked; stopped out of half out of gate; hard penny market issue"
+    },
+    {
+      "ticker": "VEIL",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Forgot was long this; 4% of account; stopped out; created big wick"
+    },
+    {
+      "ticker": "CTRM",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Good looking setup; waiting for 20-day to come down, meet price; pinching between 50 and 20; similar to SNDL/COM pattern"
+    },
+    {
+      "ticker": "SNDL",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Similar setup to CTRM; low price high runner pattern"
+    },
+    {
+      "ticker": "MARA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Wish still had shares from 4-bucks entry; hoping it goes sideways for new flag"
+    },
+    {
+      "ticker": "RIOT",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Same as MARA; hoping for new flag setup"
+    },
+    {
+      "ticker": "NCTY",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Crypto related; same theme as RIOT and MARA; whichever looks best is the one to buy"
+    },
+    {
+      "ticker": "NIO",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "One of OnlyFans chart porn examples; breakout at 19.70; trailed 20-day; more than doubled"
+    },
+    {
+      "ticker": "CCL",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "stopped_out",
+      "notes": "Stopped out"
+    },
+    {
+      "ticker": "NCLH",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Was short the airlines but covered; watching for re-entry"
+    },
+    {
+      "ticker": "DISCO",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "DISC-K and DISC-A; starting to speed up on multiple legs higher; setup coming soon; more liquid is DISC-K"
+    },
+    {
+      "ticker": "DMTK",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Clean moving average surfing; big pullback undercut 50-day; closed above it; building higher lows; potential setup if breaks out"
+    },
+    {
+      "ticker": "AMRS",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Needs more time"
+    },
+    {
+      "ticker": "BB",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Watching same principle as GME; want it to go sideways more"
+    },
+    {
+      "ticker": "SOS",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Crypto related; in for a fun time not a long time; all frauds but hasn't gotten halted"
+    },
+    {
+      "ticker": "CAN",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Average 22.98; initial stop 21.40 (~1.50 risk); up to 39 = 13 bucks = 8-9x initial risk; this is what trading is all about"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Focus on tight ranges. Tight ranges on volatile stocks are key. Wide and loose is for losers, tight is for winners.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "An extreme momentum stock (up thousands of percent) getting tight is followed by volatility. Study hundreds of examples to understand this pattern.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The 10-day and 20-day moving averages are where most parabolic stocks stop and bounce. No coincidence.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Risk half a percent or less per trade; if you catch big moves that are 7-10x your risk you will make a lot of money risking very little.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Many of the biggest momentum stocks are total frauds and sketchy companies. It does not matter for trading unless there is real halt risk from legitimate short seller thesis.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Halt risk: if a legitimate short-selling firm (like Muddy Waters or similar) comes out with a real thesis backed by evidence (not just valuation), that is halt risk. Do not hold those overnight.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You are now zero percent short; went net long for first time in 3+ weeks. When conditions change, change your book accordingly.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Letting winners run is the hardest skill. Study hundreds of big winners across market cycles to understand how far stocks can run while surfing the 10, 20, 50-day.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Cutting losses was never his problem; his problem is letting winners run. These are different skills but both must be mastered.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If you catch a 50x gain in parts of your shares on some trades, that is what transforms accounts. Study setups that allow for this.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For accounts approaching 100M, only about 150 stocks in the US market are liquid enough to trade with size.",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Scans take 10 minutes after market close once you have a focused watchlist of the ~150 tradeable stocks at your account size.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Do not pay attention to breadth indicators, sentiment indicators, PE ratios; they give false signals. Focus on the stocks and the setups.",
+      "category": "screening",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "flag_pattern",
+      "description": "Extreme momentum stock up thousands of percent gets very tight after big move; tight range on volatile stock signals upcoming explosive move",
+      "entry_criteria": "Range must be tight (not wide and loose); volatile stock (high ADR); breakout above range highs",
+      "exit_criteria": "Trail with 10-day or 20-day moving average; study big winners to know when to sell",
+      "keywords": [
+        "tight range",
+        "volatile stock",
+        "high ADR",
+        "extreme momentum",
+        "tight is right"
+      ]
+    },
+    {
+      "setup_type": "parabolic_short",
+      "description": "Stock making multiple legs higher starting to speed up; setup coming when it accelerates further",
+      "entry_criteria": "Let them speed up first; do not be too early; first sign of weakness/reversal",
+      "exit_criteria": "10-day and 20-day are where these stop most of the time",
+      "keywords": [
+        "speeding up",
+        "multiple legs",
+        "not too early",
+        "parabolic"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "general",
+      "metric": "adr_percent",
+      "threshold": "High ADR required; tight range setup only works if stock is volatile",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "CAN",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Average 22.98, stop 21.40 (1.50 risk), up to 39 = 8-9x initial risk. This is what trading is all about - big multiples on small initial risk."
+    },
+    {
+      "ticker": "GME",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Went from tight range to explosive move. Tight range on volatile stock works the same way every time. Knew it would go higher even at 50 because of the tight range signal."
+    },
+    {
+      "ticker": "VEIL",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "4% of account created massive wick on stop; this is the big account challenge - size creates its own slippage"
+    },
+    {
+      "ticker": "SC",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Gap down and tanked on breakout - this is what happens in hard penny markets; buying breakouts when index rejecting declining MAs"
+    }
+  ],
+  "market_regime_notes": "Transitioning from net short to net long. Covered all shorts. First time net long in 3+ weeks. Market rejected 20-day and 50-day on Nasdaq 100 - hoping it holds. Increased long exposure significantly. Seeing positive signs: most positions coming back, digesting gap down well, sectors in rotation (crypto, airlines, cruises, copper). Approaching 100M account milestone. Some concern about buying too early before clean bull run resumes.",
+  "key_quotes": [
+    "Tight ranges on volatile stocks is what I focus on. Wide and loose is for losers, tight is for winners.",
+    "The 10-day and 20-day are where these stocks stop most of the time. No coincidence.",
+    "If you risk half a percent and catch moves that are 7-10x your risk, you will make a lot of money risking very little.",
+    "Many of the biggest momentum stocks are total frauds and sketchy companies. It does not matter for trading unless there is real halt risk.",
+    "Letting winners run is the hardest thing ever. Study hundreds of big winners across market cycles.",
+    "If I had a small account I would be up over 200% this year. Trading a big account is the real challenge.",
+    "Most new traders are eating like birds and shitting like elephants.",
+    "Focus on a narrow set of superstar stocks. Cut 99% of the noise. That is when you start making exponential returns."
+  ],
+  "video_date": "2021-03-12",
+  "video_title": "Serious talk and not so serious talk",
+  "recap_num": 305
+}

@@ -1,0 +1,281 @@
+{
+  "video_id": 218,
+  "youtube_url": "https://www.youtube.com/watch?v=1i_sA8op_8Q",
+  "topics": [
+    "parabolic shorts",
+    "EV sector shorting",
+    "sell rules",
+    "NIO short",
+    "XPEV short",
+    "china EVs",
+    "market regime",
+    "risk management",
+    "position sizing"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "NIO",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Short 80000 shares from mid-52s; up ~2200% from March lows; 50B market cap; target 30-35; made ~400k+"
+    },
+    {
+      "ticker": "XPEV",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "stopped_out",
+      "notes": "Had perfect high tight flag entry but got stopped out by pennies; stock went up 35%; missed half-million trade"
+    },
+    {
+      "ticker": "LI",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Watching for vwap fail setup; weakest of china EVs"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Multiple attempts both long and short; in tight range getting tighter; showing relative weakness vs sector"
+    },
+    {
+      "ticker": "FTCH",
+      "direction": "watching",
+      "setup_type": "earnings_gap",
+      "outcome": "unknown",
+      "notes": "Up 70% past 2 weeks into earnings - too extended, would be gambling to buy"
+    },
+    {
+      "ticker": "FUTU",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Long in IB account; great earnings; broke out of multi-month flag"
+    },
+    {
+      "ticker": "SLV",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "stopped_out",
+      "notes": "Bought 200k shares; ultra liquid ETF; tight stop 0.3%; last time it ran 50-60%"
+    },
+    {
+      "ticker": "CSIQ",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Setting up in nice way for next week"
+    },
+    {
+      "ticker": "JKS",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Setting up really nicely for next week"
+    },
+    {
+      "ticker": "SNAP",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "High tight flag potential for next week"
+    },
+    {
+      "ticker": "APVO",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Covered before weekend; borrow too expensive; up 800%"
+    },
+    {
+      "ticker": "PEN",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Setting up nicely for next week"
+    },
+    {
+      "ticker": "NVDA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Reports next week; flagging; hoping for gap over 550 to 700-800"
+    },
+    {
+      "ticker": "DOKU",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Looking good if goes sideways more; could break out to 250"
+    },
+    {
+      "ticker": "KOOPA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Long base, building higher lows, getting tighter"
+    },
+    {
+      "ticker": "CELH",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Very small position; holding with 20-day trailing stop"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Stick to the sell rules - trail with 10 and 20 day moving averages; selling too early costs huge potential gains",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The most overextended stocks can become even more overextended; don't sell prematurely",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For parabolic shorts, target the 10 and 20 EMAs as first and second support levels",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Short parabolic stocks that are up many hundreds of percent, but only when they show weakness - opening range lows, lower highs, vwap fails",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Wait for exhaustion opportunities on parabolic shorts - don't be an early short",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The only enemy you have in the markets is the person looking at you in the mirror",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You are not competing against algorithms or other market participants - you are competing against yourself",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Larger float and larger market cap stocks need bigger percentage moves to be parabolic shorts",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Going long stocks and holding for weeks and months is much easier than shorting",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "There are no market makers out to get you - it's just algorithms and randomness; deal with it",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't cover parabolic shorts until they reach the 20-day moving average or stop you out",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On earnings holds: if stock is at entry with no profit cushion, size down significantly before earnings",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Study hundreds of setups during weekends - that's how you learn and imprint patterns",
+      "category": "psychology",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "parabolic_short",
+      "description": "Stock up 200-800%+ in short time, showing weakness via vwap fails and lower highs",
+      "entry_criteria": "Opening range lows, vwap fail, lower highs; wait for exhaustion not front side",
+      "exit_criteria": "Cover into waterfall decline; target 10 and 20 day moving averages",
+      "keywords": [
+        "parabolic",
+        "vwap fail",
+        "lower highs",
+        "opening range lows",
+        "exhaustion"
+      ]
+    },
+    {
+      "setup_type": "high_tight_flag",
+      "description": "On 60-minute chart: ultra momentum stock pulls back slightly then breaks to new highs on volume",
+      "entry_criteria": "Opening range highs on 60-minute breakout",
+      "exit_criteria": "Trail with 10 and 20 EMA on 60-minute chart",
+      "keywords": [
+        "high tight flag",
+        "60 minute",
+        "ultra momentum",
+        "breakout"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "parabolic_short",
+      "metric": "daily_move_percent",
+      "threshold": "200%+ for large caps; 800%+ for micro caps",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "screening",
+      "metric": "market_cap",
+      "threshold": "larger cap = harder to go parabolic; smaller cap = easier to extend further",
+      "operator": "range",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "NIO",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Up ~2200% from March lows; 50B market cap; shorted mid-52s; target 30-35; made 400k+ but was aiming for 2M home run; don't need to catch the top"
+    },
+    {
+      "ticker": "XPEV",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "stopped_out",
+      "lesson": "Perfect high tight flag entry on 60-min; stopped out by pennies; stock went up 35%; should have re-bought after stop"
+    },
+    {
+      "ticker": "APVO",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Up 800%; had 3 perfect entries on day 5; should have done more size; borrow fees ~100k in 2 days overnight on micro cap"
+    },
+    {
+      "ticker": "NVAX",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Sold after 60-70% gain thinking it wouldn't go higher; then went up another 120% in a month; stick to sell rules"
+    }
+  ],
+  "market_regime_notes": "Selective market - indices look good (Nasdaq near all-time highs) but few clean setups. China EV sector in bubble of its own. Many growth stocks going sideways 3-4 months building higher lows. Week of Tesla vs sector divergence. Most parabolic moves are in thin EV stocks. Good market for swing traders coming with year-end rally potential.",
+  "key_quotes": [
+    "The most overextended stocks can become even more overextended",
+    "Stick to the sell rules - you would make so much more money catching one of these home runs that just keep going",
+    "The only enemy you have in the markets is the person looking at you in the mirror",
+    "You are not competing against algorithms - you're competing against yourself",
+    "Going long stocks and holding for weeks and months - it's so much easier than shorting",
+    "Study hundreds of setups during the weekend - that's the only way you're gonna learn, you have to imprint those patterns in your head"
+  ],
+  "video_date": "2020-11-13",
+  "video_title": "China EV crash! $NIO $LI $XPEV",
+  "recap_num": 228
+}

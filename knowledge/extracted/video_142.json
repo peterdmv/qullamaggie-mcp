@@ -1,0 +1,304 @@
+{
+  "video_id": 142,
+  "youtube_url": "https://www.youtube.com/watch?v=XFjjt4Cm16I",
+  "topics": [
+    "Tesla long entry from short - explosive higher low pattern on 60-min",
+    "ROKU monster breakout continuation",
+    "five-star breakout pattern examples (BNTX)",
+    "momentum leader vs pump stock distinction",
+    "SPAQ Fisker SPAC and EV double-theme trade",
+    "market orders vs limit orders for breakouts",
+    "why mediocre traders lose money - top 1-3% required",
+    "equity curve and trading history shared",
+    "WIMI short attempt and halt risk",
+    "studying stocks 150+ years of patterns",
+    "cult building jokes"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "FSLY",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Got downgrade but keeps going higher. Trailing 20 EMA on 60-min. Short watch if starts losing support. Triple from initial earnings buy."
+    },
+    {
+      "ticker": "BLDP",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Found support on 20 EMA on 60-min chart during intraday dip. Raising stop."
+    },
+    {
+      "ticker": "BILI",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Surfing rising 10-day MA on daily."
+    },
+    {
+      "ticker": "PDD",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Same as BILI, surfing 20 MA."
+    },
+    {
+      "ticker": "ROKU",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "win",
+      "notes": "Monster breakout continuation. Up over $200K on trade. Went from laggard to leader on multi-year breakout. Average 138.88."
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Switched from short to long. Bought 2500 shares total (~$4M position). Risking ~$100K. Pattern: extended stock building higher lows on 60-min, explosive. Entry triggers at 1403, 1407, 1417-1418. Fat fingered accidentally sold, had to rebuy."
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Bought 30K shares. Nasdaq 100 inclusion news. Going straight up. Raised stop to today's lows."
+    },
+    {
+      "ticker": "SPAQ",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "still_holding",
+      "notes": "EV + SPAC double theme. First time lost $75K, re-bought on VWAP reclaim. 33K shares left. May be breaking lower."
+    },
+    {
+      "ticker": "SQ",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Shorted 15K shares. Extended, breaking down on 60-min chart. Below both 20 and 10 EMAs. Support becoming resistance."
+    },
+    {
+      "ticker": "WKHS",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Shorted, took $30K loss. Held rising 65 EMA support."
+    },
+    {
+      "ticker": "UAVS",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Bought another 100K shares (200K total). Pump stock, different stop points. Stop set."
+    },
+    {
+      "ticker": "ZM",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Inching higher, super tight. Thinks it could speed up to 310-320."
+    },
+    {
+      "ticker": "BNTX",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "News: vaccine ready by December with Pfizer. 1 billion doses worldwide. Hot theme."
+    },
+    {
+      "ticker": "SHOP",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Heading for another move toward 1100-1200. Tesla and Shopify are the market leaders."
+    },
+    {
+      "ticker": "RH",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Never really went after buying. Getting rid of laggards first."
+    },
+    {
+      "ticker": "NET",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Sold some pre-market, keeps going higher. Next stop $45."
+    },
+    {
+      "ticker": "NKLA",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Hoping for gap up then fade. Multiple good entries existed but passed."
+    },
+    {
+      "ticker": "AMD",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Passed on it as laggard, now going higher. Chose ROKU instead."
+    },
+    {
+      "ticker": "NCLH",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Nice weekly chart, tight. Above $16.50 could go to $20+. Watching for next week."
+    },
+    {
+      "ticker": "BYND",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Flagging on rising 50-day. Got Alibaba contract. Not a short yet, could be long above $140."
+    },
+    {
+      "ticker": "GSX",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Fraud stock on watch for potential fade. Shaping up for next week."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "When an extended stock builds relentless higher lows on 60-min chart, there is serious demand. If it breaks the pattern it could explode higher. You can risk $20-25 to potentially make $200-300.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Market orders are the cheapest way to trade on liquid stocks. Limit orders are for suckers. You try to get your price but usually don't. When a breakout works you want it to go straight up.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Support becomes resistance. On overextended names, when 10 and 20 EMAs on 60-min start acting as resistance instead of support, that's your short signal.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If you're a mediocre trader you're gonna lose all your money. You have to be in the top 1-3% of all active traders. Mediocre works in every other profession but not in trading.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "These strategies have been working for 150+ years. The same patterns occur over and over again. Nothing new under the sun.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Two types of stocks: institutional quality stocks (higher priced, trending, riding rising 10/20-day MAs) and pure pump stocks (dollar stocks driven by retail/chatrooms/WallStreetBets). Know the difference.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When you sell a great stock sometimes you just have to rebuy it slightly higher. Can't afford to miss a big move.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "I almost never use market orders except for entries and stops. When selling partials I use limit orders. But 95% of trades are market orders on liquid stocks.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You gotta keep track of earnings - manually update 140+ stocks every quarter. Track the best of the best. No one else is gonna do the work for you.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Get rid of the laggards first. When a stock doesn't go after you buy it, it's the first one to cut.",
+      "category": "exit",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "breakout",
+      "description": "Five-star breakout: stock doubles/triples, finds support on 20-day MA, goes sideways in tight flag, then breaks out on higher volume",
+      "entry_criteria": "Stock up 600%, pulls back to 20-day MA (yellow magic line), builds higher lows, breaks out on volume. Example: BNTX.",
+      "exit_criteria": "Trail rising moving averages",
+      "keywords": [
+        "five-star",
+        "20-day MA",
+        "higher lows",
+        "breakout",
+        "volume"
+      ]
+    },
+    {
+      "setup_type": "breakout",
+      "description": "Extended stock higher low explosion - stock building persistent higher lows on 60-min chart suggesting immense demand",
+      "entry_criteria": "Extended stock building relentless higher lows on 60-min. Entry on break of pattern. Risk $20-25 for potential $200-300 move.",
+      "exit_criteria": "Loss of the day as stop",
+      "keywords": [
+        "higher lows",
+        "60-minute",
+        "explosive",
+        "demand",
+        "Tesla pattern"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "parabolic_short",
+      "metric": "adr_percent",
+      "threshold": "3.1% too low for CZR vs 8.6% PEN and 9.3% ERI - prefer higher ADR for shorts",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "momentum_scan",
+      "metric": "adr_percent",
+      "threshold": "4%+ generally preferred",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "TSLA",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "Switched from short to long when saw higher low pattern on 60-min. 2500 shares, ~$4M position. Risking $100K. Extended stock with relentless demand. Fat fingered accidentally sold and had to rebuy - lost $2 on slippage."
+    },
+    {
+      "ticker": "ROKU",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Chose ROKU over AMD and SPC. Year-long range breakout on weekly. Up $200K+. Went from laggard to leader on breakout. Wish had bought 15K instead of 12K shares."
+    },
+    {
+      "ticker": "SQ",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "still_holding",
+      "lesson": "Support becoming resistance on 60-min chart. Extended stock breaking down. 10 and 20 EMAs now acting as resistance."
+    },
+    {
+      "ticker": "WKHS",
+      "setup_type": "other",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "$30K loss. Held rising 65 EMA support. Speculative stocks in bull market are hard to short."
+    }
+  ],
+  "market_regime_notes": "Relentless bull market continues. Could go on for weeks more. Pullback will come eventually. Tesla and Shopify are the two main market leaders - as long as they are fine, market is fine. GSX and other shorts shaping up for next week. Casino stocks (PEN, ERI, CZR) and cruise lines (NCLH) setting up for potential rotation trades.",
+  "key_quotes": [
+    "If you're a mediocre trader you're gonna lose all your money. You have to be in the top 1-3% of all active traders. Mediocre is not enough in this game.",
+    "Market orders are the cheapest way to trade. Limit orders are for suckers. When a breakout works you want it to go straight up.",
+    "These strategies have been working for 150+ years. I've seen stock charts from the early 1900s and there's nothing new.",
+    "Trading is no different from any other profession - it takes 3-5 years. But if you're mediocre in trading you lose money. In every other profession mediocre still gets you a job.",
+    "My account went from 500K to 2.5 million in five-six months. HMNY started that run. But it's not about one trade - it's about consistency.",
+    "I started with 3-4K in 2011. I had no idea what I was doing. I blew up three times."
+  ],
+  "video_date": "2020-07-10",
+  "video_title": "Slow melt up continues but some short setups may be developing",
+  "recap_num": 152
+}

@@ -1,0 +1,168 @@
+{
+  "video_id": 34,
+  "youtube_url": "https://www.youtube.com/watch?v=3w5BmkbsJpo&t=4s",
+  "topics": [
+    "short watchlist review",
+    "biotech short setups",
+    "KRTX final profit taking",
+    "CCXI continued short management",
+    "beaten-down stock bounce thesis",
+    "JCPenney position management",
+    "China earnings momentum",
+    "short day risk management"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "CLBS",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Needs to go to 5-6 bucks to get interested in shorting."
+    },
+    {
+      "ticker": "CLVS",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "loss",
+      "notes": "Up 300%+ in past month. Ready for potential short. Kept getting stopped out with slippage. Held rising moving average. Six consecutive up days with 93% move."
+    },
+    {
+      "ticker": "ICPT",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Got filled, using tight stop less than a dollar. Watching for weakness continuation."
+    },
+    {
+      "ticker": "CCXI",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "loss",
+      "notes": "Covered on Wednesday on spike (shakeout). Tried to short pre-market. Shaken out on morning with $26K loss. Watching 29-40 range. Potentially setting up as long if breaks 31."
+    },
+    {
+      "ticker": "JCP",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "loss",
+      "notes": "Sold 50K shares for small loss. Closed weak Wednesday. Will add back if breaks 120 again."
+    },
+    {
+      "ticker": "BLDP",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "loss",
+      "notes": "Gapping down. Sold half of ads. May get stopped out."
+    },
+    {
+      "ticker": "ERWR",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Only got $13K from it. Stopped out. Keeps going higher."
+    },
+    {
+      "ticker": "ASLM",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Up thousand percent in 5-6 sessions. Hopes it holds up for Monday setup. Not shorting today on short trading day."
+    },
+    {
+      "ticker": "DTIL",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Biotech name, fading. Very thin, untradable for him."
+    },
+    {
+      "ticker": "KRTX",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Covered all on Wednesday. Made a lot of money. One of top 6-7 trades ever. Not in it anymore."
+    },
+    {
+      "ticker": "MNK",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Beaten-down stock holding up. Approaching breakout levels with 65K shares."
+    },
+    {
+      "ticker": "ENDP",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Beaten-down name going sideways. Hopes sector moves them."
+    },
+    {
+      "ticker": "CHK",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Perking higher. Holding higher lows. Natural gas name."
+    },
+    {
+      "ticker": "LK",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Still long partial position. Fading, missed the short setup. Mid-30s support area."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "On short trading days and before weekends, don't hold shorts with expensive borrows",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a stock has 6 consecutive up days with 93% move, it will eventually have a red day - question is when",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On short entries, accept slippage on stops - 15 cents slippage is part of the game on volatile stocks",
+      "category": "risk_management",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Size down longs when you think market pullback is coming, then look for short setups",
+      "category": "market_regime",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "When a stock fails to break down multiple times, it may be setting up as a long instead",
+      "category": "entry",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "CCXI",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "loss",
+      "notes": "Shaken out in morning for $26K loss. Stock tried to break down multiple times but kept bouncing. May be setting up as long if breaks 31. Being adaptable - can flip from short to long thesis."
+    },
+    {
+      "ticker": "CLVS",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "Multiple stop-outs with slippage. Everyone has stops at the same level causing slippage. 15-cent slippage costs extra 10K on size."
+    }
+  ],
+  "market_regime_notes": "Short trading day (day before or after Thanksgiving). Biotech sector still frothy with multiple parabolic names. Expects pullback coming soon. Sizing down longs. Gold stocks showing some strength. Short day means less interest in initiating new shorts due to weekend borrow costs.",
+  "key_quotes": [
+    "KRTX - I made a lot of money on it. One of my top six, top seven trades. I'm not in it anymore and I don't care about it.",
+    "It is a shortened day also so we'll see. I don't want to have a lot of shorts on, especially ones that have expensive borrows.",
+    "When it pulls back it could easily pull back 30% in a couple of days to the rising 10-day or something like that. The question is how high is it gonna go before it pulls back."
+  ],
+  "video_date": "2019-11-29",
+  "video_title": "Markets are hot, sick opportunitues",
+  "recap_num": 34
+}

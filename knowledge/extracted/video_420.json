@@ -1,0 +1,212 @@
+{
+  "video_id": 420,
+  "video_date": "2021-11-05",
+  "video_title": "Markets in free money mode",
+  "recap_num": 403,
+  "source": "fewmoredays.io",
+  "youtube_url": null,
+  "topics": [
+    "episodic_pivot",
+    "earnings_gap",
+    "runaway_moves",
+    "ep_selection_mastery",
+    "position_sizing",
+    "sector_rotation",
+    "parabolic_short",
+    "psychology",
+    "backup_broker"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "LCID",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "still_holding",
+      "notes": "Coiled. TSLA going to 1500 means LCID goes to 50 (double of TSLA move). Detached from TSLA now moving independently. Had 330K shares, sold 40% on open dip then added back plus more. Target: get to 430-480K shares total on good intraday setup. 'Beautiful candle.'"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "long",
+      "setup_type": "runaway_move",
+      "outcome": "still_holding",
+      "notes": "Wants 1500. Reclaimed range on 60-min — tried to break down, immediately reclaimed. 'That's such a sign of strength.' Historical analogs: 31/1/2020 went up 48% in two sessions after two sideways days. 9/7/2020 went up 25% in two sessions after looking extended. Runaway move thesis."
+    },
+    {
+      "ticker": "AMD",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Sold into strength — took risk off the table. Semis most extended. AMD also one of slowest ADR positions. Rotating money into something faster with more potential. 'If your stocks are acting well, things are fine.'"
+    },
+    {
+      "ticker": "NVDA",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "watching",
+      "notes": "Starting to watch for a potential short. Thinks it may need 350 first before shorting."
+    },
+    {
+      "ticker": "BTBT",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "Sideways for past few months while other crypto names had big runs. 'Something is wrong with it.' Would only consider if BTC picks up and it gets massive volume. Laggard — GBTC, SI, MARA have all run."
+    },
+    {
+      "ticker": "SI",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "watching",
+      "notes": "Was looking at it 29/9/2021, didn't pull trigger. Bought Aug/Sep 2021, kept building HLs. When it finally broke out on 1/10/2021, second-guessed it — 'nah it's not gonna go this time either.' Now 80% higher. 'That's how you overthink yourself out of money.'"
+    },
+    {
+      "ticker": "ABNB",
+      "direction": "long",
+      "setup_type": "earnings_gap",
+      "outcome": "win",
+      "notes": "Coming off long consolidation, more neglected and more liquid than BILI. 53K shares at 198 avg. Had 20 potential EPs on the list — nailed it down to the one working well. All others fading. Would have bought more but technical issues ate first 5 mins."
+    },
+    {
+      "ticker": "BE",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "still_holding",
+      "notes": "Gapped below rising 10-day then quickly reclaimed — 'sign of strength, acting really really well, respecting the 10-day.' That's what you want to see."
+    },
+    {
+      "ticker": "DWAC",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Looks like it wants to go lower. 60-min chart shows relentless selling. Going to 40 next week unless a miracle happens."
+    },
+    {
+      "ticker": "RBLX",
+      "direction": "watching",
+      "setup_type": "earnings_gap",
+      "outcome": "watching",
+      "notes": "Choppy, earnings next Monday. Fundamentally likes the company (exciting business). Building HLs since IPO, getting tighter. If it breaks out with volume on earnings could make big move."
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "win",
+      "notes": "Has run while BTBT has been sideways — contrast shows BTBT is a laggard."
+    },
+    {
+      "ticker": "MARA",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "win",
+      "notes": "Has run while BTBT has been sideways — another example of BTBT lagging."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "In runaway moves, need imagination — same as TSLA 31/1/2020 which went up 48% in two sessions after looking extended; do not let 'extended' stop you from holding.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a stock tries to break down a range on 60-min and immediately reclaims, that is a sign of extreme strength — buyers are in control.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Rotate out of slowest ADR positions when extended — put money where it has the most potential by moving from low-ADR to high-ADR names.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When stock gaps below the rising 10-day then quickly reclaims it, that is a sign of strength — buyers are defending the 10-day aggressively.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For EP mastery: study hundreds/thousands of EPs to know which stock types are well suited for EP trading and which are a waste of time.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You can steal trading ideas but you cannot borrow conviction — verify through your own study to build your own conviction.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Have a backup broker and backup platforms — technical issues are the only thing standing between you and hundreds of millions besides yourself.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Never put everything in one place — have backup broker, backup platforms.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Do not get thrown off by QQQ/SPY being straight up — follow your stocks, not the indices. If your stocks are acting well, things are fine.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a laggard crypto name (BTBT) has been sideways while sector leaders (GBTC, SI, MARA) have all run big, something is wrong with it — only consider with massive volume confirmation.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Overthinking yourself out of money: when a stock builds HLs for months and then finally breaks out, second-guessing is the enemy — that is how you miss 80% gains.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On EP day with 20 candidates, the winner is the one that continues working while all others fade — that's how you identify the real EP.",
+      "category": "screening",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "runaway_move",
+      "description": "A stock that looks extended but keeps going. Two sideways days then +25-48% in two sessions. Key characteristic: any pullback to 10/20-ema immediately bought, ranges attempted to the downside are immediately reclaimed.",
+      "entry_criteria": "Buy on the 60-min HTF breakout. Add when stock tries to dip and immediately reclaims EMAs on 60-min. Imagination required.",
+      "exit_criteria": "Hold until the character of the stock changes — clear breakdown of EMAs on 60-min without quick reclaim.",
+      "keywords": ["runaway", "htf", "60min", "ema_reclaim", "imagination", "extended_but_going_higher"]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "ABNB",
+      "setup_type": "earnings_gap",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Had 20 EP candidates — identified and selected the one that actually worked. All others faded. Coming off long consolidation, more neglected, more liquid. Technical issues cost full position size on entry but still caught the right one. EP selection skill = narrowing 20 candidates to the 1 winner."
+    },
+    {
+      "ticker": "SI",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "watching",
+      "lesson": "Kept building HLs, was watching for months. When it finally broke out, second-guessed it — 'nah it's not gonna go this time either.' Now 80% higher. Classic overthinking error: after months of HLs, the breakout is the signal."
+    },
+    {
+      "ticker": "AMD",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Sold into strength to take risk off when position was extended and ADR was lowest in portfolio. Rotating to faster names. Correct use of exit: sell extended low-ADR when better opportunities exist."
+    }
+  ],
+  "market_regime_notes": "November 5, 2021. 'Free money mode.' Markets described as 'it's called free money environment — all you have to do is just pick up the money.' QQQ/SPY straight up, surfing 10/20-day, unable to dip. This is where big money is made as a momentum trader — capitalise on it. Runaway rally. Semis most extended sector.",
+  "key_quotes": [
+    "It's called free money environment — all you have to do is just pick up the money.",
+    "In these types of runaway markets you need to have imagination.",
+    "That's how you overthink yourself out of money.",
+    "You can steal ideas but you can't borrow conviction.",
+    "The only thing in trading between you and hundreds of millions is you, plus technical issues.",
+    "That's why you really need to have a backup broker, backup platforms, not everything in one place.",
+    "If you study hundreds/thousands you're gonna find which types of stocks are well suited to ep type of trading and which ones are a waste of time.",
+    "Don't get thrown off by the fact these QQQs and SPYs are straight up — follow your stocks, if your stocks are acting well, things are fine.",
+    "That's where the big money is made where the indices are in rally mode — they just surf the 10/20-day and they're pretty much unable to dip."
+  ]
+}

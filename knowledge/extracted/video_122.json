@@ -1,0 +1,309 @@
+{
+  "video_id": 122,
+  "youtube_url": "https://www.youtube.com/watch?v=ROkbcEVTH9w",
+  "topics": [
+    "market regime - money supply vs market valuation",
+    "adjusting during underperformance and FOMO",
+    "earnings pivot setups detailed breakdown",
+    "flag breakout setups detailed breakdown",
+    "parabolic short timing - wait for day 2-3",
+    "TC2000 platform outage",
+    "LVGO breakout trade in real-time",
+    "swing trading setups summary"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "ZM",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Blowout earnings, bought 5k shares extended, used 209 stop, risking 20k. Sold for small profit later."
+    },
+    {
+      "ticker": "CRWD",
+      "direction": "watching",
+      "setup_type": "earnings_gap",
+      "outcome": "unknown",
+      "notes": "Very good earnings but already up 40% in 5 sessions, too extended to buy with conviction"
+    },
+    {
+      "ticker": "DDOG",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "watching",
+      "notes": "Building high tight flag, hopes it goes sideways today and breaks out tomorrow - 5-star long setup"
+    },
+    {
+      "ticker": "DFS",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Shorted 20k shares opening range lows, up 60% in past few weeks, potential pullback to high 40s"
+    },
+    {
+      "ticker": "DKNG",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Added more to short position, covered some on flush"
+    },
+    {
+      "ticker": "IMPX",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Sold all shares, hates the stock. 0 for 8 basically. Doesn't like being long stocks going down."
+    },
+    {
+      "ticker": "GNUS",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "watching",
+      "notes": "Stalking for short at $10-12, don't get in front of the move early"
+    },
+    {
+      "ticker": "SOXL",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Stopped out first time, rebought later, having nice follow-through"
+    },
+    {
+      "ticker": "LVGO",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "5-star setup, risking $1 to make $20-30-40. Bought 24k shares at $60 on breakout. Super explosive."
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Covered a little, took small loss on intraday adds"
+    },
+    {
+      "ticker": "IBIO",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Going sideways, tired of it, tiny position"
+    },
+    {
+      "ticker": "FSLY",
+      "direction": "long",
+      "setup_type": "earnings_gap",
+      "outcome": "win",
+      "notes": "Incredible earnings trade from 29.15 opening range highs, up 70% in 3 weeks, still holding ~60% size"
+    },
+    {
+      "ticker": "SHAK",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Surfing rising 20-day but starting to lose it, will size down if closes below 20-day"
+    },
+    {
+      "ticker": "SHOP",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Bought position late day, holding rising 20-day"
+    },
+    {
+      "ticker": "SC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Incredible, thinks it goes 100+ before pullback"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "A bit slow but looks good, riding rising 20-day"
+    },
+    {
+      "ticker": "PDD",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Classic flag break, showed big relative strength during corona sell-off"
+    },
+    {
+      "ticker": "MELI",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Surfing rising 10-day"
+    },
+    {
+      "ticker": "ACB",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "watching",
+      "notes": "Potentially nice long setup in pot stocks"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Follow price, not news or opinions. Stay long, learn this every year.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When you feel FOMO and underperformance, take a step back. Do more of what works and less of what doesn't.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "I don't like being long stocks that are going down. I make money being long stocks that go up. That's the key to trading success.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When shorting momentum stocks, wait for day 2-3 on first leg higher or day 2-3 on second leg higher before shorting.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You really only need one or two bread-and-butter strategies to make millions.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If you master the opening range high/low setup, you can make a lot of money. It is the best day trading setup and maybe the second best swing trading setup.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Trail positions using the 20-day moving average for swing trades.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Sell something into strength and trail the rest.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "I rarely want to be overnight long in any stock more than 20-25% of my account.",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On mid-cap stocks, never have more than 20% of account overnight.",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "earnings_pivot",
+      "description": "Earnings beat with big revenue beat, raised guidance, gap of 10%+ preferably 15-20%, stock trades average volume in first 5-15 minutes, comes out of long range (3-6 months minimum).",
+      "entry_criteria": "Opening range breakout on the earnings gap day",
+      "exit_criteria": "Trail using 10 or 20 day moving average",
+      "keywords": [
+        "earnings",
+        "gap",
+        "range break",
+        "volume",
+        "revenue beat",
+        "guidance raise"
+      ]
+    },
+    {
+      "setup_type": "flag_pattern",
+      "description": "High momentum growth stocks with good earnings that show relative strength, have a leg higher, then pull back and consolidate near rising 10 or 20 day MA, then break out of range on above-average volume.",
+      "entry_criteria": "Break out of consolidation range on above-average volume",
+      "exit_criteria": "Close below the 20-day moving average",
+      "keywords": [
+        "flag",
+        "high tight flag",
+        "surfing",
+        "10-day",
+        "20-day",
+        "relative strength",
+        "growth"
+      ]
+    },
+    {
+      "setup_type": "parabolic_short",
+      "description": "Extended stock on day 2-3 of its move (first leg) or day 2-3 (second leg higher). Wait for the stock to stop going up before shorting.",
+      "entry_criteria": "Wait for first signs of weakness after extended move, use opening range lows or VWAP rejection",
+      "exit_criteria": "Cover into flushes, trail stop",
+      "keywords": [
+        "parabolic",
+        "extended",
+        "day 2-3",
+        "weakness",
+        "short"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "earnings_pivot",
+      "metric": "daily_move_percent",
+      "threshold": "10-15%",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "earnings_pivot",
+      "metric": "days_in_base",
+      "threshold": "90-180",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "earnings_pivot",
+      "metric": "relative_volume",
+      "threshold": "average daily volume in first 5-15 minutes",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "LVGO",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "5-star setup risking $1 to make $20-40. Not being able to get size at the price you want is a bullish sign. Bought 24k shares at $60 average."
+    },
+    {
+      "ticker": "FSLY",
+      "setup_type": "earnings_gap",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Earnings trade: big beat, good guidance, traded average daily volume in first few minutes. Up 70% from 29.15 entry in 3 weeks. Trail with 20-day MA."
+    },
+    {
+      "ticker": "SC",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Classic flag break. Showed big relative strength in corona sell-off, had a leg higher, surfed 10-day MA, broke out on above-average volume."
+    },
+    {
+      "ticker": "IMPX",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Don't be long stocks that are going down. Took $35k loss. Should focus on stocks going up."
+    }
+  ],
+  "market_regime_notes": "Best market ever, keeps going up. Market valuation vs money supply shows markets not historically expensive. So much money on sidelines with nowhere to go despite worst recession since 1930s. Follow price not news. Indices could go up 20-30% more before rug pull. If good action continues for a few more weeks, will be the best market ever traded.",
+  "key_quotes": [
+    "I don't like being long stocks that are going down. That's not how I make my money. I usually make money being long stocks that go up. That's the key to trading success.",
+    "If you master this one setup you can make a lot of money. This is the best day trading setup and maybe the second best swing trading setup.",
+    "You really only need like one or two bread-and-butter strategies to make millions.",
+    "All you have to do is be open-minded, wait for your setups, and pretty much tune out the news, the media, opinions.",
+    "For me to go from day trading only to mostly swing trading took over a year, year and a half. It's a process, not something you do overnight."
+  ],
+  "video_date": "2020-06-03",
+  "video_title": "Market is getting too easy",
+  "recap_num": 129
+}

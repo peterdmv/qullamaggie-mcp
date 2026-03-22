@@ -1,0 +1,194 @@
+{
+  "video_id": 378,
+  "video_date": "2020-08-07",
+  "video_title": "Earnings season",
+  "recap_num": 171,
+  "source": "fewmoredays.io",
+  "youtube_url": null,
+  "topics": ["earnings_season", "earnings_gap", "parabolic_short", "position_management", "orhs_orls", "fundamentals", "trailing_stops", "short_selling"],
+  "tickers_discussed": [
+    {
+      "ticker": "KODK",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "loss",
+      "notes": "Sold premarket taking a small loss; had to chase it down; pure pump with no institutional quality; if you see red candles premarket or post-market on these kinds of stocks just get out"
+    },
+    {
+      "ticker": "MARA",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Sold a little yesterday but acting really well. Sold rest; homerun trade, $500K in two weeks. Sold because they announced a 100M shelf offering against a 30M market cap (3x their market cap) — fundamentals changed, forced exit"
+    },
+    {
+      "ticker": "WKHS",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Sold half before close; closed kinda weak at 10-day; gapping up next day; rebought the 50K shares sold; bounced off rising 10-day; long 100K shares; potential add if breaks out next week; closed weak right at 10-day but bounced — another higher low"
+    },
+    {
+      "ticker": "OSTK",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "stopped_out",
+      "notes": "Short position; never took out HODs; lowered stop to lower high; stopped out; Bitcoin pulling back but OSTK going higher; will retry if it keeps forming shorting setups; expects 20-30% pullback eventually"
+    },
+    {
+      "ticker": "TTD",
+      "direction": "long",
+      "setup_type": "earnings_gap",
+      "outcome": "win",
+      "notes": "Was long into earnings; gapping up — grateful for profit cushion to withstand volatility"
+    },
+    {
+      "ticker": "Z",
+      "direction": "long",
+      "setup_type": "earnings_gap",
+      "outcome": "win",
+      "notes": "Was long into earnings; gapping up — grateful for profit cushion"
+    },
+    {
+      "ticker": "DDOG",
+      "direction": "long",
+      "setup_type": "earnings_gap",
+      "outcome": "stopped_out",
+      "notes": "Was long yesterday; gapped down on earnings. Lesson: if you don't have profit cushion and you hold into earnings you are just gambling"
+    },
+    {
+      "ticker": "GSX",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "All China names gapping down; shorted starter; went green on the day quickly; up 7 days in a row, up 70%, tight stop couple of dollars; added to 20K shares short; losing vwap; building lower highs; shorted a bit more (2K shares); locking in 5% at a time due to volatility"
+    },
+    {
+      "ticker": "FVRR",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Nice follow-through on yesterday's short; covering some"
+    },
+    {
+      "ticker": "SAIL",
+      "direction": "watching",
+      "setup_type": "earnings_gap",
+      "outcome": "watching",
+      "notes": "Too thin for significant size; very good numbers [EPS 999%/47% beats]; really good setup but too late to buy now — had to be on it sub 36/37; ADR 3.3%, ATR 1.24; gotta be early on these things"
+    },
+    {
+      "ticker": "CHGG",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "watching",
+      "notes": "Not a good setup here — needs to be on the MAs (10/20/50-day); 10-day is nowhere near; not a good setup"
+    },
+    {
+      "ticker": "BLDP",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "watching",
+      "notes": "Pretty decent setup; hot sector (PLUG is strong); undercut the 50-day, surfed below it, building higher lows and reclaiming; 3.5 star setup"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "On 1-min orls, 5-min orls: higher fail rate on shorter timeframes but you get in earlier; for a really good setup get in as early as possible",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For pump stocks printing red candles premarket or post-market, just get out — they can gap down 50% overnight",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When fundamentals change (e.g., a 3x market cap shelf offering), get out of the position immediately regardless of price action",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "To hold stocks into earnings, you must have profit cushion; without it, holding into earnings is gambling",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The best earnings gap setups are stocks that are extended and then gap up; stocks gapping down after being extended are less ideal",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On parabolic shorts, lock in 5% at a time because these stocks are very volatile and can rip back easily",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Do not buy a stock that needs to be on the MAs when the MAs are nowhere near; wait for the stock to come back to the MAs first",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For a stock that undercut the 50-day, surfed below it, built higher lows, and is now reclaiming — this is a valid setup to buy",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a stock bounces off the rising 10-day and puts in another higher low, this is a rebuy signal even if you sold the day before",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Following other traders' trades will never make you consistently profitable; you must develop the skill and rationale yourself",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Gotta be early on thin high-ADR setups; if it's already too extended and you missed the entry (sub 36/37), do not chase",
+      "category": "entry",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [],
+  "quantitative_criteria": [
+    {
+      "setup_type": "general",
+      "metric": "adr_percent",
+      "threshold": "3.3",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "MARA",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Homerun trade, $500K in two weeks; sold rest when company announced 100M shelf against 30M market cap (3x market cap dilution). Key lesson: when fundamentals change drastically, sell regardless of chart."
+    },
+    {
+      "ticker": "DDOG",
+      "setup_type": "earnings_gap",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "No profit cushion going into earnings led to being stopped out on the gap-down. Key lesson: only hold into earnings if you have profit cushion to absorb volatility."
+    },
+    {
+      "ticker": "GSX",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Up 7 days in a row, 70% total; gapped down slightly on China news; shorted starter when it went green then faded below vwap; added to 20K shares; built lower highs; locked in 5% at a time due to volatility."
+    }
+  ],
+  "market_regime_notes": "Earnings season with mixed results — some gap-ups (TTD, Z), some gap-downs (DDOG). China names (GSX, NCLH area) under pressure. OSTK and BTC acting strongly. Hot sector plays (PLUG, BLDP in fuel cells/green energy) active.",
+  "key_quotes": [
+    "These kinda stocks if you see them printing red candles in pre or post you just gotta get out, this thing could gap down 50% overnight.",
+    "Sometimes when fundamentals change you gotta get out.",
+    "If you don't have profit cushion and you hold into earnings you're just gambling.",
+    "You need setups, buying random moves on random stocks you're not gonna make it in this game.",
+    "Following another trader is not gonna make you money, I can tell you that, you need to develop the skill yourself.",
+    "GSX I'm locking in like 5% at a time, you have to, these things are very volatile."
+  ]
+}

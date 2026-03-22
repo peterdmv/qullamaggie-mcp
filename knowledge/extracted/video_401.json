@@ -1,0 +1,154 @@
+{
+  "video_id": 401,
+  "video_date": "2021-09-30",
+  "video_title": "Major indices looking very vulnerable",
+  "recap_num": 384,
+  "source": "fewmoredays.io",
+  "youtube_url": null,
+  "topics": [
+    "market_vulnerability",
+    "parabolic_short_setup",
+    "uranium_etfs",
+    "bear_flag_recognition",
+    "index_weakness",
+    "position_sizing_psychology"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "URA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "watching",
+      "notes": "Uranium ETF not acting well, was hoping for higher lows but looks like another leg lower"
+    },
+    {
+      "ticker": "CEI",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "watching",
+      "notes": "Parabolic move, 40% intraday correction, got halted; too fast to trade - only had seconds to get in, not ideal"
+    },
+    {
+      "ticker": "NIO",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "Bear flag, looks ugly; could go down more with continued market weakness"
+    },
+    {
+      "ticker": "CF",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "Prefers ETFs over individual names for this sector"
+    },
+    {
+      "ticker": "MOS",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "Same as CF; prefers ETF approach for similar-looking names"
+    },
+    {
+      "ticker": "ARKK",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "watching",
+      "notes": "Was watching around 114s for short; did not execute"
+    },
+    {
+      "ticker": "RIDE",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Beautiful setup on 23/9/2021: HLS, tightening range, prior 60% trend, found support, surfing 10/20day"
+    },
+    {
+      "ticker": "GSM",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "watching",
+      "notes": "Looks good, not for today but maybe for tomorrow"
+    },
+    {
+      "ticker": "FIZZ",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "watching",
+      "notes": "Setup is decent but market conditions are unfavorable"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "When trading parabolic intraday moves, wait for the first sign of weakness: lower highs or first red 5-minute candle before entering short",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Do not trade parabolic shorts when the setup is too fast with only seconds to execute; the setup must give you time to act",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When multiple names in a sector look identical, prefer ETFs over individual names to avoid single-stock risk",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If SPY and QQQ lose recent lows and prior day lows, a further 10-15% decline in major indices becomes possible; treat as a dream scenario for shorts",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You are never full size on big winners because you wait for a dip to add and the dip never comes; accept partial size on strong movers",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Only take a position if it is expected to make money; do not dabble in half-measures",
+      "category": "psychology",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "parabolic_short",
+      "description": "Stock makes an extremely fast intraday parabolic move with large candles and potential halts",
+      "entry_criteria": "Wait for first sign of weakness: lower highs or first red 5-minute candle; do not enter if move is so fast there are only seconds to act",
+      "exit_criteria": "Not specified in this video",
+      "keywords": ["parabolic", "intraday", "halt", "first red candle", "lower highs"]
+    },
+    {
+      "setup_type": "breakout",
+      "description": "Stock builds higher lows and tightening range after a prior uptrend, surfing 10/20-day moving average",
+      "entry_criteria": "Buy on breakout from tightening range with higher lows; stock should already have a prior trend of 50-60%+",
+      "exit_criteria": "Not specified in this video",
+      "keywords": ["HLS", "tightening range", "surfing 10day", "surfing 20day", "prior trend"]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "CEI",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "watching",
+      "lesson": "Move was too fast - only had seconds to enter after first red candle before halt. If you can't get a proper fill with adequate time, skip the trade"
+    },
+    {
+      "ticker": "RIDE",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "Beautiful setup 23/9/2021: prior 60% trend, found support, built HLS, tightened, surfed 10/20day. Textbook breakout structure."
+    }
+  ],
+  "market_regime_notes": "Major indices looking very vulnerable. SPY and QQQ weekly charts look weak; if recent lows are lost, a 10-15% decline is possible. Not a good environment for breakout traders. Energy and uranium setups not following through.",
+  "key_quotes": [
+    "I don't dabble in anything, if I do something it's supposed to make me money",
+    "CEI was too fast, had a 40% intraday correction but was just too quick man",
+    "When you get these parabolic type of moves, you want to wait for the first sign of weakness, first red 5min candle",
+    "I never have full size on the things that work out really well... you wait for a dip to get full size and the dip never comes",
+    "SPYs do look a bit vulnerable on the weekly... that would be a dream scenario another 10/15% on the major indices"
+  ]
+}

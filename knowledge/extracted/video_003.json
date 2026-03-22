@@ -1,0 +1,155 @@
+{
+  "video_id": 3,
+  "youtube_url": "https://www.youtube.com/watch?v=Nlc2r-uz6Gg",
+  "topics": [
+    "live_trading_session",
+    "uvxy_trading",
+    "exit_strategy_moving_averages",
+    "market_breadth_indicators",
+    "equity_curve_discussion",
+    "drawdowns",
+    "swing_trading_for_beginners",
+    "patience_in_trading",
+    "scaling_out_rules"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "UVXY",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Bought 20K shares as volatility hedge. Average $29.06, stop $28.91 (15 cents risk). Went up 10x initial risk. Sold 1K shares to lock in profits. Triple volatility ETF for short-term holds only."
+    },
+    {
+      "ticker": "ROKU",
+      "direction": "long",
+      "setup_type": "earnings_gap",
+      "outcome": "win",
+      "notes": "Used as example for exit strategy discussion. Bought on opening range break of earnings gap. Scaled out using 10-day, 20-day, 50-day moving averages as trailing stops."
+    },
+    {
+      "ticker": "EMPH",
+      "direction": "long",
+      "setup_type": "earnings_gap",
+      "outcome": "stopped_out",
+      "notes": "Held since April, finally stopped out. Had scaled out on the way up, only had quarter/third left."
+    },
+    {
+      "ticker": "DRIP",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Triple bear oil ETF. Looking for multi-day blow-off move setup like late December."
+    },
+    {
+      "ticker": "NUGT",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Gold triple ETF. Gold breaking out of 5-7 year range. Had 170% move earlier in year."
+    },
+    {
+      "ticker": "ULTA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Watching for a short setup but wanted it to extend more first."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Exit strategy using moving averages: first close below 10-day sell 1/4 to 1/3, first close below 20-day sell another 1/3 to 1/4, below 50-day sell more. Also have a hard stop at previous swing low that sells everything regardless.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On the day of purchase, stop is the low of the day",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Sell some into strength (15-20% of position) when up 10-15-20%, then trail the rest with moving averages",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Biggest swings start after the market has gone down - every single time on 100-year charts",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Second leg higher after a decline, or undercut of previous low, is much safer than getting in on first leg down",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Triple volatility ETFs (UVXY, VXX, TVIX) are only for short-term holds - they are programmed to go to zero due to contango",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "After a drawdown: scale down position sizes, trade less, make small wins to rebuild confidence",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For part-time traders, 2-5 day swing trades are recommended over longer holds - more signals, faster learning curve",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Making money is the easy part - waiting and staying patient is the hard part",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When getting stopped out of position after position, that's a sign the market internals are weak - reduce exposure",
+      "category": "market_regime",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "flag_pattern",
+      "description": "High tight flag - stock has a big linear move up, then consolidates riding a moving average (usually 10 or 20 day) with higher lows forming a tight flag.",
+      "entry_criteria": "Buy the breakout of the flag range when stock is surfing the rising moving average with higher lows.",
+      "exit_criteria": "Scale out using moving average closes. Hard stop at previous swing low.",
+      "keywords": [
+        "high_tight_flag",
+        "moving_average",
+        "higher_lows",
+        "surfing",
+        "consolidation"
+      ]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "UVXY",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "15 cent risk turned into $1.50 gain (10x risk/reward) on a small volatility hedge trade. Locked in partial profits."
+    },
+    {
+      "ticker": "ROKU",
+      "setup_type": "earnings_gap",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Detailed exit strategy example: sold some into strength, then used 10-day/20-day/50-day moving average closes to scale out rest."
+    }
+  ],
+  "market_regime_notes": "Market very weak, least exposure all year (less than 10% invested). Getting stopped out of position after position which signals weak internals. Hoping for a flush below recent lows to set up a big year-end rally. Notes that the hardest market is the choppy one where indices look OK but stocks underneath keep failing.",
+  "key_quotes": [
+    "For a swing trader, sell-offs are great - that's the best thing that can happen. The biggest swings start after the market has gone down, every single time.",
+    "The second leg higher or an undercut of a previous low - those are much safer than getting in on the first leg down",
+    "Making money is the easy part. Anyone can make money in the right market environment. Most of the time it's just staying patient.",
+    "You feel like you have to do something every day. I'm fighting the urge to trade - I'm a chronic over-trader. I probably always will be.",
+    "Scale down, trade less, do less with less size, and then you start building confidence again with small wins",
+    "I started with about $5,000 and lost 90% in the first two months. I blew up like three times the first year."
+  ],
+  "video_date": "2019-10-02",
+  "video_title": "Least exposure this year so far!! Started $UVXY long, markets reall weak",
+  "recap_num": 2
+}

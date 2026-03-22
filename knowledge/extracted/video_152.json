@@ -1,0 +1,284 @@
+{
+  "video_id": 152,
+  "youtube_url": "https://www.youtube.com/watch?v=_2urSPdZVec&t=5s",
+  "topics": [
+    "live_trading",
+    "portfolio_rebalancing",
+    "earnings_season",
+    "suckers_rally",
+    "fat_finger_trades",
+    "bitcoin_breakout",
+    "high_tide_flag_examples",
+    "selling_strategy"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "GBTC",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Bitcoin ETF, shaken out midday then rebought on re-break. Looking for double or triple. Selling very slowly - only sold 3% of position"
+    },
+    {
+      "ticker": "ROKU",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "stopped_out",
+      "notes": "Bought 16k shares, added to position. Stopped out then looks like leader of next run. Coming out of year-long base"
+    },
+    {
+      "ticker": "BA",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Gapping down, reports tomorrow. Covered taking 10k profit before earnings"
+    },
+    {
+      "ticker": "SQ",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Bought, showing strength, taking out yesterday's highs. Realistic target 15-20% upside, not looking for double"
+    },
+    {
+      "ticker": "PTON",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "31k shares from yesterday, up almost 4%. Sold a couple thousand shares, locking in profit"
+    },
+    {
+      "ticker": "JD",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Bought 40k shares, bounced off 50-day like other China names"
+    },
+    {
+      "ticker": "KODK",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Shorted 100k shares at open, lost 93k. Up 270%, very liquid. Failed to break down"
+    },
+    {
+      "ticker": "BNTX",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Bought 20k shares in hot vaccine sector, accidentally sold ALL shares including core from 130s. Fat finger trade"
+    },
+    {
+      "ticker": "W",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Almost up 1000% from March lows, keeps riding 20-day. Flat base breakout, could go to 300"
+    },
+    {
+      "ticker": "MARA",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Added 100k shares, now 150k total. Highest volume day ever"
+    },
+    {
+      "ticker": "RIOT",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "60k shares, going crazy with crypto momentum"
+    },
+    {
+      "ticker": "LAKE",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Bought 12k shares, thin name. High price target of $10+, thinks could double triple"
+    },
+    {
+      "ticker": "FSLY",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Building higher lows, one of strongest stocks. Needs more time for 50-day to catch up. Five-star setup developing for next week"
+    },
+    {
+      "ticker": "CCL",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Got rejected at 20 EMA on 60-min. Was up almost 100k at one point"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Stuck in 1480-1550 channel on 60-min. Huge move coming when it breaks either way. 300-500 points in either direction"
+    },
+    {
+      "ticker": "PRTS",
+      "direction": "watching",
+      "setup_type": "high_tide_flag",
+      "outcome": "win",
+      "notes": "Perfect high tide flag example - up 53% from breakout. Microcap so not as many eyes on it"
+    },
+    {
+      "ticker": "DXCM",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Reports after close, riding 50-day. Previously bought on earnings in low 200s, now at 430"
+    },
+    {
+      "ticker": "NIO",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Building higher lows, undercut 20-day. Needs to reclaim 12.20 area"
+    },
+    {
+      "ticker": "AMZN",
+      "direction": "watching",
+      "setup_type": "high_tide_flag",
+      "outcome": "unknown",
+      "notes": "Looks like high tide flag, can't get below 20-day. Earnings in 2 days"
+    },
+    {
+      "ticker": "BTC",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Multi-year breakout. Last run mid-2019 went up 240%. Could go up 100%+ from here. This is why bought GBTC"
+    },
+    {
+      "ticker": "OMI",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "Big earnings report, should have bought it. Thinks goes to 25-30-40 easily. Volume came in late, missed it"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Selling strategy varies by potential: stocks with 15-20% upside potential, sell 20% at 5% gain. Stocks with double/triple potential like GBTC, sell very slowly.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For Bitcoin/GBTC, look at BTC/USD chart, not the ETF. The ETF is irrelevant compared to the underlying.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Focus on momentum leaders. Don't waste time with laggard stocks. Just because it has a tight range doesn't make it a good buy candidate.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If the stock is not in my positions list, I'm not in it. Check the list before asking.",
+      "category": "other",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Always constantly listen to what the market and leading stocks are telling you. They constantly give off clues.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "In a choppy market, trade the first 30 minutes to an hour, then bring your laptop and check once per hour with alerts set.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Stop is always lows of the entry day for long positions.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Track all good breakouts and breakdowns for about a month, then clean up. Training your brain to identify good setups and see what works.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You got to catch these things early. Buying a continuation breakout is inferior to buying the initial breakout or secondary entry near key moving averages.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "High tide flag is the one pattern to learn: big move, gets tighter and tighter, surfs 20-day, eventually breaks out. Same pattern as TDOC, LVGO, TSLA.",
+      "category": "entry",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "high_tide_flag",
+      "description": "Big move followed by consolidation that gets tighter and tighter while surfing the 20-day MA. Eventually breaks out on volume. Examples: PRTS, TSLA, TDOC, LVGO, OCTA.",
+      "entry_criteria": "Buy when stock breaks out of the tight flag pattern. Must be a momentum leader.",
+      "exit_criteria": "Close below the 10-day moving average",
+      "keywords": [
+        "high_tide_flag",
+        "tighter_and_tighter",
+        "surfing_20_day",
+        "big_move",
+        "breakout"
+      ]
+    },
+    {
+      "setup_type": "base_breakout",
+      "description": "Stock builds base on base pattern, flat base breakout. Example: W up nearly 1000% from March lows, keeps riding 20-day with higher lows.",
+      "entry_criteria": "Buy when stock breaks out of the flat base",
+      "exit_criteria": "Trail with 10 or 20-day MA",
+      "keywords": [
+        "base_on_base",
+        "flat_base",
+        "higher_lows",
+        "riding_20_day"
+      ]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "KODK",
+      "setup_type": "other",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "Lost 93k shorting Kodak. Very liquid (nearly 300M shares traded) but it didn't break down. Sometimes the strongest gapper just keeps going."
+    },
+    {
+      "ticker": "BNTX",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Fat finger - accidentally sold ALL shares including core position from 130s. A day without a fat finger trade isn't complete. Always double check orders."
+    },
+    {
+      "ticker": "PRTS",
+      "setup_type": "high_tide_flag",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Perfect high tide flag on microcap. If you just have to trade one pattern, this is it. Up 53% from breakout."
+    },
+    {
+      "ticker": "GBTC",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "Look at BTC/USD multi-year breakout as the real signal. Last time BTC ran in mid-2019 it went up 240%. Selling very slowly because looking for double/triple."
+    }
+  ],
+  "market_regime_notes": "Choppy/whipsaw market continues. Suckers rally trapped longs the day before. Breakouts from yesterday not following through except PTON. Market showing strength then weakness - not aggressive and one-sided like past 4 months. About break even past 2 weeks - for every win, four losers. Strong growth names holding up well on pullbacks, bouncing off key MAs.",
+  "key_quotes": [
+    "If you need to learn one setup, that's it. That is it. Nothing else required. You gotta be on those things.",
+    "Selling strategy depends on the stock and what my target is. If I see something with a lot of potential, I try to sell a little bit slower.",
+    "Once you get away from the intraday moves you're gonna make the big money.",
+    "Focus on the momentum leaders. Don't waste your time with the stocks that aren't leaders.",
+    "You got to catch these things early. Buying a continuation breakout is not as good as buying the initial breakout."
+  ],
+  "video_date": "2020-07-27",
+  "video_title": "Will there be a million dollar opportunity this week",
+  "recap_num": 162
+}

@@ -1,0 +1,111 @@
+{
+  "video_id": 372,
+  "video_date": "2020-02-05",
+  "video_title": "Shorting Tesla, a potential MILLION dollar opportunity if done right",
+  "recap_num": 60,
+  "source": "fewmoredays.io",
+  "youtube_url": null,
+  "topics": ["parabolic_short", "short_selling", "tesla", "position_sizing", "patience", "risk_management", "trading_psychology", "vwap", "intraday_levels"],
+  "tickers_discussed": [
+    {
+      "ticker": "TSLA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Shorted starter 882; stock was in parabolic speedup phase; shorted multiple times during session, building position as stock showed backside characteristics; key levels: 875 (vwap), 892 range; traded 3500-3800 shares short; stock eventually showed decisive breakdown below vwap and built series of lower highs; closed near lows with 11% fade"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Wait for a parabolic stock to speed up (acceleration phase) before considering a short; grinding then speeding up is the key signal",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Do not short a parabolic stock at full size from the start; begin with a starter position and add only after the stock shows backside characteristics (decisive break below vwap, series of lower highs)",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Use vwap as the key level for parabolic shorts; stock must stay below vwap to maintain short thesis; cover or reduce if it reclaims vwap",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "A stock is 'backside' when it has a decisive breakdown from a range, builds a series of lower highs, and is below vwap",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On parabolic shorts, first target is the 10-day MA, second target the 20-day MA, third target the 50-day MA; be willing to hold for weeks or months",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If a parabolic stock keeps making higher lows and is well above vwap, reduce size — it may not be done going up",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Even if you take ten starter losses on parabolic short attempts, when you finally nail the trade you will make 2-10x the total amount lost",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Build a database of historical parabolic stocks to recognize the pattern and have confidence in the setup recurring",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Watch the 5-minute 20 EMA as support on a parabolic stock; when it starts violating that MA it can be a preliminary short entry signal",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a parabolic stock has a very tight sideways range for 1.5+ hours, there is a big move coming either way it breaks",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The most successful traders don't give up; they come back after blowups and keep trading",
+      "category": "psychology",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "parabolic_short",
+      "description": "A stock that has been grinding higher accelerates into a parabolic move, often with record volume. After the speedup, wait for the stock to show backside characteristics: decisive break below vwap, series of lower highs on the 1- and 5-minute charts.",
+      "entry_criteria": "Start with a tiny starter when stock first shows first red candle after acceleration; add size when stock decisively breaks vwap and builds lower highs; use rising vwap or prior range high as stop",
+      "exit_criteria": "First target is 10-day MA; second is 20-day MA; third is 50-day MA. Cover some on the way down, do not wait for full target. Be willing to hold for weeks to months.",
+      "keywords": ["parabolic", "speedup", "backside", "vwap", "lower_highs", "first_red_candle", "acceleration"]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "TSLA",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Stock grinded for months then accelerated; shorted with starter at 882, built to 3800 shares short avg ~872; stock showed decisive vwap breakdown and lower highs then faded 11% late day. Key lesson: wait for speedup, not just a big move; use vwap as key level; start small and add on confirmation."
+    },
+    {
+      "ticker": "FNMA",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "2013 defining trade — FNMA went down 63% intraday then bounced 93%; shorted perfectly and made ~50% on the account. Established career trajectory after multiple blowups."
+    }
+  ],
+  "market_regime_notes": "TSLA in extreme parabolic move, up 20%+ per day; record volume on 60-minute chart; described as once-in-a-while opportunity. Historical parallels cited: Volkswagen 2008 squeeze (200 to 1000 in 7-8 sessions then back to 200), FNMA 2013, various 1999 dot-com names (SCHW, AMTD, ACTA).",
+  "key_quotes": [
+    "This kind of momentum is not sustainable. I've seen this happen so many times.",
+    "This is what 99% of trading is, waiting and stalking.",
+    "Small losses, big wins. I'm kind of a home run trader, not one of these traders that goes for singles.",
+    "Even if you take ten of those starter losses, when you finally nail the trade, you're going to make 2, 3, 4, 5x the amount you lost initially. Or maybe 10 times the amount.",
+    "The successful ones don't give up. They stick with it. Even if they blow up, they come back.",
+    "Just follow the price action, you could come up with a thousand reasons why the stock will go up from here or go down from here, the fact is you don't need any of those reasons.",
+    "I've never been happier to be down 80k on the day, this will be such a big trade."
+  ]
+}

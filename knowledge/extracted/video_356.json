@@ -1,0 +1,144 @@
+{
+  "video_id": 356,
+  "youtube_url": "https://www.youtube.com/watch?v=MafImVNKyEk&t=1719s",
+  "topics": [
+    "live trading session",
+    "BNTX/MRNA covid setups",
+    "AMC distribution",
+    "flag quality barcode vs clean",
+    "five-star setup abundance"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "BNTX",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Great setup yesterday, went long, think could go to high 200s"
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Great setup yesterday, think could go to mid 200s"
+    },
+    {
+      "ticker": "AMC",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Candy boy in charge, could go back to 30 if loses 10-day; hoping for last squeeze to 100-120"
+    },
+    {
+      "ticker": "BBIG",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Broke out yesterday, not setting up, it broke out yesterday"
+    },
+    {
+      "ticker": "FUBO",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Broke out yesterday, having follow through"
+    },
+    {
+      "ticker": "CLOV",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Bouncing off rising 20-day textbook - but not a momentum stock, slow ADR"
+    },
+    {
+      "ticker": "ETSY",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Not the kind of flag to look for - not momentum stock"
+    },
+    {
+      "ticker": "SNAP",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Shouldn't be trading snap - needs way more sideways"
+    },
+    {
+      "ticker": "BEYOND MEAT",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Can't defend here could be good short"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "There hasn't been this many five-star setups in a long time - very selective market has now opened up",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't want to see wide and loose barcodes like ETSY - focus on momentum stocks with proper setups",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Barcode definition: wide and loose, all over the place - you want nice and tight, not barcode",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "CLOV textbook bounce off rising 20-day - but it's not a momentum stock so ADR is too low to trade",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When AMC loses the 10-day it could go straight down to 30 - the 10-day is key support",
+      "category": "exit",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "flag_pattern",
+      "description": "Nice and tight flag - opposite of barcode; controlled pullback with tight daily ranges",
+      "entry_criteria": "Tight consolidation with narrow daily ranges vs wide loose barcode pattern",
+      "exit_criteria": "Loses key moving average support",
+      "keywords": [
+        "tight",
+        "barcode",
+        "momentum",
+        "ADR",
+        "not wide and loose"
+      ]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "BNTX",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "Great setup - high 200s target; both BNTX and MRNA went long on same day after covid vaccine flag setups"
+    },
+    {
+      "ticker": "AMC",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "AMC: if loses 10-day it's toast, could go to 30 - the 10-day is the line in the sand"
+    }
+  ],
+  "market_regime_notes": "Shift from slow market to many five-star setups. BNTX/MRNA covid names setting up beautifully. AMC in potential distribution. Very important environment change - many opportunities now available.",
+  "key_quotes": [
+    "There hasn't been this many setups since... I don't know when - so many five-star setups right now",
+    "Is it nice and tight or is it wide and loose - barcodes can't be nice and tight by definition",
+    "AMC: if it can't defend the 10-day it's toast, going straight down to 30"
+  ],
+  "video_date": "2021-06-22",
+  "video_title": "Many many setups right now. $DDD super breakout",
+  "recap_num": 367
+}

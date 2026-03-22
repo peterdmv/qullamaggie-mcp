@@ -1,0 +1,343 @@
+{
+  "video_id": 186,
+  "youtube_url": "https://www.youtube.com/watch?v=_JvCQKA9xXU",
+  "topics": [
+    "live trading session",
+    "pattern recognition",
+    "breakout examples",
+    "deep buying vs breakout buying",
+    "leading stocks",
+    "hard penny market",
+    "sell rules",
+    "short setups on extended stocks"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "FIVERR",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "bought tiny position; next day gapped up big - what a good breakout does"
+    },
+    {
+      "ticker": "NIO",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "bought yesterday, high tide flag setup; got stopped out again briefly"
+    },
+    {
+      "ticker": "TWTR",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "entered a couple minutes after open; went straight up holy - this is what a good breakout does"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "stopped_out",
+      "notes": "shorted 10k shares on opening range lows after Battery Day disappointment; took 60k loss on first attempt; second attempt added; eventually got rejected at VWAP"
+    },
+    {
+      "ticker": "DKNG",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "setting up for next week, possibly"
+    },
+    {
+      "ticker": "SC",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "building higher lows, surfing 20 day; looks pretty decent"
+    },
+    {
+      "ticker": "JD",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "holding up well; bought back"
+    },
+    {
+      "ticker": "LAC",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "position trade using 50-day as trailing stop"
+    },
+    {
+      "ticker": "CSIQ",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "thin, won't trade"
+    },
+    {
+      "ticker": "EXPI",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "surfing 20 day, building flag, relentlessly building higher lows"
+    },
+    {
+      "ticker": "SHLL",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "building high tide flag, surfing 20 day"
+    },
+    {
+      "ticker": "PINS",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "missed - bought Twitter instead; went up same direction"
+    },
+    {
+      "ticker": "ESTC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "bought two days ago, not moving yet; think it will go soon"
+    },
+    {
+      "ticker": "TRUP",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "really good setup, surfing 20 day, building higher lows, five-star setup"
+    },
+    {
+      "ticker": "SQ",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "needs more time, 3-5 days; not tight enough"
+    },
+    {
+      "ticker": "APPS",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "another champion that broke out before correction ended"
+    },
+    {
+      "ticker": "AMD",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "questionable how much priced in from PS5/Xbox chip wins"
+    },
+    {
+      "ticker": "ZM",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "watching for short; starting to speed up - wants it to go straight up more first"
+    },
+    {
+      "ticker": "CRWD",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "still holding"
+    },
+    {
+      "ticker": "OSTK",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "building higher lows, rejected at 50 day for now"
+    },
+    {
+      "ticker": "DDOG",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "still holding, building higher lows"
+    },
+    {
+      "ticker": "FSLY",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "bouncing off 10 ema on 60-min; straight up - what a mover"
+    },
+    {
+      "ticker": "LVGO",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "livongo holding up well"
+    },
+    {
+      "ticker": "TDOC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "holding up, needs to tighten"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Buy a breakout when it breaks, not on a dip, because the best movers never come back to give you a dip entry",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Dip buying makes sense only to major moving averages (10, 20, 50 day); otherwise you guarantee yourself the weaker stocks",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The same patterns occur over and over again: triangles, flat tops with higher lows, channels, high tight flags; study thousands of leading stocks to internalize them",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Focus on the strongest stocks, the momentum leaders; don't trade random stocks with bull flag patterns",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "In a hard penny market, do less or preferably nothing; wait for things to start working before increasing exposure",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "In this hard penny market you really can't make many mistakes; focus on the best of the best",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "ADR below 2.5 is a waste of time; you can't get rich on slow-moving stocks",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When market is bad: stick to the 3-to-5-day rule, don't modify sell rules, better to take smaller size",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You go 'on margin' (building exposure) by starting small, getting gains, and slowly adding more; never go 0 to 100 in 1-2 days",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Overnight risk: never more than 20-25% in any single stock; keep track of earnings and potential FDA/news events",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't follow financial media; focus on the setups - don't need to track what the market is going to do",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Stop losses do not work in after-hours or pre-market; must exit manually if triggered outside regular hours",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Patterns are very important - the same patterns repeat for leading stocks over the past 100 years: triangles, flat tops, channels, high tight flags",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You can add to a position on a secondary setup/add point but the primary breakout is where most of the money is made",
+      "category": "entry",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "flag_pattern",
+      "description": "Big momentum stock comes in, goes sideways building higher lows along a rising moving average, creates a triangle or channel. Same patterns occurring over and over again across 100 years of market history.",
+      "entry_criteria": "Buy at breakout when stock takes out the range (opening range highs); don't buy it too early or wait for a dip",
+      "exit_criteria": "3-5 day rule: sell third to half, move stop to break even, then use 10-day MA as trailing stop",
+      "keywords": [
+        "triangle",
+        "channel",
+        "higher lows",
+        "tightness",
+        "momentum leader",
+        "breakout"
+      ]
+    },
+    {
+      "setup_type": "parabolic_short",
+      "description": "Extended momentum stock going straight up, watching for VWAP rejection or first red candle setups. Need to be fast. Stock going straight up day after day - eventually fades.",
+      "entry_criteria": "Opening range lows; or VWAP fail (stock bounces to VWAP then fails with first red candle)",
+      "exit_criteria": "Cover quickly; use tight stops",
+      "keywords": [
+        "parabolic",
+        "vwap fail",
+        "opening range lows",
+        "extended",
+        "straight up"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "general",
+      "metric": "adr_percent",
+      "threshold": "2.5% minimum; ideally 5%+",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "general",
+      "metric": "dollar_volume",
+      "threshold": "10-15 million minimum",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "TWTR",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "What a good breakout does: goes straight up from entry, never lets you buy the dip because it never dips"
+    },
+    {
+      "ticker": "TSLA",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "Tesla short after Battery Day; fake breakdown - got stopped out for 60k loss. Shorting requires extreme speed and precision"
+    },
+    {
+      "ticker": "FIVERR",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Buying small size in thin stock mid-late day; went straight up - what a good breakout does"
+    },
+    {
+      "ticker": "PINS",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "missed",
+      "lesson": "Chose TWTR over PINS; both had similar setups; PINS had higher ADR so in hindsight should have bought PINS too"
+    }
+  ],
+  "market_regime_notes": "Hard penny market - correction bounce not trusted. Index got rejected at declining 65 EMA, below 50 day. Leaders (FSLY, TWTR, DDOG, FIVERR) following through very well while index struggles. Market is between easy dollar (March-August) and all-clear. Expected to remain hard penny for possibly a few months until post-election.",
+  "key_quotes": [
+    "If you buy a breakout you should buy a breakout - not wait for a dip",
+    "The best movers never pull back so you guarantee yourself you're going to miss all the best movers if you dip buy",
+    "The same patterns occur over and over again - triangles, flat tops, channels, high tight flags",
+    "You want the stocks that the funds want to buy - the funds leave footprints, your job is to sniff them out",
+    "It's not an easy dollar market right now - it's a hard penny market",
+    "Like mark Minervini says: there are two types of markets - easy dollar and hard penny"
+  ],
+  "video_date": "2020-09-23",
+  "video_title": "Leaders leading",
+  "recap_num": 196
+}

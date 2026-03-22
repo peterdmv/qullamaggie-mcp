@@ -1,0 +1,264 @@
+{
+  "video_id": 222,
+  "youtube_url": "https://www.youtube.com/watch?v=Yz7MMNqxNgY&t=158s",
+  "topics": [
+    "mass breakouts",
+    "year-end rally",
+    "BABA short setup",
+    "NVIDIA earnings",
+    "DOKU breakout",
+    "high tight flags",
+    "NIO short covered",
+    "bull market psychology"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "TSLA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Broke to 500; 'did I nail the entry or what'; target 600-700; incredible high tight flag stock"
+    },
+    {
+      "ticker": "SNAP",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Bought some; built high tight flag; broke out; looks like NIO did earlier"
+    },
+    {
+      "ticker": "DOKU",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Bought 21000 shares; finally started moving; breaking out of long range"
+    },
+    {
+      "ticker": "BILLY",
+      "direction": "long",
+      "setup_type": "earnings_gap",
+      "outcome": "win",
+      "notes": "Bought opening range highs on earnings; 40000 shares filled (wanted 50k); 5-month base breakout on earnings; could go to 70"
+    },
+    {
+      "ticker": "MELEE",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Added to position; now exploding"
+    },
+    {
+      "ticker": "KOOPA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Sneaky entry 2 days ago; now going from 4-5 month base breakout"
+    },
+    {
+      "ticker": "NIO",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Covered - locked in couple hundred k; found support on 65 EMA; too strong to hold short"
+    },
+    {
+      "ticker": "BABA",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Million dollar short opportunity missed; failed at vwap twice; textbook setup"
+    },
+    {
+      "ticker": "NVDA",
+      "direction": "watching",
+      "setup_type": "earnings_gap",
+      "outcome": "unknown",
+      "notes": "Capped down but good setup potential; similar to Amazon earnings pattern"
+    },
+    {
+      "ticker": "SONO",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "win",
+      "notes": "EP: traded 2x daily volume in first 5-6 minutes; opening range highs entry; could be 40M volume day"
+    },
+    {
+      "ticker": "ROKU",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Bought 50000 shares opening range breakout; going straight up"
+    },
+    {
+      "ticker": "SQUARE",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Everything going straight up in portfolio"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Going straight up; crypto run"
+    },
+    {
+      "ticker": "MARA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Up 35% in past 3 sessions"
+    },
+    {
+      "ticker": "RIOT",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Up 35% in past 3 sessions"
+    },
+    {
+      "ticker": "EXPI",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Triple digit revenue and EPS growth; potential 'next FUTU'; thin stock"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "The best breakouts are when many stocks break out simultaneously - mass breakouts signal true bull run",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "High tight flag is the most powerful pattern - you don't get too many especially on very liquid stocks; you must be there when they happen",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Secondary high tight flag entries on the same stock are just as important as the first - add at each subsequent flag break",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On NIO: biggest mistake was buying the first entry right but not adding at subsequent high tight flag breaks",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a stock is up 100-200% in a short amount of time, start paying attention to short setups",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For long breakouts: 150% long exposure is acceptable when everything is working and market is in uptrend",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If not closing strong, size down aggressively on margin positions",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Volume confirmation: want to see 1-2x average daily volume traded in first 5-10 minutes for strongest EPs",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Anytime a stock breaks out or breaks down on earnings, probability of success is higher because there's a reason for the move",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Never mistake a bull market for brains",
+      "category": "psychology",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "episodic_pivot",
+      "description": "Stock breaks out of multi-year or multi-month range on huge earnings volume; ideal is 1-2x ADV in first 5-10 minutes",
+      "entry_criteria": "Opening range highs; volume must be massive (full ADV in first 5-10 min); catalyst required",
+      "exit_criteria": "Trail with 10 and 20 day moving averages; sell partial into strength",
+      "keywords": [
+        "episodic pivot",
+        "big volume",
+        "multi-year range",
+        "earnings",
+        "opening range highs"
+      ]
+    },
+    {
+      "setup_type": "earnings_gap",
+      "description": "Stock in tight multi-month base breaks out on earnings with not too large a gap",
+      "entry_criteria": "Buy opening range highs on earnings day; best if gap is modest (5-15%) not excessive",
+      "exit_criteria": "Trail with 10 and 20 day moving averages",
+      "keywords": [
+        "earnings breakout",
+        "multi-month base",
+        "moderate gap",
+        "volume"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "relative_volume",
+      "threshold": "full average daily volume in first 5-10 minutes",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "screening",
+      "metric": "daily_move_percent",
+      "threshold": "100-200% up before considering parabolic short (large caps)",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "BILLY",
+      "setup_type": "earnings_gap",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "5-month base with higher lows; broke out on earnings; bought opening range highs; same scenario as JD earlier in year"
+    },
+    {
+      "ticker": "NIO",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "The right first entry was low-mid 19s; then missed multiple secondary high tight flag add spots; 'my biggest mistake on NIO'"
+    },
+    {
+      "ticker": "TSLA",
+      "setup_type": "high_tight_flag",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Many high tight flags throughout 2020; you don't need to be a rocket scientist for these; just need good market and to not be stupid"
+    },
+    {
+      "ticker": "BABA",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "unknown",
+      "lesson": "Million dollar short opportunity missed; failed at vwap twice - textbook; had it on watch list but still missed"
+    }
+  ],
+  "market_regime_notes": "Mass breakouts happening across multiple sectors simultaneously - software, tech, crypto, EV, solar. This is what a real year-end bull run looks like. Nasdaq starting to break out. Multiple sectors participating. 150%+ portfolio exposure justified. Many stocks that were in 4-5 month bases are now resolving higher simultaneously. Very bullish conditions developing.",
+  "key_quotes": [
+    "The high tight flag is the most powerful pattern out there - you don't get too many especially on very liquid stocks",
+    "Never mistake a bull market for brains",
+    "There were additional high tight flags on NIO and I didn't add - that was my biggest mistake",
+    "When a stock breaks out or breaks down on earnings the probability of success is higher because there's a reason for it",
+    "Anytime you have something up 100-200% in a short amount of time, that's when you start paying attention to the short side"
+  ],
+  "video_date": "2020-11-19",
+  "video_title": "Breakouts everywhere",
+  "recap_num": 232
+}

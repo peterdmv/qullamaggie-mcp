@@ -1,0 +1,342 @@
+{
+  "video_id": 278,
+  "youtube_url": "https://www.youtube.com/watch?v=yLTaPfwqWis",
+  "topics": [
+    "watchlist review",
+    "crypto momentum stocks",
+    "breakout setups",
+    "high tight flag",
+    "broker/platform selection",
+    "commission comparison",
+    "position sizing from strength",
+    "holding into earnings",
+    "market breadth"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "RIOT",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Straight up from flag break entry; up 2x from entry; now looking at short side potential; day 2 of flag break"
+    },
+    {
+      "ticker": "MARA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Not as fast as RIOT but up significantly"
+    },
+    {
+      "ticker": "BTBT",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Broke out last week; now in sideways range"
+    },
+    {
+      "ticker": "LAC",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Building higher lows"
+    },
+    {
+      "ticker": "MSTR",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Found support above 10-day"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Gapping up; long in bull market"
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "short",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Short from previous; now looks like a good long setup again - tight days building new range"
+    },
+    {
+      "ticker": "FSR",
+      "direction": "long",
+      "setup_type": "gap_and_go",
+      "outcome": "still_holding",
+      "notes": "Bought on insane volume when it got back to opening range midday; non-traditional entry"
+    },
+    {
+      "ticker": "CCIV",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Still only half size; went up 75% in a few days; Lucid Motors merger rumor; sold about half"
+    },
+    {
+      "ticker": "GME",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Incredibly tight range 4-5 sessions; building lower highs and higher lows; broken below 20 EMA repeatedly; very illiquid"
+    },
+    {
+      "ticker": "QS",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Disappointing; choppy; had big volume on Friday but couldn't deliver"
+    },
+    {
+      "ticker": "JKS",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "4.5-star setup surfing 20-day; had 60% pullback then found support on 50-day then 20-day"
+    },
+    {
+      "ticker": "BINGO",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "High tight flag; up 4000% in what appears to be months; flagging building higher lows; 5-star on 5-star scale"
+    },
+    {
+      "ticker": "ABML",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "High tight flag - up 4000% in months and still flagging with higher lows; very good but extended"
+    },
+    {
+      "ticker": "DDS",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Surfing 50-day; decent setup"
+    },
+    {
+      "ticker": "TME",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Bounced off 20-day, surfing 20-day; good setup"
+    },
+    {
+      "ticker": "XPR",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Made big move, orderly pullback, surfing 10-day; breaking out of range with higher lows; good setup"
+    },
+    {
+      "ticker": "MAC",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Surfing 50-day after big move; okay setup"
+    },
+    {
+      "ticker": "LIONSGATE",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Clean nice smooth linear 5-star setup with a lot of momentum"
+    },
+    {
+      "ticker": "SKILLS",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Had multiple setups; bought on flag breakout over 14 area; got stopped out at 20-day; rebought; sold too early"
+    },
+    {
+      "ticker": "HEQ",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Triple silver ETF; traded 40%+ of the day's volume without moving price more than a penny; incredible liquidity per dollar"
+    },
+    {
+      "ticker": "SLV",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Clean range break; good setup but 2.5 ADR vs 5 ADR for HEQ; prefer HEQ"
+    },
+    {
+      "ticker": "SNAPCHAT",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Grinding higher but sold too early; key support on 20-day"
+    },
+    {
+      "ticker": "APPS",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "win",
+      "notes": "Up 7000-7700% in 1.5 years; triple-digit EPS and revenue growth; episodic pivot from earnings volume spike started big move"
+    },
+    {
+      "ticker": "BAIDU",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Has earnings tomorrow; will sell if not acting well"
+    },
+    {
+      "ticker": "SHOPIFY",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Has earnings; if up 50% hold everything into earnings - have profit padding"
+    },
+    {
+      "ticker": "CCIV",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Monster stock; still acting well but potentially extended"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Always approach trading from a position of strength - hold into catalyst only when you have significant profit padding",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If a stock is strong and in a good setup and closes strong, hold into earnings - treat earnings reaction as the key event not the numbers",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Parabolic short: up 3 days in a row with big volume on second leg higher; if closes very strong today could set up tomorrow",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Resistance does not really exist for stocks in a strong uptrend - the term is mostly used by unsuccessful traders",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Support does exist in the right context - when a downtrending stock tests a level",
+      "category": "entry",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Never pay percentage commissions - always use per-share or flat fee brokers; percentage commissions cost 99% more than per-share",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "High ADR stock with 2x the ADR will make approximately 2x the move on same setup - always choose the higher ADR version",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Good swing trading is being lazy but letting your portfolio do the work; let the market do the work, not you",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Enter most positions in the first 30-60 minutes of market open",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Triple-digit EPS and revenue growth are fuel for big stock moves - find these companies early for a lifelong edge",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Episodic pivot: buy opening range highs on the day a stock gaps up 15-30% on earnings with big volume surprise",
+      "category": "entry",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "high_tight_flag",
+      "description": "Stock up 1000%+ in a few months (high tight), then digests gains building higher lows, getting increasingly tight. One of the most powerful setups.",
+      "entry_criteria": "Buy the range/flag breakout when the tight consolidation resolves to the upside on volume",
+      "exit_criteria": "Close below 10-day or 20-day moving average",
+      "keywords": [
+        "high tight flag",
+        "higher lows",
+        "tight consolidation",
+        "momentum",
+        "building lows"
+      ]
+    },
+    {
+      "setup_type": "episodic_pivot",
+      "description": "Stock that has been going sideways for months then gaps up 15-30%+ on earnings surprise with massive volume. This starts a new leg that lasts weeks to months.",
+      "entry_criteria": "Opening range highs on the day of the earnings gap; must have big volume",
+      "exit_criteria": "Close below 10-day or 20-day moving average",
+      "keywords": [
+        "episodic pivot",
+        "earnings gap",
+        "big volume",
+        "surprise",
+        "new leg"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "breakout",
+      "metric": "adr_percent",
+      "threshold": "3.5-5%",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "any",
+      "metric": "dollar_volume",
+      "threshold": "100M+",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "APPS",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Triple-digit EPS and revenue growth; EP started from volume spike on earnings; 10-bagger since. Find earnings/revenue accelerators early for life-changing moves"
+    },
+    {
+      "ticker": "HEQ vs SLV",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "HEQ with 5 ADR made 155% vs SLV with 2.5 ADR made 65% from same breakout. ADR is the multiplier on your profits."
+    },
+    {
+      "ticker": "CCIV",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Bought it several times; kept selling; went up 500%+ in one month on Lucid rumor; lesson: trust strong setups and don't oversell into strength"
+    }
+  ],
+  "market_regime_notes": "Strong bull market (Feb 2021); crypto/bitcoin plays extremely hot (RIOT, MARA, GBTC, MSTR); silver building up for potential move; many high tight flags across sectors. Market making it harder to find new entries as so many stocks already extended. This is near the peak of a momentum run - notable that Qullamaggie says 'most amazing market in 20 years'.",
+  "key_quotes": [
+    "ADR matters like seriously - always try to trade the more volatile stock if you have two good setups pick the one that has a higher ADR",
+    "The good thing about swing trading is you really don't have to worry about getting into new stuff all the time - let your portfolio do the work",
+    "Always approach trading from a position of strength - anytime you hold into a catalyst make sure you have profit padding",
+    "There's so many flags right now looking they all look the same - that's the type of market we are in right now",
+    "Triple digit EPS revenue growth - there's a big edge in trading stuff like this you can trade them in so many ways",
+    "Resistance is very real - but I think most people use it in a wrong way. When something is trending higher there is no such thing as resistance most of the time."
+  ],
+  "video_date": "2021-02-16",
+  "video_title": "Slow start to a 4-day week",
+  "recap_num": 287
+}

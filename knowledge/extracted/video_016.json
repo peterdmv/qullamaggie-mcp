@@ -1,0 +1,271 @@
+{
+  "video_id": 16,
+  "youtube_url": "https://www.youtube.com/watch?v=UG1vfP9hCH0",
+  "topics": [
+    "earnings analysis for NOW and other names",
+    "gold and silver breakout analysis",
+    "Tesla earnings reaction analysis",
+    "fuel cell and clean energy theme",
+    "futures trading discussion",
+    "NUGT as leveraged gold play",
+    "Disney monthly chart flag pattern"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "NOW",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "Service Now - grew 30% per year for 3-4 years, from losing money to estimated $4.29/share. 10-bagger at one point. Needs few months to set up, too much resistance at 250-275."
+    },
+    {
+      "ticker": "TWTR",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Great growth last quarter but now decelerating. Expected 53% less earnings next year. Removed from watchlist."
+    },
+    {
+      "ticker": "PYPL",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "Expected to grow 50% next year. Historically not great to buy on earnings - gaps up then fades. Needs setup time."
+    },
+    {
+      "ticker": "USLV",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Silver breaking out of range bull flag. Bought on pullback. Illiquid but tracking silver breakout."
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Fuel cell sector position, small size, using yesterday's lows as stop instead of today's"
+    },
+    {
+      "ticker": "BLDP",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Same fuel cell theme, wants exposure to the sector"
+    },
+    {
+      "ticker": "NUGT",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "3x gold miners ETF. Bought 10K shares. If gold goes up 5%, NUGT up 50%. 10x faster than GLD. Added another 5K shares."
+    },
+    {
+      "ticker": "GLD",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Gold building higher lows, surfing weekly 20-period MA (100-day). Same pattern as 2005-2011 run. Up half a percent while NUGT up 5%."
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "loss",
+      "notes": "Lost $9K pre-market, then another $11K intraday on two attempts. Total $20K loss. Stock at 5-year resistance 290-295. Lower highs failed at VWAP twice but recovered."
+    },
+    {
+      "ticker": "BRCU",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Home run trade, up over $90K. Bought on opening range highs at 29.40 average, risk was 40 cents, now up $4. Up 9x initial risk."
+    },
+    {
+      "ticker": "PBR",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Even stronger than BRCU, same Brazil theme"
+    },
+    {
+      "ticker": "MNK",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Holding well, bounced off 50-day which has turned from resistance to support - character change"
+    },
+    {
+      "ticker": "RDTR",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Closed half, still has 1500 shares. Didn't get decisive breakdown."
+    },
+    {
+      "ticker": "ORLGY",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Grinding up every day, near 200-day resistance, looking to sell some before it hits"
+    },
+    {
+      "ticker": "MU",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Bought off-stream on breakout. Expected to grow 97% next year. Whole semiconductor group strong."
+    },
+    {
+      "ticker": "LRCX",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "One of strongest stocks in market, breaking out on earnings. Turnaround next quarter. Chose MU instead due to faster growth (97% vs 23%)."
+    },
+    {
+      "ticker": "ACAD",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Bounced, was close to being stopped out. Building higher lows."
+    },
+    {
+      "ticker": "DIS",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Monthly chart shows 3-year flag with higher lows, gapped up on streaming service, holding gap support on rising purple line. Could go to 200."
+    },
+    {
+      "ticker": "AAPL",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "This thing could go to 10 bucks (discussing APPS not AAPL)"
+    },
+    {
+      "ticker": "APPS",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Held for almost 6 months, thinks it goes to 10+"
+    },
+    {
+      "ticker": "CRWD",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Example of mean reversion short - up 3 days in a row, running into declining resistance, put in lower highs, faded"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "When a stock's 50-day moving average changes from resistance to support, that's a positive character change",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "I chose MU over LRCX because MU expected to grow 97% next year vs LRCX only 23% - always prefer faster growth",
+      "category": "screening",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "The longer the time frames you use the more fundamental analysis plays a role. You can't buy a random flag on a shitty stock.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Leverage is what kills accounts. I'm afraid of leverage. The leverage in retail margin accounts is more than enough.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "I use nugget (NUGT) instead of GLD because it moves 10x faster - if gold up 5%, NUGT up 50%",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For gold, the 20-period weekly moving average (100-day) has been the key support line in bull markets historically",
+      "category": "entry",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "other",
+      "description": "Mean reversion short for day trading: stocks up 3-4 days in a row running into resistance, then putting in lower highs and fading",
+      "entry_criteria": "Stock up 3-4 consecutive days, running into declining resistance, shows weakness with lower highs on intraday chart",
+      "exit_criteria": "Cover into weakness, take singles as day trades",
+      "keywords": [
+        "mean reversion",
+        "consecutive up days",
+        "lower highs",
+        "resistance",
+        "day trade"
+      ]
+    },
+    {
+      "setup_type": "other",
+      "description": "Mean reversion long: stocks down 3-4 days/percent in a row, look for bounce",
+      "entry_criteria": "Stock down multiple consecutive days, finding support",
+      "exit_criteria": "Take singles, cover into strength",
+      "keywords": [
+        "mean reversion",
+        "consecutive down days",
+        "support",
+        "day trade"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "daily_move_percent",
+      "threshold": "20",
+      "operator": "max",
+      "direction": "maximum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "TSLA",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "Lost $20K total on two short attempts. Stock looked like topping below VWAP but recovered both times. For day traders the trade worked, but swing holding was wrong."
+    },
+    {
+      "ticker": "BRCU",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Home run trade: bought opening range highs, risked 40 cents, up $4 (9x risk). This is what trading is all about - can be wrong 7-8 out of 10 times and still make money."
+    },
+    {
+      "ticker": "CRWD",
+      "setup_type": "other",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Perfect example of mean reversion day trade: up 3 days, lower highs into resistance, faded. Risk $1 to make $3-5."
+    },
+    {
+      "ticker": "APOP",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "unknown",
+      "lesson": "Example of how to day trade with small account: stock up huge, flat pattern near open, short when it fails the pattern. Was up from 160 to 400 in 2 sessions."
+    }
+  ],
+  "market_regime_notes": "First couple weeks of streaming lost ~$150K, past couple weeks made ~$200-250K. Swing trades starting to work as markets break out. Sentiment extremely negative but technicals strong. Believes next 3-6 months will be very good. Emerging markets look like a bull in a cage with higher lows built over years. SPY up only 5% in 2 years, creating fuel for potential multi-month/quarter rally.",
+  "key_quotes": [
+    "You can be wrong seven out of ten times and still make money. You can be wrong eight out of ten times and still make money. That's what you saw in the first couple of weeks - I took a lot of small and medium-sized losses and now I'm starting to get some big winners.",
+    "Trading is all about risk reward. You need to find the scenarios where you can get great risk reward and then you just have to wait. Do nothing first. Wait. Then find your setups, buy or short your setups, and then you wait and do nothing other than maybe scale out and move your stops.",
+    "You should just accept the emotions. I'm a chronic over-trader. I do small stupid things on purpose to avoid doing big stupid things later.",
+    "Forget about the financial media. Forget about all the pundits on TV. Technicals is all what matters.",
+    "Every time the market has been going sideways for two years in an uptrend, we've gotten higher."
+  ],
+  "video_date": "2019-10-24",
+  "video_title": "GOLD and SILVER",
+  "recap_num": 16
+}

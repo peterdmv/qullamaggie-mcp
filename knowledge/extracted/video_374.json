@@ -1,0 +1,181 @@
+{
+  "video_id": 374,
+  "video_date": "2020-06-11",
+  "video_title": "If you want to make millions, YOU HAVE TO put in the work. No shortcuts",
+  "recap_num": 134,
+  "source": "fewmoredays.io",
+  "youtube_url": null,
+  "topics": ["trading_education", "work_ethic", "pattern_recognition", "setups", "earnings_gaps", "parabolic_short", "mean_reversion", "market_regime", "fundamentals", "compounding"],
+  "tickers_discussed": [
+    {
+      "ticker": "JFIN",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "watching",
+      "notes": "Up ~900% on the day; tried to locate borrow; it cracked, retested twice then dropped ~80% from the high intraday; illustrates that timing has to be perfect for parabolic shorts"
+    },
+    {
+      "ticker": "ZM",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Bought some late day when it took out HOD; sold 1/3 into close; gapped up a lot next morning; hot momo stock in hot sector (covid); sold aggressively into close bc of market extension — 'aggressively defensive'"
+    },
+    {
+      "ticker": "PTON",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Held long position; sold aggressively into close bc of extended market conditions"
+    },
+    {
+      "ticker": "TWLO",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Held long position; sold aggressively into close bc of extended market conditions"
+    },
+    {
+      "ticker": "TQQQ",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Shorted premarket to hedge long exposure; 15K shares; added 10K shares on orls; covered on bounce — not playing bounces"
+    },
+    {
+      "ticker": "NCLH",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Bounce play off lows; entry was orhs on 1-min then secondary entry on 5-min orhs; do not chase higher — buy orhs only; targets bounce back to low 20s; sell into pops and trail rest"
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Gapping up on news; bought 20K then 25K shares; top momo stock in hot sector (corona); had big run, went sideways, broke out, went sideways, broke out again, pulled back to rising 50-day, bounced, went sideways building higher lows, now coming out of this range above the 20-day"
+    },
+    {
+      "ticker": "AMRN",
+      "direction": "long",
+      "setup_type": "earnings_gap",
+      "outcome": "win",
+      "notes": "Historical example late 2018: enormous volume (100M volume in a double-digit stock), broke out late day after trading 50M+ shares, gapped up nearly 300%, more than doubled in a few weeks; was initially short then switched long when saw volume"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Shorting requires perfect timing; parabolic shorts can crack, retest, then drop 80% — but if timing is wrong or you cannot get a borrow, it is a very hard game",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When the market is extended and you have decent long exposure, sell a portion aggressively into close ('aggressively defensive'); you can be aggressive but still play defense",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Use inverse leveraged ETFs (e.g., TQQQ short) to hedge long exposure premarket",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For bounce plays on beaten-down stocks, entry is orhs on 1-min then secondary entry on 5-min orhs; do not chase any higher — if you bought higher you are in God's hands",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On bounce plays, sell into pops and trail the rest; target is previous session's highs",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "No market crash starts above the 10-day and 20-day moving averages; crashes start below the 200-day",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The same chart patterns repeat over and over; build a pattern database by going through thousands of historical charts and noting price action, news, and earnings",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The best stocks to buy are ones coming out of earnings/revenue acceleration; look for multiple quarters of accelerating growth",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On stocks at all-time highs, do not believe in resistance; sell into strength every 5-10%, then trail with stops using the 10-day or 20-day MA (slower stocks use 50-day)",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "No patience for stocks not going up; if a stock is not performing there is no reason to hold it",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For high-volume earnings gap-ups, even if it's hard to know if the gap will hold, the very high volume signals institutional interest; switch from short to long if you see the volume",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Learn the key setups (earnings breakout, parabolic short, mean reversion) and trade only those over and over; ditch what doesn't work, keep what works",
+      "category": "psychology",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "earnings_gap",
+      "description": "A stock with improving fundamentals (accelerating earnings/revenue) gaps up on an earnings beat or pre-announcement on enormous volume. The gap takes the stock out of a long consolidation base.",
+      "entry_criteria": "Buy orhs when the gap-up stock takes out the opening range high with high volume; can also switch from short to long if you see exceptional volume on the gap",
+      "exit_criteria": "Sell into strength; use 10-day/20-day as trailing stop; sell every 5-10% into strength",
+      "keywords": ["earnings_gap", "orhs", "volume", "acceleration", "gap_up"]
+    },
+    {
+      "setup_type": "mean_reversion_bounce",
+      "description": "A beaten-down stock that has fallen significantly bouncing off key support levels (20-day MA). Similar to parabolic short but in reverse — stock falls parabolically then has a mean reversion bounce.",
+      "entry_criteria": "Buy orhs on 1-minute chart as the first signal; secondary entry on 5-minute orhs; do not chase higher",
+      "exit_criteria": "Sell into pops; target is prior session's highs; trail the rest",
+      "keywords": ["bounce", "mean_reversion", "orhs", "beaten_down", "support"]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "JFIN",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "unknown",
+      "lesson": "Stock up 900% on the day; tried to locate borrow; cracked, retested, retested, then dropped ~80%. Timing has to be perfect and borrow availability is a key constraint for parabolic shorts."
+    },
+    {
+      "ticker": "ZM",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Bought late day orhs breakout; sold 1/3 into close because market was extended; 'aggressively defensive' approach when holding into overnight risk on extended market."
+    },
+    {
+      "ticker": "AMRN",
+      "setup_type": "earnings_gap",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Was initially short but switched long when saw 100M+ volume. Stock gapped up 300% and more than doubled in weeks. Key lesson: enormous volume on a gap overrides prior bias."
+    }
+  ],
+  "market_regime_notes": "Nasdaq QQQs up 50% from lows; rising 10-day and 20-day have been major support. Market conditions very good for long breakout setups. Markets extended but not at crash risk while above key MAs. Some rugpull potential after big up moves. SPY right on the 10-day with potential pullback to rising 20-day (~5% pullback).",
+  "key_quotes": [
+    "If you wanna make millions, you really need to put in the work. You can't sit there and follow other people.",
+    "I went to tc2000, I went through all of these stocks. Just pull up the monthly chart, went back as far as I could, looked at all the big moves.",
+    "There's really no rocket science involved to make millions in the markets, all you have to do is learn the setups, patiently wait for them.",
+    "I have two main setups, breakouts (either earnings gappers or htfs) and then mean reversion setups. Just three setups, and some variations of those, I'm doing over and over and over again.",
+    "Ditch what doesn't work, keep what's working, scale out when a trade goes for you, get stopped out when it doesn't work, and your money starts compounding.",
+    "No market crash started when the index was above the 10day/20day. So no, could this be the start of a bigger pullback? Yes, but if you're looking for like a freefall market crash, it's not gonna happen above the market MAs.",
+    "I started with like $5k when I first started 2010/2011, I blew up 4x the first two years. Now in the past two and a half months I'm up like $6M.",
+    "Anyone can do this, I promise you guys, anyone can do this, you just have to put in the work.",
+    "I read in some article, some guy who has a net worth of a billion dollars, all he traded was orhs and orls."
+  ]
+}

@@ -1,0 +1,286 @@
+{
+  "video_id": 70,
+  "youtube_url": "https://www.youtube.com/watch?v=WlbAhWQ8Oo4",
+  "topics": [
+    "INO breakout textbook trade",
+    "coronavirus sector monitoring watchlist",
+    "CODX short continuation",
+    "Tesla short continuation",
+    "five-star setups identification",
+    "hot sector theme trading",
+    "monitoring 40+ coronavirus stocks",
+    "trade management and covering into flushes",
+    "LK long entry",
+    "TVIX short swing",
+    "broker comparisons for locates"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "INO",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Home run trade. Bought 100,000 shares late day, was up $350k in premarket. Held 62,000 overnight. Most textbook breakout - right sector, big volume (45M+), perfect flat pattern intraday with higher lows. Made ~$250-300k."
+    },
+    {
+      "ticker": "CODX",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Short about 2/3 size (~40k shares). Building lower highs on 5-min for 2 days. Only corona stock that hasn't gone down yet. Could go to sub-10. SSR making it hard to short. Five-star A+ setup."
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Made $300k yesterday. Went red on day exactly as predicted (textbook third day fade). Short 3,000 shares longer-term, could go sub-600 over next few months. Stop at 806."
+    },
+    {
+      "ticker": "LK",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Bought 20,000 shares (fat-fingered extra 10k which worked out). Five-star setup. Risking $1.30 to potentially make $10-20. One of most explosive stocks. Reports March 11-12."
+    },
+    {
+      "ticker": "TVIX",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Short about quarter size. Building position over several days for the big fade. Stop at high of day. Programmed to go toward zero - contango."
+    },
+    {
+      "ticker": "APT",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Building higher lows for past 2 weeks. Could be setup for later short. Building lower highs. Down 70% from Friday highs."
+    },
+    {
+      "ticker": "AHPI",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Bouncing also, was down 75% now only 62%. Could go to sub-10."
+    },
+    {
+      "ticker": "VIR",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Building lower highs intraday but untradable - too thin."
+    },
+    {
+      "ticker": "TQQ",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Still holding position."
+    },
+    {
+      "ticker": "DXCM",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Raising stops."
+    },
+    {
+      "ticker": "ZM",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Still holding from 3 weeks ago."
+    },
+    {
+      "ticker": "NIO",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Still explosive pattern. Five-star flag."
+    },
+    {
+      "ticker": "KWEB",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Bought 15,000 shares for longer-term hold. China showing relative strength. Rising 50-day."
+    },
+    {
+      "ticker": "GILD",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Looking intriguing, taking out highs. Only company with potentially working vaccine."
+    },
+    {
+      "ticker": "AIM",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Broke out at $2.20 opening range highs. Could go to $4."
+    },
+    {
+      "ticker": "STND",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "loss",
+      "notes": "Got stopped out yesterday due to Brazil market pullback. Still looks good, holding range."
+    },
+    {
+      "ticker": "BABA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "China names looking strong. Tal, Edu, Billy, IQ all setting up."
+    },
+    {
+      "ticker": "WORK",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Remote working theme, really setting up well. Surfing rising 20-day."
+    },
+    {
+      "ticker": "TEAM",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Remote working theme but less exciting, more buy-on-pullback stock."
+    },
+    {
+      "ticker": "ETSY",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Starting to come out of a long range."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "If you have a hot sector, you MUST create a watchlist and monitor ALL stocks in it. Scroll through them during the day sorted by dollar volume. Focus on the most liquid ones.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Markets like these are when you can make your whole year in a few weeks. You have to monitor hot sectors over and over again.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Textbook breakout characteristics: right sector (hottest), big volume (record/highest ever), perfect flat pattern intraday with higher lows, ultra liquid.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When building a TVIX/VIX short position, do it over several days in small pieces - if market goes lower these can go to 150-200.",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Once per year you get a big sector theme (marijuana 2018, crypto late 2017). You must be ready to capitalize on both sides (long on frontside, short on backside).",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Risking $1.30 to potentially make $10-20 is the kind of risk/reward you want on five-star flag breakouts.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "I recommend TC2000 to everyone - best scanning, screening, watchlist management and notes software. Not even close.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Keep trading simple - basic price and volume, moving averages, VWAP. Don't need horizontal volume profiles, options, or complex indicators.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If anything I want to remove stuff from my charts, not add more. Getting an edge is sometimes having fewer things on your charts.",
+      "category": "psychology",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "breakout",
+      "description": "INO textbook intraday breakout in hottest sector. Record volume day, perfect flat pattern with higher lows all day, ultra liquid, broke out of consolidation.",
+      "entry_criteria": "Higher lows all day intraday, at key range level, hottest sector, volume already highest ever been, breakout of consolidation",
+      "exit_criteria": "Trail stops, sell into strength on gaps",
+      "keywords": [
+        "textbook",
+        "record volume",
+        "higher lows intraday",
+        "hot sector",
+        "flat pattern",
+        "ultra liquid"
+      ]
+    },
+    {
+      "setup_type": "parabolic_short",
+      "description": "CODX A+ short setup. Building lower highs for days, hasn't faded as much as peers (APT down 70%, AHPI down 75%, but CODX only down 35%). Should catch up.",
+      "entry_criteria": "Below VWAP, building lower highs, break below key range level ($14.20 for CODX)",
+      "exit_criteria": "Cover into flushes, manage around SSR restrictions",
+      "keywords": [
+        "A+ setup",
+        "lower highs",
+        "peer comparison",
+        "catch-up fade"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "breakout",
+      "metric": "relative_volume",
+      "threshold": "highest volume day ever at time of breakout",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "breakout",
+      "metric": "dollar_volume",
+      "threshold": "45 million shares by breakout time",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "INO",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Most textbook breakout in a while. Right sector, record volume, perfect flat intraday pattern. Should have bought 200-300k shares instead of 100k. Made $250-300k. Memorize setups like this - they don't grow on trees."
+    },
+    {
+      "ticker": "TSLA",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Five-star setup. 3-day bounce into resistance then fades on third day. Made $300k. Textbook - can't become more textbook."
+    },
+    {
+      "ticker": "LK",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "Fat-fingered extra 10k shares 50 cents lower which worked out. Risking $1.30 to make $10-20. Five-star setup based on months of higher lows and relative strength."
+    }
+  ],
+  "market_regime_notes": "Coronavirus sector still active but air coming out of primary names. Individual stocks dangerous to buy on long side. Market still very choppy. Seven profitable sessions out of past eight, each $250k+. Never experienced anything like this. Hot sector opportunity happens roughly once per year. Past two weeks incredible for both long and short side.",
+  "key_quotes": [
+    "I'm a little bit disappointed guys. How are you not monitoring these coronavirus stocks? It's the hottest sector. You have to create a watchlist and monitor all of the stocks.",
+    "Markets like these are when you can make your whole year in a few weeks.",
+    "Memorize trades like that. They don't grow on trees - except for the past two weeks they've literally been growing on trees.",
+    "I just try to keep it very basic. I really don't want to add anything more. If anything I want to remove stuff.",
+    "Getting an edge is sometimes having fewer things on your charts.",
+    "Out of the past eight trading sessions I've been profitable seven and those seven were all $250,000 plus dollar days. I've never experienced something like this before.",
+    "Once per year you get a theme like this. Right now we're in the middle of it."
+  ],
+  "video_date": "2020-03-03",
+  "video_title": "Is TESLA setting up for antoher pullback",
+  "recap_num": 77
+}

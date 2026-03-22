@@ -1,0 +1,216 @@
+{
+  "video_id": 76,
+  "youtube_url": "https://www.youtube.com/watch?v=2ly2kCBn5wE",
+  "topics": [
+    "TVIX relative strength analysis",
+    "coronavirus bounce plays",
+    "AYTU offering and volume analysis",
+    "APT fat finger trade",
+    "TSLA short setup stalking",
+    "remote work/telehealth theme",
+    "intraday range trading",
+    "GSX growth analysis",
+    "patience and waiting for setups"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "TVIX",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "stopped_out",
+      "notes": "Took starter, got stopped out. Took opening range lows short, added 4000 more shares. Building higher lows intraday - showing relative strength vs markets. Not behaving as expected."
+    },
+    {
+      "ticker": "DXCM",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Only position held. Refuses to go down. Holding."
+    },
+    {
+      "ticker": "INO",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Gapping up pre-market. Faded opening range. Building higher lows. Ideal scenario: pull back, go sideways 1-2 hours, then perk off support mid/late day."
+    },
+    {
+      "ticker": "CODX",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Gapped up 43% from yesterday's low. Up 40% on the day. Up 92% from yesterday's lows. Didn't want to chase the gap."
+    },
+    {
+      "ticker": "APT",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Had order set. Triggered. Fat fingered double order - had 50K shares instead of 25K. Made money on the fat finger (5% of times this happens). Target $15-50."
+    },
+    {
+      "ticker": "AYTU",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Took 100K share starter at $2.18 after offering at $1.15. Already traded 43M shares - offering was irrelevant (only 9M shares). Stopped out. Volume was insane - 27M shares in first 5 minutes."
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Needs to break 605-608 area for easy $100 downside. Building higher lows on 60-min of rising 65 EMA - bullish sign for now."
+    },
+    {
+      "ticker": "GSX",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Chinese education stock. Hitting new all-time highs daily. Fastest growing along with LK. Had profit last quarter. Going to bubble once markets bounce. Target $100. Building higher lows - can't take it down."
+    },
+    {
+      "ticker": "TDOC",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Telehealth stock broke out yesterday with follow-through. Trump encouraged telehealth usage."
+    },
+    {
+      "ticker": "TLSA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Up 200%. 10-minute candles of 10-23%. Super volatile. Could set up like AIM did yesterday - chop early, tighten up, then big volume breakout."
+    },
+    {
+      "ticker": "HTBX",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Building higher lows on 60-min. Has range in high $8s. Decent volume. Could set up for tomorrow."
+    },
+    {
+      "ticker": "WORK",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Remote work beneficiary. Hasn't screwed a short starter once. Incredibly strong."
+    },
+    {
+      "ticker": "BKYI",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Lost momentum. Tried to take out highs but failed."
+    },
+    {
+      "ticker": "SPY",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Weekly chart - 200-period weekly MA is big support. Could easily retest and undercut. 5-10% more downside possible."
+    },
+    {
+      "ticker": "QQQ",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "150-week MA has been support. 10-12% more downside wouldn't be surprising."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Sometimes chasing strength is the best thing you can do. CODX gapped up 15% and went up another 40% - the one he avoided was the best trade.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When an offering is tiny relative to the volume being traded, the offering is irrelevant. AYTU offered 9M shares but traded 43M shares in minutes.",
+      "category": "screening",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Wait for tight setups intraday before entering - ideal scenario is stock pulls back, goes sideways for an hour or two, then perks off support.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Can't force any trades. It's all a patience game. Have to wait for good setups.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "There are literally 3-4-5 really good opportunities every day in this type of market. You don't have to force anything.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Look for tight intraday ranges with VWAP reclaim as potential long entries on momentum stocks.",
+      "category": "entry",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "other",
+      "description": "AIM-style intraday setup: chop early, multiple halts, then midday tightening with VWAP reclaim and high-volume breakout",
+      "entry_criteria": "Stock chops early, gets halted, builds tight range midday, reclaims VWAP, then high-volume perk off support",
+      "exit_criteria": "Trail stop on breakout move",
+      "keywords": [
+        "halted",
+        "tightening",
+        "VWAP reclaim",
+        "volume breakout",
+        "midday"
+      ]
+    },
+    {
+      "setup_type": "flag_pattern",
+      "description": "NMAX flagging setup - sideways day building higher low with tight price action",
+      "entry_criteria": "Goes sideways one more day, builds higher low, puts in a tight day",
+      "exit_criteria": "Breakout from flag",
+      "keywords": [
+        "flag",
+        "higher low",
+        "tight day",
+        "bullish setup"
+      ]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "APT",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Fat finger double order accidentally profitable. Had 50K instead of 25K shares. One of the 5% of times fat fingers make money."
+    },
+    {
+      "ticker": "CODX",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "Avoided chasing 15% gap up. Stock went up another 40%+ from open. Sometimes chasing strength is the best thing you can do."
+    },
+    {
+      "ticker": "AYTU",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "100K share starter at $2.18. Offering at $1.15 was irrelevant given 43M shares traded. Stopped out at $2.06."
+    }
+  ],
+  "market_regime_notes": "Continued high-volatility coronavirus market. Markets could go any direction - SPY could go up or down from here. Many individual names hard to trade due to constant halts. Better to focus on ETFs for directional market bets. Remote work and telehealth themes emerging as strong sectors. Chinese education stocks (GSX, TAL, EDU) holding uptrends throughout selloff. Weekly support levels: SPY 200-week MA, QQQ 150-week MA both suggest 5-12% more potential downside.",
+  "key_quotes": [
+    "Sometimes chasing strength is the best thing you can do.",
+    "Can't force any trades. It's all a patience game. Have to wait for good setups.",
+    "There are literally 3-4-5 really good opportunities every day. You really don't have to force anything.",
+    "GSX - once the markets stop bouncing, it's gonna bubble. This thing is going to 100.",
+    "This is the first day I'm really not excited about anything - kind of weird feeling after two and a half weeks of insane action."
+  ],
+  "video_date": "2020-03-11",
+  "video_title": "I’m turning BULLISH again on some of the virus names",
+  "recap_num": 83
+}

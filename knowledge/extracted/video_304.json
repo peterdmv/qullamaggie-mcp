@@ -1,0 +1,272 @@
+{
+  "video_id": 304,
+  "youtube_url": "https://www.youtube.com/watch?v=s_VglNdJuvc",
+  "topics": [
+    "live trading stream",
+    "choppy market patience",
+    "crypto setups",
+    "cruise lines",
+    "semiconductor watch",
+    "sector analysis",
+    "position management",
+    "foldable phone review"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "BITCOIN",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Flagging; crypto stocks flagging because cryptos are flagging"
+    },
+    {
+      "ticker": "MARA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Crypto miner, flagging alongside Bitcoin"
+    },
+    {
+      "ticker": "RIOT",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Crypto miner, flagging"
+    },
+    {
+      "ticker": "SOS",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Crypto miner, needs more sideways"
+    },
+    {
+      "ticker": "ETHG",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Crypto ETF/stock, watching"
+    },
+    {
+      "ticker": "EBON",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Crypto miner, watching"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Bitcoin trust, flagging"
+    },
+    {
+      "ticker": "MSTR",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Crypto-adjacent, watching"
+    },
+    {
+      "ticker": "AMC",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Watching below trend line for short if it can't rally; backside potential"
+    },
+    {
+      "ticker": "AMAT",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Half size; semiconductor, watching closely"
+    },
+    {
+      "ticker": "HOFV",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "still_holding",
+      "notes": "NFT theme play; bought on intraday highs building higher lows ~380s"
+    },
+    {
+      "ticker": "SPRT",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Support.com merging with crypto miner; watching for setup"
+    },
+    {
+      "ticker": "AIRBNB",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "All over the place, hard to decide if good setup; bounced off 50-day building higher lows"
+    },
+    {
+      "ticker": "UPST",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "still_holding",
+      "notes": "Still holding from EP; hopes it goes to $200; using 20-day as trailing stop"
+    },
+    {
+      "ticker": "PEN",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Pulled back to 50-day building higher lows; needs to hold 50-day"
+    },
+    {
+      "ticker": "DRAFTKINGS",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Not as good a setup as PEN"
+    },
+    {
+      "ticker": "ROBLOX",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Liquid IPO building higher lows and getting tighter; rare liquid IPO"
+    },
+    {
+      "ticker": "CCL",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Cruise line, watching for setup"
+    },
+    {
+      "ticker": "RCL",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Cruise line, watching"
+    },
+    {
+      "ticker": "SNAP",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Not great price action recently"
+    },
+    {
+      "ticker": "TCAT",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Starter short position on quarter size; relentlessly building lower highs, can't get above declining 20-day"
+    },
+    {
+      "ticker": "SIKKIM",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "NFT name, watching"
+    },
+    {
+      "ticker": "GRWG",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Cannabis-adjacent growth, super thin"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Gotta be super super selective and super selective; otherwise you will churn your account very quickly in a market like this",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You don't need to trade every day — there's no need to find a trade every single day in a choppy market",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The market is sending clear signals with hammered breakout attempts — it's trying to tell you something",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Wait for the market to pick a direction before being aggressive; in choppy markets, patience is paramount",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On liquid IPOs, the setup works the same way — building higher lows, getting tighter, and then breaking out",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You need to wait for the market to pick a direction; you get these breakout attempts and they get hammered — don't fight this",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "There is no need to short EPs on the short side — they work very differently and the setup is not the same",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Eps on short side are not the same thing as eps on long side — don't do episodic pivots on the short side",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Four sectors showing good setups: semiconductors, cruise lines, cannabis/weed names, and crypto stocks — focus there",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Just because something looks good looking doesn't mean it's a buy — gotta be super selective otherwise you'll churn your account",
+      "category": "entry",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "base_breakout",
+      "description": "Liquid IPO building higher lows in a tight range; rare opportunity as most IPOs are thin. Roblox mentioned as example.",
+      "entry_criteria": "Buy on range breakout on volume; similar setup criteria to any high tight flag",
+      "exit_criteria": "Trail with 10 or 20-day MA",
+      "keywords": [
+        "liquid ipo",
+        "building higher lows",
+        "getting tighter",
+        "ipo base"
+      ]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "UPST",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "IPO base EP; big guidance surprise, huge volume. Using 20-day as trailing stop once it catches up to price level. Target $200."
+    },
+    {
+      "ticker": "HOFV",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "NFT theme EP; bought on intraday highs when building higher lows around 380s. Small position due to thin stock."
+    }
+  ],
+  "market_regime_notes": "Extremely patient market — lots of fading, lots of sectors not following through. Only things working are micro cap NFT names and some micro caps. Four sectors developing potential setups: semiconductors, crypto, cruise lines, cannabis. Everything else is in limbo. Market sending clear signal not to be aggressive with breakouts. Need to wait for more time before most setups confirm. Very low activity day — did only AMAT half size and AMC half size short. 'The only things working in my portfolio right now is these micro cap pumps and this UPST which is working fairly well.'",
+  "key_quotes": [
+    "Gotta be super super selective — otherwise you're gonna churn your account very very quickly in a market environment like this.",
+    "There's no need to trade every day — the market is sending clear signals.",
+    "Just because something looks good looking doesn't mean it's a buy.",
+    "There is no such thing as an EP short — that is a new setup apparently.",
+    "You need to wait until the market picks a direction.",
+    "The only things working right now are these micro cap pumps and this UPST."
+  ],
+  "video_date": "2021-03-22",
+  "video_title": "More patience needed",
+  "recap_num": 310
+}

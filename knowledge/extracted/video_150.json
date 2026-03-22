@@ -1,0 +1,288 @@
+{
+  "video_id": 150,
+  "youtube_url": "https://www.youtube.com/watch?v=PraCEKu-Cos",
+  "topics": [
+    "live trading session",
+    "earnings reactions",
+    "position management around earnings",
+    "following price",
+    "cruise line shorts",
+    "bitcoin breakout",
+    "undercut and reclaim",
+    "indicators discussion",
+    "pivot points",
+    "ATR rule"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "TWTR",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Sold before close yesterday since it closed weak. Now fading the gap. Bought 50k shares then added 50k more (100k total). Volume decent. Went green on the day."
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "stopped_out",
+      "notes": "Held overnight. Earnings popped it. Added 1100 shares. Then got stopped out. Stock bounced perfectly off rising 10-day MA. Undercut and reclaimed 20-day EMA."
+    },
+    {
+      "ticker": "NCLH",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Broke down late day yesterday. Shorted 100k shares. Added more. Two million dollar position. Weakest cruise line."
+    },
+    {
+      "ticker": "RCL",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Shorted 30k shares. Added more. Two million dollar position."
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Bitcoin broke out of tight consolidation multi-month flag. Bought 50k shares. Triggered on the day."
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Undercut and held rising 20-day. Bullish sign. Building higher lows. If holds range, main breakout watch for tomorrow."
+    },
+    {
+      "ticker": "MU",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Bought 30k shares. Coming out of big flag on weekly. Whole semi sector breaking out. Going nicely. Wished he bought lower."
+    },
+    {
+      "ticker": "ROKU",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Found support on 20 EMA on 60-min chart. Doubled position to 16k shares. Early flag setup."
+    },
+    {
+      "ticker": "AAPL",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Shorted 10k shares. Breaking down, looks vulnerable. Instantly down 50k at one point (platform misprint). Earnings next week."
+    },
+    {
+      "ticker": "DDOG",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Got stopped out. Found support on rising 20 EMA on 60-min."
+    },
+    {
+      "ticker": "NIO",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Building a nice little flag. If goes sideways few more days gonna be great setup."
+    },
+    {
+      "ticker": "SOLO",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Looks good but not trading it."
+    },
+    {
+      "ticker": "NKLA",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Going lower. Just building higher lows still - needs momentum shift for short."
+    },
+    {
+      "ticker": "LVGO",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Going straight up. Entry was 3-4 days ago. Regrets not following rules."
+    },
+    {
+      "ticker": "CODX",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Looks great, just coming out of base."
+    },
+    {
+      "ticker": "SPCE",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "New CEO from Disney. Had great entry 3 days ago on news breakout."
+    },
+    {
+      "ticker": "VXRT",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "If loses 10-day MA has room to fall. Up from 2 to 14 in a month."
+    },
+    {
+      "ticker": "WKHS",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Fading. Good he didn't anticipate breakout."
+    },
+    {
+      "ticker": "BE",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Long since 3 weeks back. Looks great."
+    },
+    {
+      "ticker": "SNAP",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Growth gone - only 17% revenue growth. Not a growth name anymore."
+    },
+    {
+      "ticker": "BNTX",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Absorbing offering. Held rising 20 EMA on 60-min chart. Building higher low."
+    },
+    {
+      "ticker": "AMD",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Enormous miss. Hoping it pulls back for entry."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Follow price - went from long to short to long on Tesla over past few weeks. You have to be flexible in thinking and acting.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Tesla is the most technical trader friendly stock ever - very easy to switch positions on ultra liquid high priced stocks",
+      "category": "entry",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "When holding into earnings, have finger ready to sell everything in case of gap down",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Undercut and reclaim of a key moving average is a bullish sign",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Only indicators needed: chart with price and dollar volume. Nothing else.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Dollar volume is much more helpful than share volume",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't buy a stock if it's up more than its ATR on the day (ATR rule)",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Use SMA on the daily chart and EMA on the 60-minute charts",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When in slow grind mode in market, gotta be more selective",
+      "category": "market_regime",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "undercut_and_reclaim",
+      "description": "Stock undercuts key moving average then reclaims it - bullish shakeout signal",
+      "entry_criteria": "Buy when stock reclaims the key MA (10-day, 20-day) after undercutting. Plug example: undercut 20-day, held, now bullish.",
+      "exit_criteria": "Low of day",
+      "keywords": [
+        "undercut",
+        "reclaim",
+        "moving average",
+        "bullish",
+        "shakeout"
+      ]
+    },
+    {
+      "setup_type": "breakout",
+      "description": "Multi-month flag breakout on weekly chart with sector confirmation",
+      "entry_criteria": "MU example - big flag on weekly, whole semi sector breaking out. Buy on breakout day. Should not be up more than ATR.",
+      "exit_criteria": "Low of day",
+      "keywords": [
+        "weekly flag",
+        "sector breakout",
+        "ATR rule"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "general",
+      "metric": "daily_move_percent",
+      "threshold": "ATR value",
+      "operator": "max",
+      "direction": "maximum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "TSLA",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Got stopped out near the lows then it bounced perfectly off rising 10-day MA. Undercut and reclaim. Sometimes you get shaken out at the exact wrong moment."
+    },
+    {
+      "ticker": "MU",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "ATR rule in action: bought at 53, yesterday's close 51.65, so up $1.35 which was under the ATR of $1.68 - so the entry was valid. If it had been at 53.50 he couldn't have bought it."
+    },
+    {
+      "ticker": "NCLH",
+      "setup_type": "other",
+      "direction": "short",
+      "outcome": "unknown",
+      "lesson": "Weakest cruise line with worst balance sheet. When shorting a sector, pick the weakest name. Built to $2M position."
+    }
+  ],
+  "market_regime_notes": "In slow grind mode. Not as aggressive as previous months. Need to be more selective. Bitcoin breaking out of multi-month flag. Contradictory signals across sectors. A lot of good long setups forming for coming days. Some growth stocks fading while others holding. Airlines stronger than cruise lines.",
+  "key_quotes": [
+    "You have to follow price. Can't have opinions, or you can have opinions but you always need to trade price.",
+    "It's a very technical trader friendly stock, maybe the most technical trader friendly stock there is, like ever.",
+    "Only indicators needed: chart with the price and dollar volume, nothing else. Dollar volume is so much better than share volume.",
+    "Use SMA on the daily and EMA on the 60-minute charts.",
+    "One of my rules is I shouldn't buy a stock if it's up more than its ATR."
+  ],
+  "video_date": "2020-07-23",
+  "video_title": "Tesla and Twitter earnings",
+  "recap_num": 160
+}

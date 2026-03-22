@@ -1,0 +1,315 @@
+{
+  "video_id": 138,
+  "youtube_url": "https://www.youtube.com/watch?v=zxqFTq59gZU",
+  "topics": [
+    "shorting frustration and lessons",
+    "workhorse and INO parabolic short pattern",
+    "20 EMA support on 60-minute then rip pattern",
+    "Nikola short with expensive borrow",
+    "PDD explosive setup",
+    "risk-reward on swing trades",
+    "frontside vs backside reinforced",
+    "MRNA 50-day breakdown short setup",
+    "blog posts on 3 main setups",
+    "position sizing as percentage of portfolio",
+    "PDT rule criticism",
+    "parabolic on daily means parabolic on weekly"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "WKHS",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Did same pattern as INO: parabolic move, 31% pullback, found support at rising 20 EMA on 60-min, ripped and took out highs. Held 60K of 100K shares. Target $12. Actively looking for add spot on 60-min range."
+    },
+    {
+      "ticker": "INO",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "loss",
+      "notes": "Same pattern: parabolic, 22% pullback, support at rising 20 EMA, ripped to highs then chopped then cracked lower. Took losses."
+    },
+    {
+      "ticker": "NVAX",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "loss",
+      "notes": "Shook out late day on good entries, $70K loss. Stopped out, may get stopped out again."
+    },
+    {
+      "ticker": "DKNG",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Clean trade - shorted on breakdown, went straight lower. Up almost 20%. Only clean short that worked."
+    },
+    {
+      "ticker": "NKLA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Shorted 13K shares (all could locate). Borrow 67 cents/share. Warrants exercisable today. Target mid-50s today. Won't hold over long weekend due to borrow cost. Not going away - intriguing."
+    },
+    {
+      "ticker": "PDD",
+      "direction": "long",
+      "setup_type": "high_tight_flag",
+      "outcome": "still_holding",
+      "notes": "Bought 27.5K shares total, largest position. Stopped out of initial adds ($18K loss) but rebought. Looks explosive, could go 110-120 in parabolic fashion. Risk 50 cents to $1, potentially make $20-30."
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Selling more, down to half size. Pre-announced deliveries. Could go 1200-1300. Sold ~20% so far. Could be short setup up here."
+    },
+    {
+      "ticker": "SHLL",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "stopped_out",
+      "notes": "Got stopped out. Bought opening range highs at 19.94, went up 74% in 2 days (~$200K+ trade). Now fading."
+    },
+    {
+      "ticker": "FMCI",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "If breaks 1750-1800 area, rebuy bunch of shares. Could go to 25+."
+    },
+    {
+      "ticker": "BE",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Found support on rising 20 MA on 60-min after weird gap down. Closed strong, gapping up."
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "Looking for breakdown below 50-day. If breaks, could fade to high-mid 40s. Risk $1-1.50, $10-15 downside. Need tight sideways day then Monday breakdown."
+    },
+    {
+      "ticker": "SHOP",
+      "direction": "long",
+      "setup_type": "high_tight_flag",
+      "outcome": "win",
+      "notes": "Raising stop. Running nicely."
+    },
+    {
+      "ticker": "BILI",
+      "direction": "long",
+      "setup_type": "high_tight_flag",
+      "outcome": "win",
+      "notes": "Gapping higher, nice from ads."
+    },
+    {
+      "ticker": "RH",
+      "direction": "long",
+      "setup_type": "high_tight_flag",
+      "outcome": "still_holding",
+      "notes": "Surfing rising 20-day, building high tight flag. Risk $10, potential $30-70 upside."
+    },
+    {
+      "ticker": "LVGO",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Only long setup excited about. May add."
+    },
+    {
+      "ticker": "ZM",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "May add back to long. Strongly feels will go to low 300s in straight line. Can't dip it."
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Great short in couple sessions if extends to $15+."
+    },
+    {
+      "ticker": "SHDY",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "watching",
+      "notes": "Could go to 70-75. Slow stock though."
+    },
+    {
+      "ticker": "HCCH",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Sized down. No volume. Hydrogen play. Not performing."
+    },
+    {
+      "ticker": "SQ",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Watching for blow-off move."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Parabolic stocks follow a pattern: parabolic move up, 20-30% pullback, find support at rising 20 EMA on 60-min, then rip back to highs. They chop around, then eventually crack lower. Be patient.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Position size is determined by: 1) What percentage of portfolio (typically 7-10%, up to 15% for big positions), and 2) How much risk in dollar terms based on the chart range.",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Used to have bigger positions when accounts were smaller. Now around 10% per new position, 15% for big positions. Less risk as accounts grow.",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If a parabolic move happens on the daily chart, it's also going to be parabolic on the weekly chart.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't short frontside. Almost blown up several times shorting frontside. Either short the parabolic extension or the backside.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When extended stock refuses to dip, that's usually a sign it wants to go parabolic.",
+      "category": "entry",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Day trading found easier to find shorts than longs. But swing trading shorts have been difficult in current bull market.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "3 main setups with variations. Planning blog posts on each. Same setups occurred 10, 50, 100 years ago with proof from research.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The Pattern Day Trader (PDT) rule is the dumbest rule ever. You can gamble on options all you want but can't do more than 3 day trades per week.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Never love your stocks. Always love your stops.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't look at every tick after your entry. Set your stop and walk away. Only look at 1 and 5 minute charts in first 10-15 minutes, then use 60-minute chart.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Smart money and funds don't look at charts at all when buying - they look at valuations. This is different from momentum trading.",
+      "category": "psychology",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "parabolic_short",
+      "description": "Pattern observed: parabolic move up, then 20-30% pullback, finds support at rising 20 EMA on 60-minute chart, rips back to highs, chops around, eventually cracks. The initial pullback and bounce is a trap. Wait for the actual break below 60-minute MAs.",
+      "entry_criteria": "60-minute range breakdown after stock has gone parabolic, pulled back, bounced, and is now on backside of 60-min MAs",
+      "exit_criteria": "High of day as stop. Cover into flushes.",
+      "keywords": [
+        "parabolic",
+        "20 EMA",
+        "60-minute",
+        "pullback",
+        "rip",
+        "chop",
+        "crack",
+        "backside"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "position_sizing",
+      "metric": "position_pct_portfolio",
+      "threshold": "7-10",
+      "operator": "range",
+      "direction": "maximum"
+    },
+    {
+      "setup_type": "position_sizing_large",
+      "metric": "position_pct_portfolio",
+      "threshold": "15",
+      "operator": "max",
+      "direction": "maximum"
+    },
+    {
+      "setup_type": "parabolic_short",
+      "metric": "daily_move_percent",
+      "threshold": "WKHS 31% pullback, INO 22% pullback before bounce",
+      "operator": "range",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "WKHS",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "still_holding",
+      "lesson": "Same pattern as INO: parabolic up, 31% pullback, 20 EMA support on 60-min, ripped to highs. This pattern repeats. Be patient for the actual breakdown."
+    },
+    {
+      "ticker": "DKNG",
+      "setup_type": "other",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Clean short - broke down and went straight lower. Up 20%. The only clean short that worked. Clean setups with clear breakdowns work best."
+    },
+    {
+      "ticker": "PDD",
+      "setup_type": "high_tight_flag",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "Risk 50 cents to $1, potential $20-30 upside. Even after getting stopped out on first adds ($18K loss), rebought when setup remained intact. Explosive potential."
+    },
+    {
+      "ticker": "SHLL",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Bought at 19.94, went up 74% in 2 days for $200K+ profit. Eventually got stopped out but massive winner. These pump stocks can make huge moves fast."
+    },
+    {
+      "ticker": "NKLA",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "still_holding",
+      "lesson": "Borrow cost of 67 cents/share limits position size and holding period. Can't hold over weekend. Even good setups have practical constraints."
+    }
+  ],
+  "market_regime_notes": "Frustrating period for shorting - WKHS, INO, NVAX all showing same pattern of bouncing off 20 EMA support before eventually cracking. Many growth leaders still strong (SHOP, BILI, PDD, TSLA). Lots of parabolic moves setting up future short opportunities (WKHS, PLUG, NKLA). Long side working better than shorts in this market. 30 stocks in portfolio previously flagged as warning sign. Multiple positions being sized down. Market feels like it's running out of steam but leaders still performing.",
+  "key_quotes": [
+    "Never love your stocks. Always love your stops.",
+    "The key to big money is not trading all the time. It's trading right and then waiting.",
+    "If you want to make it in this business, you gotta put in the work. Memorize a thousand charts this weekend.",
+    "There are really only three setups I trade and some variations. They occurred ten years ago, fifty years ago, hundred years ago, and I have the proof because I've done my research.",
+    "Big moves in stocks take weeks and months. That's why swing trading beats day trading.",
+    "I've almost blown up several times by shorting frontside. These are really important concepts to understand.",
+    "Don't short frontside. Either you short the parabolic extension or you short the backside.",
+    "When an extended stock refuses to dip, that's usually a sign it wants to go higher.",
+    "Most people are not willing to go back and look at thousands of charts. They do a bunch of random stuff and get a bunch of random results."
+  ],
+  "video_date": "2020-07-02",
+  "video_title": "If you don’t spend time studying historical stock moves over the weekend, you won’t make it trading",
+  "recap_num": 148
+}

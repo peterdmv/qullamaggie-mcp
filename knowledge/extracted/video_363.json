@@ -1,0 +1,143 @@
+{
+  "video_id": 363,
+  "video_date": "2019-10-22",
+  "video_title": "Swing trades starting to work again",
+  "recap_num": 14,
+  "source": "fewmoredays.io",
+  "youtube_url": null,
+  "topics": ["swing_trading", "short_selling", "earnings_gaps", "higher_lows", "stop_management", "emerging_markets", "sector_rotation", "seasonality"],
+  "tickers_discussed": [
+    {
+      "ticker": "TEVA",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "win",
+      "notes": "Added when it broke declining 100-day; opioid lawsuit settlement news out simultaneously; spiked 14% in a few mins; sold about half of adds on the spike; very lucky timing"
+    },
+    {
+      "ticker": "RETA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Held 3k shares short overnight; confirmed lower highs (LHs) intraday multiple times; added on LH confirmations; covered near lows; target was low 170s/160s; stopped out of adds but kept core; was very close to full stop-out"
+    },
+    {
+      "ticker": "BRZU",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Started position; EWZ (Brazil ETF) finally breaking out of range — tracking 3x leveraged version; earlier in 2019 bought the range break and went up 50% in a couple of weeks"
+    },
+    {
+      "ticker": "MIK",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "stopped_out",
+      "notes": "Stopped out with 13c slippage on a spike down; chart still intact on 60-min holding HLs; will look to re-enter at a higher price like he did with RLGY"
+    },
+    {
+      "ticker": "PAGS",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "watching",
+      "notes": "Had an offering; found support on rising 150-day; building HLs surfing the MA; not ready for a move yet but setup developing"
+    },
+    {
+      "ticker": "APPS",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "watching",
+      "notes": "Super strong; had big run, pulled back, found support, undercut it, built HLs for a month, now breaking out"
+    },
+    {
+      "ticker": "SES",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "watching",
+      "notes": "Been basing for a few days, getting tight; could do a big move up (long side now)"
+    },
+    {
+      "ticker": "EDU",
+      "direction": "watching",
+      "setup_type": "earnings_gap",
+      "outcome": "watching",
+      "notes": "Earnings gapper scan; building HLs for whole year but extended; numbers not good enough — passed"
+    },
+    {
+      "ticker": "BIIB",
+      "direction": "watching",
+      "setup_type": "earnings_gap",
+      "outcome": "watching",
+      "notes": "Up 35-40% overnight on biotech news; too juicy for a large cap — no edge; in hindsight would have been an epic short as it couldn't bounce to vwap then built LHs and broke down"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "On a short swing trade, every time the stock establishes a new lower high, that becomes the new stop level; if long, every new higher low is the stop",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If stopped out of a position that still has an intact chart (still holding HLs on the 60-min), re-enter at a slightly higher price; the stop-out was a shakeout not a trend reversal",
+      "category": "entry",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "When a stock's earnings growth numbers are not good enough, pass on the trade even if the chart is building HLs and looks decent",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "A large-cap stock gapping 35-40% overnight is too juicy a move — there is no edge trading that kind of gap on either side immediately",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Between May and September markets generally have not had gains historically; most market gains occur between October and May — this is potentially the start of a good period in October",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a sector ETF breaks out of a multi-year range, use leveraged ETFs to amplify returns without taking individual stock risk",
+      "category": "entry",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "On earnings gap scans: look for stocks up 8%+ on high volume that probably had earnings or biotech news",
+      "category": "screening",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "lower_high_short",
+      "description": "A stock that is in a downtrend makes a bounce but fails to exceed the previous high, forming a lower high; then breaks down below the recent range",
+      "entry_criteria": "Short when stock confirms a lower high and then breaks a range to the downside; add on each subsequent LH confirmation",
+      "exit_criteria": "Cover at target support levels; stop is the most recent lower high",
+      "keywords": ["lower_high", "lh", "range_break", "downtrend", "short_swing"]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "TEVA",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "News catalyst (opioid settlement) aligned with technical breakout of declining 100-day MA; stock spiked 14% in minutes; selling half of adds on the spike is disciplined profit-taking"
+    },
+    {
+      "ticker": "RETA",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Confirmed LHs multiple times intraday as entry/add signals; stop is always the most recent LH; covered near lows; disciplined stop trail on short swing trade"
+    }
+  ],
+  "market_regime_notes": "October 2019: swing trades starting to work again after choppy period. Indices and many stocks are setting up in big multi-year bull flags. Seasonally favorable period beginning (Oct-May is historically stronger than May-Sep). Emerging markets (Brazil) starting to break out.",
+  "key_quotes": [
+    "Every time it establishes a new lower high, that's where my stop is going to be — and same if I was long this thing I would use higher lows as my stop.",
+    "If you go back a hundred years usually most of the market gains are from between October-May, and between May-September the markets generally haven't had gains.",
+    "This is potentially the start of a good period — we are in October and indices setting up, market stocks setting up in big multi year bull flags."
+  ]
+}

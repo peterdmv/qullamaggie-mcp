@@ -1,0 +1,211 @@
+{
+  "video_id": 4,
+  "youtube_url": "https://www.youtube.com/watch?v=oRX7YeTLdRg",
+  "topics": [
+    "live_trading_session",
+    "triple_etf_trading",
+    "tesla_short",
+    "opening_range_breakdowns",
+    "beaten_down_stocks",
+    "watchlist_management",
+    "scan_methodology",
+    "market_breadth_tools",
+    "mentors_and_resources",
+    "five_star_breakouts"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "UVXY",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Still holding from previous day. About 15% position size. Sold 1K shares locking in profits. Up 10x initial risk."
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Shorted on gap down after missing sales estimates. First trade stopped out (too eager, before candle confirmed). Second entry with smaller size for multi-month hold thesis. Believes Tesla won't survive especially in recession."
+    },
+    {
+      "ticker": "DRIP",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Triple bear oil ETF. Tiny position, 2000 shares. Very thin with wide spreads (50 cent spreads). Got stopped out. Was looking for mean reversion short after 5-6 day rally."
+    },
+    {
+      "ticker": "DWT",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Triple oil bear ETF. Could not get short borrows. Preferred over DRIP for liquidity but missed entry."
+    },
+    {
+      "ticker": "MNK",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Bought 50K shares, stopped out at $2.44. Very elusive stock. Looking at it as potential 50-100% mover. Willing to take 5-10 small losses to catch the big move. Perfect flag pattern example from previous year."
+    },
+    {
+      "ticker": "FCEL",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "stopped_out",
+      "notes": "Bought 100K shares at $0.37. Huge volume near open. Got stopped out for $3K loss. Stock cancelled ATM."
+    },
+    {
+      "ticker": "XNET",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "China name. Bought 15K shares on opening range highs breakout. 15 cent stop."
+    },
+    {
+      "ticker": "ENDP",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Building flag off lows. Last year doubled in a few months on bottom breakout."
+    },
+    {
+      "ticker": "ROKU",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Leader showing resilience vs market. Holding up inside range while market breaking down. Used as example of what to watch for in leaders."
+    },
+    {
+      "ticker": "SHOP",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Another leader holding up. Showing relative strength."
+    },
+    {
+      "ticker": "TLT",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Treasury ETF with five-star breakout pattern. Big move, rides moving average, flag breakout."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Small tight stops to get multiples - aim for 10x+ risk/reward. Example: 15 cent risk for $1.50 gain",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "A quick small loss is the best loss",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't anticipate - wait for candle confirmation before entering. Entering before confirmation leads to unnecessary stop-outs.",
+      "category": "entry",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Look for leaders showing relative strength against a weak market - when market stops going down, these go up even more",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Five-star breakout pattern: big clean linear move, then rides a moving average forming a tight flag, then breakout",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Willing to take 5-10 small losses on a setup to catch the one big winner",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Do small trades to stay sharp even in bad markets - keeps you from hesitating when the big setup arrives",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For beaten-down stocks, look for 80-90% declines over past 6 months to a year, with clean defined chart patterns",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "In day trading, bear flags work just like bull flags - stocks gapping down on news, short on opening range lows breakdown",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "It's okay to lose a little money to still the urge for trading - do it with smaller size as a 'tax' for staying sharp",
+      "category": "psychology",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "flag_pattern",
+      "description": "Five-star breakout: big clean linear move up, stock rides a moving average (forms a tight flag), then breaks out. The first flag breakout is always the best, not the second.",
+      "entry_criteria": "Buy the breakout of the flag with volume confirmation. Stop below the flag low.",
+      "exit_criteria": "Trail with moving averages. Cover at multiples of risk.",
+      "keywords": [
+        "five_star",
+        "linear_move",
+        "moving_average",
+        "tight_flag",
+        "first_flag"
+      ]
+    },
+    {
+      "setup_type": "other",
+      "description": "Beaten-down bottom breakout: stocks down 80-90% that form clean flags off the lows with higher lows. Can produce 50-100%+ moves.",
+      "entry_criteria": "Buy flag breakout with tight stop. Look for clean defined chart pattern, not choppy.",
+      "exit_criteria": "Hold for potential multi-bagger. Trail with stops.",
+      "keywords": [
+        "beaten_down",
+        "bottom",
+        "flag",
+        "higher_lows",
+        "clean_chart"
+      ]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "TSLA",
+      "setup_type": "other",
+      "direction": "short",
+      "outcome": "stopped_out",
+      "lesson": "First trade: anticipated opening range breakdown before candle confirmed, got stopped out for $3K. Second trade: got in lower with less size but it worked."
+    },
+    {
+      "ticker": "FCEL",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "High volume attracted attention but no follow-through. Stopped out for $3K. Quick loss is the best loss."
+    },
+    {
+      "ticker": "MNK",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Previous year MNK had a perfect flag breakout that went up 170% in months. Willing to take repeated small losses to catch similar setup."
+    }
+  ],
+  "market_regime_notes": "Market breadth tools discussed: T2108 (stocks below 40-day), McClellan Oscillator (NYSE and NASDAQ), Put/Call Ratio (CPCE). Uses these to gauge when to increase/decrease exposure. Looks for divergences and extremes. Checks these about once per week. Market looking like it could break lower - any rally from current levels is suspect due to overhead resistance.",
+  "key_quotes": [
+    "A quick small loss is the best loss",
+    "Waiting is such a big part of this game - 95 percent of trading is waiting, looking for clues and great opportunities",
+    "It's okay to lose a little bit of money to still the urge for trading - do it with smaller size",
+    "I'm a chronic over-trader - that's fine as long as I realize it and don't go crazy with it",
+    "Complexity kills returns - I just try to keep it as simple as possible",
+    "The first flag breakout is always the best, not always but usually"
+  ],
+  "video_date": "2019-10-03",
+  "video_title": "$UVXY long, $TSLA short, let’s get the momentum going",
+  "recap_num": 3
+}

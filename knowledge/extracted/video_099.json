@@ -1,0 +1,283 @@
+{
+  "video_id": 99,
+  "youtube_url": "https://www.youtube.com/watch?v=vw3_-dq_pIQ",
+  "topics": [
+    "portfolio_review",
+    "bankrupt_stock_bounces",
+    "fuel_cell_stocks",
+    "bear_flag_to_bull_flag",
+    "gold_miners",
+    "relative_weakness",
+    "growth_stocks_basing",
+    "oil_sector_momentum",
+    "position_sizing"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "CHPT",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Sold tiny bit premarket. Up about 60% from purchase two days ago."
+    },
+    {
+      "ticker": "CHK",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Having another gap up. Thinks it goes to 25-30. Selling 500 shares every dollar up to 40. Pre-bankruptcy run. Up 150% on it. Eventually became 250K+ trade."
+    },
+    {
+      "ticker": "NUGT",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Split higher with gold. Gapping up with GDX. Sold some at 12% up on the day, 20% overall since yesterday."
+    },
+    {
+      "ticker": "FCEL",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Bought late day yesterday. Weekly chart coming out of nice little flag with higher lows for two months. No resistance until $3. Risking 10 cents to make $1.50+. Up 30%."
+    },
+    {
+      "ticker": "SHOP",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Not gapping up with market. Showing relative weakness two days in a row. Added when it went red. Feels heavy. Target mid-500s."
+    },
+    {
+      "ticker": "ZM",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Thinks it could go to 200. Super explosive. 10M to 300M customers in months."
+    },
+    {
+      "ticker": "INO",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Bought starter at $13.40. Risking 30 cents to make $3. Below VWAP. Thinks it could pull back to $10."
+    },
+    {
+      "ticker": "SEDG",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Solar name trying to perk above 50-day. Needs a few more days of sideways. Looks good on daily and weekly."
+    },
+    {
+      "ticker": "ENPH",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Solar name lagging but looks good. Bought some SEDG instead."
+    },
+    {
+      "ticker": "RCL",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Now looks like a bullish setup after failing as bear flag. Things morphing fast."
+    },
+    {
+      "ticker": "COUPE",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Growth stock. Started base building. 10 and 20-day MAs catching up. Wants more pullback and sideways."
+    },
+    {
+      "ticker": "AYX",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Growth stock starting to base. Straight up move, wants sideways."
+    },
+    {
+      "ticker": "DKNG",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Strong but too much overhead resistance on 60-minute chart."
+    },
+    {
+      "ticker": "UBER",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Coming out of range. Too much overhead resistance. Got rejected off declining 50-day."
+    },
+    {
+      "ticker": "BLDP",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Fuel cell stock still flagging nicely."
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Fuel cell stock flagging."
+    },
+    {
+      "ticker": "CMG",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Could pull back to 800 over next few sessions after going red and taking out opening range lows."
+    },
+    {
+      "ticker": "OAS",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Bankrupt oil stock. More than doubled. Part of the pre-bankruptcy oil run."
+    },
+    {
+      "ticker": "WLL",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Up 350% in a few sessions. Part of the bankrupt oil momentum trade."
+    },
+    {
+      "ticker": "VAPO",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Corona related respiratory devices. Alert didn't go off so had to chase. Chased unfortunately."
+    },
+    {
+      "ticker": "TLRY",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Not going away. Building tight range. One of these days will break out and double."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Risk 10 cents to make $1.50 or more - that's a 15:1 risk/reward ratio on a flag breakout with no overhead resistance",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a stock shows relative weakness for two consecutive sessions compared to the index, it wants to go lower",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Sell increments on the way up - have enough shares to sell at each dollar increment to target price",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For growth stocks basing, want the 20-day moving average to catch up to price before buying - need more pullback and sideways action",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "I'm a homerun trader - the big money is in going for big moves, not small scalps. Will not scalp.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When you see stocks with too much overhead resistance on the 60-minute chart, even if the 60-minute chart looks great, avoid buying",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Pre-bankruptcy runs happen repeatedly - beaten down companies reclaiming the declining 20 EMA create momentum trades with shorts vs longs battling",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When your bearish setups slowly disappear and become bullish setups, adjust to buying - follow where the setups are",
+      "category": "market_regime",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "flag_pattern",
+      "description": "Fuel cell stock with weekly chart showing a flag with higher lows built over two months, then breaking out to the upside with no overhead resistance.",
+      "entry_criteria": "Buy the flag break on the weekly chart. Risk the width of the flag (e.g., 10 cents) to the previous low.",
+      "exit_criteria": "Hold for the move to first resistance area. Trail stop as it moves.",
+      "keywords": [
+        "flag",
+        "weekly_chart",
+        "higher_lows",
+        "no_resistance",
+        "fuel_cell"
+      ]
+    },
+    {
+      "setup_type": "other",
+      "description": "Pre-bankruptcy momentum bounce. Extremely beaten-down oil companies reclaiming declining 20 EMA. Same setup as Tilray weeks prior.",
+      "entry_criteria": "Buy when stock reclaims declining 20 EMA after massive selloff. Risk $1 to make $10-20.",
+      "exit_criteria": "Sell incrementally - 500 shares every dollar up. Have enough shares to sell all the way to target.",
+      "keywords": [
+        "pre_bankruptcy",
+        "declining_20ema",
+        "momentum_bounce",
+        "oil",
+        "beaten_down"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "flag_pattern",
+      "metric": "days_in_base",
+      "threshold": "60",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "other",
+      "metric": "daily_move_percent",
+      "threshold": "50",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "CHK",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Pre-bankruptcy runs are real. CHK went from 12 to 30+ after reclaiming declining 20 EMA. Same thesis as TLRY trade (21 to 2, then reclaimed declining 20 EMA and went up 200%). Risk $1 to make $10-15. Had enough shares to sell at each dollar increment to $40. Over 250K profit."
+    },
+    {
+      "ticker": "FCEL",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Weekly chart flag with higher lows for two months and no overhead resistance. Risk 10 cents to make $1.50+. Up 30% quickly."
+    },
+    {
+      "ticker": "SHOP",
+      "setup_type": "other",
+      "direction": "short",
+      "outcome": "still_holding",
+      "lesson": "Two days of relative weakness vs QQQ confirms the stock wants to go lower. Add when it goes red on the day."
+    }
+  ],
+  "market_regime_notes": "Bear flags morphing into bull flags very fast - going from bear flag to bull flag in short time. Markets relentlessly rallying. SPY getting rejected at declining 50-day. Lots of bankrupt oil stocks running (sub-$1 names up 40-70% in a day). When bearish setups disappear and become bullish, need to adjust. Gold and silver names showing up on scans - that's where the money is. Some growth stocks starting to base but not ready yet.",
+  "key_quotes": [
+    "The big money's in going for the homeruns. I will not scalp. I feel like the big money's in catching a big move and size.",
+    "Bankrupt companies are the ones that can make the biggest rallies... it doesn't matter that they're going bankrupt.",
+    "My entry in CHK was the exact same thing as my Tilray trade a month ago - beaten down from 21 to 2 bucks, reclaimed the declining 20 EMA, bought the highs of that candle and it went up 200% in a week.",
+    "When my bearish setups are slowly disappearing and becoming bullish setups, I have to be there in some of these names."
+  ],
+  "video_date": "2020-04-23",
+  "video_title": "A market of bull and bear flags everywhere",
+  "recap_num": 106
+}

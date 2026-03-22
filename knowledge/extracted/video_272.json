@@ -1,0 +1,308 @@
+{
+  "video_id": 272,
+  "youtube_url": "https://www.youtube.com/watch?v=FamRgrbApII",
+  "topics": [
+    "SAVA parabolic short missed",
+    "GME bounce play thesis",
+    "snapchat episodic pivot",
+    "casino stocks DKNG PENN",
+    "market environment selectivity",
+    "data tracking for traders",
+    "drawdown tolerance",
+    "risk management 1-2% rule"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "SAVA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "loss",
+      "notes": "Lost money on short side; was in too much size too early, then not enough when it confirmed; frustrated with execution"
+    },
+    {
+      "ticker": "GME",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Covered more; looking for bounce to 100 then short again; on 50-day now; if loses 50 another 40% down to 100-day"
+    },
+    {
+      "ticker": "SNAP",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "stopped_out",
+      "notes": "Bought opening range highs; gapped up too high into open ruining entry; got stopped out; may re-buy"
+    },
+    {
+      "ticker": "PINS",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "Third EP in trend; higher fail rate since not early enough in the trend"
+    },
+    {
+      "ticker": "DKNG",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "MISSED multiple 5-star breakouts; picture perfect setups"
+    },
+    {
+      "ticker": "PENN",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Casino stock; setting up"
+    },
+    {
+      "ticker": "GP",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Electric school bus EV stock; 5-star setup: surfing 20-day, building higher lows, breaking out of range"
+    },
+    {
+      "ticker": "ZOOM",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Breaking out of long base"
+    },
+    {
+      "ticker": "VIAC",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Decent setup"
+    },
+    {
+      "ticker": "PLTR",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Surfing 20-day; building higher lows above 20; trading with 20-day"
+    },
+    {
+      "ticker": "LASER",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Trying to go but keeps fading; very choppy"
+    },
+    {
+      "ticker": "LAC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Lithium stock; long for a month or two; breaking out of little flag"
+    },
+    {
+      "ticker": "PLL",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Lithium; nice flag; setting up"
+    },
+    {
+      "ticker": "TRXC",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Looks like SENSE; good setup"
+    },
+    {
+      "ticker": "WWR",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Good episodic pivot type move starting this week"
+    },
+    {
+      "ticker": "NIO",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Middle of range; wait for breakout"
+    },
+    {
+      "ticker": "APPS",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "win",
+      "notes": "Had a great EP; should have bought first or second EP, not third"
+    },
+    {
+      "ticker": "BLINK",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Long for a few days; may add if takes out range"
+    },
+    {
+      "ticker": "MSTR",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Going up; bitcoin-correlated"
+    },
+    {
+      "ticker": "SI",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Crypto stock; showing relative strength vs bitcoin"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Don't risk more than 1-2% of your account on any single trade.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't put more than 20-25% of your account in any single stock or ETF overnight.",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "It is impossible to have a perfect trading day. There is always one trade where you are like 'what the hell did I do there'.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Data tracking for discretionary traders: if you minimized your 5 biggest losses in any given year, you would have made twice as much money.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Day traders who track their trades find their win rate is higher in the first 1-2 hours than midday.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If you don't have 20% drawdowns now and then, you won't have explosive returns.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Normal drawdowns: 10% monthly, 20% quarterly, 30-35% every couple years - all measured from peak equity.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On the long side use trailing stops; on short side cover into strength. Very different approaches.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For short positions on large or mega caps, use 10-day or 20-day MA on the daily as trailing cover levels.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "A market environment accounts for 99% of whether you get good setups and big moves.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Best long AND short setups are in a bull market with lots of speculation money. Past 14 months have been best in 20 years.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Win rate of 25-30% on breakouts and EPs is normal and profitable because of good risk/reward.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On episodic pivots, the fail rate increases with each base - first EP best, second fine, third and beyond significantly worse.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Focus on stocks with ADR of 5% or more. Low ADR stocks are a waste of time.",
+      "category": "screening",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "episodic_pivot",
+      "description": "First or second base strongly preferred. Third base has much higher fail rate because the surprise element is gone.",
+      "entry_criteria": "Opening range highs on gap-up day with good volume. Stock should be early in its trend.",
+      "exit_criteria": "Trail with 10 or 20-day MA",
+      "keywords": [
+        "first base",
+        "second base",
+        "early in trend",
+        "gap up",
+        "opening range highs"
+      ]
+    },
+    {
+      "setup_type": "flag_pattern",
+      "description": "GP-style: clean uptrend, orderly pullback surfing 20-day, higher lows, tight, breaks out of range",
+      "entry_criteria": "Range break when stock has been surfing 20-day with higher lows",
+      "exit_criteria": "Trail with 20-day or 10-day depending on ADR",
+      "keywords": [
+        "surfing 20-day",
+        "higher lows",
+        "tight",
+        "EV stocks",
+        "range break"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "general",
+      "metric": "adr_percent",
+      "threshold": "5+%",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "risk_management",
+      "metric": "adr_percent",
+      "threshold": "stop = 1/3 to 2/3 of ADR",
+      "operator": "range",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "SAVA",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "Sloppy execution - too much size too early, not enough when confirmed. The setup was there but poor execution hurt. It is impossible to have a perfect trading day."
+    },
+    {
+      "ticker": "DKNG",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "missed",
+      "lesson": "Missed multiple 5-star breakouts. Bounced off 50-day, built higher lows, broke out on volume - twice. These are the perfect setups to catch early."
+    },
+    {
+      "ticker": "APPS",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "missed",
+      "lesson": "Should have bought the first EP not the third. Each EP in a trend has higher fail rate than the last."
+    }
+  ],
+  "market_regime_notes": "Early February 2021. Market 99% of making money. Best 14 months for speculation in 20 years. Lots of good setups in growth, EV, crypto, weed, casino sectors. But many things getting extended. Need to be selective - only buy really tight setups near moving averages. The past 14 months of bull market have been like eating the mushroom in Mario - supercharged returns.",
+  "key_quotes": [
+    "Don't risk more than 1-2% of your account on any single trade. Don't put more than 20-25% in any single stock overnight.",
+    "If you just minimized your 5 biggest losses in any year, you would have made twice as much money. That's what data tracking finds.",
+    "If you don't have 20% drawdowns now and then, you won't have explosive returns.",
+    "Market environment accounts for 99% of whether you get good setups and big moves.",
+    "Best long AND short setups are in a bull market with lots of speculation money.",
+    "Win rate of 25-30% on breakouts and EPs is normal and profitable.",
+    "It is impossible to have a perfect trading day."
+  ],
+  "video_date": "2021-02-05",
+  "video_title": "Many people experiencing their first pump and dump! Learn how to not be a sucker in the stock market",
+  "recap_num": 281
+}

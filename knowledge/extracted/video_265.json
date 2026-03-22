@@ -1,0 +1,298 @@
+{
+  "video_id": 265,
+  "youtube_url": "https://www.youtube.com/watch?v=dvZBux4ffy0&t=2s",
+  "topics": [
+    "GME short squeeze",
+    "meme stock mania",
+    "risk management during euphoria",
+    "parabolic short setup",
+    "high tight flag",
+    "position sizing",
+    "market regime - retail mania"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "GME",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "loss",
+      "notes": "Pure short squeeze; shorted with set risk, stopped out for ~$900K loss; re-shorted at 1/5 size later, covered into weakness; stock went from ~90 to ~160 intraday"
+    },
+    {
+      "ticker": "PLTR",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Bought late Friday, up $1.5M over weekend; couldn't get full 200K share fill"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Bought high tight flag breakout; ugly reversal later in day, raised stop"
+    },
+    {
+      "ticker": "PDD",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "China name, looked like SPWR setup; sold near stop during market reversal"
+    },
+    {
+      "ticker": "CCIV",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "SPAC; stopped out in low 20s during fast reversal, article caused concern"
+    },
+    {
+      "ticker": "CLNE",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Breakout setup"
+    },
+    {
+      "ticker": "AMC",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Short squeeze sympathy play; tiny starter"
+    },
+    {
+      "ticker": "CTRM",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Watching; going higher"
+    },
+    {
+      "ticker": "RIOT",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Small short for small profit, stopped out"
+    },
+    {
+      "ticker": "FUBO",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Day one, watching for later"
+    },
+    {
+      "ticker": "SPWR",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "High tight flag example, multiple setups"
+    },
+    {
+      "ticker": "BB",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Short squeeze stock"
+    },
+    {
+      "ticker": "NIO",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Watching"
+    },
+    {
+      "ticker": "GSX",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Parabolic short candidate"
+    },
+    {
+      "ticker": "PINTEREST",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "stopped_out",
+      "notes": "Weak price action in strong market; sold for loss; bounced off 50-day"
+    },
+    {
+      "ticker": "NETFLIX",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Acted weak; sold"
+    },
+    {
+      "ticker": "JWN",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Macy's and Nordstrom short squeeze"
+    },
+    {
+      "ticker": "M",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Macy's short squeeze; ADR ~7, up 18%"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Don't get reckless when things get too easy; that's when it's most dangerous.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Never short parabolic stocks on day one; wait for day two, three, four, five.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Always take your losses; if stopped out hit market order and get out.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When you feel fearful or euphoric, that is when you should size down or close positions.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Defense first, always. When things are not acting right, get rid of margin first.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You don't need to be perfect; just focus on cutting out the dumb mistakes.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "There is always another trade around the corner; never fear missing out.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Focus on high ADR stocks because they make bigger moves.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On a short position, always cover into weakness not strength; know your max target is 100%.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The key to making money is not losing your money.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Identify the high tight flag pattern - stock with most momentum goes sideways and surfs the 10-20 day EMA.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "In parabolic stocks trade on 1-minute chart but it's the worst; prefer daily and 60-minute.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When the stock is at VWAP and failing, that is when you short it; when it reclaims VWAP, get out.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Limit positions to prevent managing too many at once; cut the smaller names to stay focused.",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "GME ADR was 2450; on stocks this fast you may get a 10% move in one tick.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "high_tight_flag",
+      "description": "Stock with strong momentum goes sideways and surfs the 10 or 20-day moving average forming a flag; same pattern on weekly, daily, 60-minute, 5-minute",
+      "entry_criteria": "Break above the flag range on the chosen timeframe",
+      "exit_criteria": "Trail with 10-day MA for faster stocks, 20-day for slower",
+      "keywords": [
+        "high tight flag",
+        "surfing 10-day",
+        "momentum",
+        "sideways consolidation"
+      ]
+    },
+    {
+      "setup_type": "parabolic_short",
+      "description": "Wait for stock that has gone up parabolically to show backside action; never short day one",
+      "entry_criteria": "First red 5-min candle whose low is taken out, or VWAP fail with lower highs on intraday chart",
+      "exit_criteria": "Cover into weakness; target is 10-day or 20-day MA; cover partial when stock drops 10-15%",
+      "keywords": [
+        "parabolic",
+        "backside",
+        "VWAP fail",
+        "lower highs",
+        "bear flag"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "general",
+      "metric": "adr_percent",
+      "threshold": "5+%",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "general",
+      "metric": "dollar_volume",
+      "threshold": "sufficient for size trading",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "GME",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "loss then partial_win",
+      "lesson": "Stopped out of full-size short for $900K loss; re-shorted at 1/5 size and made it back. Best trade of year was taking the $900K loss because full size would have been down $4-5M. Taking losses on time is the best trade."
+    },
+    {
+      "ticker": "PLTR",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Should have bought more PLTR vs U; the best setups are always hardest to get full size. Up $1.5M over weekend."
+    },
+    {
+      "ticker": "PINTEREST",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Not acting right in a strong market; sold near stop. Bounced off 50-day; sell rules are important."
+    }
+  ],
+  "market_regime_notes": "Pure retail mania / meme stock euphoria (January 2021 GME squeeze). Market described as most insane ever seen. Many stocks up 50%+ in one day. Short squeezes everywhere. This is a time to size down longs and be careful, not chase. Euphoria peaks are when you should be most defensive. Leaders were breaking down (ROKU, SHOP) while meme stocks were flying. This type of frothy environment is usually not great for the mid-term market going forward.",
+  "key_quotes": [
+    "Don't get reckless guys when things get too easy that's when it's most dangerous.",
+    "That 900K is the best loss I've ever taken in my life.",
+    "The key to making money is not losing your money. Making money is easy, avoiding losing money is much harder.",
+    "Defense first always. When you start feeling fearful or euphoric remember defense first.",
+    "There is always another trade around the corner. Always.",
+    "You only need to identify one pattern - it's gonna be these high tight flags.",
+    "Stick to the fast moving names. Focus on high ADR stocks because higher ADR stocks make bigger moves.",
+    "99 percent of you in here shouldn't even be shorting."
+  ],
+  "video_date": "2021-01-25",
+  "video_title": "Did I trade $100M worth of stocks today? YES",
+  "recap_num": 273
+}

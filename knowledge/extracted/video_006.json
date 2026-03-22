@@ -1,0 +1,269 @@
+{
+  "video_id": 6,
+  "youtube_url": "https://www.youtube.com/watch?v=Zp2aN0ZYcz4",
+  "topics": [
+    "live_trading_session",
+    "roku_analysis",
+    "earnings_season_anticipation",
+    "gold_silver_etfs",
+    "broker_recommendation_centerpoint",
+    "level_2_tape_reading",
+    "stop_loss_management",
+    "triple_etf_benefits",
+    "pattern_database_building",
+    "patience_and_boredom"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "ROKU",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Stopped out Friday for tiny loss. Bought Thursday's rounded bottom setup around $107, got stopped out at ~$105 because raised stop too aggressively. Stock then went higher without him. Main winner of the year from earlier earnings gap buy."
+    },
+    {
+      "ticker": "IPH",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Bought late Friday. 4000 shares. Stop at $61.25, average $62.36. Risk about $1.10 which is less than half ATR. Great growth numbers, great estimates for next year. Fundamentals and technicals both in place."
+    },
+    {
+      "ticker": "JCP",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Very small position. Beaten down stock."
+    },
+    {
+      "ticker": "APPS",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Held for a long time. Very small position."
+    },
+    {
+      "ticker": "GLD",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Gold taking out 6-7 year range. Building higher lows for 4-5 years. Tracking for potential breakout."
+    },
+    {
+      "ticker": "NUGT",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Triple gold ETF. If gold goes up 5%, NUGT goes up 50%. Tracking for follow-through breakout."
+    },
+    {
+      "ticker": "USLV",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Triple silver ETF. ADR 6.4% vs SLV at 1.6%. Can buy 1/3 the position for same volatility exposure."
+    },
+    {
+      "ticker": "ORNG",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Up almost 50% in 3 sessions. Very impressive for a large cap. Tracking but no setup."
+    },
+    {
+      "ticker": "CRWD",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Rallied 25% off lows into declining moving averages. Watching for potential short opportunity in a few days when it rallies more."
+    },
+    {
+      "ticker": "ESTC",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Rallied 41% but mediocre guidance. Watching for potential short setup."
+    },
+    {
+      "ticker": "EWZ",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Brazil ETF building higher lows since late last year. Prefers to trade triple ETF BRZU instead."
+    },
+    {
+      "ticker": "BRZU",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Triple Brazil ETF. ADR 4.9% vs EWZ at 1.6%. Had previous trades going up 50% in weeks. Much more bang for the buck."
+    },
+    {
+      "ticker": "AMD",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Riding 200-day moving average for a year. Might set up in a few weeks."
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "One of top 3 money makers ever. Traded both long and short during crypto mania. Part of 500% account run in 6 months."
+    },
+    {
+      "ticker": "TTD",
+      "direction": "watching",
+      "setup_type": "earnings_gap",
+      "outcome": "unknown",
+      "notes": "Mentioned as an earnings gap example. Strong growth stock leader."
+    },
+    {
+      "ticker": "MDIA",
+      "direction": "watching",
+      "setup_type": "earnings_gap",
+      "outcome": "unknown",
+      "notes": "Strong former leader with sick earnings gap pops. Went up 140% in less than a year riding moving averages."
+    },
+    {
+      "ticker": "LVGO",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Type 2 diabetes federal contract. Beaten down from IPO. Might track going forward."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Don't tighten stops too aggressively - keep initial stop if the thesis is still valid. Raising stop cost the ROKU trade.",
+      "category": "exit",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Risk should be less than half of the Average True Range on entry",
+      "category": "risk_management",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Use triple ETFs instead of regular ETFs to get 3x volatility with 1/3 the position size - more bang for buck",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Level 2 and tape reading mostly irrelevant for large/mid cap trading - just algos playing with each other. Price is the only thing that matters.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "First flag breakout is usually the best. Second flag breakout in short time is often a failure/prone to failing.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Not a great market to swing on long side - always looking for bigger multi-week/month moves, not couple-day trades",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Build your mental pattern database - track all major breakouts/breakdowns and go back weeks/months later to see how they performed",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Earnings season (every 3 months) is the treasure hunt - that's when the best episodic pivot setups emerge",
+      "category": "screening",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "When looking for rounded bottom / flag setups in momentum stocks, want higher lows, rising moving averages, great fundamentals all aligned",
+      "category": "entry",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "95% boredom unless you're day trading. If you want to make millions in a short amount of time, you need patience and wait for the few times per year when market has big rallies.",
+      "category": "psychology",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "earnings_gap",
+      "description": "Best setup: momentum stock with great earnings, big numbers, crushed analyst estimates, breaking out of long base with higher lows and rising moving averages. ROKU example: earnings gap up, long base, higher lows for months.",
+      "entry_criteria": "Buy on the earnings gap breakout. Rounded bottom with higher lows leading into breakout. All moving averages rising.",
+      "exit_criteria": "Trail with moving averages. Don't tighten stops too much early.",
+      "keywords": [
+        "earnings",
+        "gap",
+        "higher_lows",
+        "rounded_bottom",
+        "moving_averages",
+        "base_breakout"
+      ]
+    },
+    {
+      "setup_type": "flag_pattern",
+      "description": "Bull flags in gold/silver/commodity triple ETFs. Big move in first leg, then pullback/consolidation forming a flag.",
+      "entry_criteria": "Buy the breakout of the flag. Use triple ETFs for more bang per buck (3x ADR).",
+      "exit_criteria": "Trail with stops. Aim for multi-week holds.",
+      "keywords": [
+        "flag",
+        "triple_etf",
+        "gold",
+        "silver",
+        "consolidation"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "general",
+      "metric": "adr_percent",
+      "threshold": "2.5",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "ROKU",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Raised stop from ~$100.50 to ~$105. Got stopped out, then stock went straight up. Don't tighten stops too aggressively on a setup that's working."
+    },
+    {
+      "ticker": "IPH",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "still_holding",
+      "notes": "Perfect example: fundamentals (great growth + estimates) aligned with technicals (hasn't pulled back in months, basing with higher lows). Risk less than half ATR."
+    },
+    {
+      "ticker": "GBTC",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Top 3 money maker ever. Perfect breakouts and short opportunities during crypto mania. Part of 500% account run in 6 months. Also traded OSTK and HMY during same period."
+    },
+    {
+      "ticker": "BRZU",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Had previous trades going up 35-50% in weeks. Triple ETFs provide leverage without options complexity."
+    }
+  ],
+  "market_regime_notes": "Slow market, no earnings season yet (starts in 2-3 weeks). No momentum overall. Very few positions held (3 total). Question of whether market is in bottoming process or dead cat bounce. Would love to see an undercut of recent lows followed by a big rally. Market is at its worst for his style - choppy with no clear direction.",
+  "key_quotes": [
+    "Trading is 95 percent boredom unless you're day trading. If you want to make millions in a short amount of time, you need patience.",
+    "Build your mental pattern database - track all major breakouts and go back later to see how they performed",
+    "Price is the only thing that matters - I never bothered much with level 2 and tape reading",
+    "The first flag breakout is always the best - the second flag breakout in a short time is kind of a failure-prone setup",
+    "All you need is a few per year - like this year I had ROKU as the main one",
+    "Earnings season is a treasure hunt - that's what makes trading exciting. Boring most of the time but sometimes you find a treasure."
+  ],
+  "video_date": "2019-10-08",
+  "video_title": "Dead cat bounce or bottoming process",
+  "recap_num": 6
+}

@@ -1,0 +1,214 @@
+{
+  "video_id": 40,
+  "youtube_url": "https://www.youtube.com/watch?v=SrIGW4fvzFE&t=3s",
+  "topics": [
+    "SAVA long and short - traded both sides for $100K+ each",
+    "PLUG major position with gap-up on contract news",
+    "beating-down stock doubles and triples thesis",
+    "craziest market environment since 2011",
+    "second best trading environment (late 2017/early 2018 was best)",
+    "Iran geopolitical catalyst for oil names",
+    "FCEL comparison to PLUG 2014 pattern",
+    "position bloat and managing 32 positions"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "SAVA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Made $100K+ on long side and over $100K on short side. Traded both directions almost perfectly. Shorted 50K shares. Got stopped out on long, reversed to short. Stock went from $11 down almost 40% in days."
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "still_holding",
+      "notes": "150K shares at 3.32 avg. Gapped up on contract news that increases revenues 50% over next two years. Significant piece of news. Sold tiny bit before close. Looks explosive."
+    },
+    {
+      "ticker": "AXSM",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Still half size. Straight up 700%. No support until high 80s, then high 70s. Doesn't believe things go up forever."
+    },
+    {
+      "ticker": "FCEL",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Following rising trendline. Below that line, start looking for short. Detailed comparison to PLUG in 2014 - PLUG tripled 3 times. What if FCEL does something similar?"
+    },
+    {
+      "ticker": "LK",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "May stop out. Trying to keep position. Needs to hold rising 20-day. Two-day stock (split adjusted)."
+    },
+    {
+      "ticker": "LLEX",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Bought 100K shares at 66 avg. Already over half Friday's volume. Significant volume going on. Can't ignore this volume."
+    },
+    {
+      "ticker": "DT",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Recent IPO. Only got 4K shares out of 10K order - strong stock won't fill you. Went from 26.92 to 28.25 in 10 seconds. Looks explosive. Target low-mid 30s. Building higher lows for months."
+    },
+    {
+      "ticker": "AVLR",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Traded down to $75 today then big reversal. Pretty much everything that gapped down reversed - shows market strength."
+    },
+    {
+      "ticker": "MEEK",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Small starter from Friday late day. Could easily double."
+    },
+    {
+      "ticker": "FPSB",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Smaller short position. Offering at 35 is first support. Could pull back to low 30s. News was proof of concept data which is meaningless. Stock up 600%."
+    },
+    {
+      "ticker": "BABA",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Up 20% in straight line. Hasn't closed below 10-day MA. Technical analysis works."
+    },
+    {
+      "ticker": "JCP",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Bought 75K shares. Beaten down 90%. Flagging for 4-5 months. Very tight stop (5-6 cents risk). Compared to RAD which tripled. Why can't JCP go up 100%?"
+    },
+    {
+      "ticker": "OSCY",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Hitting new highs. Building higher lows for a month, now speeding up."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "When you buy a strong stock and can't get filled on your full order, that's a sign of strength. You're not going to get all the size at the price you want.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Never use market orders on thin stocks. Always use limit orders. DT went from 26.92 to 28.25 in 10 seconds.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When everything that gapped down reverses to the upside, it shows a lot of strength in the markets.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Proof of concept data in biotech is totally meaningless for early-stage companies. Stock can still be massively overvalued.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Combining technical analysis with fundamental analysis is the winning recipe. Technical analysis works.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When you make money on a trade but kick yourself for not having more size, remember you can easily double or triple size next time. But the first time, you didn't know it would work.",
+      "category": "psychology",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Study historical patterns for analogies. PLUG in 2014 tripled three times. FCEL could do something similar. These sector patterns tend to rhyme.",
+      "category": "screening",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Beaten-down stocks with very tight stops (5-6 cents risk) to potentially make dollars - take that trade every day of the week, especially considering what stocks like RAD did",
+      "category": "entry",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "breakout",
+      "description": "Recent IPO building higher lows for months with range break. Earnings power present. Very explosive when it triggers - goes up 7-8% from entry quickly.",
+      "entry_criteria": "Higher lows for months, coming out of range, recent IPO with good earnings. Use limit orders only.",
+      "exit_criteria": "Sell something to strength near close. Target low-mid 30s on next leg.",
+      "keywords": [
+        "recent IPO",
+        "higher lows",
+        "range break",
+        "earnings power",
+        "explosive"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "parabolic_short",
+      "metric": "daily_move_percent",
+      "threshold": "600",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "SAVA",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Traded both sides for $100K+ each. On long side: bought 40K shares, sold for profit when went to $11. On short: shorted 50K after getting stopped out of long, rode down 40%. Perfect both-ways trade. Should have bought more size on the long."
+    },
+    {
+      "ticker": "DT",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "Only got 40% of desired order filled (4K of 10K shares). Stock went from 26.92 to 28.25 in 10 seconds. This is what a strong stock looks like - you won't get filled at the price you want. Never use market orders."
+    },
+    {
+      "ticker": "JCP",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "Bought 75K shares of a beaten-down stock with 5-6 cents risk to potentially make dollars. Very liquid - didn't even move the price buying 75K shares. This risk/reward is worth taking every day."
+    },
+    {
+      "ticker": "FCEL",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "Historical comparison to PLUG 2014 which tripled three times (70c->2.20, 1.50->4.50, then another triple). FCEL has quadrupled from 25c to $1, pulled back, now on another leg. Same sector. Pattern could repeat."
+    }
+  ],
+  "market_regime_notes": "Probably the craziest market environment since starting to trade in 2011. Second best trading environment - the best was late 2017 to early 2018. Every day wakes up thinking the craziness will end, then market opens and it keeps going. Everything you buy goes up. This is when preparation meets opportunity. Made close to a million in past month since early/mid December.",
+  "key_quotes": [
+    "This is maybe the second best trading environment I've seen since I started trading in 2011. The best one was from like late 17 to early 18.",
+    "Every day I wake up and think okay one day the craziness will end, and then the market opens and it just keeps coming back. Just awesome.",
+    "Preparation meets opportunity. I've been preparing with my setups and methodology for the past nine years. The opportunity is the markets going straight up.",
+    "This is what a strong stock looks like - you're not going to get filled, you're not going to get all the size at the price you want.",
+    "Combining technical analysis with fundamental analysis is just the winning recipe in my view."
+  ],
+  "video_date": "2020-01-06",
+  "video_title": "$SAVA long up 50% in a few hours",
+  "recap_num": 42
+}

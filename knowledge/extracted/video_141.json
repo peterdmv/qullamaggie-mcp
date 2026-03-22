@@ -1,0 +1,293 @@
+{
+  "video_id": 141,
+  "youtube_url": "https://www.youtube.com/watch?v=GVTyWZCJPn0",
+  "topics": [
+    "NIO multi-attempt short trade management",
+    "Tesla massive short position 4000 shares",
+    "Roku weekly chart breakout - multi-year range",
+    "FSLY and LVGO as main short watches developing",
+    "momentum leader identification and focus",
+    "AMD as laggard vs semiconductor leaders",
+    "UAVS pump stock trading",
+    "options are for losers detailed rant",
+    "scanning for top 1-2% strongest stocks",
+    "momentum scan criteria details (ADR, dollar volume, price growth rank)"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "NIO",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Was short 150K shares at one point. Multiple entries: first red 5-min candle at 14.70s, got stopped, reshorted 50K, stopped, reshorted 70K on failed VWAP, added 50K more on LOD break. Up over $300K at low. Covered bunch into flush, kept 80K overnight."
+    },
+    {
+      "ticker": "BLDP",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Sold some pre-market. FOMO re-buy from yesterday working. 37.5K shares remaining."
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Had insanely big short - 4000 shares, almost $6M position. One of biggest positions ever. Covered some into flush and before close because closed strong. Thinks it may want to go to 2000."
+    },
+    {
+      "ticker": "ROKU",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Bought 12K shares. Breaking out of huge year-long range on weekly chart. Looks like SQUARE did months ago. Monster breakout. Using LOD as stop."
+    },
+    {
+      "ticker": "MDB",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Bought late day on breakout. Not powerful, more of a grinder. Increasing exposure for potential melt-up."
+    },
+    {
+      "ticker": "FSLY",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Triple since initial buy on earnings. Starting tomorrow becoming main short watch. Using 20 MA on 60-min as trailing stop."
+    },
+    {
+      "ticker": "LVGO",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Sold some at $101. Using 10-day as trailing stop since getting extended. Could be short opportunity as early as tomorrow."
+    },
+    {
+      "ticker": "AMD",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Big laggard. Semis broke out last week, AMD lagging. ADR 3.8% (usually stays above 4). Passed on it, chose ROKU instead."
+    },
+    {
+      "ticker": "UAVS",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Pump stock, bought 100K shares for fun. Amazon pump theme. Lost $14K. Twitter said it would go to $10."
+    },
+    {
+      "ticker": "DKNG",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Covered yesterday when it reclaimed rising 50-day at close. In fierce bull market, gotta be careful with shorts."
+    },
+    {
+      "ticker": "NKLA",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Bouncing off 50-day. Hope for 3-day bounce pattern like Tesla had in February - gap up on day 3 then fade."
+    },
+    {
+      "ticker": "OSTK",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Moved stop to break even. Still 20K of 30K shares. Refused to give back gains. Shorting in raging bull market is hard."
+    },
+    {
+      "ticker": "NWAX",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Shorted tiny bit, extended stock alternative setup. Could mean revert to $80."
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Bought 30K shares late day at mid-64s. Undercut 50-day then built higher lows. Perfect flag pattern on weekly chart. Hot sector."
+    },
+    {
+      "ticker": "SPAQ",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "still_holding",
+      "notes": "Rumors of Fisker EV merger. Combination of two hottest themes (SPACs and EVs). Re-bought on VWAP reclaim after deep dip. Sold down to 33K shares."
+    },
+    {
+      "ticker": "BILI",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Chinese names going strong. Surfing rising 10-day."
+    },
+    {
+      "ticker": "PDD",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Surfing rising 10-day."
+    },
+    {
+      "ticker": "PRTS",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Five-star breakout confirmed. On back watchlist for tracking."
+    },
+    {
+      "ticker": "SPC",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Breaking out, missed the move. Was the miss trade of the day."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Stop rules for longs: loss of the day. Stop rules for shorts: highs of the day. Standard approach.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a stock starts going parabolic, tighten up stops. Use 65 EMA on 60-minute chart instead of daily 20-day. No reason to use a 20-day on parabolic names.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "In a fierce bull market, you have to be careful with shorts. They don't have as much downside as you hope. No follow-through on breakdowns.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The setup was great, but AMD is a huge laggard. Semis broke out last week and AMD is breaking out late. Laggards are not momentum leaders. If it had broken out the same day as other semis, would have been all over it.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Short-term market pullbacks in a rising trend are a great way to see what's strong and what's not - relative strength analysis.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Volume is not king. Price action is king.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Options are for losers. If you haven't made at least a few million in the stock market you have no business trading options. People get lured by the leverage but lack setups and processes.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Focus on top 1-2% strongest stocks in any timeframe - last month, 3 months, 6 months, 9 months, 12 months. That's where momentum leaders are.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "We are literally squeezing water out of a wet towel that someone has already squeezed. That's what the market feels like - all the great setups were 1-3 months ago.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When I go long I usually buy everything at once. When I short I tend to ice into positions. More common to scale into shorts.",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "base_breakout",
+      "description": "Multi-year range breakout on weekly chart, similar to how SQUARE broke out months ago",
+      "entry_criteria": "Stock takes out a year-long range on weekly chart with volume. Building higher lows mostly for over a year.",
+      "exit_criteria": "Loss of the day as initial stop",
+      "keywords": [
+        "weekly breakout",
+        "year-long range",
+        "multi-year base",
+        "ROKU"
+      ]
+    },
+    {
+      "setup_type": "flag_pattern",
+      "description": "Perfect flag pattern on weekly chart - hot sector, momentum leader, sharp pattern after big move",
+      "entry_criteria": "Stock breaks out of mini range with higher lows after undercutting and reclaiming 50-day. Example: MRNA",
+      "exit_criteria": "Trail rising 10 or 20-day MA",
+      "keywords": [
+        "weekly flag",
+        "higher lows",
+        "50-day reclaim",
+        "hot sector"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "momentum_scan",
+      "metric": "dollar_volume",
+      "threshold": "60 million (smaller accounts: 20-30 million)",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "momentum_scan",
+      "metric": "adr_percent",
+      "threshold": "3.5% (smaller accounts: 4-4.5%)",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "momentum_scan",
+      "metric": "relative_volume",
+      "threshold": "top 7% six-month price gain (rank 93-max)",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "NIO",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Multiple entries on failed VWAP reclaims and LOD breaks. 150K shares at peak. Up $300K+. Key: add on confirmation (failed VWAP, LOD break), cover into flushes."
+    },
+    {
+      "ticker": "TSLA",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "4000 shares short, ~$6M position. One of biggest ever. Covered before close because it closed strong. In bull market, play defense on shorts."
+    },
+    {
+      "ticker": "ROKU",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "Year-long range breakout on weekly chart. Chose this over AMD and SPC. Outperformed both."
+    },
+    {
+      "ticker": "UAVS",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Lost $14K on pump stock. Twitter said it would go to $10. Pump stocks can fail."
+    }
+  ],
+  "market_regime_notes": "Still in runaway bull market but starting to see some warning signs. Short-term pullbacks revealing relative strength. Squeezing water from wet towel - great setups were 1-3 months ago. Starting to get epic short opportunities developing in the coming weeks. FSLY and LVGO becoming main short watches.",
+  "key_quotes": [
+    "Volume is not king. Price action is king.",
+    "Options are for losers. If you haven't made at least a few million in the stock market you have no business trading options.",
+    "Focus on the momentum leaders. You're not gonna get any big moves in these random stocks. You need to be in the best stocks to make a lot of money.",
+    "The best way to learn: tune off media, tune off Twitter. Go back and study thousands of stocks. Spend at least a thousand hours studying. Choose 1-2 setups that suit your personality, build a database of thousands of examples. You're gonna be a millionaire.",
+    "I only trade three setups and variations of those. Sometimes they don't work and that's fine."
+  ],
+  "video_date": "2020-07-09",
+  "video_title": "Tech and software stocks in melt-up mode! Millionaire minting market",
+  "recap_num": 151
+}

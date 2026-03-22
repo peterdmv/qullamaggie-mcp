@@ -1,0 +1,327 @@
+{
+  "video_id": 172,
+  "youtube_url": "https://www.youtube.com/watch?v=vTxXrU5jjAk&t=3138s",
+  "topics": [
+    "breakout_follow_through",
+    "position_sizing",
+    "study_methodology",
+    "database_building",
+    "scanning_methodology",
+    "linearity",
+    "trailing_stops",
+    "long_setups"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "TTD",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Looks very good, big move surfing 20 day for months, going sideways getting tighter. 7000 shares bought. Clean breakout."
+    },
+    {
+      "ticker": "SHOP",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Bought breakout, got stopped out briefly then rebought. Very liquid. High priced."
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Barely sold any shares since buying at 11s/12s. 60k shares, only sold 2500. Could double/triple from here."
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Reloaded at 2013 after prior stop. Tight range breakout. Gapping up. Hopes for 3000."
+    },
+    {
+      "ticker": "ROKU",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Breaking out of range with analyst upgrade. Many things breaking out past few days."
+    },
+    {
+      "ticker": "OSTK",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "stopped_out",
+      "notes": "Got stopped out break even as stock reclaimed rising 10 day. Incredibly strong."
+    },
+    {
+      "ticker": "KPAY",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Mentioned multiple times pre-market. Straight up breakout. Should have been on watchlist. Opening range highs entry."
+    },
+    {
+      "ticker": "PINS",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Triggering, choppy stock"
+    },
+    {
+      "ticker": "HEQ",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Silver ETF, triple leveraged. Surfing 10/20 day. Undercut 20 day then reclaimed = super strong. Bought some despite low buying power."
+    },
+    {
+      "ticker": "NCLH",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "stopped_out",
+      "notes": "Got stopped out. Reports after close. Rotation into cruise lines didn't last long."
+    },
+    {
+      "ticker": "NFLX",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Decent setup but none should trade it - very slow moving. Focus on faster movers."
+    },
+    {
+      "ticker": "WKHS",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Secondary breakout, could go to 25-30"
+    },
+    {
+      "ticker": "DKNG",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Broke out but missed it after getting stopped out earlier. Super spike out of gate."
+    },
+    {
+      "ticker": "SHDY",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Still 33k of 50k shares. Thinks could go to 90-100."
+    },
+    {
+      "ticker": "CS",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "At all-time highs, been in for three months. Up 75% from entry."
+    },
+    {
+      "ticker": "FSLR",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Broke out two days ago. Would have preferred more sideways."
+    },
+    {
+      "ticker": "PEN",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Very strong linear stock surfing 10-day"
+    },
+    {
+      "ticker": "SLV",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Trades like a small cap momentum stock. Surfing 10/20 day. Incredibly strong."
+    },
+    {
+      "ticker": "BIGC",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Up 95% in 4 sessions. Stalking as short starting tomorrow."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "In a bull market there's no reason to guess when a stock will stop going higher - use trailing stops. Tesla could go to 3000, Shopify to 2000, TTD to 600-1000.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "ADR cutoff for smaller accounts: focus on stocks with 5-6%+ ADR. Lower ADR stocks like 4% are for larger accounts.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You need to build a database of past leaders - organize by ticker, year, or theme. Look at thousands of setups to see how leading stocks move.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "What you learned from StockBee: focus on top momentum stocks, tightness before breakout, range break, and linearity. Linear stocks surf moving averages smoothly.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Never put orders in pre-market - only buy as stocks trigger",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Three main setups: breakouts, mean reversion trades (long and short), and episodic pivots (earnings gappers)",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If you have less than 10 million there's no reason to trade stocks with ADR below 3 or 4%",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Opening range highs is the entry - first 1-min, 5-min, or 60-min candle. Buy as soon as they break out, gotta be ready.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Sell a third or half on day 3-5 in good markets, then use 10-day moving average as trailing stop",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "In choppy markets sell on day 3, in good markets sell on day 5. A third in good markets, half in choppy markets.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You only need one bull market to get rich. No need to squeeze water from a stone during bear markets.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Bear markets are tougher - everything is more correlated, fewer stocks making big moves, fewer good setups even for shorting",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The best shorts you get in a bull market, not bear markets",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If a penny stock is liquid enough and has momentum, it can be traded",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't trade bear flags on stocks with real earnings growth that are only a double - they have no reason to go down",
+      "category": "entry",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "breakout",
+      "description": "Momentum leader surfing 20-day MA going sideways and getting tighter before breaking out",
+      "entry_criteria": "Opening range highs on breakout day. Stock must be surfing key MA, building higher lows, getting progressively tighter",
+      "exit_criteria": "Sell third/half day 3-5, trail rest with 10-day MA",
+      "keywords": [
+        "surfing_20day",
+        "tightness",
+        "range_break",
+        "opening_range_highs"
+      ]
+    },
+    {
+      "setup_type": "episodic_pivot",
+      "description": "Earnings gappers - stocks making big moves on earnings news",
+      "entry_criteria": "Significant gap on earnings, opening range breakout",
+      "exit_criteria": "Standard sell rules",
+      "keywords": [
+        "earnings",
+        "gap",
+        "episodic_pivot"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "breakout",
+      "metric": "adr_percent",
+      "threshold": "5",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "breakout",
+      "metric": "adr_percent",
+      "threshold": "4",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "screening",
+      "metric": "adr_percent",
+      "threshold": "1.7",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "SHOP",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Got stopped out but rebought immediately. In a bull market you gotta be persistent with breakout entries."
+    },
+    {
+      "ticker": "CS",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "In for 3 months, up 75% from entry. All-time highs. Long holding periods work in bull markets."
+    },
+    {
+      "ticker": "KPAY",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "Must be ready and have alerts set. Buy opening range highs, first 1-min or 5-min candle. If you're finding the stock midday you're doing something wrong."
+    },
+    {
+      "ticker": "NCLH",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Sector rotation into cruise lines and airlines failed again. Software and internet names always prevail."
+    },
+    {
+      "ticker": "IBIO",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "Had a really good setup when it broke out of flag - big momentum, surfing 10 day, sideways, range break on big volume. Current price has no setup - don't trade random stocks without setups."
+    }
+  ],
+  "market_regime_notes": "Very strong bull market, buffet of breakouts. Many things breaking out left and right. Heavily long with 27 million long exposure and 3 million short. Bull market like late 90s. Sector rotation attempts into airlines/cruise lines keep failing. Software/internet names always prevail. Market has shallow and short-lived pullbacks.",
+  "key_quotes": [
+    "The money is not in the trading, it's in the waiting.",
+    "It's a buffet - you just pick a couple ones you really like.",
+    "You only need one bull market to change your financials. There is no need to sit there and squeeze water out of a stone during a bear market.",
+    "The best shorts you get in a bull market.",
+    "If you want to get rich you got to be in the fast moving stocks.",
+    "I have three main setups I trade: breakouts, mean reversion trades, and episodic pivots.",
+    "Opening range highs - that's when you buy them. The first one minute, five minute, or sixty minute candle. Gotta be ready.",
+    "If you were just finding this stock here now you're doing something wrong. This thing should have been on your watch list coming into today.",
+    "I never put orders in pre-market - I only buy as they trigger.",
+    "Bear markets are usually more correlated - fewer stocks making big individual moves."
+  ],
+  "video_date": "2020-08-26",
+  "video_title": "Unstoppable market",
+  "recap_num": 182
+}

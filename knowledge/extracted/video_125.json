@@ -1,0 +1,296 @@
+{
+  "video_id": 125,
+  "youtube_url": "https://www.youtube.com/watch?v=5S-spryFw8Y",
+  "topics": [
+    "gap down frustration on short setups",
+    "NKLA parabolic short - $350k on half size",
+    "fat finger accident turns profitable",
+    "secondary setups after gap downs",
+    "AMD breakout trade",
+    "PTON breakout trade",
+    "mega-cap breakouts prevent major pullbacks",
+    "workhorse EV speculation",
+    "locate fees and cost of shorting",
+    "cat sabotage during trading"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "NKLA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Shorted 30k shares located, $22k locate fee. Up $350k on half size. Covered in thirds on flushes. Fat finger accident where he accidentally went long then reshorted higher for extra profit."
+    },
+    {
+      "ticker": "AAL",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "loss",
+      "notes": "Stopped out yesterday, today gapping down without him. Super frustrating."
+    },
+    {
+      "ticker": "UAL",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "loss",
+      "notes": "Stopped out yesterday, gapping down today"
+    },
+    {
+      "ticker": "SAVE",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "loss",
+      "notes": "Stopped out yesterday, gapping down today"
+    },
+    {
+      "ticker": "BA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "loss",
+      "notes": "Shorted opening range lows, took $87k loss. Gap down shorts are tricky - they bounce and stop you out."
+    },
+    {
+      "ticker": "NCLH",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "loss",
+      "notes": "Shorted opening range lows, lost almost $100k. Gap downs on extended stocks are the hardest."
+    },
+    {
+      "ticker": "AMD",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Bought 30k shares at 53.87. 3.5-star setup. Risk 50-70 cents to make $10. Sold 1k shares into strength."
+    },
+    {
+      "ticker": "PTON",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Bought 25k shares, bounced off rising 20-day, perfect high tight flag"
+    },
+    {
+      "ticker": "SHOP",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Stopped out for tiny profit. Don't short stocks showing relative strength."
+    },
+    {
+      "ticker": "LVGO",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Added 5k shares to 10k position, riding 20-day. Should have added 10k more."
+    },
+    {
+      "ticker": "BYND",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Weakening but still holding"
+    },
+    {
+      "ticker": "DDOG",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Gapping down tiny but acting well"
+    },
+    {
+      "ticker": "FMCI",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "First target still 20 bucks"
+    },
+    {
+      "ticker": "WKHS",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Bought 40-50k shares, EV speculation play. Legitimate company. Trump tweeted about them."
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Still short, could be both long or short setup depending on direction"
+    },
+    {
+      "ticker": "ACB",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Starting to take out highs, 20-day catching up"
+    },
+    {
+      "ticker": "CAR",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Working, lowering stop"
+    },
+    {
+      "ticker": "DXCM",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "watching",
+      "notes": "Looks good, bounced off rising 20-day"
+    },
+    {
+      "ticker": "TWLO",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "watching",
+      "notes": "Perfect high tight flag like DDOG and BYND"
+    },
+    {
+      "ticker": "NVDA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "watching",
+      "notes": "Slower name but looks really good, building high tight flag"
+    },
+    {
+      "ticker": "INO",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "watching",
+      "notes": "Bounced off rising 50-day, decent setup"
+    },
+    {
+      "ticker": "NIO",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "Building higher lows, could go to 10"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Gap downs on short setups are the worst. They can go straight up or straight down. Opening range lows can work but you're more prone to getting stopped out.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't be short stocks showing relative strength - that's a big no-no.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Focus on stocks that are actually parabolic for parabolic shorts. FMCI up only 20% in 2 days is not extended enough to short.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "As long as mega-cap breakouts (Amazon, Google, Facebook, Netflix) don't fail, there won't be a major pullback in indices.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Sometimes you have to pay to play. Paid $22k in locate fees for NKLA but made $350k.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Wait for the first red 5-minute candle and break of that candle for parabolic short entries.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For parabolic shorts, wait for technical setups. Don't short randomly because you feel it has bounced too much.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The internet bubble mania lasted 18 months. Current mania only 2 months - could easily go on for another 2 months.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Stop trading stocks that don't have any range. Stick to stocks with range.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Generally don't move stops the first day. Sometimes don't move stops for several weeks.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "parabolic_short",
+      "description": "Wait for first red 5-minute candle after a bounce on an extended stock, then short the break of that candle. Can use 1-minute candle as starter.",
+      "entry_criteria": "First red 5-minute candle break after VWAP push or bounce, or anticipate with 1-minute starter",
+      "exit_criteria": "Cover into flushes in thirds, target the rising 10-day MA",
+      "keywords": [
+        "first red candle",
+        "5-minute",
+        "parabolic",
+        "VWAP bounce",
+        "flush"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "parabolic_short",
+      "metric": "daily_move_percent",
+      "threshold": "40-50%",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "flag_pattern",
+      "metric": "adr_percent",
+      "threshold": "risking 50-70 cents to make $10",
+      "operator": "range",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "NKLA",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Paid $22k in locate fees for 30k shares. Up $350k on half size. Had fat finger where accidentally went long, reshorted higher. Covered in thirds on flushes. Key: patience waiting for entry despite frustration."
+    },
+    {
+      "ticker": "BA",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "$87k loss. Shorted opening range lows on gap down - they bounced and stopped out. This is why gap downs on extended stocks are so tough."
+    },
+    {
+      "ticker": "NCLH",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "Lost almost $100k. Gap down caused bounce that stopped out. Would have made $100k+ if it had gapped up instead and then faded to the rising 20 MA."
+    },
+    {
+      "ticker": "AMD",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Bought 30k shares at 53.87 opening. Risk 50-70 cents to make $10+. Multi-week to multi-month hold target 60-70."
+    }
+  ],
+  "market_regime_notes": "Strongest market ever seen in his life, officially. Never-ending opportunities. Frustration with gap downs on airline shorts - got shaken out with 110k AAL shares then they gap down without him. As long as mega-cap stocks keep breaking out from bull flags, no major pullback likely. Rotation is relentless - one group pulls back, another takes the lead. Could go on much longer like the 1990s internet bubble.",
+  "key_quotes": [
+    "This is why I hate gap downs on overextended stocks. They're just gonna find ways to f*** you.",
+    "For those of you shorting these momentum stocks - this is the exact market people blow up because they underestimate things and don't have risk management.",
+    "Sometimes you just have to recognize opportunity and if you have to pay to trade it, that's what you have to do.",
+    "Wait for technical setups, don't short randomly because you feel it has bounced too much. This is why technical setups are so important.",
+    "This is the strongest market I've ever seen. Officially. I haven't ever seen it this strong."
+  ],
+  "video_date": "2020-06-09",
+  "video_title": "BIG opportunities ruined by the gap down. Did nail $NKLA short though",
+  "recap_num": 132
+}

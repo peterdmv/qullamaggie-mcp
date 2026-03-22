@@ -1,0 +1,282 @@
+{
+  "video_id": 93,
+  "youtube_url": "https://www.youtube.com/watch?v=ohS61T28TdA",
+  "topics": [
+    "frustrating gap downs",
+    "Tesla shorting",
+    "bear market rally",
+    "relative weakness",
+    "60-minute chart setups",
+    "triple ETF trading",
+    "breakout failures in volatile markets",
+    "gaming during downtime",
+    "works (WKHS) short",
+    "CFD vs US ETFs"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "TSLA",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Shorted multiple times. Got stopped out by Goldman Sachs upgrade. Re-entered starter. Looking for 60-min range break at 731. Eventually got back in full size"
+    },
+    {
+      "ticker": "SPXL",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Shorted starter midday and late day, got stopped out both times, then gapped down 7-9% - super annoying missed move"
+    },
+    {
+      "ticker": "SOXL",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Semiconductors were weakest sector, shorted about half size"
+    },
+    {
+      "ticker": "TQQQ",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Watching as Nasdaq weakens"
+    },
+    {
+      "ticker": "AWYU",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "stopped_out",
+      "notes": "Bought 150,000 shares on opening range highs, corona-related testing stock, took out 60-min range on big volume"
+    },
+    {
+      "ticker": "WKHS",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Shorted 87, went down 36-37%. Only got quarter-sized fill. Covered most on the way down. Potentially a scam company per allspecsresearch"
+    },
+    {
+      "ticker": "ICD",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Covered half size yesterday, regretted covering too early - could have been a bigger trade"
+    },
+    {
+      "ticker": "SPR",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "In a major bear flag, looks like it wants to break lower - bear triangle pattern"
+    },
+    {
+      "ticker": "SHDY",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Stopped out late day"
+    },
+    {
+      "ticker": "NFLX",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Multi-year range breakout, building higher lows for 1.5-2 years"
+    },
+    {
+      "ticker": "AMZN",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Building higher lows for over 2 years"
+    },
+    {
+      "ticker": "LVGO",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Small size position, straight up, had good FDA news"
+    },
+    {
+      "ticker": "BA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Bear flag pattern on 60-minute chart"
+    },
+    {
+      "ticker": "DAL",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Weakest airline, got rejected at declining 20-day, covered quarter too early"
+    },
+    {
+      "ticker": "UBER",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Starting to break down"
+    },
+    {
+      "ticker": "PST",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Strong corona name"
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Had insider sales, high-tight flagging, could go to 50 if breaks flag"
+    },
+    {
+      "ticker": "W",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Shorted W late day when it showed relative weakness, built lower highs all day on 60-min, perfect breakdown"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Don't short stuff because of company-specific sketchy info - sketchy companies can make the biggest moves",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Prefer triple ETFs for swing short trades to avoid company-specific risk",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "A lot of setups are screwed by daily gaps up and down in high-volatility markets",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Never buy breakouts in a choppy/high-volatility market",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Use multiple brokers and platforms as backup in case one goes down",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Forex traders who add to losing positions will eventually blow up on a Black Swan event",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Knowing what you don't know is more important than knowing a lot of things - it keeps you out of trouble",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Conviction comes from experience, from doing, from thousands of hours of screen time and studying",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Opening range can be defined on 1-min, 5-min, 10-min, 15-min, 30-min, or 60-min - the concept is the same: wait for a range to build so you have a defined stop",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Options activity indicators are often wrong on timing and may not provide an edge for momentum traders",
+      "category": "screening",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "opening_range_breakdown",
+      "description": "Opening range can be defined on multiple timeframes. Concept is waiting for range to build then trading the breakout/breakdown",
+      "entry_criteria": "Wait for range to establish in first minutes/hours, short below lows or buy above highs",
+      "exit_criteria": "Stop on opposite side of range",
+      "keywords": [
+        "opening range",
+        "1-minute",
+        "5-minute",
+        "60-minute",
+        "range",
+        "defined stop"
+      ]
+    },
+    {
+      "setup_type": "bear_flag",
+      "description": "Beaten-down stocks that bounced with market but built lower highs - bear flag pattern",
+      "entry_criteria": "Stock shows relative weakness, builds lower highs, breaks below flag support",
+      "exit_criteria": "Stop above recent lower high",
+      "keywords": [
+        "bear flag",
+        "relative weakness",
+        "lower highs",
+        "airlines",
+        "cruise lines"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "breakout",
+      "metric": "relative_volume",
+      "threshold": "Big volume on 60-minute range break",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "TSLA",
+      "setup_type": "other",
+      "direction": "short",
+      "outcome": "stopped_out",
+      "lesson": "Goldman Sachs upgrade overnight caused gap up that stopped out short - overnight catalyst risk is real"
+    },
+    {
+      "ticker": "SPXL",
+      "setup_type": "other",
+      "direction": "short",
+      "outcome": "stopped_out",
+      "lesson": "Got stopped out of shorts then it gapped down 7-9% - frustrating when gaps go your direction after being stopped out"
+    },
+    {
+      "ticker": "WKHS",
+      "setup_type": "other",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Only got quarter-sized fill on thin stock - liquidity issues limit profit on micro caps"
+    },
+    {
+      "ticker": "DAL",
+      "setup_type": "bear_flag",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Weakest stocks in sector make best shorts - DAL couldn't bounce while market bounced"
+    },
+    {
+      "ticker": "ICD",
+      "setup_type": "other",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Covering too early out of impatience leaves money on the table"
+    }
+  ],
+  "market_regime_notes": "Frustrating bear market rally environment. Daily gaps are destroying setups. Two-market dynamic: growth stocks rallying while value stocks (airlines, cruise lines, casinos) in bear flags. Tesla showing relative weakness but hard to trade due to choppiness. Past 3-4 weeks of rally have been one of his biggest misses.",
+  "key_quotes": [
+    "Never buy breakouts in a choppy market or high-volatility market.",
+    "The concept is the same - if you think something is gonna go up you need to wait for a range to build, you need to have some kind of a set stop.",
+    "Knowing what you don't know is more important than knowing a lot of stuff. It keeps you out of trouble.",
+    "The sketchiest stocks make the biggest moves.",
+    "Prefer shooting triple ETFs... you don't take on any company-specific risk especially if you want to swing trade."
+  ],
+  "video_date": "2020-04-15",
+  "video_title": "Damn gap down. They are not giving us a good setup…",
+  "recap_num": 100
+}

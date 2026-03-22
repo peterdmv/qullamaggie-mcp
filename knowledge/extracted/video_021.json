@@ -1,0 +1,218 @@
+{
+  "video_id": 21,
+  "youtube_url": "https://www.youtube.com/watch?v=R7nACKgTydc",
+  "topics": [
+    "China stocks breakout",
+    "position management",
+    "market regime analysis",
+    "multi-year range breakouts",
+    "gold thesis",
+    "analysis error discussion",
+    "World of Warcraft",
+    "waiting as trading strategy"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "BABA",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Bought some with $3.50 stop. Friday had very powerful 60-minute candle with massive volume. Building higher lows for past month"
+    },
+    {
+      "ticker": "JD",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Bought 15,000 shares on open, added 5,000 more. Breaking out of long range, riding rising 200-day for 6 months. Great follow-through"
+    },
+    {
+      "ticker": "JAANG",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Bought 6,500 shares but down $12K on the trade. Used today's lows as stop. Showing relative strength to gold"
+    },
+    {
+      "ticker": "FB",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Stalking for longer-term entry. If breaks $198 could buy with $10 stop, thinks it goes to mid-$200s in 6 months to a year"
+    },
+    {
+      "ticker": "SHOP",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Good earnings, riding rising 150-day. Needs to go sideways more before entry"
+    },
+    {
+      "ticker": "MNK",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "62,000 shares position, sold a couple thousand. Beasting"
+    },
+    {
+      "ticker": "MU",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Will sell some at $50"
+    },
+    {
+      "ticker": "PBR",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "About to take out Friday highs"
+    },
+    {
+      "ticker": "BRCU",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Gapping up"
+    },
+    {
+      "ticker": "MOMO",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Big follow-through from Friday. In a 2.5-3 year base, about to break out"
+    },
+    {
+      "ticker": "RAD",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Thinks it goes to $15, could easily go to $50. Tried to buy at $9.68 but missed entry"
+    },
+    {
+      "ticker": "RDEA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Up over 40% in 2 weeks from opening range highs. Regrets shorting it - was his analysis error grouping it with shitty micro-cap pumps when it was a real mid-cap with good data"
+    },
+    {
+      "ticker": "MCHP",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Semiconductor stock coming through 2-year base, building perfect higher lows. Thinks it goes to $150-250"
+    },
+    {
+      "ticker": "SLV",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "If breaks $100, will buy back position. Been trying for months but keeps falling back into range"
+    },
+    {
+      "ticker": "GE",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Even General Electric having follow-through"
+    },
+    {
+      "ticker": "FRO",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Beast of a bull flag. If breaks $10.70, next leg goes to $12-13"
+    },
+    {
+      "ticker": "TEVA",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Sold some in low $9s, keeping rest with trailing stops"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "When the market is strong and healthy, 99% is about waiting and letting things work for you - one of the biggest mistakes traders make is trying too hard",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Four out of five stocks do what the market does - market goes up most stocks go up, market goes down most stocks go down",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't chase stuff after market has gone straight up for 2-3 weeks. Only buy select names coming out of big ranges, not chasing extended stocks",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When in a range, keep few positions (4-5-6). When breaking out of range, position aggressively with size and margin",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Best times for swing/position trading are clean, low-volatility trending markets without major pullbacks",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Analysis error: Don't group a legitimate mid-cap stock with real data together with shitty micro-cap pumps just because they appeared on the same day",
+      "category": "psychology",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "base_breakout",
+      "description": "Multi-year range consolidation breaking out as market regime shifts bullish. Small caps, China stocks, etc. breaking out of 2+ year ranges",
+      "entry_criteria": "Buy on breakout with conviction and volume out of multi-year base. Confirm with 1-minute candle ideally",
+      "exit_criteria": "Trail stops using rising moving averages. Sell into strength",
+      "keywords": [
+        "multi-year base",
+        "higher lows",
+        "range breakout",
+        "volume",
+        "market regime"
+      ]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "JD",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "Bought on range breakout, added on strength. Riding rising 200-day for 6 months with higher lows. Great follow-through"
+    },
+    {
+      "ticker": "RDEA",
+      "setup_type": "other",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "Analysis error - grouped a legitimate mid-cap biotech with good data together with shitty micro-cap pumps. Context of what else is happening that day can bias your analysis"
+    },
+    {
+      "ticker": "BABA",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "Powerful 60-minute candle with volume comparable to earnings day volume is a very bullish sign"
+    }
+  ],
+  "market_regime_notes": "Very bullish. Everything having follow-through. US indices up for 3 weeks straight so may need rest, but small caps (Russell) breaking out of 2-year base. If Russell breaks out, expects multi-quarter move. Aggressively positioning with 14 positions and margin because if entering a 6-month to 1-year bull move, wants to be there with size. Gold thesis intact - weekly chart surfing rising 20-period MA, similar to previous gold bull markets.",
+  "key_quotes": [
+    "When the market is strong and healthy you just don't have to do a lot - it's 99% about waiting and letting things work for you",
+    "One of the biggest mistakes traders make is they try too hard",
+    "Four out of five stocks do what the market does",
+    "My best times in the markets were like 2017 when the market went straight almost straight up for a year - that was my biggest year",
+    "A clean, low volatility trending market - that's the best time to be a swing and position trader like I am",
+    "When we were in the range I didn't have more than 4-5-6 positions. Right now I have 14 positions"
+  ],
+  "video_date": "2019-11-04",
+  "video_title": "Earnings, oil and China",
+  "recap_num": 21
+}

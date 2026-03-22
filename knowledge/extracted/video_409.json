@@ -1,0 +1,222 @@
+{
+  "video_id": 409,
+  "video_date": "2021-10-20",
+  "video_title": "Autopilot mode",
+  "recap_num": 392,
+  "source": "fewmoredays.io",
+  "youtube_url": null,
+  "topics": [
+    "sector_knowledge_importance",
+    "leading_stock_selection",
+    "parabolic_short_timing",
+    "influencers_Pradeep_Zanger_ONeil",
+    "ATR_for_stops",
+    "swing_trading_best_times",
+    "earnings_and_binary_events",
+    "COIN_entry_analysis",
+    "HUT_5star_setup"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "BTCM",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "watching",
+      "notes": "Laggard in BTC mining sector; MARA is the leader"
+    },
+    {
+      "ticker": "MARA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Leader in BTC mining; sloppy flag entry but right sector with cryptos heating up; range break 5/10/2021"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Bought same day as MARA (4/10/2021)"
+    },
+    {
+      "ticker": "SI",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Did exactly what it was supposed to; bounced off rising 20-day; HLS on 60min while down on the day - showed strength even when red"
+    },
+    {
+      "ticker": "HX",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "watching",
+      "notes": "Day 4 of 2nd/3rd leg higher; was too thin; parabolic; would be interesting for a short the next day if it goes crazy; people had been asking about shorting it in the 4s but was told wait for parabolic"
+    },
+    {
+      "ticker": "NFLX",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Broke out 20/8/2021; only up 20% from breakout due to low ADR; low ADR stocks require patience but moves are smaller in %"
+    },
+    {
+      "ticker": "UPST",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "still_holding",
+      "notes": "Keeps going up while IWM goes sideways; holding"
+    },
+    {
+      "ticker": "NTR",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "Formerly POT and AGU that merged; was a big runner 2006-2008; CF made almost 1000%, MOS made 1000% move in that era"
+    },
+    {
+      "ticker": "OLPX",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Entry was yesterday"
+    },
+    {
+      "ticker": "SESN",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "watching",
+      "notes": "Breakout through ORHs; could go back to 2.50; sometimes these small ones work really well"
+    },
+    {
+      "ticker": "RSI",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "watching",
+      "notes": "Decent setup; clearly surfing 20-day building HLS; got tighter and now breaking out of a range"
+    },
+    {
+      "ticker": "COIN",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "watching",
+      "notes": "Trying to figure out ideal entry; perked up from lows before market; showed RS to indices; built a flag then broke out on market follow-through day (14/10/2021). Big miss."
+    },
+    {
+      "ticker": "HUT",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "5-star setup 1/10/2021 and 27/8/2021 (HTF); beautiful higher time frame setup"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Always buy the leader in a sector, not the laggard; MARA is the leader in BTC mining, not BTCM or BTBT",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You need to know what sector a stock is in but do not need to know detailed financials; what matters for trading is momentum, liquidity, and sector theme",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a few stocks in a sector start running, others in the sector will follow; track sector themes broadly",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For biotechs and small/midcap biotechs: you must track when binary data events are due; stay out of positions before those events",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "A stock can be down on the day and still show positive price action (e.g., holding HLS on the 60-minute while the broader market is weaker); strength is relative",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For parabolic short setups: wait for the stock to go truly parabolic (not just extended); it was in the 4s and you said wait - now it is parabolic on day 4 of the 2nd/3rd leg",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "ATR can be used for stops: set stops at 1.5x or 2x ATR; alternatively use lows of day as stop",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Track stocks that have made explosive moves over weeks/months; if they set up right they can make another explosive move vs sluggish stocks",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You cannot compare stocks using ATR (absolute value differs); use ADR (percentage-based) to compare stocks across price ranges",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The best part of swing trading: when you catch 2/3x per year during a good market, just sit and not do much - everything keeps grinding up daily",
+      "category": "psychology",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "breakout",
+      "description": "Stock that showed relative strength to indices (perked up from lows before broader market), built a flag, then broke out on a market follow-through day",
+      "entry_criteria": "Entry when stock breaks out of its flag on a day the market also has a follow-through; look for RS to market beforehand",
+      "exit_criteria": "Not specified",
+      "keywords": ["relative strength", "RS to indices", "follow-through day", "flag", "market context"]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "general",
+      "metric": "atr_multiplier_for_stops",
+      "threshold": "1.5-2",
+      "operator": "equals",
+      "direction": "target"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "SI",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Did exactly what it was supposed to; bounced off rising 20-day; showed HLS on 60min while down on the day. A stock can be down on the day and still show strength - that is the key insight"
+    },
+    {
+      "ticker": "MARA",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Setup was a bit sloppy but was the right sector (cryptos heating up) and MARA was the sector leader. Right sector + right leader = good odds even with an imperfect setup"
+    },
+    {
+      "ticker": "COIN",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "watching",
+      "lesson": "Ideal entry was 14/10/2021 - it showed RS to indices, perked up from lows before the market, built a flag, then broke out on the market follow-through day. Recognized in hindsight as a missed opportunity"
+    },
+    {
+      "ticker": "HX",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "watching",
+      "lesson": "People asked about shorting it in the 4s - was told to wait for parabolic. Now on day 4 of the 2nd/3rd leg higher, it is truly parabolic. Patience to wait for the parabolic stage is essential"
+    }
+  ],
+  "market_regime_notes": "Market in autopilot mode. UPST keeps going up while IWM goes sideways - growth leaders diverging from small caps. The best times are when the market is really good and everything just grinds up daily. You have to wait for these good times and cannot build a portfolio when indices are weak or in a downtrend.",
+  "key_quotes": [
+    "MARA is the leader in BTC mining that's the leading stock",
+    "SI did exactly what it was supposed, bounced off the rising 20day, look at the hls on the 60min, it was showing strength as it was down on the day",
+    "You don't need to know in detail what a company does, but you do need to know what sector it is in",
+    "All that matters for trading purposes is momo and liquidity, and the theme",
+    "This is the best part with swingtrading, when you catch these 2/3x per year when the market is really good, all you have to do is just sit and not do much",
+    "You can't build a portfolio when the indices are weak or in a downtrend",
+    "Who influenced my swing trading the most? It's Pradeep, and Zanger, those two, and second place would be maybe O'Neil and MM"
+  ]
+}

@@ -1,0 +1,338 @@
+{
+  "video_id": 301,
+  "youtube_url": "https://www.youtube.com/watch?v=NRgCKsBnxm8",
+  "topics": [
+    "live trading stream",
+    "watchlist review",
+    "failed breakouts",
+    "crypto miners setup",
+    "china names",
+    "shorting momentum stocks",
+    "cutting losses",
+    "position management"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "OCG",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "win",
+      "notes": "NFT-related, almost doubled after purchase; small position unfortunately"
+    },
+    {
+      "ticker": "KODAK",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "300k shares, failed; the one sized into that failed — classic bad luck on sizing"
+    },
+    {
+      "ticker": "MU",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "150k shares, biggest position; very good looking flag, linear and orderly; star semiconductor"
+    },
+    {
+      "ticker": "BILLY",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "China name, surfing 20-week MA, building higher lows, breaking out of range"
+    },
+    {
+      "ticker": "PDD",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Reports earnings tomorrow, removed from watchlist pre-earnings"
+    },
+    {
+      "ticker": "ZS",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Tricky setup, building higher lows"
+    },
+    {
+      "ticker": "SHOPIFY",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Pocket pivot type, 6 months sideways relentlessly building higher lows, reclaimed 200-day"
+    },
+    {
+      "ticker": "FUTU",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Watching for breakout; big growth stock, tripled/quadrupled before basing; wants 50-day to catch up"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Building another flag; oversized, won't add"
+    },
+    {
+      "ticker": "MARA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Pulling back, wants sideways for good setup"
+    },
+    {
+      "ticker": "RIOT",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Pulling back, wants setup"
+    },
+    {
+      "ticker": "CCL",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Cruise line, in position"
+    },
+    {
+      "ticker": "RCL",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "stopped_out",
+      "notes": "Stopped out, wicked the low; used close of day as stop"
+    },
+    {
+      "ticker": "FCX",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "World's largest copper producer, wicked it slightly"
+    },
+    {
+      "ticker": "SOS",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Crypto miner, tightening up"
+    },
+    {
+      "ticker": "ZKIN",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "stopped_out",
+      "notes": "NFT play Chinese steel company; bought then shaken out"
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Building higher lows on bounce — watching for short continuation"
+    },
+    {
+      "ticker": "MSTR",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Crypto-related, building higher lows"
+    },
+    {
+      "ticker": "TWITTER",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "stopped_out",
+      "notes": "Stopped out but still looks good, building higher lows"
+    },
+    {
+      "ticker": "PINTEREST",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Rejected off 20-day, not ideal"
+    },
+    {
+      "ticker": "RKT",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Building range, could be setup for this week"
+    },
+    {
+      "ticker": "AMAT",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Bought opening range highs; kept up on cap-up day"
+    },
+    {
+      "ticker": "TWITTER",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Second largest position; bought opening range highs"
+    },
+    {
+      "ticker": "NCLH",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Looks better on 60-min than daily, added to watch list"
+    },
+    {
+      "ticker": "CDXC",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Very good setup coming into the day, opening range highs; too thin"
+    },
+    {
+      "ticker": "BAIDU",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "China name, good setup for later this week"
+    },
+    {
+      "ticker": "SIO",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Very good setup, too thin"
+    },
+    {
+      "ticker": "PRTS",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Not a short setup — told viewers not to short random stuff"
+    },
+    {
+      "ticker": "GME",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Wall Street Bets driving second leg, flagging on 60-min"
+    },
+    {
+      "ticker": "W",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Big flag, bought"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "The one you size into is the one that fails — a common pattern in trading; accept it and move on",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When most breakouts are failing, you actually have to work for your money — this is not a free money market",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Paper hands (cutting losses quickly) is an edge in trading; diamond hands as a trader will not end well",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "As a trader, get out of losing positions quickly — unless you're an investor, then it's a different thing",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Shorting is much harder than going long — unless you have mastered the long side, there is little point in shorting",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If you break a rule on the long side the worst you can do is lose 100%; on the short side you may lose more than 100%",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Most of you will be better off if you just forget about shorting",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Never use limit order stops — it destroys the objective of the stop and you may not get filled",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Momentum stocks surf the 10 and 20-week moving averages; finding support on these is a sign of strength",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The bigger the base, the bigger the move — want stocks to consolidate longer before entry",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Do not buy a stock the day before earnings if it is a momentum/growth stock you intend to swing trade",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Entries are easy; exits are hard — always follow the sell rules",
+      "category": "exit",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "base_breakout",
+      "description": "Stock goes sideways for 6+ months, relentlessly building higher lows, reclaims major moving averages; pocket pivot type setup",
+      "entry_criteria": "Buy when stock breaks out of the tight mini-range inside the larger base; like Shopify setup described",
+      "exit_criteria": "Trail with 20-day moving average after initial move",
+      "keywords": [
+        "building higher lows",
+        "pocket pivot",
+        "reclaim 200-day",
+        "6 months sideways"
+      ]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "KBIO",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "Shorted over weekend, stock up 500% on Monday — lost quarter of account. Never short over weekends in hard to borrow stocks"
+    },
+    {
+      "ticker": "SHOPIFY",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Pocket pivot type, bought when it reclaimed 200-day and built higher lows; reminded him of TDOC in Jan which went straight up"
+    },
+    {
+      "ticker": "AMAT",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "Bought cap-up, had difficulty buying cap-up stocks but these semiconductor names are showing extreme relative strength"
+    }
+  ],
+  "market_regime_notes": "Market is showing a lot of failed breakouts — 'you actually have to work for your money.' Many things are sluggish. However there are pockets of strength: semiconductors (MU, AMAT), crypto miners (MARA, RIOT), some China names (BAIDU, BILLY). Not a great environment overall but improving. Breakouts failing = need to be more selective. Indices are not the perfect guide — watch individual stocks.",
+  "key_quotes": [
+    "Paper hands is an edge in trading; diamond hands as a trader not gonna end up well.",
+    "If you break a rule on the long side the worst you can do is lose 100%; you break a rule on the short side you may lose all your money and more.",
+    "I once lost fifty percent of my account in like an hour shorting a momentum stock back in 2014.",
+    "Entries are easy; exits are hard.",
+    "The biggest paper hands — I'm allergic to red numbers in my account. Being in losing positions is for losers — cut them fast.",
+    "Most of you will be better off if you just forget about shorting, trust me on that one."
+  ],
+  "video_date": "2021-03-17",
+  "video_title": "Late upload – Tuesday March 16",
+  "recap_num": 307
+}

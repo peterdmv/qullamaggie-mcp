@@ -1,0 +1,165 @@
+{
+  "video_id": 341,
+  "youtube_url": "https://www.youtube.com/watch?v=A2gkEQC6O_Y&t=4005s",
+  "topics": [
+    "live trading session",
+    "GME meme stock",
+    "momentum leaders",
+    "flag patterns developing",
+    "IPO setups"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "GME",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Caught big one, up another 10% pre-market, decent size in it (3x expected)"
+    },
+    {
+      "ticker": "ROBLOX",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Should have bought 100K shares from low-mid 78s but didn't"
+    },
+    {
+      "ticker": "ARVL",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Beaten down, not a clean setup"
+    },
+    {
+      "ticker": "ZSCALER",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "Trying to reclaim 100-day, bounced 200-day, EP candidate"
+    },
+    {
+      "ticker": "EMW",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Emerging market ETF trying to resolve big flag"
+    },
+    {
+      "ticker": "NTLA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Gene editing, building nicely on weekly"
+    },
+    {
+      "ticker": "ALB",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Lithium, building on weekly"
+    },
+    {
+      "ticker": "DQ",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Possibly building flag"
+    },
+    {
+      "ticker": "CELSIUS",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Bounced off 50 weekly, looking at long flag setup"
+    },
+    {
+      "ticker": "BNTX",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Still holding, waiting for high 200s to get excited"
+    },
+    {
+      "ticker": "PANW",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Starting to move"
+    },
+    {
+      "ticker": "AMC",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Second-rate meme name, leaders are AMC and GME"
+    },
+    {
+      "ticker": "BB",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Second-rate meme name to GME and AMC"
+    },
+    {
+      "ticker": "LEDS",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "How to build your account - small account edge plays making big moves"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "The stocks that are up the most are sometimes going to make the biggest moves - keep learning this lesson",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "In meme stock environment the leaders (GME/AMC) will outperform the secondary names (BB etc)",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If an illiquid stock would have bought more size if it was more liquid before the breakout",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Small account edge: trade micro/small caps that double/triple in days - this is how to build account to first million",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Multiple powerful flags developing on weekly: NTLA, ALB, DQ, CELSIUS - prepare watchlist",
+      "category": "screening",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "GME",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Caught big one but had 3x more size than thought - discovered the position was much larger than expected; set price alerts"
+    },
+    {
+      "ticker": "ROBLOX",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "Should have bought 100K shares from low-mid 78s but didn't - missed opportunity on recent IPO flag"
+    }
+  ],
+  "market_regime_notes": "Meme stocks back in force. Some powerful weekly flags developing in growth/momentum names. Returning to big move environment potentially. GME weekly looks like a potential rocket.",
+  "key_quotes": [
+    "The stocks that are up the most are gonna make the biggest moves - I keep seeing it over and over",
+    "Small account edge: learn how to trade explosive stocks, learn momentum - once you get your first million it's very easy to get the next 5 million",
+    "GME: if this thing breaks 189 on the weekly, holy man"
+  ],
+  "video_date": "2021-05-26",
+  "video_title": "Some bigs moves starting",
+  "recap_num": 351
+}

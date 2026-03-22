@@ -1,0 +1,142 @@
+{
+  "video_id": 392,
+  "video_date": "2021-08-17",
+  "video_title": "Back after a break! Markets zzz",
+  "recap_num": 375,
+  "source": "fewmoredays.io",
+  "youtube_url": null,
+  "topics": [
+    "episodic_pivot",
+    "crypto_stocks",
+    "short_selling",
+    "market_breadth",
+    "flag_patterns",
+    "earnings_plays"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "IWM",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "watching",
+      "notes": "Had a little breakdown yesterday but still in enormous flag, still building higher lows."
+    },
+    {
+      "ticker": "TNA",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Shorted using 1-min ORL anticipation setup. Stopped out - it wicked him."
+    },
+    {
+      "ticker": "ETH",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Buy point on 30/7/2021, mini flag entry."
+    },
+    {
+      "ticker": "UPST",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "win",
+      "notes": "Really nice EP, similar to the one two earnings seasons ago (18/3/2021) which went up 85% in two sessions. Was shaken out initially from 1-min ORH attempts, didn't buy full size, never took out 5-min ORHs but volume was huge. Started rebuying in 169s as it built higher lows and reclaimed VWAP. In a good market could have gone to 300 but stuck due to market conditions."
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Short from the 480s, added some. Very predictable textbook reversal."
+    },
+    {
+      "ticker": "BNTX",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Short as well. Very predictable textbook reversal."
+    },
+    {
+      "ticker": "FULC",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "watching",
+      "notes": "High volume EP. Only phase 1 clinical stage but holding up and volume hasn't died off - went from a few hundred thousand shares to still trading 13-14M shares daily. Good sign that buying interest is sustained."
+    },
+    {
+      "ticker": "NET",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "watching",
+      "notes": "Strongest stock, has been a beast for months. Missed the whole run up."
+    },
+    {
+      "ticker": "ZS",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "stopped_out",
+      "notes": "Bought on EP on 26/5/2021, got stopped out. It pulled back a little then broke out and hasn't looked back since."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "When an EP stock has huge volume but a small intraday breakdown, keep it on radar and look to rebuy as it builds higher lows and reclaims VWAP",
+      "category": "entry",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "A sustained high volume level after an EP (stock still trading 13-14M shares vs prior average of a few hundred thousand) is a good sign that buying interest is real",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Textbook parabolic reversals in extended large-cap biotech names (MRNA, BNTX) can be shorted with defined risk",
+      "category": "entry",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "When shorted using 1-min ORL anticipation and stopped out, accept the stop - do not re-enter without a new setup",
+      "category": "risk_management",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "episodic_pivot",
+      "description": "A stock gaps up large on huge volume following a catalyst (earnings, FDA news, etc.), breaking out of a base or prior range. Volume being enormous and sustained confirms institutional buying.",
+      "entry_criteria": "Buy at the open or on 1-min/5-min ORHs. If shaken out on intraday dip, rebuy as stock builds higher lows and reclaims VWAP.",
+      "exit_criteria": "Trail with higher lows; in a good market hold for much larger move.",
+      "keywords": ["ep", "earnings_gap", "huge_volume", "orh", "vwap_reclaim", "higher_lows"]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "volume_increase",
+      "threshold": "from few hundred thousand to 13-14M shares sustained",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "UPST",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Huge volume on EP even with intraday breakdown kept it on radar. Rebuying in 169s after it built higher lows and reclaimed VWAP was the right approach. Market conditions limited the move but the setup was valid."
+    },
+    {
+      "ticker": "ZS",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Getting stopped out of an EP doesn't mean the setup was wrong - ZS pulled back after the stop and then broke out continuing higher. The original setup was valid."
+    }
+  ],
+  "market_regime_notes": "Market described as boring/zzz. IWM in an enormous flag still building higher lows. Crypto names strong. Market not particularly conducive to big moves - UPST stuck and not going to its potential target of 300 due to market conditions.",
+  "key_quotes": [
+    "In a good market this thing could have gone to 300, right now it's stuck here.",
+    "The volume was huge, enormous volume - that's a good sign."
+  ]
+}

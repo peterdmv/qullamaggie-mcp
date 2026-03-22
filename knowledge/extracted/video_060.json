@@ -1,0 +1,348 @@
+{
+  "video_id": 60,
+  "youtube_url": "https://www.youtube.com/watch?v=PZNGPoSE7Z8",
+  "topics": [
+    "Roku earnings trade",
+    "AYX breakout trade",
+    "earnings season mixed results",
+    "GMPX parabolic short candidate",
+    "zoom coronavirus play",
+    "MarketSmith vs TradingView software",
+    "stop methodology by stock type continued",
+    "fuel cell sector coiling",
+    "SDC bad news trade"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "ROKU",
+      "direction": "long",
+      "setup_type": "earnings_gap",
+      "outcome": "loss",
+      "notes": "Bought pre-market on good earnings, nice beat. Building higher lows for a year, sideways 6 months. Got stopped out of starter twice, lost $24k total ($12k x 2). Frustrating - was favorite type of liquid high-priced growth stock."
+    },
+    {
+      "ticker": "AYX",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Bought 3500 shares at $149.77. Near highs of day. Wishes bought more. Should have added at $150 breakout instead of re-entering ROKU."
+    },
+    {
+      "ticker": "CODX",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Not going away. Building higher lows for 2 weeks. Range break at 340-350 could run to 5-6 bucks. Starting to fail late day though."
+    },
+    {
+      "ticker": "STNG",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Not going away. If eventually breaks 340-350 range could run big."
+    },
+    {
+      "ticker": "INO",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Went big while other coronavirus names faded. Random sector."
+    },
+    {
+      "ticker": "LK",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Still looking great for next week. Needs more sideways."
+    },
+    {
+      "ticker": "BLDP",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Higher lows for month, building base. Willing to double size on volume breakout above 11.50. Very explosive looking."
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Really coiled, few more days sideways ideal then high-volume breakout."
+    },
+    {
+      "ticker": "BABA",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Looking good since undercutting 50-day, straight up higher lows."
+    },
+    {
+      "ticker": "FCEL",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Sold piece pre-market, 95k shares remaining. Bullish fuel cell sector."
+    },
+    {
+      "ticker": "AVLR",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Earnings looked good. Nice continuation. Would add if more liquid."
+    },
+    {
+      "ticker": "AXSM",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Good earnings, continuation."
+    },
+    {
+      "ticker": "DXCM",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Sold some into opening rush. Looks amazing, fading after extended run like many stocks this earnings season."
+    },
+    {
+      "ticker": "BL",
+      "direction": "watching",
+      "setup_type": "earnings_gap",
+      "outcome": "unknown",
+      "notes": "Good earnings but very thin stock, some days <100k shares. Untradable."
+    },
+    {
+      "ticker": "NET",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Looks good, too thin."
+    },
+    {
+      "ticker": "YNDX",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Good earnings, gapping down. Bouncing off rising 20-day."
+    },
+    {
+      "ticker": "GDDY",
+      "direction": "watching",
+      "setup_type": "earnings_gap",
+      "outcome": "unknown",
+      "notes": "Good earnings. Slower mover but looks great. Risk $1 to make $30 on monthly. Goes to $100 slowly with pullbacks."
+    },
+    {
+      "ticker": "NVDA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Good earnings. Extended, hard to buy here. Almost hit new all-time highs. Amazing stock."
+    },
+    {
+      "ticker": "CGC",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Had earnings beat but coming off lows with overhead resistance. Not his type of setup."
+    },
+    {
+      "ticker": "WDAY",
+      "direction": "watching",
+      "setup_type": "earnings_gap",
+      "outcome": "unknown",
+      "notes": "Good earnings and guidance. Extended but not gapping up much. Potential buy with tight stop. Stalking."
+    },
+    {
+      "ticker": "PINS",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Bad news - Facebook launching similar app. Had great numbers but faded. Maybe insider knowledge."
+    },
+    {
+      "ticker": "GMPX",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Up 1000% from 40 cents. If gets to $8-10 by Monday would be great short setup. Won't trade into weekend."
+    },
+    {
+      "ticker": "ZM",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Getting pumped as coronavirus/climate change play. Setup looks explosive with higher lows. Recent IPO, great numbers. People staying home for video conferences."
+    },
+    {
+      "ticker": "SDC",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Congress wants FDA/FTC investigation. Bad news - product ruins teeth compared to Align. Thinks goes back sub-$12."
+    },
+    {
+      "ticker": "SPCE",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Stalking for potential short above $30. Slowly grinding higher."
+    },
+    {
+      "ticker": "IPAR",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Marijuana stock, only one with profitability and great growth. Only marijuana name he likes."
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "On both long and short watchlist. If breaks 819 upside potential. If ranges then breaks down, short. Needs to be tight."
+    },
+    {
+      "ticker": "TME",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Once again held higher low. Still looks good. Would rebuy if goes sideways and gets tighter at 120-130."
+    },
+    {
+      "ticker": "SQ",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Looks good, reports in two weeks."
+    },
+    {
+      "ticker": "PAAS",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Silver stock looks really good. Hates commodity stocks but this one looks decent. Reports in a week."
+    },
+    {
+      "ticker": "WORK",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Slack is very hot."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Favorite types of stocks are liquid high-priced names with big growth - risk $2 to make $50-100, super liquid, great for swing trades",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "This earnings season opposite of last: stocks extended from long bases getting sold off on earnings vs last season stocks breaking out of bases on earnings",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't hold parabolic short candidates into the weekend - only trade late day if at all",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When overtrading costs you (re-entering ROKU instead of adding AYX), recognize the pattern and focus on fewer names",
+      "category": "psychology",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "For stocks going into earnings with 10% buffer, generally hold through if position is small percentage of account. If 50% of account, get rid of two-thirds.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Starter entry on 1-minute, add on 5-minute, sometimes add on 30-minute too - layered timeframe entry approach",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When stock comes out of long base with great earnings use weekly MAs as stops. When stock already extended use daily MAs. Slow stocks get tighter stops. Small caps use daily only.",
+      "category": "exit",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "layered_timeframe_entry",
+      "description": "Enter starter position on 1-minute timeframe signal, add size on 5-minute confirmation, potentially add more on 30-minute",
+      "entry_criteria": "1-min: initial starter. 5-min: add if holding. 30-min: full size if pattern confirmed.",
+      "exit_criteria": "Depends on stock type and base duration",
+      "keywords": [
+        "layered_entry",
+        "timeframe",
+        "starter",
+        "add",
+        "confirmation"
+      ]
+    },
+    {
+      "setup_type": "earnings_position_sizing",
+      "description": "How to size positions going into earnings based on buffer and account percentage",
+      "entry_criteria": "Must have buffer (10%+) from entry. Small % of account = hold full. Large % = reduce to one-third.",
+      "exit_criteria": "If gaps below stop, sell after hours immediately on bad numbers",
+      "keywords": [
+        "earnings",
+        "position_sizing",
+        "buffer",
+        "risk_management"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "parabolic_short_candidate",
+      "metric": "daily_move_percent",
+      "threshold": "1000",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "earnings_hold",
+      "metric": "daily_move_percent",
+      "threshold": "10",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "ROKU",
+      "setup_type": "earnings_gap",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Got stopped out of starter twice for $24k total loss. Stock looked perfect on weekly with year of higher lows. But got stopped out - this is opposite earnings season where extended stocks getting sold. Should have focused on AYX instead."
+    },
+    {
+      "ticker": "AYX",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "Only bought 3500 shares when should have bought more. Was distracted re-entering ROKU. Stock breaking to new all-time highs. Making back ROKU losses."
+    },
+    {
+      "ticker": "GMPX",
+      "setup_type": "other",
+      "direction": "watching",
+      "outcome": "unknown",
+      "lesson": "Up 1000% from $0.40. If reaches $8-10 by Monday could be great short. Won't hold over weekend. 1% chance of trading today."
+    }
+  ],
+  "market_regime_notes": "Strong bull market with mixed earnings season. This season is opposite of last - stocks that had big runs getting sold on earnings instead of breaking out of bases. Many sectors strong: software, semiconductors, fuel cells. Coronavirus plays extremely choppy and random. Markets closed Monday (Presidents Day). Extended conditions but trend intact.",
+  "key_quotes": [
+    "Those are my favorite types of stocks - these liquid high-priced names with big growth - you can risk like two dollars to make fifty or a hundred dollars, they're just great and they're super liquid",
+    "This is the exact opposite of what happened last earnings season - a lot of stocks were just coming out of their long bases and now things are getting sold off",
+    "Starter entry on 1-minute, add on 5-minute, sometimes on the 30-minute too",
+    "The coronavirus plays are the choppiest theme trade ever - I've never seen a whole group getting momentum like this and being this choppy",
+    "For stocks from long solid bases you want to give them more room - use weekly moving averages as stops. For extended stocks use daily."
+  ],
+  "video_date": "2020-02-14",
+  "video_title": "So many good earnings reports",
+  "recap_num": 67
+}

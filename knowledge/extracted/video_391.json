@@ -1,0 +1,244 @@
+{
+  "video_id": 391,
+  "video_date": "2021-07-20",
+  "video_title": "Leaders breaking out",
+  "recap_num": 374,
+  "source": "fewmoredays.io",
+  "youtube_url": null,
+  "topics": [
+    "trailing_stops",
+    "position_management",
+    "volatility_etfs",
+    "market_regime_analysis",
+    "short_setups",
+    "flag_patterns",
+    "psychology_of_trading",
+    "crypto_analysis"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "BOIL",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Bought flag pattern similar to 2018 setup. Had nice follow through. Historical flag was wide and loose but made a big move, consolidated and gapped up over flag area."
+    },
+    {
+      "ticker": "UVXY",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Long 500k shares from Friday and the previous day. Gave back 3M as market started upticking. Sold 1/3 then planned to sell another 1/3. Bet was on another down day taking SPYs to 100-day."
+    },
+    {
+      "ticker": "AHPI",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Bought some yesterday, faded off pretty hard."
+    },
+    {
+      "ticker": "AMC",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Short from 2-3 weeks ago. Defended position by saying he trades it because he likes money regardless of it being a meme stock."
+    },
+    {
+      "ticker": "TQQQ",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Short from last week."
+    },
+    {
+      "ticker": "APT",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Long since yesterday."
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "watching",
+      "notes": "Up 40% in 2 weeks, 115B mcap megacap. Considering short setup if it closes strong and gaps up next day. Similar to what it did Nov 2020. Would be a 5-star shorting opportunity."
+    },
+    {
+      "ticker": "NVAX",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "loss",
+      "notes": "Bought breakout on 15/6/2021, doubled in couple weeks. Sold 26/6/2021 thinking it looked extended. Stock found support, went sideways, then more than doubled from there. Should have used 10-day trailing stop."
+    },
+    {
+      "ticker": "ARKK",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "watching",
+      "notes": "Held the 50-day, could be a long setup. Saw the long setup on 20/5/2021 but didn't take it - went up 25% after. Very liquid ETF."
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "Holding up really well. Undercut and reclaimed the 200-day yesterday. Bullish as long as it's above the 200-day."
+    },
+    {
+      "ticker": "NET",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "watching",
+      "notes": "Going sideways, will be a very good setup."
+    },
+    {
+      "ticker": "CRWD",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "watching",
+      "notes": "Going sideways, will be a very good setup."
+    },
+    {
+      "ticker": "SHOP",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "watching",
+      "notes": "Going sideways, will be a very good setup."
+    },
+    {
+      "ticker": "AEHR",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Day 3 short after 148% move. ORLs low 6.80s with stop at 7.15. Target of mid/low 4s over next few days."
+    },
+    {
+      "ticker": "CPOP",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "Down 90%. Potential mean reversion play to 10-11 (40-60% bounce). No reason it has to bounce but when they bounce they can make very big moves."
+    },
+    {
+      "ticker": "ALB",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Sold at 171 yesterday, got shaken out. Thought it was going lower."
+    },
+    {
+      "ticker": "FSLY",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Was long, made decent move up almost 60% in few weeks. Sold 20-25% into strength. Then pre-announced and gapped down 27% after hours. Sold AH/PM at pretty much break even after giving back all gains."
+    },
+    {
+      "ticker": "FCEL",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Was up 35-40%, thought it was going to $4-5. Had some news premarket, gapped down 27%. Gave back all profits. Turned out to nothing."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Always use a trailing stop rather than selling your entire position after a 30% gain - a few times per year you will catch a stock that makes a 100-500% move and selling too early means missing the bulk of it",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Sell some into strength but trail the rest with the 10-day moving average as the trailing stop",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "It is better to sell a little too late on a stock that went up 200% than to sell too early on a stock that is about to go up 200%",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a megacap stock is up 40% in 7 sessions, that is an extended move - watch for a short setup if it closes strong and gaps up the next day",
+      "category": "entry",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Do not let noise, macro concerns, or valuation arguments prevent you from taking valid technical setups - there is always something to worry about and no one will roll out the red carpet",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When the 10-day moving average starts sloping lower, it is an orange light warning to review positions and follow sell rules",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For short setups: look for the ORL (opening range low) entry after a stock has gone up a large percentage over multiple sessions",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "After a long rally with 10-day sloping lower, that is an orange light but always follow sell rules regardless",
+      "category": "market_regime",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "flag_pattern",
+      "description": "Stock makes an initial big move, then consolidates sideways for weeks with higher lows, surfing the 10/20-day MA, then has a range expansion breakout",
+      "entry_criteria": "Buy the range expansion breakout after a period of tight consolidation with higher lows",
+      "exit_criteria": "Trail with the 10-day moving average; sell some into strength but trail the rest",
+      "keywords": ["flag", "consolidation", "higher_lows", "range_expansion", "10day", "20day"]
+    },
+    {
+      "setup_type": "parabolic_short",
+      "description": "Megacap or large stock that has moved an enormous amount in a short time (e.g., 40% in 7 sessions). Watch for a short setup when it looks extended and gaps up on follow-through day.",
+      "entry_criteria": "If it closes strong and gaps up the next day, that is a potential 5-star shorting opportunity. Look for ORL entries on parabolic short candidates.",
+      "exit_criteria": "Cover as stock reverses and breaks down. Use the highs as stop.",
+      "keywords": ["parabolic", "extended", "gap_up", "megacap", "5star", "orl"]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "parabolic_short",
+      "metric": "price_change_percent",
+      "threshold": "40% in 7 sessions",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "NVAX",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Sold too early after a double thinking it looked extended. Stock found support then more than doubled again. Should have used the 10-day as a trailing stop instead of selling based on feel."
+    },
+    {
+      "ticker": "FSLY",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "loss",
+      "lesson": "Pre-announcement gap down wiped out gains. Had sold only 20-25% into strength beforehand. Selling more into strength ahead of earnings risk protects profits."
+    },
+    {
+      "ticker": "FCEL",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "loss",
+      "lesson": "Was up 35-40% and thought it was going higher. Pre-market news gapped it down 27% and gave back all profits. Always protect gains on extended positions."
+    }
+  ],
+  "market_regime_notes": "SPYs held the 50-day for the 8th time in the year - historically impressive. QQQs would be better with a flush down to the 200-day for a better rally with more setups. Cryptos (BTC, ETH, DOGE) described as dead. Market rally in place but looks like easy money even though it wasn't for him personally. Difference between a rally and a quality rally with broad participation.",
+  "key_quotes": [
+    "Why do I trade a pump and dump like AMC? Because I like money, that's literally my job to make money.",
+    "There's always something wrong, oh it's a meme stock, oh the valuation, oh but the bonds - you see it all the time, all these weird reasons for not taking a trade or making money.",
+    "I'd rather sell a little bit too late on a stock that went up 200% than sell too early on a stock that's about to go up 200%.",
+    "No one is gonna roll out the red carpet for you like 'now it's safe to make money' - that's not how it works.",
+    "Every year you're gonna catch moves like that if you focus on the momo leaders, and the key word here is catch the move - you can only catch the move if you use a trailing stop."
+  ]
+}

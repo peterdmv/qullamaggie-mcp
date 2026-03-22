@@ -1,0 +1,100 @@
+{
+  "video_id": 428,
+  "video_date": "2021-11-17",
+  "video_title": "Every EV name doing their own thing today",
+  "recap_num": 411,
+  "source": "fewmoredays.io",
+  "youtube_url": null,
+  "topics": [
+    "episodic_pivots",
+    "mean_reversion",
+    "small_account_opportunities",
+    "parabolic_short"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "TTD",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "still_holding",
+      "notes": "Called EP of the season; also a 5-star mean reversion setup today; holding for bigger move"
+    },
+    {
+      "ticker": "MRAM",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "win",
+      "notes": "Traded 375k shares in first 5 minutes — 3x avg daily volume in first 5 mins; insane; broke multi-year range; cited as no-excuse missed opportunity for small account traders"
+    },
+    {
+      "ticker": "RIVN",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Shorting opening range lows"
+    },
+    {
+      "ticker": "GOEV",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Took out opening range highs; was watching but did not trade"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "When a stock trades 375k shares in the first 5 minutes — 3x average daily volume — and breaks a multi-year range, there is no excuse for small account traders to miss this setup",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When technicals and fundamentals meet on an earnings play, that is when the biggest moves happen",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "A 5-star EP can also set up a 5-star mean reversion trade days later when it pulls back",
+      "category": "entry",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "episodic_pivot",
+      "description": "When technicals (multi-year range breakout on big volume) and fundamentals (strong earnings beat) both align on the same stock",
+      "entry_criteria": "Buy opening range highs when both technical breakout and strong fundamental catalyst present; 3x+ average daily volume in first 5 minutes confirms the setup",
+      "exit_criteria": "Hold for bigger move; use 10/20-day MA as trailing stop",
+      "keywords": ["ep", "multi_year_range", "volume", "earnings", "technicals_fundamentals"]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "volume_first_5_minutes",
+      "threshold": "3x average daily volume in first 5 minutes",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "TTD",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "EP of the season — when technicals and fundamentals meet, this is what happens; also set up a 5-star mean reversion trade days later"
+    },
+    {
+      "ticker": "MRAM",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "375k shares in first 5 minutes is 3x avg daily volume — this is an undeniable signal for small account traders; breaking multi-year range is an easy-to-identify catalyst"
+    }
+  ],
+  "market_regime_notes": "November 17 2021; every EV name doing its own thing; momentum market still in play; brief recap with limited content",
+  "key_quotes": [
+    "TTD, that was the ep of the season, when technicals and fundamentals meet, that's what happens.",
+    "MRAM, those of you with small accounts and you missed this one, you have a lot of work to do, there's no excuse, traded 375kshares in the first 5mins, 3x the avg daily vol in the first 5mins, insane, and took out a multi year range."
+  ]
+}

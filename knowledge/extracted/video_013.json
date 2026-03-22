@@ -1,0 +1,232 @@
+{
+  "video_id": 13,
+  "youtube_url": "https://www.youtube.com/watch?v=y090kik4xFA&t=724s",
+  "topics": [
+    "earnings season preparation",
+    "episodic pivot criteria",
+    "position management",
+    "shorting extended stocks",
+    "China and emerging market strength",
+    "swing trading for part-time traders"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "MNK",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Bought 20,000 shares at $10 average, building higher lows for over a month"
+    },
+    {
+      "ticker": "ACAD",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Bought 12,000 at $41 average, surfing the rising 20-day, strong breakout with big volume"
+    },
+    {
+      "ticker": "RDTR",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Up 132% in 8 sessions, shorted near VWAP, ~5000 shares short with nearly $1M position. Looking for lower highs pattern"
+    },
+    {
+      "ticker": "IGV",
+      "direction": "short",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Shorted on opening range lows on Friday, great follow-through, potential multi-month hold"
+    },
+    {
+      "ticker": "ENDP",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Entry around $3.80, sold about a quarter into strength, free trade even if stopped out"
+    },
+    {
+      "ticker": "ORLGY",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Retaken declining 150-day moving average, multi-month uptrend, trailing stops"
+    },
+    {
+      "ticker": "MELI",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "Example of perfect earnings gap setup: long-term uptrend, sideways for months, big beat, broke out of range on big volume"
+    },
+    {
+      "ticker": "ROKU",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "win",
+      "notes": "One of his best trades of the year, big earnings beat, multi-year uptrend, big analyst estimate beat"
+    },
+    {
+      "ticker": "ENPH",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "win",
+      "notes": "Another big winner from earnings, same pattern as ROKU. Combined ~$445K profit between ROKU and ENPH"
+    },
+    {
+      "ticker": "BIMI",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Bounced back after fade, distinguished from micro-cap pump names as a real stock"
+    },
+    {
+      "ticker": "USLV",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Silver ETF in a very good looking bull flag, stalking for potential breakout"
+    },
+    {
+      "ticker": "SNAP",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Found support on rising 150-day, reports earnings soon"
+    },
+    {
+      "ticker": "TWTR",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Found support at rising 150-day, reports in a few days"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "For earnings trades, look for stocks in a long-term uptrend that have been going sideways for 6 months to a year or more, then break out on big volume with an earnings beat, good growth, and big analyst estimate beat",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Usually allocate 10 to 20 percent of account in a good earnings trade that is liquid enough",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You only need about 1-2 hours per day for swing trading earnings plays, around market open",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Scan for stocks gapping up on volume in after hours and premarket, look for ones up 4% or more on more than a couple hundred thousand dollars traded in premarket",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You need to find only 1-2-3 good earnings trades per season that you trade well, and that pays for many losers",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When shorting extended stocks, use lower highs on the 5-minute chart as stop levels",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Nothing goes up forever - stocks up 8 days in a row are candidates for shorting",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Sell into strength, cover into weakness - simple method with nothing complicated",
+      "category": "exit",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "episodic_pivot",
+      "description": "Stocks in a long-term uptrend that have been going sideways for 6 months to a year or more, then gap up on earnings with big analyst beat, good revenue/earnings growth, and big volume",
+      "entry_criteria": "Buy on opening range highs (1-min, 5-min, or 60-min chart) on the earnings gap day",
+      "exit_criteria": "Trail stops, sell into strength over weeks/months. Stop is low of the day initially",
+      "keywords": [
+        "earnings",
+        "gap",
+        "breakout",
+        "analyst beat",
+        "growth",
+        "sideways base",
+        "volume"
+      ]
+    },
+    {
+      "setup_type": "parabolic_short",
+      "description": "Stocks that are up many consecutive days and extremely extended from moving averages",
+      "entry_criteria": "Short near VWAP when stock starts putting in lower highs on intraday charts",
+      "exit_criteria": "Use lower highs on 5-minute chart as stops, cover into weakness",
+      "keywords": [
+        "extended",
+        "lower highs",
+        "VWAP",
+        "consecutive up days"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "days_in_base",
+      "threshold": "180",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "daily_move_percent",
+      "threshold": "4",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "dollar_volume",
+      "threshold": "200000",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "MELI",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Got shaken out on opening range entry, stock went without him - sometimes you get stopped out and miss the move"
+    },
+    {
+      "ticker": "ROKU",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Perfect execution on big earnings gap with multi-year uptrend - one of the best trades of the year"
+    },
+    {
+      "ticker": "ENPH",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Same pattern as ROKU, same approach works repeatedly. Between ROKU and ENPH made ~$445K combined"
+    }
+  ],
+  "market_regime_notes": "Gap ups fading has been the trend. Market building higher lows and flagging, suggesting potential for a Q4 rally. China and emerging markets look strong. Earnings season starting with slow week, heavier weeks coming.",
+  "key_quotes": [
+    "There is nothing magical about it. It's a very simple process. You need to do the same things over and over again.",
+    "You may be gonna have five losers to find that one you trade perfect. That one or two that we trade perfectly is gonna pay for all the losers.",
+    "You really don't need a lot of screen time. One to two hours per day of screen time, then you set a stop and you don't have to look at it for months.",
+    "Price action tells me we're gonna go higher."
+  ],
+  "video_date": "2019-10-21",
+  "video_title": "Finally getting some traction in the protfolio",
+  "recap_num": 13
+}

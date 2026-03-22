@@ -1,0 +1,145 @@
+{
+  "video_id": 346,
+  "youtube_url": "https://www.youtube.com/watch?v=T_RUxBlCsUo&t=2021s",
+  "topics": [
+    "live trading session",
+    "meme stocks",
+    "bottom flags",
+    "growth stocks setting up",
+    "TNA breakout"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "CLOV",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "WallStreetBets push, watching"
+    },
+    {
+      "ticker": "AMC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Range bound, building higher lows surfing 20 EMA relentlessly"
+    },
+    {
+      "ticker": "BB",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Entering pre-market third size on long side"
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Watching but sold position"
+    },
+    {
+      "ticker": "SNOW",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Kept SNOW instead of MRNA"
+    },
+    {
+      "ticker": "NET",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Had little breakout yesterday, would have preferred more sideways first"
+    },
+    {
+      "ticker": "TNA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Half size, kicking self had 300K at 90 area got stopped out, now only 130K"
+    },
+    {
+      "ticker": "W",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Trying to come out of long range"
+    },
+    {
+      "ticker": "SC",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Beautiful flag, nice follow through from flag break"
+    },
+    {
+      "ticker": "NEK",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Same pattern as SC did yesterday"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Bottom flags can work - don't have to be at all-time highs - just gotta pay attention to them",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When got stopped out of TNA at 90 area and had to sell 300K shares, the correct move was to rebuy on the next setup",
+      "category": "psychology",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "AMC: if breaks 52-53 area on downside or takes out upper range that's the resolution - everything in between is a gamble",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "AMC could go to 100 easily if breaks upper range - but inside range it's a gamble both ways",
+      "category": "entry",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "flag_pattern",
+      "description": "Bottom flags - stock that bottomed and built base, then has flag with tight days and range expansion candle",
+      "entry_criteria": "Tight area at bottom of range with range expansion breakout",
+      "exit_criteria": "Loses the base or moving average",
+      "keywords": [
+        "bottom flag",
+        "tight",
+        "range expansion",
+        "higher lows"
+      ]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "TNA",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Had 300K shares at 90 area but got stopped out - now only 130K and trade finally going - lesson: when stopped out look for re-entry don't abandon"
+    },
+    {
+      "ticker": "SC",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Beautiful flag break with nice follow through next day - textbook momentum flagging setup"
+    }
+  ],
+  "market_regime_notes": "Meme stocks in full swing. Growth stocks starting to set up again. TNA/Russell finally moving. Multiple stocks breaking out or preparing to. Selective buying paying off.",
+  "key_quotes": [
+    "AMC could easily go to 100 or if it breaks below 52-53 those are the ranges - inside is a gamble",
+    "Bottom flags - they don't have to be at all-time highs - just gotta pay attention to them",
+    "When I got stopped out of TNA at 300K shares and only have 130K now - that trade is finally going"
+  ],
+  "video_date": "2021-06-08",
+  "video_title": "Reddit back in force",
+  "recap_num": 358
+}

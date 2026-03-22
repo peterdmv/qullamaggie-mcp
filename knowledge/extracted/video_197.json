@@ -1,0 +1,353 @@
+{
+  "video_id": 197,
+  "youtube_url": "https://www.youtube.com/watch?v=zodqKgRJaRQ",
+  "topics": [
+    "live trading session",
+    "short setups on momentum stocks",
+    "episodic pivot",
+    "opening range highs entry",
+    "solar sector shorts",
+    "Tesla long setup",
+    "position management",
+    "sector selection",
+    "down days as opportunity"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "TSLA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "bought 7k shares late day; gap up; planning to add on opening range highs; two-month long flag setup; could go to 550-600"
+    },
+    {
+      "ticker": "SDGR",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "stopped_out",
+      "notes": "shorted starter; shaken out for 67k loss; then went straight down; one of the most profitable day trading setups but timing was wrong"
+    },
+    {
+      "ticker": "EMPH",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "solar short; watching for add spots on bounce to VWAP fail; up 60% in 2 weeks needs rest"
+    },
+    {
+      "ticker": "JKS",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "solar stock; opening range lows entry; watching for VWAP bounce to fail; hopes to go to 100 next week"
+    },
+    {
+      "ticker": "QDEL",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "watching",
+      "notes": "potential short setup on opening range lows"
+    },
+    {
+      "ticker": "PTON",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "stopped_out",
+      "notes": "shorted small size; potential short but not the right time yet; took small loss"
+    },
+    {
+      "ticker": "ZM",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "reminds of AMD chart before big breakout; could go to 650-700; absolute incredible setup; 10k shares bought"
+    },
+    {
+      "ticker": "OSTK",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "building higher lows since breakout; grinding to next leg"
+    },
+    {
+      "ticker": "DKNG",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "sold after losing 20 day; was up nearly 1 million at peak; market leader losing moving average"
+    },
+    {
+      "ticker": "CRWD",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "higher lows"
+    },
+    {
+      "ticker": "LVGO",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "higher lows; think could go to 200; very powerful stock"
+    },
+    {
+      "ticker": "DDOG",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "higher lows"
+    },
+    {
+      "ticker": "TWTR",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "higher lows"
+    },
+    {
+      "ticker": "ESTC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "higher lows"
+    },
+    {
+      "ticker": "NVDA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "higher lows"
+    },
+    {
+      "ticker": "NIO",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "very strong; whole EV sector strong"
+    },
+    {
+      "ticker": "SC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "higher lows"
+    },
+    {
+      "ticker": "FSLY",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "higher lows; straight up"
+    },
+    {
+      "ticker": "PLL",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "space company; up 50-65% in two sessions; trailing with 10 day"
+    },
+    {
+      "ticker": "LAC",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "position trade; almost 10 bagger; could go 30-40"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "win",
+      "notes": "crypto waking up due to Square news; bought at 57; sector episodic pivot"
+    },
+    {
+      "ticker": "MARA",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "still_holding",
+      "notes": "crypto-related; sector waking up"
+    },
+    {
+      "ticker": "RIOT",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "crypto-related; sector breakout"
+    },
+    {
+      "ticker": "WAND",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "looks decent"
+    },
+    {
+      "ticker": "BBBY",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "getting tight; needs more sideways"
+    },
+    {
+      "ticker": "GSX",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "China stock; fraud reports from Citron and Muddy Waters; too scared to trade despite good setups"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Down days are a gift; they separate good traders from bad; use market weakness to identify which stocks hold up best and which to sell",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When stocks show relative strength on a down day they are telling you they want to go higher",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For short setups on extended momentum stocks: either opening range lows entry (1-min or 5-min) OR VWAP fail (first red candle after bouncing to VWAP)",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Never step in front of a parabolic short; always wait for the stock to tell you it wants to go down; need a defined stop",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If you get stopped out of a momentum short and it keeps going up, that is the best thing that can happen - it will be a better setup later with higher risk/reward",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Position size on shorts is 0.2-0.5% account risk; usually between 10-20% of full liquidity in position",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Shorting momentum stocks requires extreme speed; entries are so specific that being 5 seconds late can mean missing the whole move",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For trailing stops: faster-moving stocks (ADR 5%+) use 10-day; slower stocks use 20-day",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a leading stock loses the 20-day moving average it is telling you it is no longer as strong; get out",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Hot sector is critical; a setup in a hot sector beats the same setup in a cold sector every time",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Currently working factor: sales growth (like late 1990s); focus on high-growth companies in hot sectors",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If stocks are building higher lows on any timeframe (daily, 60-min) during a pullback, the setup is intact",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You can use margin when you have lots of unrealized profits and stocks are at or above break even stops",
+      "category": "risk_management",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "parabolic_short",
+      "description": "Extended momentum stock up 60-200% in very short time. Look for opening range lows entry or VWAP bounce failure. Must be extremely fast. Best to wait for stock to tell you it wants to go down - don't anticipate.",
+      "entry_criteria": "Opening range lows (1-min or 5-min break); OR stock bounces to VWAP, fails, first red 1-min candle",
+      "exit_criteria": "Cover quickly at predefined stop; cannot be slow",
+      "keywords": [
+        "parabolic",
+        "vwap fail",
+        "opening range lows",
+        "extended",
+        "first red candle",
+        "backside"
+      ]
+    },
+    {
+      "setup_type": "episodic_pivot",
+      "description": "Whole sector breaks out of a range because of major news (e.g., Square putting 1% in Bitcoin). Not a pure momentum trade but when a sector starts moving on catalytic news, can be the start of a big move.",
+      "entry_criteria": "Sector stocks breaking out of ranges due to news/catalyst",
+      "exit_criteria": "Trail with 10-day MA",
+      "keywords": [
+        "sector",
+        "news catalyst",
+        "range break",
+        "episodic pivot"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "general",
+      "metric": "adr_percent",
+      "threshold": "5% minimum for stocks to trail with 10-day; use 20-day for slower stocks",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "general",
+      "metric": "dollar_volume",
+      "threshold": "10-15 million minimum",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "ZM",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Reminds of AMD chart before 50% move in 2 months; bought 10k shares on opening range highs; if stays tight could go to 700; this is how you size up on conviction setups"
+    },
+    {
+      "ticker": "SDGR",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "Took 67k loss on shakeout; if still held would be 200k profit; shorting momentum stocks is hardest because need to be so fast; 20k slippage alone on stop fill"
+    },
+    {
+      "ticker": "DKNG",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "win_then_stopped_out",
+      "lesson": "Was up million dollars at peak; sold when lost 20 day; that's what trailing stops are for; was still a very big trade overall"
+    },
+    {
+      "ticker": "TSLA",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "Two-month flag; bounced off rising 50 day twice; broke out of tight range; one of the best setups in market; could go 600+ next leg"
+    }
+  ],
+  "market_regime_notes": "Market in a moderate bull run into election. 19 long positions, some margin. Not adding new longs aggressively. Focus on trimming weaker positions and holding strongest ones. Solars had big run (JKS +200% in a month) and becoming short candidates. EV stocks (NIO, TSLA, XPEV) strong. Software/internet names (ZM, FSLY, LVGO) extremely strong. Crypto sector waking up due to Square news.",
+  "key_quotes": [
+    "Down days are a gift - that's where your profits are made because you see which stocks are really in demand",
+    "If you hold losers you're a loser - that's the motto, love your stops not your stocks",
+    "Success in trading is all about listening - you are in the listening business",
+    "The stock market is all about setups you don't need any predictions - let the stock tell you what it wants to do",
+    "If you want to make a lot of money in the markets you need to detach yourself - every stock is only good if it goes your way",
+    "You should always get out of your losers first - if you hold losers you're gonna be a loser",
+    "The shittiest stocks in the hottest sector are gonna go up much more than the best stocks in a sector that's not hot"
+  ],
+  "video_date": "2020-10-08",
+  "video_title": "Possible short setups in solar stocks emerging",
+  "recap_num": 207
+}

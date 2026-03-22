@@ -1,0 +1,149 @@
+{
+  "video_id": 435,
+  "video_date": "2021-12-01",
+  "video_title": "Small caps holding weekly uptrend for now",
+  "recap_num": 418,
+  "source": "fewmoredays.io",
+  "youtube_url": null,
+  "topics": [
+    "small_cap_index",
+    "market_regime",
+    "episodic_pivots",
+    "sector_rotation",
+    "position_sizing_mistakes",
+    "oil_and_energy_stocks",
+    "lithium_stocks",
+    "trendline_support"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "IWM",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "Held rising trendline - encouraging sign. Going back into range. As long as IWM holds up, market can still work even if narrow."
+    },
+    {
+      "ticker": "INVZ",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "Looks like a decent setup, right sector (EV/tech)."
+    },
+    {
+      "ticker": "AMBA",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "watching",
+      "notes": "Had a 5-star EP when it broke out of 6-7 month base on high volume. Now having follow-up EP (not a fan of follow-up EPs). Having nice follow-through."
+    },
+    {
+      "ticker": "MARA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "loss",
+      "notes": "Took big loss. Was too aggressive - sized in too heavy. Should have bought half size. Setup needed more sideways consolidation."
+    },
+    {
+      "ticker": "F",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Super strong, taking out prior day highs. Expects move to $30 before year end. Ideal if it can tighten up for a few days."
+    },
+    {
+      "ticker": "ALB",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "Lithium name waking up. Expects these names to be way higher into year end."
+    },
+    {
+      "ticker": "SQM",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "Lithium name waking up. Expects move higher into year end."
+    },
+    {
+      "ticker": "FANG",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "watching",
+      "notes": "Oil name that held up well during oil correction. Looks great for later in the week/next week. Exactly what you want to see - held up during sector correction."
+    },
+    {
+      "ticker": "DVN",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "watching",
+      "notes": "Oil name that held up well during oil correction. Looks great for later in the week/next week."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "IWM (small cap index) holding its rising trendline is an encouraging sign for the broad market - even if it just chops in a range, as long as it holds up you can still make money in the right names.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "High volume down days on indexes do not necessarily mean markets will go lower - shakeouts on uptrends happen all the time. Stocks have found support on 50/100-day MAs and continued higher throughout the year.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You can make a lot of money in a narrow market as long as you are in the right stocks.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Stocks that hold up well during sector corrections - showing relative strength when their sector is under pressure - are the ones likely to go higher when conditions improve.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Follow-up episodic pivots (second EP in same stock) are not preferred - the first/original EP off a multi-month base on high volume is the best setup.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The original 5-star EP is when a stock breaks out of a 6-7 month base on high volume.",
+      "category": "entry",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "episodic_pivot",
+      "description": "Stock breaks out of a 6-7 month base on high volume with a catalyst. This is the original 5-star EP setup.",
+      "entry_criteria": "Buy the breakout of the multi-month base on high volume when the catalyst triggers the move.",
+      "exit_criteria": "Not specified",
+      "keywords": ["base", "breakout", "high volume", "catalyst", "6 month", "7 month", "5-star"]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "base_duration_months",
+      "threshold": "6-7",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "MARA",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Repeated loss on MARA - was too aggressive with position size on a setup that hadn't consolidated enough. Should have bought half size."
+    }
+  ],
+  "market_regime_notes": "IWM holding rising trendline - encouraging. SPY and QQQ also holding up. Market is thin/narrow but working for those in the right stocks. High-volume down days do not necessarily signal further downside. Oil sector (FANG, DVN) showing great relative strength during the oil correction - setting up well.",
+  "key_quotes": [
+    "As long as you're in the right things, you can still make a lot of money even in a narrow market.",
+    "Just bc we had some down days on high volume doesn't necessarily mean we're gonna go lower, we could go higher over the next few months, these shakeouts on uptrends happen all the time.",
+    "Look at how well they held up during this oil correction. That's exactly what you want to see, they're gonna go higher.",
+    "AMBA this was the one where it broke out of this 6/7month base, on high volume, that's the 5* ep."
+  ]
+}

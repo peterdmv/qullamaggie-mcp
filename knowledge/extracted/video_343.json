@@ -1,0 +1,124 @@
+{
+  "video_id": 343,
+  "youtube_url": "https://www.youtube.com/watch?v=KTJwQhthyZQ&t=2886s",
+  "topics": [
+    "live trading session",
+    "meme stocks AMC/BB",
+    "semiconductor strength",
+    "struggling trader review",
+    "stock volume analysis"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "AMC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Watching carefully, went long on long side if flags/intraday"
+    },
+    {
+      "ticker": "BB",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "BB showed more relative strength at open so went long this one"
+    },
+    {
+      "ticker": "ZOOM",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Not super expensive anymore but growth rates way down"
+    },
+    {
+      "ticker": "AMBA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Good technically, good earnings/guidance, semiconductor sector"
+    },
+    {
+      "ticker": "VTNR",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Hoping for gap up to short backside, currently back side"
+    },
+    {
+      "ticker": "STG",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "still_holding",
+      "notes": "Looks amazing on weekly, building higher lows, traded more shares yesterday than previous year total, huge volume"
+    },
+    {
+      "ticker": "BNTX",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Still building higher lows, needs to break out soon"
+    },
+    {
+      "ticker": "SOXL",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Wanting to double position in SOXL, needs 10-day to catch up"
+    },
+    {
+      "ticker": "NVDA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Strong with ROBLOX"
+    },
+    {
+      "ticker": "ROBLOX",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Strong"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Within a pair of similar setups, go long the one with better relative strength at the open",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Volume consistency matters: CLF had consistently high volume since breakout, not just one day spike - that's worth noting",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When stock trades more volume in one day than previous entire year - that is extraordinary institutional interest",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "To double position in SOXL: need to wait for 10-day to catch up before adding",
+      "category": "entry",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "STG",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "Volume was more than entire previous year in one day - extraordinary signal of institutional interest even in small company"
+    }
+  ],
+  "market_regime_notes": "Meme stocks very active. Semis strong across the board. Market starting to pick up. AMC and BB in focus. Some growth names starting to set up again.",
+  "key_quotes": [
+    "STG: look at the volume - it traded more shares yesterday than in the previous six months, previous year - insane",
+    "BB showed more strength at the open - that's why I went long that one"
+  ],
+  "video_date": "2021-06-02",
+  "video_title": "$AMC to the moon",
+  "recap_num": 354
+}

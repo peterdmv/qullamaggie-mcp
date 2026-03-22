@@ -1,0 +1,268 @@
+{
+  "video_id": 5,
+  "youtube_url": "https://www.youtube.com/watch?v=ttKgeB-cZbY",
+  "topics": [
+    "live_trading_session",
+    "previous_day_review",
+    "equity_curve_and_drawdowns",
+    "overstock_short_trade",
+    "tilray_700k_loss",
+    "pattern_database",
+    "swing_vs_day_trading_scaling",
+    "mentors_and_learning_resources",
+    "earnings_and_fundamentals",
+    "moving_averages_on_intraday",
+    "high_tight_flag_examples",
+    "mental_health_in_trading"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "UVXY",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Was up $50K at the top, ended making only $1,152. Didn't lock in enough. Got stopped out breakeven on remaining."
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Took two losses. First anticipated opening range breakdown before confirmation. Second trade nailed it but closed too strong for swing hold."
+    },
+    {
+      "ticker": "DRIP",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Was right on direction but too early. Shorted, got stopped out, then it faded rest of day."
+    },
+    {
+      "ticker": "MNK",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Bought 90K shares. Got stopped out of first half. Tightened stop on second half. No juice/follow-through."
+    },
+    {
+      "ticker": "ROKU",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Bought 4800 shares at $67.71. One of few longs held. Main winner this year via earnings gap setup earlier."
+    },
+    {
+      "ticker": "JCP",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Tiny position, $47K. Needs to double to make meaningful money. Down 90%+ from highs."
+    },
+    {
+      "ticker": "OKTA",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Found support on 200-day, undercut it, built range, exploded when market pressure lifted. Had removed from watchlist prematurely."
+    },
+    {
+      "ticker": "OSTK",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Shorted after 6-7 day up run when stock doubled. Shorted on failed rally/bounce. Went down 67% from entry. Covered next day for 20-30% gain."
+    },
+    {
+      "ticker": "TLRY",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "loss",
+      "notes": "Lost $700K over mid-Aug to mid-Sep trying to short every day. Biggest trading mistake of career. Cost over $1M+ including missed opportunities. Made it back in about a month but extremely painful."
+    },
+    {
+      "ticker": "APPS",
+      "direction": "long",
+      "setup_type": "earnings_gap",
+      "outcome": "still_holding",
+      "notes": "Held for 5-6 months since earnings breakout. Very tiny position (~2% of account). Trying to hold for potential 10-bagger."
+    },
+    {
+      "ticker": "PDD",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Strong China name with great earnings gap. Huge revenue growth, blitzscaling. Didn't buy because it was up for a month straight into earnings."
+    },
+    {
+      "ticker": "TNDM",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Example of 20-bagger driven by earnings. Went from $3 to $74 in a year. Revenue grew from $27M to $93M quarterly."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "When you're up $50K and end up making only $1,500 - you need to lock in more profits into strength",
+      "category": "exit",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Day trading scales to about $500K-$1M account; above that, swing/position trading is necessary",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Look for earnings-driven stocks that crush analyst estimates with big revenue/EPS growth - these make the biggest multi-month moves",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For high tight flags: stock should ride the moving average (usually 20-day) with higher lows - surfing the moving average",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Never focus on one ticker obsessively - the TLRY mistake cost $700K+ plus missed opportunities elsewhere",
+      "category": "psychology",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Fundamentals give conviction for longer holds. For day trades it doesn't matter, but for multi-week/month holds you need some understanding of the company.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The drawdown after going sideways for months is the most demoralizing kind. Drawdown from highs after a big run is much more bearable psychologically.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Can go 3-5 months without making money. 2015 went sideways for 9 months but still doubled the account that year.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The biggest movers in the market are almost always earnings-driven - study them (square, apple, TNDM, ROKU etc)",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Moving averages are just a visual help/anchor for the eyes. The specific numbers don't matter much - use 10/20/65 EMA on 60-min, or whatever works for you.",
+      "category": "entry",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "earnings_gap",
+      "description": "Stocks that gap up on massive earnings beats, especially with big revenue growth and raised guidance. These drive the biggest multi-month moves.",
+      "entry_criteria": "Buy on the earnings gap day or on subsequent flag breakouts. Use 1-min/5-min opening range. Sometimes buy pre-market if liquid.",
+      "exit_criteria": "Trail with moving averages. Try to hold for weeks/months for the big move.",
+      "keywords": [
+        "earnings",
+        "revenue_growth",
+        "gap",
+        "analyst_estimates",
+        "guidance"
+      ]
+    },
+    {
+      "setup_type": "flag_pattern",
+      "description": "High tight flag: big move up, then stock surfs/rides a rising moving average with higher lows forming a tight consolidation.",
+      "entry_criteria": "Buy when the higher low pattern starts breaking out. Stock should be riding the 10 or 20 day moving average.",
+      "exit_criteria": "Trail with moving averages.",
+      "keywords": [
+        "high_tight_flag",
+        "surfing",
+        "moving_average",
+        "higher_lows",
+        "riding"
+      ]
+    },
+    {
+      "setup_type": "parabolic_short",
+      "description": "Stocks up 6-7 days in a row that have doubled or more. Short on the failed bounce/rally after the first break.",
+      "entry_criteria": "Wait for failed rally, short with stop at the highs. Don't short into strength.",
+      "exit_criteria": "Cover over next 1-2 days when down 20-30%.",
+      "keywords": [
+        "parabolic",
+        "failed_bounce",
+        "lower_highs",
+        "multi_day_run"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "momentum_scan",
+      "metric": "dollar_volume",
+      "threshold": "7.5",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "momentum_scan",
+      "metric": "daily_move_percent",
+      "threshold": "0.6x ADR",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "daily_move_percent",
+      "threshold": "7.5",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "dollar_volume",
+      "threshold": "35",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "UVXY",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Was up $50K, locked in only $1,152. Should have locked in more profits on the way up."
+    },
+    {
+      "ticker": "OSTK",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Shorted on failed bounce after 6-7 day run. Covered next day. Stock went on to fall 67% total but couldn't know that - followed timeframe rules."
+    },
+    {
+      "ticker": "TLRY",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "Biggest career mistake. Lost $700K trying to short every day. Got fixated on one stock, missed opportunities elsewhere. Total cost over $1M+. Never obsess over one ticker."
+    },
+    {
+      "ticker": "TNDM",
+      "setup_type": "earnings_gap",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "Example of earnings-driven 20-bagger. Revenue went from $27M to $93M quarterly in 2 years. EPS losses shrinking dramatically. This is what drives huge stock moves."
+    }
+  ],
+  "market_regime_notes": "Very tough swing trading environment. Hasn't made money since May/June, down 5-10%. Market choppy - good setups fail. Not a lot of speculative money in small caps this year unlike 2014. Best to be patient and wait for market flush followed by rally. Currently less than 20% exposed. Notes that 2014 was 1000% return year due to explosive small cap speculative activity.",
+  "key_quotes": [
+    "I've been slightly depressed most of my trading career because everything feels so dark when trading is not going well",
+    "Trading is not a great profession for mental health - you really have to be special to make it",
+    "If you haven't made a trade for a week, you're not sharp. Better to have some tiny losing trades so you're not hesitating when the big one triggers.",
+    "I always try to hold things for as long as I can to catch the big big moves",
+    "Every year I do a little bit more of what works and a little less of what doesn't work",
+    "Made $700K back in about a month from TLRY losses - but the missed opportunities during that fixation cost even more"
+  ],
+  "video_date": "2019-10-04",
+  "video_title": "Big reversal yesterday, some of the growth leaders trying to bottom",
+  "recap_num": 4
+}

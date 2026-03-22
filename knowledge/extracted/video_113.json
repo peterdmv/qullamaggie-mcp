@@ -1,0 +1,322 @@
+{
+  "video_id": 113,
+  "youtube_url": "https://www.youtube.com/watch?v=r2A9mbmMl_0",
+  "topics": [
+    "loss management",
+    "pump stock failures",
+    "late cycle chasing consequences",
+    "TC2000 platform issues",
+    "cannabis stocks analysis",
+    "position sizing mistakes",
+    "commission costs",
+    "getting stopped out",
+    "adapting strategy"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "AYTU",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Got shelled, took $70k loss overnight plus $10-15k intraday, sold most into weakness before earnings"
+    },
+    {
+      "ticker": "TDOC",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Stop at 175, below rising 20-day, not great sign"
+    },
+    {
+      "ticker": "NVAX",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Short overnight, adding if breaks down, target 37.50 area"
+    },
+    {
+      "ticker": "IBIO",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Sized down to 200k shares from 300-400k, selling - not going up"
+    },
+    {
+      "ticker": "FMCI",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Sold 100k shares into weakness, down to 50k, building lower highs on 60-min, pump failure"
+    },
+    {
+      "ticker": "NVAX",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Needs 37.80/37.50 break for short, if puts in lower high could fade $10 intraday"
+    },
+    {
+      "ticker": "FARFETCH",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Gapping down, not a quality stock right now"
+    },
+    {
+      "ticker": "UAVS",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Pump stock, only trading loss today, got stopped out"
+    },
+    {
+      "ticker": "NET",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Having a nice green candle, cloud name strength"
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Getting super tight on 60-min, hopes it goes to 80-90"
+    },
+    {
+      "ticker": "APT",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Building higher lows for 2 months, broke range on big volume, thinks it goes to $20"
+    },
+    {
+      "ticker": "FSLY",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Moving stop higher, 20-day is final stop, 16k shares at 29.15 entry"
+    },
+    {
+      "ticker": "PDD",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "20-day trailing stop, going straight up"
+    },
+    {
+      "ticker": "DKNG",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "New highs"
+    },
+    {
+      "ticker": "CREX",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Got a little pop, trying to break higher"
+    },
+    {
+      "ticker": "MARK",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Not great, watching for 60-min setup, still believes could have next leg higher"
+    },
+    {
+      "ticker": "FLIR",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Bouncing off 20-day, thermal camera play, building higher lows on 60-min"
+    },
+    {
+      "ticker": "CGC",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Cannabis - 12x sales, great partnership with Constellation Brands, best long-term bet"
+    },
+    {
+      "ticker": "CRON",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Cannabis - 50x sales, very expensive, small revenue base"
+    },
+    {
+      "ticker": "ACB",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Cannabis - revenue growth collapsed from 450% to 16%, cheapest but worst outlook"
+    },
+    {
+      "ticker": "TLRY",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Cannabis - 3x sales, still triple digit growth, pretty cheap but increasing losses"
+    },
+    {
+      "ticker": "ZM",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Higher market cap than all airlines combined, building higher lows, bullish not bearish"
+    },
+    {
+      "ticker": "SRNE",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Insane volume, COVID pump, Fox News pumping it, only $22M cash with $255M debt, offering likely coming"
+    },
+    {
+      "ticker": "MELI",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Setting up nicely, sized down when thought market would pull back"
+    },
+    {
+      "ticker": "PSTD",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Weakening, probably getting stopped out"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "You gotta be early in the cycle. Late cycle purchases mostly don't work. Sometimes it works buying late because people are having serious FOMO but most of the time late cycle ones don't work.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Commission costs matter - traded millions of shares of low-priced stocks and paid $10k in commissions in one day",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If something has big potential and gonna go up hundreds or thousands of percent, it's not gonna go straight up in one day - it's gonna go up for years. Catching the uptrend is where the big money is.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Stop trying to catch bottoms. Stick to things that have momentum.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't buy stocks in downtrends - if it goes down 50% then doubles you're back at zero. Wait for the uptrend to start.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Cannabis stock analysis: look at revenue growth trajectory and valuation (price/sales). CGC at 12x sales with great partnerships best long-term bet. CRON at 50x sales very expensive. ACB growth collapsed. TLRY cheap at 3x but increasing losses.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You don't want to see increased losses with increased sales - you want decreasing losses as sales grow",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Yesterday's battles are over - can't fight yesterday's battles, focus on the next opportunities",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "With extended stocks showing relative strength on down days (barely red), there's no short setup - only short if it starts showing sustained relative weakness",
+      "category": "entry",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "flag_pattern",
+      "description": "Bull flag building higher lows for months then breaking range on big volume",
+      "entry_criteria": "Relentless higher lows over weeks/months, range tightens, then breaks out on big volume",
+      "exit_criteria": "Trail with rising moving averages",
+      "keywords": [
+        "higher lows",
+        "range break",
+        "big volume",
+        "bull flag"
+      ]
+    },
+    {
+      "setup_type": "other",
+      "description": "Shorting extended COVID vaccine names after base building",
+      "entry_criteria": "Wait for range to form, then short below range support (e.g., MRNA below 62.40 or NVAX below 37.50)",
+      "exit_criteria": "Dollar stop, cover into weakness",
+      "keywords": [
+        "extended",
+        "vaccine",
+        "range break",
+        "short"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "screening",
+      "metric": "other",
+      "threshold": "Revenue growth deceleration signals trouble (e.g., ACB went 200%->260%->360%->305%->450%->3%->16%)",
+      "operator": "range",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "screening",
+      "metric": "other",
+      "threshold": "Price/Sales ratio comparison (CGC 12x, CRON 50x, TLRY 3x)",
+      "operator": "range",
+      "direction": "maximum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "AYTU",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Lost $70k+ overnight on pump stock. Got too excited chasing late-cycle pump names after missing VTIQ and CODX. Lesson: be early in the cycle, late entries usually don't work."
+    },
+    {
+      "ticker": "FMCI",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Pump attempt failed, no volume follow-through. Bought 150k shares aggressively, had to size down to 50k. Speculation plays need volume confirmation."
+    },
+    {
+      "ticker": "APT",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "Back in February made $1M on APT (both long and short), also had $500k loss on it. Big volatile stocks create repeated opportunities."
+    },
+    {
+      "ticker": "TWTR",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Biggest loss ever was $1M overnight when TWTR gapped up 50%. But when it cracked, was up $1.6M intraday. Big winners can come from conviction trades after initial losses."
+    }
+  ],
+  "market_regime_notes": "Easy money from past 1-2 months is starting to end. Got too excited chasing pump stocks yesterday, lost ~$200-250k on late cycle entries (AYTU, IBIO, FMCI, etc.). Pump stocks dying - someone pushed the off button. The early cycle entries from 2-4 weeks ago are going straight up while recent late entries are all failing. Market still has strong sectors (software/cloud) but speculation froth is fading. TC2000 platform having major charting issues all day.",
+  "key_quotes": [
+    "You gotta be early in the cycle. Sometimes it works buying late because people are having serious FOMO but most of the time they don't work, the late cycle ones. And I paid dearly for that lesson.",
+    "Stick to things that have momentum. Stop trying to catch bottoms. If something has big potential it's gonna go up for years. Catching the uptrend is where the big money is.",
+    "It's not gonna help you if you buy a stock in a downtrend that goes down 50% and then doubles - you're back at zero.",
+    "I think the easy money we've had over the past month, even two months, I think it's starting to get to an end here.",
+    "I got too excited and all of these pump stocks and I just lost focus. Not great."
+  ],
+  "video_date": "2020-05-15",
+  "video_title": "All the pumps lost mojo",
+  "recap_num": 120
+}

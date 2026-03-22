@@ -1,0 +1,275 @@
+{
+  "video_id": 73,
+  "youtube_url": "https://www.youtube.com/watch?v=jdzlp4nUoQI",
+  "topics": [
+    "TVIX backside short thesis",
+    "coronavirus stocks fading",
+    "breakout failures in corrective markets",
+    "position management",
+    "screening tools",
+    "historical TVIX comparisons",
+    "INO swing trade",
+    "semiconductor relative strength",
+    "weekly chart support levels",
+    "building a setup database"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "TVIX",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Main watch for backside short. Up 400% in 2 weeks. Short 14200 shares from opening range lows. Looking for 50% pullback. Referenced Feb 2018 when TVIX dropped 51% intraday."
+    },
+    {
+      "ticker": "INO",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Bought 50K shares at $8.93 breakout of consolidation. Sold portions on way up. Up 45% from entry. Made ~$500K long side and ~$400K short side in ~6 sessions."
+    },
+    {
+      "ticker": "CODX",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Short 63500 shares. Building lower highs. Target sub-$12, sub-$11. Only down 40% from highs vs APT down 60%."
+    },
+    {
+      "ticker": "APT",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Small short position. Broke below support levels. Target $11 or $10."
+    },
+    {
+      "ticker": "LK",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "loss",
+      "notes": "Lost $50K. Held higher low but shook him out. Tennis ball analogy - pops back up."
+    },
+    {
+      "ticker": "WORK",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "loss",
+      "notes": "Lost $35K. Stopped out. Tanked after looking good - typical shock market behavior."
+    },
+    {
+      "ticker": "KWEB",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "loss",
+      "notes": "Gapped below stop. Loss taken. Too aggressive overnight."
+    },
+    {
+      "ticker": "BILI",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Bounced off rising 50-day. Showing incredible strength."
+    },
+    {
+      "ticker": "TQQQ",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Sold when losing 200-day. Didn't want it to turn red."
+    },
+    {
+      "ticker": "AMD",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Holding like a champ. Up 1500% in 4 years. Could go to $200. Market cap only 20% of Intel's."
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Covered remaining shares. Previously up $650K at peak. Down 45% since his short call on bounce day 3."
+    },
+    {
+      "ticker": "HMNY",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Historical trade - bought in $2s, rode to $30-40. Up 1000%. One of few stocks traded perfectly."
+    },
+    {
+      "ticker": "AQXP",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Historical 2015 trade. Lost 1/3 of account trying to short on day 2 of 1500% move. Lesson in not shorting momentum blindly."
+    },
+    {
+      "ticker": "VIPS",
+      "direction": "watching",
+      "setup_type": "earnings_gap",
+      "outcome": "unknown",
+      "notes": "One of most powerful growth stocks. Up 4000% from 2012-2015. Holding up like champion."
+    },
+    {
+      "ticker": "OKTA",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Building higher lows for 6 months. Sideways for a year. Decent revenue growth. Could go to $200+ when market improves."
+    },
+    {
+      "ticker": "DXC",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Holding position. Violating first stop level."
+    },
+    {
+      "ticker": "SPY",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "200-period weekly MA has been big support for whole bull market. Could go down another 5-10%."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Don't buy breakouts in corrective markets - just remember that mantra. It's not a breakout type of market.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Always use market stops, otherwise you're gonna get into trouble.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Take screenshots of perfect setups before and after. Build a database of perfect setups. Use Evernote or OneNote. Train your brain to see patterns.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Look not only at technical patterns but also psychological patterns - what's hot, what sectors are going, what's working and not working.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Use daily chart first, then if interesting look at weekly and hourly, then 5-minute or 1-minute for higher resolution entries.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When shorting, usually use lower timeframes. When going long, use weekly charts.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "In shock/corrective market environments, breakouts are dangerous. Stocks look good and get you in, then tank on you.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Every day is not created equal in the markets. After periods of insanity, there will be days with nothing to do - be patient.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Success in trading is really just cutting out the stupid things. Every year try to do fewer dumb things and more good things.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Relative strength stocks can only hold up for so long - if overall markets take another dive lower, eventually all relative strength stocks will tank too.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "parabolic_short",
+      "description": "TVIX backside short after parabolic move during market panic",
+      "entry_criteria": "Wait for backside - relative weakness vs SPY, declining VWAP, lower highs on intraday chart, opening range low breaks",
+      "exit_criteria": "Cover into flushes, trail stops. Target 50% pullback from highs.",
+      "keywords": [
+        "TVIX",
+        "backside",
+        "premium unwind",
+        "relative weakness",
+        "volatility ETF"
+      ]
+    },
+    {
+      "setup_type": "breakout",
+      "description": "INO breakout from midday consolidation on virus momentum",
+      "entry_criteria": "Tight consolidation near VWAP, holding above support, relative strength in sector, break above range",
+      "exit_criteria": "Trail stop, sell portions on way up, raise stop to breakeven",
+      "keywords": [
+        "consolidation",
+        "breakout",
+        "VWAP",
+        "coronavirus",
+        "momentum"
+      ]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "INO",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Perfect setup - consolidation breakout with sector momentum. Made ~$500K long side. Should memorize and screenshot setups like this."
+    },
+    {
+      "ticker": "LK",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Breakouts fail in corrective markets. Lost $50K. Don't buy breakouts in shock market environments."
+    },
+    {
+      "ticker": "WORK",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Another breakout failure in corrective market. Lost $35K. Stocks look great then tank."
+    },
+    {
+      "ticker": "AQXP",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "Historical 2015 trade. Lost 1/3 of account shorting day 2 of 1500% move. Had no idea what he was doing. Never short parabolic moves blindly."
+    },
+    {
+      "ticker": "HMNY",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "One of few stocks traded perfectly. Bought in $2s, rode to $30-40 (1000%+), then nailed the short side too."
+    },
+    {
+      "ticker": "APT",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Fat finger double order (50K instead of 25K shares) accidentally made money. 95% of the time fat fingers lose money."
+    }
+  ],
+  "market_regime_notes": "Deep corrective/shock market. SPY down ~28-29% in couple weeks - fastest bear market ever. Coronavirus pandemic causing extreme volatility. Not a breakout environment. Individual stocks highly correlated with overall market. Better to trade ETFs. Weekly 200-day MA on SPY being tested. Leaders (AMD, BILI, TDOC) still holding up well. Semiconductors showing relative strength. Once correction ends, expecting stocks like GSX, LK, TDOC to make big moves higher.",
+  "key_quotes": [
+    "Don't buy breakouts in corrective markets - just remember that mantra.",
+    "It's not a breakout type of a market, just ignore it, we're too early.",
+    "Success in trading is really just cutting out all these stupid things. Every year I try to do a little bit fewer really dumb things and a few more of the good things.",
+    "You should take screenshots of perfect setups. You should build a database of perfect setups. You should invest in yourselves.",
+    "Trading is so binary - you have weeks and months that are like watching paint dry and then you have days and weeks where you need two heads and six arms and five brains.",
+    "Always use market stops, otherwise you're gonna get into trouble.",
+    "After two and a half weeks of insanity and literally three to five really good opportunities every day, now is the time to wait for things to settle."
+  ],
+  "video_date": "2020-03-06",
+  "video_title": "Will $TVIX be my biggest trade ever",
+  "recap_num": 80
+}

@@ -1,0 +1,288 @@
+{
+  "video_id": 82,
+  "youtube_url": "https://www.youtube.com/watch?v=tJufYfo9eTg",
+  "topics": [
+    "TVIX third million dollar day",
+    "market regime analysis",
+    "bear market psychology",
+    "low volatility to high volatility cycles",
+    "mean reversion setups",
+    "long-term swing positions",
+    "market bottoming signals",
+    "breadth analysis"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "TVIX",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Three million dollar days total (one losing, two winning). Down 35% since yesterday. Sub-300. Made approximately $2M on TVIX over past 2 days, $1.3M on Thursday, lost $1M on Monday. Covered everything when it showed relative strength to SPY - character change. Best trading vehicle ever seen"
+    },
+    {
+      "ticker": "TLRY",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Still holding four-fifths of position, acting really well, target 6-7-8 bucks"
+    },
+    {
+      "ticker": "AYTU",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Lost $40K yesterday getting stopped out 3-4 times. Warrant sellers holding it down"
+    },
+    {
+      "ticker": "HTZ",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Lost $20K, looked like it was going to break down but reclaimed"
+    },
+    {
+      "ticker": "ZM",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Unfortunately gapping down. 152 area is key. Potential mean reversion short"
+    },
+    {
+      "ticker": "ROKU",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Mean reversion short watch, bounced 55% from lows"
+    },
+    {
+      "ticker": "SABR",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Bought on range break, tight range on 60-min chart. Most beaten down name, down 84%"
+    },
+    {
+      "ticker": "SOX",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Bought as long-term swing position. 7000 shares with $4 stop. Semiconductor ETF, wants to hold 3-6 months"
+    },
+    {
+      "ticker": "OIH",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Small long position for liquidity bounce"
+    },
+    {
+      "ticker": "AMD",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "One of his favorite stocks, very strong. 200-day bounce. Could argue it's having a breakout from a range. Two types of setups going forward: beaten down names and relative strength names like AMD"
+    },
+    {
+      "ticker": "CES",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Short, up many days in a row, 73% from lows. Looking for pullback to high 50s. Planet Fitness type mean reversion"
+    },
+    {
+      "ticker": "GSX",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Not going away, strongest stock in the market along with ZM"
+    },
+    {
+      "ticker": "TDOC",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "New highs, incredible stock"
+    },
+    {
+      "ticker": "BA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Beaten down, should not bail out cruise lines but Boeing is too important. Potential bounce play"
+    },
+    {
+      "ticker": "SPY",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Range-bound, could go either direction. 229-228 support levels. Bounced 9% from yesterday's lows"
+    },
+    {
+      "ticker": "JD",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Rising 200-day, China stock showing strength, could go to $100 this year"
+    },
+    {
+      "ticker": "SE",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Asian gaming/cloud stock, recapped rising 200-day, could go to $100+"
+    },
+    {
+      "ticker": "BEKE",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "China internet name, looks great"
+    },
+    {
+      "ticker": "BILI",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "China name, doesn't look as clean as others but watching"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Low volatility periods are followed by high volatility periods, which are followed by low volatility periods - this structural cycle has existed for 200 years",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a volatility product (TVIX) shows relative strength to the index instead of relative weakness, cover the short immediately - character change signals risk",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Markets don't bottom on good news, they bottom on bad news - bear markets bottom when there's still bad news",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "To confirm a market bottom, watch if breadth on subsequent lows is less bad than on initial lows - narrowing breadth on retests signals bottoming",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't buy into doomsday narratives - the economy was fine before COVID, and things already being priced in (jobs losses, healthcare disaster) are not surprises to the market",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Two types of setups will work in recovery: extremely beaten down names (BA, NCL) and relative strength leaders (AMD, GSX)",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The next 3-6 months will be a super great swing trading environment - similar to late December 2018",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When everything is highly correlated and moving in tandem, it's very hard to pick individual stocks - wait for correlations to decrease",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If markets bounce and you get a gap up the next day, stocks that bounced 50-100% in 3-5 days will create epic short opportunities",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Stick to strong sectors (software, semis, China internet) rather than dead sectors like marijuana",
+      "category": "screening",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "parabolic_short",
+      "description": "TVIX premium unwinding - leveraged volatility products are programmed to go toward zero. They build premium during fear spikes and it all unwinds when fear leaves",
+      "entry_criteria": "TVIX showing relative weakness to SPY. Markets don't even have to bounce much - as long as no more panic selling, premium unwinds. Add on range breaks to downside",
+      "exit_criteria": "Cover when TVIX starts showing relative strength instead of weakness (character change). Cover everything rather than risk giving back profits",
+      "keywords": [
+        "TVIX",
+        "premium unwinding",
+        "character change",
+        "relative strength shift"
+      ]
+    },
+    {
+      "setup_type": "other",
+      "description": "Long-term swing positions in beaten-down ETFs and sector leaders during crash for recovery bounce",
+      "entry_criteria": "Buy strong sectors (SOX, semiconductors) on range breaks with wide stops, plan to hold 3-6 months",
+      "exit_criteria": "Use $4 stop, hold for months, sell if opening range lows break",
+      "keywords": [
+        "swing trade",
+        "long-term",
+        "recovery",
+        "sector ETF"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "parabolic_short",
+      "metric": "daily_move_percent",
+      "threshold": "35%",
+      "operator": "min",
+      "direction": "minimum",
+      "notes": "TVIX down 35% from yesterday's close in a single day"
+    },
+    {
+      "setup_type": "other",
+      "metric": "daily_move_percent",
+      "threshold": "50-150%",
+      "operator": "range",
+      "direction": "minimum",
+      "notes": "Stocks bouncing 50-150% in 3-5 sessions create epic short setups when bounce fails"
+    },
+    {
+      "setup_type": "other",
+      "metric": "days_in_base",
+      "threshold": "3-5 days",
+      "operator": "range",
+      "direction": "minimum",
+      "notes": "Stocks up 3-5 days in a row that are his bread and butter short setups"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "TVIX",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Three million dollar days on TVIX in one week. Covered everything when TVIX showed relative strength instead of weakness (character change). Key: leveraged volatility products are programmed to go to zero - premium built for a month and then unwound rapidly. Don't fight character changes even when overall thesis is correct."
+    },
+    {
+      "ticker": "HTZ",
+      "setup_type": "other",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "Lost $20K - stock looked like it was breaking down but reclaimed. Put back on watch for tomorrow."
+    },
+    {
+      "ticker": "SOX",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "Building long-term swing position over several weeks, 7000 shares. Using $4 stop. Semiconductors identified as one of the strongest sectors for the recovery."
+    }
+  ],
+  "market_regime_notes": "COVID crash with massive bear market rally. SPY down 35% from highs, bounced 9% from Monday's lows. TVIX peaked at 1000, now sub-300 as premium unwinds. Markets showing character change - TVIX starting to show relative strength suggesting bounce may fail. Everything highly correlated making individual stock picking difficult. Two types of opportunities emerging: shorting overextended bounce stocks and building long-term positions in beaten-down leaders. MJ/marijuana sector identified as dead - oversupplied commodity with most companies heading for bankruptcy. China internet and software remain strongest sectors.",
+  "key_quotes": [
+    "Low volatility periods are followed by high volatility periods - it's been like this for 200 years and it's probably gonna be like this for the next 200 years",
+    "Markets don't bottom on good news, they bottom on bad news",
+    "The next three to six months are going to be a super super great swing trading environment",
+    "Don't buy into the doomsday people - the world has never ended and it's probably not gonna end this time either",
+    "It was like Tesla but on steroids",
+    "If I had just done every cover 15-20 minutes later I would have doubled my profits"
+  ],
+  "video_date": "2020-03-24",
+  "video_title": "$TVIX sub $300! f’king awesome",
+  "recap_num": 89
+}

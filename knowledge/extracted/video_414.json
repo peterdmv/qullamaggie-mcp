@@ -1,0 +1,234 @@
+{
+  "video_id": 414,
+  "video_date": "2021-10-27",
+  "video_title": "Earnings season is here! (opportunity!)",
+  "recap_num": 397,
+  "source": "fewmoredays.io",
+  "youtube_url": null,
+  "topics": [
+    "episodic_pivot",
+    "earnings_gap",
+    "adr_criteria",
+    "setup_quality_rating",
+    "swing_trading_vs_daytrading",
+    "stock_screening",
+    "clean_base_breakout",
+    "position_sizing"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "LCID",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "watching",
+      "notes": "Big breakout on weekly and monthly. Potentially powerful, had enormous run earlier in 2021. Someone in chat said it was their biggest trade ever. Target mentioned: 50. Setup just beginning."
+    },
+    {
+      "ticker": "IINN",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "loss",
+      "notes": "Hoped it would hit 20 but had no follow-through. Just because there's an EP doesn't mean it will have follow-through."
+    },
+    {
+      "ticker": "ENPH",
+      "direction": "long",
+      "setup_type": "earnings_gap",
+      "outcome": "win",
+      "notes": "Bought earnings EP at ORHs. Traded 400K shares in the first minute (~25% of avg daily volume in 1 minute). History of clean moves — traded a prior EP on 1/5/2019, went 150% in the next 3-4 months. This is a 'trading stock' with history of big explosive moves."
+    },
+    {
+      "ticker": "CCJ",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Reclaimed 10-day — extreme sign of strength, can't keep it down. Still building HLs with URA and URNM. Next leg higher expected to be beautiful."
+    },
+    {
+      "ticker": "MQ",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Not a traditional setup — crypto payments, Citron tweet, partnership with COIN and BKKT, breaking out of trendline. Went straight up."
+    },
+    {
+      "ticker": "PERI",
+      "direction": "long",
+      "setup_type": "earnings_gap",
+      "outcome": "unknown",
+      "notes": "Big volume out of the gate yday. Building HLs for a long time, had a range. First minute: ~70K shares (~15% of avg daily vol); first 2 mins: 200K shares (~20% of avg daily vol)."
+    },
+    {
+      "ticker": "SLAB",
+      "direction": "watching",
+      "setup_type": "earnings_gap",
+      "outcome": "watching",
+      "notes": "Definite EP on earnings. Already traded twice avg daily volume. Broke out of ~9-month base, building HLs, looks great on weekly and monthly. Technically 5-star. However, historically not a great trading stock — always mean reverts to 10/20-day. 'Boomer ADR.'"
+    },
+    {
+      "ticker": "AMBA",
+      "direction": "watching",
+      "setup_type": "earnings_gap",
+      "outcome": "watching",
+      "notes": "Last earnings season: broke a 4/5-month range with huge volume (~20x avg), was building HLs for 3/4 months before earnings, range breakout on 1/9/2021. Good follow-through. 5-star example."
+    },
+    {
+      "ticker": "DOCU",
+      "direction": "watching",
+      "setup_type": "earnings_gap",
+      "outcome": "watching",
+      "notes": "Good EP last earnings season but had too much overhead resistance, chart not clean. Passed on it but it worked. Lesson: prefer clean ranges."
+    },
+    {
+      "ticker": "SWBI",
+      "direction": "watching",
+      "setup_type": "earnings_gap",
+      "outcome": "win",
+      "notes": "Perfect EP example on 18/6/2021, look at the volume."
+    },
+    {
+      "ticker": "AEHR",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "win",
+      "notes": "When they received an order on 19/7/2021 — massive move. 5-star EP example."
+    },
+    {
+      "ticker": "TEAM",
+      "direction": "watching",
+      "setup_type": "earnings_gap",
+      "outcome": "win",
+      "notes": "Good EP on 30/7/2021 — clean range, broke out to new highs, multi-month consolidation, big volume. Was contemplating buying the flag breakout after. Low ADR but high-priced liquid stock."
+    },
+    {
+      "ticker": "BKKT",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Bought at 16, added at 37.40 premarket, hit 57. Critique: should have sold adds at ~57 (almost 50% in an hour or less). Finding support on 20-ema now."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "On earnings EPs, the first minute volume is a key signal — if a stock trades 25%+ of its avg daily volume in the first minute, that is a very strong EP signal.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Prefer EPs that break out of 3-6+ month consolidations on earnings — those have highest success rate vs continuation EPs from already-extended stocks.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For EP candidates: target stocks coming off multi-month consolidation where there is clean air above — no MAs overhead, gap over any resistance.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "ADR matters for screening: never be long a stock with ADR less than 5% if you have an account under $1M — it's a waste of time.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For very large accounts (position trading), stocks with 2.5% ADR are acceptable as they can still make big moves over many months.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Prefer stocks with a history of clean, big explosive moves ('trading stocks') over stocks that always mean-revert to 10/20-day — check the historical chart behavior.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Sell adds into extreme strength (50% in less than an hour) — do not hold adds through huge intraday spikes; sell those adds aggressively.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You need home runs — trail some position and let big winners run. Randomly selling into strength is a loser strategy for spectacular returns.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The hardest thing is focusing on the right stocks — weed out random setups by studying perfect setups from past decades.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Prefer clean ranges for EPs — avoid setups with too much overhead resistance (MAs above entry).",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Day trading crypto is a waste — these make enormous moves and daytrading them squanders the opportunity.",
+      "category": "psychology",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "earnings_gap",
+      "description": "Stock gaps up on earnings out of a 3-6+ month consolidation. Strong first-minute volume signal (10-25%+ of avg daily vol in first 1-2 minutes). Clean range with no overhead MAs. History of being a trading stock with explosive moves.",
+      "entry_criteria": "Buy at ORHs on the open. Confirm high first-minute volume. Prefer stocks with clean air above — no overhead resistance.",
+      "exit_criteria": "Sell adds into extreme intraday strength (50%+ in < 1 hour). Trail core position for full move. Stop below prior range support.",
+      "keywords": ["earnings", "gap_up", "volume", "3_6month_consolidation", "clean_range", "orhs", "first_minute_volume"]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "earnings_gap",
+      "metric": "first_minute_volume_percent_of_adv",
+      "threshold": "10-25%",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "general",
+      "metric": "adr_percent",
+      "threshold": "5",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "earnings_gap",
+      "metric": "consolidation_length_months",
+      "threshold": "3-6",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "ENPH",
+      "setup_type": "earnings_gap",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "This is a 'trading stock' with history of clean explosive moves. Traded prior EP on 1/5/2019, went 150% in 3-4 months. High first-minute volume confirms strong EP signal."
+    },
+    {
+      "ticker": "BKKT",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Should have sold adds when it was up ~50% in under an hour (~37.40 to 57). You must sell adds into huge intraday spikes even if you're trailing core."
+    },
+    {
+      "ticker": "IINN",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Just because there is an EP doesn't mean it will have follow-through. Not every gap up is worth trading — 99% of gap-ups are not worth it."
+    }
+  ],
+  "market_regime_notes": "Earnings season in late October 2021. Strong bull run environment. Uranium names (CCJ, URA, URNM) building HLs and reclaiming 10-day — sign of strength. Multiple EP opportunities active simultaneously. Sector momentum strong across clean energy, EV, crypto.",
+  "key_quotes": [
+    "Just bc there's an ep doesn't mean it will have follow through — it's not that easy.",
+    "ENPH has a history of clean moves — this is a trading stock.",
+    "ADR matters bc you wanna weed out the slower moving names — if you have less than $1M there's no reason to ever be long a stock with ADR less than 5%.",
+    "What is difficult is focusing on the right stocks — you need to get the randomness out.",
+    "You get the randomness out by studying perfect setups from the past decades.",
+    "You need those home runs — that's where you know, now and then you're gonna catch something that just keeps going and going.",
+    "Randomly selling into strength is not a good strategy, it's a loser strategy — you can make money off it but you're never gonna make spectacular returns.",
+    "How did I get my LCID target to 50? I put my thumb in my a**hole and then I put it in the air — Thumb Method."
+  ]
+}

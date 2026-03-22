@@ -1,0 +1,225 @@
+{
+  "video_id": 87,
+  "youtube_url": "https://www.youtube.com/watch?v=qbsODW_GIHg",
+  "topics": [
+    "bear_market_trading",
+    "short_selling",
+    "corona_stocks",
+    "60_minute_chart",
+    "opening_range_lows",
+    "tesla_loss",
+    "position_management",
+    "bear_flags"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "TSLA",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Got stopped out in after-hours on delivery numbers release. Went from up 200k to down 70k, a $270k swing. Got back in small pre-market, almost full size again at ~2700-2800 shares."
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Bought 30,000 shares at $31 on breakout of tight 60-minute range. Building higher lows over 3-4 sessions while market faded. Pretty decent position."
+    },
+    {
+      "ticker": "SPXL",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Still almost full size, sizing depends on how market closes"
+    },
+    {
+      "ticker": "UBER",
+      "direction": "short",
+      "setup_type": "bear_flag",
+      "outcome": "win",
+      "notes": "Covered some late day, still acting weak below declining 20-day"
+    },
+    {
+      "ticker": "PEN",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Covered some"
+    },
+    {
+      "ticker": "CACC",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Weak, been holding for a while"
+    },
+    {
+      "ticker": "APT",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Looking for tight range on 60-minute chart to buy. Had an entry today above opening range highs that was missed."
+    },
+    {
+      "ticker": "TVIX",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Below trendline, building lower highs in triangle pattern. Shorted opening range lows. Expects 50% move on breakout either direction."
+    },
+    {
+      "ticker": "AYTU",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Getting sold off again, warrant sellers every time it tries to go higher"
+    },
+    {
+      "ticker": "PDD",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "China name that looks good"
+    },
+    {
+      "ticker": "IPHI",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Semi stock almost at all-time highs, looks good"
+    },
+    {
+      "ticker": "VAX",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Flagging nicely, building higher lows for 3 weeks with a range. Not super liquid but stalking."
+    },
+    {
+      "ticker": "VBIV",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Company selling respiratory devices, flagging. Thin name, could go to $30 on breakout."
+    },
+    {
+      "ticker": "MGM",
+      "direction": "short",
+      "setup_type": "bear_flag",
+      "outcome": "stopped_out",
+      "notes": "Nice bear flag below $11.20, shorted opening range lows. Got stopped out of both halves."
+    },
+    {
+      "ticker": "GSX",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Dropped the ball - should have shorted opening range lows on Friday, perfect setup with lower highs and range break"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Always respect your stops - otherwise you won't last long",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On the 60-minute chart, look for tight ranges as entry signals - especially on larger and mega cap stocks",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When 90% short biased, it's a rare environment but sometimes appropriate in bear markets",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Depend on how a stock closes to decide whether to hold overnight - if it closes strong, size down or exit shorts",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Every rally will get sold into in a bear market - investor psychology will get much worse over the next few weeks",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Bear flags are abundant in bear markets - hundreds in liquid stocks, thousands including illiquid names",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Look for stocks building higher lows while the overall market fades - this shows relative strength for long entries",
+      "category": "entry",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "bear_flag",
+      "description": "Bear flag breakdown in individual stocks during bear market",
+      "entry_criteria": "Stock building bear flag pattern below key level (like $11.20 on MGM), short on opening range low break or range break to downside",
+      "exit_criteria": "Stop at highs of the day",
+      "keywords": [
+        "bear_flag",
+        "opening_range_lows",
+        "range_break",
+        "declining_20_day"
+      ]
+    },
+    {
+      "setup_type": "flag_pattern",
+      "description": "60-minute tight range breakout for long entries in relative strength stocks",
+      "entry_criteria": "Tight range on 60-minute chart with good risk, building higher lows while market fades, breakout of formation",
+      "exit_criteria": "Rising 10-day on daily chart",
+      "keywords": [
+        "60_minute",
+        "tight_range",
+        "higher_lows",
+        "relative_strength"
+      ]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "TSLA",
+      "setup_type": "other",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "After-hours news can cause $270k swings - went from up 200k to down 70k. Always respect stops. Got back in but shows the volatility risk."
+    },
+    {
+      "ticker": "MRNA",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Good 60-minute tight range entry at $31 with defined risk. Stock building higher lows while market faded - relative strength signal."
+    },
+    {
+      "ticker": "MGM",
+      "setup_type": "bear_flag",
+      "direction": "short",
+      "outcome": "stopped_out",
+      "lesson": "Even perfect bear flag setups can stop you out - the market can bounce and squeeze shorts"
+    },
+    {
+      "ticker": "GSX",
+      "setup_type": "other",
+      "direction": "short",
+      "outcome": "unknown",
+      "lesson": "Dropped the ball on perfect setup - should have shorted opening range lows when it had lower highs and range break"
+    }
+  ],
+  "market_regime_notes": "90% short biased which is rare. Bear market with hundreds of bear flag setups. Not seeing anything good on the long side except select corona-related stocks. Every rally getting sold into. Oil and gold leading sectors. Things gonna get much worse in terms of investor psychology over next few weeks.",
+  "key_quotes": [
+    "Always respect your stops - otherwise you won't last long.",
+    "I would say I'm 90% short biased right now which is rarely it happens but we are in that kind of an environment.",
+    "I think every rally will get sold into. I think things are really gonna get much worse.",
+    "Right now it's just not really many things I'm excited about. I really need to get excited about things to have conviction."
+  ],
+  "video_date": "2020-04-03",
+  "video_title": "I was shaken out of my $TSLA short near the top…",
+  "recap_num": 94
+}

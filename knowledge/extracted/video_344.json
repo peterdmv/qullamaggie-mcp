@@ -1,0 +1,115 @@
+{
+  "video_id": 344,
+  "youtube_url": "https://www.youtube.com/watch?v=pCFDWXHDHI4&t=4788s",
+  "topics": [
+    "live trading session",
+    "meme stocks AMC/BB",
+    "short squeeze dynamics",
+    "position sizing lessons",
+    "trading day one vs later days"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "BB",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Super strong, incredibly strong, holding overnight - 330K shares"
+    },
+    {
+      "ticker": "AMC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Very strong, holding overnight - 110K shares; weekly setup at 12 area was perfect entry"
+    },
+    {
+      "ticker": "BNTX",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Trimmed ads because had too many shares for liquidity"
+    },
+    {
+      "ticker": "HEQ",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Silver ETF, sizing down"
+    },
+    {
+      "ticker": "GOLD",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Needs pullback and consolidation"
+    },
+    {
+      "ticker": "SILVER",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Needs few months sideways to build proper setup"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Short sellers get run over on day 1 and day 2 of parabolic moves - then when the big one comes they're already chopped up over multiple days",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Focus on later days (not day 1 or many day 2s) of short squeeze - when it's perfect, that's when to act",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The stocks that are up the most are going to make the biggest moves - going long stocks already up is the play",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Missing an add at specific price costs opportunity: not adding 100K AMC at 40 cost 3M in missed profits",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When sizing position, be aware of actual share count vs expected - can easily have 3x more than thought",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "AMC weekly setup at 12 area was the entry - if you had that entry you nailed it",
+      "category": "entry",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "AMC",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Weekly setup at 12 area was perfect entry - nailed entry wise; missed add at 40 cost 3M in missed profits"
+    },
+    {
+      "ticker": "BB",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Perfect breakout at 13:30 - stocks that are up most make biggest moves; holding 330K overnight"
+    }
+  ],
+  "market_regime_notes": "Meme stock mania in full force. AMC and BB both making big moves. Short sellers getting destroyed repeatedly. Important lesson: the stocks up the most going to make the biggest moves - keep buying the leaders.",
+  "key_quotes": [
+    "I keep seeing these short sellers get run over by these things because they're too early",
+    "I ignore day ones and many day twos - I focus on the ones that are perfect",
+    "The stocks up the most are gonna make the biggest moves - I've seen it over and over and over again",
+    "That add I didn't make on AMC at 40 - that cost me 3 million in missed profits"
+  ],
+  "video_date": "2021-06-03",
+  "video_title": "Great content today – rants + how to trade momentum stocks intraday",
+  "recap_num": 355
+}

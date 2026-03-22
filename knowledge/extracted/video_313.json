@@ -1,0 +1,386 @@
+{
+  "video_id": 313,
+  "youtube_url": "https://www.youtube.com/watch?v=udNfV6Rt7Xc",
+  "topics": [
+    "live trading",
+    "crypto positions",
+    "solar sector setup",
+    "oliver kell interview comparison",
+    "struggling market conditions",
+    "swing trading philosophy",
+    "patience in trading",
+    "position management"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "GBTC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "gapped down below stop; painful; sized down to 40% remaining"
+    },
+    {
+      "ticker": "SOS",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "shorted it up; covered too early; now rallied into declining 20-day then rejected"
+    },
+    {
+      "ticker": "VIAC",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "watching; not super excited yet; set alerts"
+    },
+    {
+      "ticker": "DISCA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "watching; not super excited yet"
+    },
+    {
+      "ticker": "GRCG",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "growth generation; starting to set up; probably not ready; surfing rising 100-day"
+    },
+    {
+      "ticker": "SCCO",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "solar sector name; building higher lows on weekly"
+    },
+    {
+      "ticker": "ENPH",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "solar sector; building big flags on weekly; needs few more weeks"
+    },
+    {
+      "ticker": "RUN",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "solar sector setup; similar to SCCO/ENPH; needs more time"
+    },
+    {
+      "ticker": "SPWR",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "solar sector; setting up nicely"
+    },
+    {
+      "ticker": "UPST",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "trailing with 20-day; target 200+; have about half position remaining"
+    },
+    {
+      "ticker": "TSM",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "building lower highs below 50-day is concerning; sizing down if loses previous lows"
+    },
+    {
+      "ticker": "KWEB",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "rallied into declining 20-day and got rejected"
+    },
+    {
+      "ticker": "AIRBNB",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "starting to set up; recent IPO; reopening play; big flag"
+    },
+    {
+      "ticker": "KRE",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "banking ETF; big flag forming"
+    },
+    {
+      "ticker": "KBE",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "banking ETF; big flag forming"
+    },
+    {
+      "ticker": "FUTU",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "China brokerage; preferably few more days; strong bounce, setting up"
+    },
+    {
+      "ticker": "TIGR",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "China brokerage showing relative strength; building higher lows"
+    },
+    {
+      "ticker": "PDD",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "China stock showing relative strength"
+    },
+    {
+      "ticker": "BILI",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "China stock showing relative strength"
+    },
+    {
+      "ticker": "W",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "beautiful flag; building higher lows for a long time; could go to 500+ once it breaks"
+    },
+    {
+      "ticker": "FCX",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "stopped_out",
+      "notes": "got stopped out; now finding support on rising 50-day"
+    },
+    {
+      "ticker": "RIOT",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "still holding higher lows; showing relative strength among crypto names"
+    },
+    {
+      "ticker": "MSTR",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "not looking great"
+    },
+    {
+      "ticker": "PLL",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "lithium sector; surfing 50-day; looks better than LAC"
+    },
+    {
+      "ticker": "ROKU",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "bounced off rising 150-day nicely"
+    },
+    {
+      "ticker": "SQUARE",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "bounced off rising 150-day"
+    },
+    {
+      "ticker": "TWITTER",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "breakout the prior session; nice follow through"
+    },
+    {
+      "ticker": "SHOPIFY",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "looks great on weekly; building higher lows for 8 months"
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "bought in deep pullback setup; failed"
+    },
+    {
+      "ticker": "UTX",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "illiquid - went up 700% in 2 days; too illiquid to trade"
+    },
+    {
+      "ticker": "CCIV",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "lost all momentum; no setup"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "As a swing trader, most of your money will come from a few months per year - maybe 3-4 months per year. Rest of the time you'll just break even or if not careful, lose money",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When you're stopped out of something, it's best to look at relative strength - which crypto names are not going down?",
+      "category": "screening",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Commodity names are different from growth stocks - they tend to be choppy and are generally better bought near moving averages rather than on breakouts",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "To study setups: take screenshot of the trigger on breakout, then screenshot when the move is over - that's how you train your brain to see these patterns",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Some stocks are just not tradeable - identify quickly if a stock is worth trading based on previous moves",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Building higher lows is a bullish structure; the longer something goes sideways in a range building higher lows, the better the setup becomes",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For stocks with a strong catalyst, you can buy even if they only gap up 4-5% - it's all relative to the stock's ADR",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "There's nothing wrong with taking other people's methods, but give credit where credit is due",
+      "category": "psychology",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "For a small account with less than 5-6% ADR stocks, you have no business trading them",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When something fails to reclaim a key moving average (declining 20-day) and stays below the 50-day, it's a failed breakout signal",
+      "category": "exit",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "flag_pattern",
+      "description": "Solar sector stocks building big flags on weekly - went sideways 6-7 months building higher lows after big moves in 2019-2020",
+      "entry_criteria": "Wait for weekly flag to tighten up and break out; needs a few more weeks",
+      "exit_criteria": "Trail with moving averages",
+      "keywords": [
+        "solar sector",
+        "weekly flag",
+        "higher lows",
+        "6-7 months basing"
+      ]
+    },
+    {
+      "setup_type": "base_breakout",
+      "description": "Stocks surfing rising 100-day moving average building higher lows represent accumulation",
+      "entry_criteria": "Buy when breaks out of tight range above rising 100-day",
+      "exit_criteria": "Trail with 20-day",
+      "keywords": [
+        "surfing 100-day",
+        "higher lows",
+        "accumulation"
+      ]
+    },
+    {
+      "setup_type": "other",
+      "description": "Deep pullback setup - stocks that undercut 150-day, reclaim, build higher lows, then break out",
+      "entry_criteria": "Buy after reclaim of key moving average with follow-through",
+      "exit_criteria": "Trail with moving averages",
+      "keywords": [
+        "undercut",
+        "reclaim",
+        "150-day",
+        "higher lows"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "general",
+      "metric": "adr_percent",
+      "threshold": "5-6%",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "daily_move_percent",
+      "threshold": "10%",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "GBTC",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Gapped down below stop - sometimes you get stopped out even on good setups; crypto positions can gap significantly"
+    },
+    {
+      "ticker": "SOS",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Shorted it up but covered too early; rallied into declining 20-day and failed there - declining moving averages act as resistance"
+    },
+    {
+      "ticker": "NXST",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Five-star breakout - high tight flag breakout with beautiful setup; this is what you want to see"
+    },
+    {
+      "ticker": "TIGR",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "China stock showing relative strength vs sector - when sector is weak, look for those showing relative strength"
+    },
+    {
+      "ticker": "PLUG",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Deep pullback setup that failed - these types of deep setups are not my bread and butter"
+    }
+  ],
+  "market_regime_notes": "Market described as choppy and 'slim pickings.' Speculation money that came in November-February starting to leave. Most money will come from a few good months per year. Solar sector and banking ETFs setting up but need more time. China names showing some relative strength. Bitcoin building higher lows around 50k. Reopening trade dead or dying. Best time to go long is after multi-month corrections or when market takes out multi-month range to upside.",
+  "key_quotes": [
+    "As a swing trader most of your money will come from a few months per year maybe three four months per year that's where pretty much all your money will be",
+    "The longer something goes sideways in a range that's a good thing - they're just going shopping",
+    "I fed it to my brain - my brain is the most powerful neural network that I have access to",
+    "You have to be doing things differently if you want to keep your money - that's why it's so important to study the markets",
+    "Look at the big bull runs look at the big bear runs look at how they act you need to get perspective"
+  ],
+  "video_date": "2021-04-07",
+  "video_title": "Need lots of patience with current positions and letting new stuff set up",
+  "recap_num": 319
+}

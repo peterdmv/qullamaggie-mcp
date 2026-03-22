@@ -1,0 +1,214 @@
+{
+  "video_id": 390,
+  "video_date": "2021-07-09",
+  "video_title": "You need to want it. Most only think they want it",
+  "recap_num": 373,
+  "source": "fewmoredays.io",
+  "youtube_url": null,
+  "topics": [
+    "psychology",
+    "work_ethic",
+    "learning_process",
+    "flag_pattern",
+    "moving_average_support_resistance",
+    "short_selling",
+    "sell_rules",
+    "ipo_breakout",
+    "base_building"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "AMC",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Still short even though sized down into weakness; had ~30% fade from when it lost the flag; thinks another leg down to ~30; could bounce to 51/52 first"
+    },
+    {
+      "ticker": "HOWL",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "Potential mean reversion long on the 20-day — something you could trade absolutely"
+    },
+    {
+      "ticker": "TTD",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "watching",
+      "notes": "Looking good; clean move from the lows now flagging; had a great flag breakout on 2021-05-16 when 20-day caught up to price and it exploded"
+    },
+    {
+      "ticker": "NEGG",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "All out — holding too well (which was the reason to exit)"
+    },
+    {
+      "ticker": "LWLG",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "watching",
+      "notes": "Needs to go sideways a few more days (fmd); on the 60-min there are picture-perfect flags — textbook setups on fast-moving stocks"
+    },
+    {
+      "ticker": "ALF",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "watching",
+      "notes": "Needs more sideways time; if 20-day can catch up and ALF tightens up more, may be interested"
+    },
+    {
+      "ticker": "DOCN",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "watching",
+      "notes": "Interesting, decent setup; recent IPO, strong, breaking out; would have preferred a tighter flag but decent"
+    },
+    {
+      "ticker": "ALB",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Bought breakout on 2021-05-27; first breakout failed but held the 50-day and built another higher low; now drawing a straight line of institutional accumulation; higher lows all year — so ready"
+    },
+    {
+      "ticker": "NTLA",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Sold it pre-emptively before being stopped out due to market pullback fear; found support on the 10-day — should have waited; may re-buy; looks very explosive"
+    },
+    {
+      "ticker": "INMB",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Good setup on 2021-07-07; 20-day caught up to price and it went; tight day before was the signal; textbook"
+    },
+    {
+      "ticker": "MSTR",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "watching",
+      "notes": "Setting up nicely despite BTC weakness; surfing 20-day, very tight — could be a 4-star setup for Monday"
+    },
+    {
+      "ticker": "APPN",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "watching",
+      "notes": "Almost doubled off the lows; now pulled back surfing the 20-day getting tighter — good setup"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "On fast-moving stocks, look for flag setups on the 60-min chart — the same patterns that appear on the daily appear on the 60-min for faster stocks",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The best entry on a flag setup is when the 20-day moving average catches up to price and the stock explodes from there",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a breakout fails but the stock holds the 50-day and builds another higher low, this is institutional accumulation — the setup is even stronger the second time",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "A stock surfing the 20-day and getting increasingly tight with higher lows all year is a 4-star setup",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Do not sell a position early out of fear of a market pullback — wait for the stock to actually stop you out (e.g. at the 10-day)",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If you pre-emptively sell and the stock holds its moving average support, consider re-buying",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "A tight candle (tight range day) immediately before a breakout is a textbook entry signal",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If a stock is holding too well after a parabolic move (not fading as expected), that is a reason to exit the short",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If you want to be a successful trader you must go in depth — go through every single piece of content from successful traders, not just 5 minutes worth",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "There is no substitute for deep study of successful traders: their methods, setups, entries — you have to go in depth to develop real understanding",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "There is no such thing as talent — talent is developed through doing the work",
+      "category": "psychology",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "flag_pattern",
+      "description": "Stock makes a clean move from lows, pulls back surfing the 20-day, getting increasingly tighter with higher lows. The 20-day catching up to price is the trigger for the explosive move.",
+      "entry_criteria": "Enter when the 20-day catches up to price and the stock breaks out of the tight flag; the tight range day before the breakout is a key signal",
+      "exit_criteria": "Trail using the 10-day; do not pre-emptively sell unless the stock actually breaks the 10-day",
+      "keywords": ["20day_catchup", "tight_range_day", "higher_lows", "surfing_20day", "flag"]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "ALB",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "First breakout failed but held 50-day and built another HL — second setup is stronger; draw a straight line of HLs to see institutional accumulation"
+    },
+    {
+      "ticker": "INMB",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Textbook: 20-day caught up to price, tight range day before breakout, then it went — this is the pattern to look for"
+    },
+    {
+      "ticker": "NTLA",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Sold pre-emptively before being stopped out; stock found support on 10-day as expected — should have waited for the stop; now may re-buy"
+    },
+    {
+      "ticker": "TTD",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "20-day catching up to price led to explosive move on 2021-05-16 — the 20-day catchup is a reliable trigger"
+    }
+  ],
+  "market_regime_notes": "July 2021: Seeing some really pretty looking flags in large-cap stocks — a good sign. Fast-moving micro-caps like NEGG still active. AMC still on backside fading. Overall starting to see better setups emerge.",
+  "key_quotes": [
+    "Look at the 60min on this thing, how picture perfect, look how many flags it had, these are the types of setups we are looking for on the daily, but on the really fast moving stocks you gotta look for them on the 60min.",
+    "Look how nicely it found support on the 10day I should have just waited.",
+    "This is institutional accumulation, look at the hls all year.",
+    "If you want it enough, well, then you want it enough.",
+    "When I found Pradeep, like 2011/2012, he has a free blog I went through every single post, then I signed up to his paid site I went through every single post.",
+    "When I found Zanger I signed up to his paid site and went through every single newsletter, he has like 2x per week with setups, I went through every single newsletter since inception, like late 90s.",
+    "There is no substitute for going in depth, studying different traders and different methods, you have to go in depth, you can't just spend 5mins, that's how you learn.",
+    "There's no such thing as talent, talent is developed.",
+    "If you wanna be successful in this field you've gotta do what most people are not willing to do."
+  ]
+}

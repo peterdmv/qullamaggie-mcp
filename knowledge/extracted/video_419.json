@@ -1,0 +1,166 @@
+{
+  "video_id": 419,
+  "video_date": "2021-11-04",
+  "video_title": "Markets straight up",
+  "recap_num": 402,
+  "source": "fewmoredays.io",
+  "youtube_url": null,
+  "topics": [
+    "episodic_pivot",
+    "study_and_research",
+    "moving_average_selection",
+    "negative_ep",
+    "small_account_strategy",
+    "psychology",
+    "market_regime",
+    "ep_selection_criteria"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "FSLY",
+      "direction": "watching",
+      "setup_type": "earnings_gap",
+      "outcome": "watching",
+      "notes": "Can't even get above 200-day. Not a sign of strength — if strong/demand existed, it would have gapped up over 60, over 200-day, preferably over Jun2021 highs. Numbers also very weak. Not an EP."
+    },
+    {
+      "ticker": "SSYS",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "watching",
+      "notes": "Clean air, coming off a long sideways (10 years sideways), had a bit of a run up. Smallcap so recent run-up doesn't matter much. Watching."
+    },
+    {
+      "ticker": "IONQ",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "watching",
+      "notes": "Very explosive stock sometimes flags on the 60-min. Watching for setup."
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "If TSLA stays up (doesn't even have to go higher), LCID is gonna do something crazy. That's the interconnection — LCID is a TSLA proxy to some extent."
+    },
+    {
+      "ticker": "LCID",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "still_holding",
+      "notes": "Just gets that feeling it's going to do something crazy if TSLA stays up. QS reclaimed 200-day — that's big. Avg 26.53 on QS from 29/10/2021 — thought it was a laggard but worked out."
+    },
+    {
+      "ticker": "QS",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "win",
+      "notes": "Reclaimed 200-day — big signal. Entry avg 26.53 on 29/10/2021. Thought it was a laggard when bought. EV battery sector."
+    },
+    {
+      "ticker": "SITM",
+      "direction": "watching",
+      "setup_type": "earnings_gap",
+      "outcome": "win",
+      "notes": "04/08/2021 — perfect EP for small accounts. Gapped over any resistance, clean air above, no MAs above. Big numbers. Best type for small accounts: gap over all resistance into free air."
+    },
+    {
+      "ticker": "ALB",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "loss",
+      "notes": "Bought 9/7/2021, stopped out 19/7/2021. Rebought 18/10/2021, sold 27/10/2021 because low ADR — wanted to increase avg ADR of portfolio. Now straight up since. 'Sometimes it's just best to do nothing.' Also illustrates 65-ema support on daily vs 50-day shake."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "For a true EP, the stock must gap over any overhead resistance into clean air — if it can't get above the 200-day or prior highs with volume, it is NOT a quality EP.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For small accounts (under $1M): focus on EPs that gap over any resistance into free air with no MAs above — these give the cleanest moves.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Spend time studying a thousand EPs over the last 10 years to become a master of the setup — do not just rely on what others say, verify it yourself.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The 65-ema on the daily is useful because leading stocks sometimes shake below the 50-day, but find support at the 65-ema instead — it catches the shake.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Moving average selection does not matter that much — use one faster, one slower, one even slower. Don't overthink it. They are all approximately correct.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Sell a low-ADR position to rotate capital into faster-moving names — always put money where it has the most potential.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Negative EPs are not really a thing — stocks don't act the same on the downside, shorting is super hard, and even post-earnings shorts can snap back fast. There is a huge long bias.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Power laws dominate trading: very few active traders make really big money — the path there requires studying, not just trading.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When the market indices have run straight up for 10-12 years, expected forward returns get smaller — look at charts in historical context.",
+      "category": "market_regime",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Use the weekly and monthly charts more for cleaner setups — sometimes you don't see it on the daily but you see it on the weekly or monthly.",
+      "category": "entry",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "episodic_pivot",
+      "description": "Best EPs for small accounts gap over ALL resistance — no MAs above, just free air. Stock gaps out of a range with huge volume into clean air. Examples: SITM 4/8/2021.",
+      "entry_criteria": "Buy ORHs. Confirm there are no overhead MAs or resistance levels. Gap must clear all prior highs/resistance.",
+      "exit_criteria": "Trail using 10/20-day MA.",
+      "keywords": ["free_air", "clean_gap", "no_overhead_resistance", "orhs", "small_account"]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "ALB",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Sold because of low ADR to increase portfolio average ADR. The stock went straight up after selling. Two lessons: (1) sometimes it's just best to do nothing, (2) the 65-ema on daily catches shakeouts that the 50-day misses — ALB found support at 65-ema not 50-day."
+    },
+    {
+      "ticker": "SITM",
+      "setup_type": "earnings_gap",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Perfect EP for small accounts: big numbers, gap over any resistance, clean air above with no MAs. Focus on these when you have a small account — they give the cleanest most explosive moves."
+    }
+  ],
+  "market_regime_notes": "November 4, 2021. Markets straight up. QQQs and SPYs straight up, but do not need to go down — they can just go sideways and let MAs catch up. Runaway rally mode. COMPQ could potentially blow off to 20k. This straight-up action can't go on forever — expected forward returns shrinking. But in the moment, markets in a very strong regime.",
+  "key_quotes": [
+    "Everyone wants to trade these EPs but they haven't done the studies on it — that's the problem.",
+    "People have no idea what they're doing — they just wanna make trades, they don't spend time studying the markets.",
+    "For small accounts: SITM is the stocks you wanna focus on — the ones that gap over any resistance with just free air, no MAs above.",
+    "I haven't found negative EPs — it's not really a thing. Stocks don't act the same on the downside.",
+    "Shorting is such a hard game, super difficult.",
+    "I'm trying to use the weekly charts a little bit more — they're so much cleaner.",
+    "The 65-ema: a lot of times leading stocks usually obey the 50-day on the way up, but sometimes they have a shakeout below the 50-day — ALB is a good example — and look where it found support instead: the 65-ema.",
+    "Study a thousand EPs over the last 10 years and you will become a master of this setup.",
+    "Sometimes it's just best to do nothing."
+  ]
+}

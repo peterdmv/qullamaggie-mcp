@@ -1,0 +1,314 @@
+{
+  "video_id": 246,
+  "youtube_url": "https://www.youtube.com/watch?v=gP7vW-NTQBQ",
+  "topics": [
+    "crypto sector momentum",
+    "opening range high breakouts",
+    "sector rotation",
+    "trailing stops",
+    "short setup stalking",
+    "value sector rotation",
+    "bitcoin flag setups"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "DPW",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "stopped_out",
+      "notes": "military contract + crypto pump; average at opening range high; stop too tight; got stopped out in kitchen"
+    },
+    {
+      "ticker": "NXTD",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "bitcoin play; hot sector; if big volume comes in could double from here; opening range highs entry"
+    },
+    {
+      "ticker": "MSTR",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "MicroStrategy; regrets not buying when bounced off 20-day; now all crypto plays doing well"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "bitcoin trust; multiple entries over 3 months; trading around it; on way to 3 million dollar trade"
+    },
+    {
+      "ticker": "MARA",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "bitcoin related; strong; trailing with 10-day"
+    },
+    {
+      "ticker": "RIOT",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "bitcoin related; very strong"
+    },
+    {
+      "ticker": "QS",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "stopped_out",
+      "notes": "third size short; covered when couldn't get fills after market drop; this wants to go higher"
+    },
+    {
+      "ticker": "TTD",
+      "direction": "short",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "losing 20-day; if can't hold then goes to 50; took half size short"
+    },
+    {
+      "ticker": "TNA",
+      "direction": "short",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "3x Russell ETF; covered pre-market with tiny loss; Russell getting extended"
+    },
+    {
+      "ticker": "SOXL",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "triple semiconductor ETF; hope for blow-off move to 600; watching long and short"
+    },
+    {
+      "ticker": "SNAP",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "strong; fading a bit but watching"
+    },
+    {
+      "ticker": "CNK",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Cinemark; cinema; relentlessly building higher lows; could work"
+    },
+    {
+      "ticker": "SPFY",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Spotify; looks okay; ideally goes sideways a few more days"
+    },
+    {
+      "ticker": "JWM",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "J.Will department store; high tide flag; same sector as KSS"
+    },
+    {
+      "ticker": "KSS",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Kohl's department store; high tide flag; 60-minute very good setup"
+    },
+    {
+      "ticker": "SABER",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "broke out; established trend, orderly pullback, breakout of tight range; lazer-like setup"
+    },
+    {
+      "ticker": "SKLZ",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Skills; setting up again after sold at 20-day; very strong"
+    },
+    {
+      "ticker": "PLTR",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "still in small position from recent buy; building higher lows"
+    },
+    {
+      "ticker": "BTBT",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "bitcoin related; low volume yesterday so passed"
+    },
+    {
+      "ticker": "FCEL",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "fuel cell; still surfing the 20-day"
+    },
+    {
+      "ticker": "FUBO",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "could bounce like laser bounced off 20-day (60-75% bounce); needs to get to 20-day first"
+    },
+    {
+      "ticker": "ALC",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Alcoa; commodity name; all look same; bouncing off 50-day"
+    },
+    {
+      "ticker": "GRNQ",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Green Pro Capital crypto pump; bankrupt company but crypto related"
+    },
+    {
+      "ticker": "AMRK",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "A-Mark Precious Metals; broke out from flat base yesterday; had big run pulled back to 20, building flag; perfect setup"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Bitcoin and crypto setups work exactly like stock setups - same flag patterns, same supply and demand dynamics",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Trading stocks requires trader mentality - no conviction needed; just trade the setups without needing to hold through 80% drawdowns",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "After a big run, easy money is over; the market needs time to pull back or digest",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If you keep buying random breakouts in extended market you will get chopped up",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Department stores, cruise lines, airlines, commodity names setting up = value rotation signal",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When shorting momentum stocks, don't short small cap low-price stocks; short mid/large caps or ETFs for better risk/reward",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't short things that aren't parabolic or broken - only short on specific breakdown setups",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Opening range highs work in hot sector stocks - but only when overall momentum is right",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "After a shakeout where stock undercuts and reclaims rising support, that is very bullish - often better than original breakout",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When stock is at 10 EMA on 60-minute with no upticks in sight, be very cautious holding long",
+      "category": "exit",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "flag_pattern",
+      "description": "Department store/value rotation flags: stocks like KSS and JWM building high tight flags in beaten-down sectors; when value sectors are only ones with setups, that signals rotation",
+      "entry_criteria": "Stock breaks out of flag range on volume; after tight 2-3 day consolidation",
+      "exit_criteria": "Trail with 10-day MA",
+      "keywords": [
+        "high tight flag",
+        "department stores",
+        "value rotation",
+        "beaten down",
+        "flag"
+      ]
+    },
+    {
+      "setup_type": "base_breakout",
+      "description": "Crypto names (DPW, NXTD) coming off long bases with big volume surge; opening range highs as entry",
+      "entry_criteria": "Opening range high breakout with big volume; hot sector (crypto/bitcoin)",
+      "exit_criteria": "Stop at opening range lows of the day; trail with 10 EMA on 60-min",
+      "keywords": [
+        "opening range high",
+        "bitcoin",
+        "crypto",
+        "volume",
+        "hot sector"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "base_breakout",
+      "metric": "dollar_volume",
+      "threshold": "1M+ shares",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "general",
+      "metric": "adr_percent",
+      "threshold": "5+",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "DPW",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Was in kitchen, missed stop alert; stock ran without me; always be at desk near open; stop was too tight"
+    },
+    {
+      "ticker": "SABER",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Established trend, orderly pullback, tight range breakout - textbook setup in right sector"
+    },
+    {
+      "ticker": "FUBO",
+      "setup_type": "flag_pattern",
+      "direction": "watching",
+      "outcome": "unknown",
+      "lesson": "Similar to laser: went down 62%, expecting 60-75% bounce from 20-day; need patience for it to reach 20-day before buying"
+    }
+  ],
+  "market_regime_notes": "Post-Christmas December 2020. Market mixed - bitcoin/crypto names surging, growth/tech names stalling or pulling back, value/beaten-down names (department stores, airlines, oil, commodities) starting to set up. Clear sector rotation signal. Only short setups in overextended growth names. Very few quality long setups except in crypto and a few value plays. Be selective.",
+  "key_quotes": [
+    "These setups on crypto work exactly like stocks - exact same setups - just supply and demand",
+    "I'm a trader - I don't have the conviction to hodl, so I trade these things",
+    "After a big run, the easy money is over - we need time to pull back or digest",
+    "When department stores are the only stocks breaking out, I don't know - it's not a great sign",
+    "Don't short low-price small cap stocks - the risk/reward is horrible; short ETFs and mid/large caps",
+    "I like these crypto names - if big volume comes in any of these can double from here"
+  ],
+  "video_date": "2020-12-28",
+  "video_title": "BITCOOOIN",
+  "recap_num": 255
+}

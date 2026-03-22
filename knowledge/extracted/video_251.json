@@ -1,0 +1,385 @@
+{
+  "video_id": 251,
+  "youtube_url": "https://www.youtube.com/watch?v=yosACutKxAk",
+  "topics": [
+    "energy sector leadership",
+    "oil gas breakouts",
+    "cannabis sector rotation",
+    "growth stock weakness",
+    "short bias continuation",
+    "mean reversion setup criteria",
+    "sector rotation from growth to value/energy"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "FUBO",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "gapping up a lot; won't chase; only if pulls back out of gate and holds would maybe buy"
+    },
+    {
+      "ticker": "TTD",
+      "direction": "short",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "short for few weeks; building higher lows above 50; another leg lower potential"
+    },
+    {
+      "ticker": "KSS",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Kohl's; they failed the breaks - disappointing"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "bitcoin trust; holding; on way to becoming biggest trade ever"
+    },
+    {
+      "ticker": "RIOT",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "still holding; two-thirds of shares; up 400% from entry 6-7 weeks ago"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "still long; grinding up"
+    },
+    {
+      "ticker": "NOG",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Northern Oil and Gas; beautiful setup"
+    },
+    {
+      "ticker": "MRO",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Marathon Oil; beautiful setup"
+    },
+    {
+      "ticker": "XOP",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "oil gas ETF; beautiful setup; failed breakout made it even better"
+    },
+    {
+      "ticker": "GUSH",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "triple oil ETF; really good setup"
+    },
+    {
+      "ticker": "BINGO",
+      "direction": "long",
+      "setup_type": "parabolic_short",
+      "outcome": "stopped_out",
+      "notes": "gap down 27%; was hoping for push to 6.50 then fail; can't get edge on big gap downs"
+    },
+    {
+      "ticker": "BTBT",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "bitcoin mining; gapping down; had gapped up to 35+ would have been 5-star short setup"
+    },
+    {
+      "ticker": "QS",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "mean reversion long; if gaps down then opening range highs is entry; excited about this"
+    },
+    {
+      "ticker": "ARCG",
+      "direction": "short",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "ARK ETF; below 20-day; adding on opening range lows if breaks trend line"
+    },
+    {
+      "ticker": "NUGGET",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "triple gold miner; gapping up"
+    },
+    {
+      "ticker": "CHAIN",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "gold related; gapping up"
+    },
+    {
+      "ticker": "DISTILRY",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "cannabis; what a beast; sold some pre-market"
+    },
+    {
+      "ticker": "CGC",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "cannabis; big volume on sector news (Democrat senate win)"
+    },
+    {
+      "ticker": "APHA",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Aphria cannabis; strong"
+    },
+    {
+      "ticker": "TLRY",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Tilray; selling off while others going up"
+    },
+    {
+      "ticker": "JKS",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "stopped_out",
+      "notes": "JinkoSolar; interesting solar name; failed breakout - stopped out"
+    },
+    {
+      "ticker": "ACB",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "stopped_out",
+      "notes": "Aurora Cannabis; stopped out"
+    },
+    {
+      "ticker": "JWN",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Nordstrom; bought when went green on day; broke out; department store"
+    },
+    {
+      "ticker": "JWM",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "JWill; strongest of department stores"
+    },
+    {
+      "ticker": "MACY",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Macy's; also starting to shape up"
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "fuel cell; just keep surfing the 20-day"
+    },
+    {
+      "ticker": "BLDP",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "fuel cell; surfing 20-day"
+    },
+    {
+      "ticker": "SNAP",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "in a few days will be 5-star setup"
+    },
+    {
+      "ticker": "ROKU",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "if tightens up for a few more days = 5-star long setup; really strong"
+    },
+    {
+      "ticker": "DARS",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "good find; 5-star setup; textbook flag"
+    },
+    {
+      "ticker": "FUV",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "EV related; surfing 20-day building higher lows"
+    },
+    {
+      "ticker": "BNTX",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "BioNTech vaccine; starting to perk; pulled back to 150-day"
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Moderna; building higher lows above 50-day; potential bounce"
+    },
+    {
+      "ticker": "SEDG",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "win",
+      "notes": "SolarEdge; beautiful breakout missed; didn't have on watch list - getting sloppy"
+    },
+    {
+      "ticker": "NXPI",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "NXP Semiconductors; setup building"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Never chase a gap up on a parabolic stock - only buy if it pulls back out of gate and holds the pullback",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Gap downs on parabolic short candidates ruin the setup - can't get edge on big gap downs",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Democrat senate win = massive spending on solar and EV - market pricing in months in advance",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When only one sector (energy/oil) has good setups, that's generally not a great sign for broad market",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "RIOT up 400% in 6-7 weeks - patience in holding winning trades is the key difference maker",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "My biggest weakness: finding stocks perfectly but not holding long enough - work on patience",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When runaway gaps develop in a sector (cannabis on Democrat win), use opening range breakout for entry",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Short exposure: maintain shorts in weakening names while adding longs in new sector leaders",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Political catalyst (election results) can cause runaway gaps in specific sectors - be ready",
+      "category": "market_regime",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "other",
+      "description": "Mean reversion long after parabolic collapse: QS candidate - gaps down then opening range highs; needs VERY big prior move (50%+) for edge",
+      "entry_criteria": "Gap down on the day; then takes out opening range highs on volume",
+      "exit_criteria": "Trail with 10 EMA on 60-minute; use agreement-break as stop",
+      "keywords": [
+        "mean reversion",
+        "opening range highs",
+        "gap down",
+        "parabolic reversal"
+      ]
+    },
+    {
+      "setup_type": "base_breakout",
+      "description": "Cannabis sector breakout on Democrat Georgia senate win news; many names gapping huge; entering via opening range breakouts on pullback",
+      "entry_criteria": "Political catalyst confirms sector tailwind; then technical breakout from consolidation",
+      "exit_criteria": "Trail with 10-day for fast movers",
+      "keywords": [
+        "cannabis",
+        "political catalyst",
+        "runaway gap",
+        "sector breakout",
+        "opening range"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "other",
+      "metric": "daily_move_percent",
+      "threshold": "50",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "RIOT",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Up 400% from entry in 6-7 weeks; need patience to hold winners; work on patience - it's my biggest weakness"
+    },
+    {
+      "ticker": "BINGO",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "stopped_out",
+      "lesson": "Gap down 27% ruined the setup; can't get edge on big gap downs; need it to gap UP to high then fail for perfect short entry"
+    },
+    {
+      "ticker": "SEDG",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Beautiful breakout missed because not on watch list - getting sloppy; need comprehensive watch lists"
+    },
+    {
+      "ticker": "JWN",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Department store rotation play; bought when went green and broke out on Democrat election news"
+    }
+  ],
+  "market_regime_notes": "January 6, 2021 - Democrat wins Georgia senate runoffs = Blue Wave. Cannabis stocks surging on expected policy changes. Solar and EV expected to get tailwind from spending. Oil/gas (XOP, NOG, MRO, GUSH) still showing best technical setups. Bitcoin names strong (RIOT up 400%). Short exposure maintained on growth/tech (TTD, CRWD). Market increasingly complex with some sectors booming while others still weak.",
+  "key_quotes": [
+    "Never chase a gap up on these parabolic stocks - only if it pulls back out of gate and holds the pullback",
+    "RIOT is up 400% from where I bought it 6-7 weeks ago - and I still have two thirds of my shares",
+    "My biggest weakness: I'm so good at finding them but so bad at holding them - I've learned nothing",
+    "When democrats win Georgia, cannabis is gonna fly - market is always forward-looking",
+    "Gap down on BINGO ruined the setup - you can't get an edge on stocks with huge gap downs like that",
+    "There were so many things triggering today - I traded too many things but got stopped out of two"
+  ],
+  "video_date": "2021-01-05",
+  "video_title": "Let’s make this a triple digit year",
+  "recap_num": 260
+}

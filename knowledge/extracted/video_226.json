@@ -1,0 +1,284 @@
+{
+  "video_id": 226,
+  "youtube_url": "https://www.youtube.com/watch?v=6UxqgsEMquQ",
+  "topics": [
+    "missed EV short overnight",
+    "XPEV short",
+    "MSTR bitcoin",
+    "AMD breakout",
+    "market cycle discussion",
+    "position sizing rules",
+    "study methodology",
+    "parabolic short strategy"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "XPEV",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Still short; looking for re-entry if bounces; pre-market entries missed overnight gap down; 'missed 3 million dollar opportunity'"
+    },
+    {
+      "ticker": "NIO",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "stopped_out",
+      "notes": "Missed overnight gap down; covered on bounce; frustrated"
+    },
+    {
+      "ticker": "JUMIA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Covered perfectly when broke 30 range; happy about this one"
+    },
+    {
+      "ticker": "FSR",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Fiskar; bought 100000 shares on opening range highs; bull flag; grinding higher"
+    },
+    {
+      "ticker": "AMD",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Fading again; tried 3 times to break 87-88; sold on close when weak"
+    },
+    {
+      "ticker": "SQUARE",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Going straight up; strong"
+    },
+    {
+      "ticker": "KOOPA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Going straight up from breakout"
+    },
+    {
+      "ticker": "MELEE",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Going straight up"
+    },
+    {
+      "ticker": "MSTR",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Half cash into Bitcoin; if goes to 400-500 would be epic short setup"
+    },
+    {
+      "ticker": "SPWR",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Another stock shook out of at 18s; now at 23-24; missed"
+    },
+    {
+      "ticker": "PLTR",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Going straight up; watching for setup; still too early"
+    },
+    {
+      "ticker": "FASTLY",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Setting up nicely on weekly chart; 85 area; split-adjusted"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Going higher; sold some but regret selling; up 6% since sold"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Still holding; bitcoin on fire"
+    },
+    {
+      "ticker": "DOKU",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Slow mover; needs to break 226 range"
+    },
+    {
+      "ticker": "MRTX",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Getting really tight; nice flag"
+    },
+    {
+      "ticker": "LMND",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Lemonade; getting tight; thin"
+    },
+    {
+      "ticker": "SHOPIFY",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Trying to break out of range"
+    },
+    {
+      "ticker": "AMAZON",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Breaking out of 4-5 month consolidation; target 4000"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Position sizing: risk 0.2-0.5% of account on most trades; rarely more than 1%; position size usually 10-20% of account overnight",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "To scale into parabolic shorts is a bad idea - black swan can run over you; wait for confirmed setup",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Only play aces and kings when shorting - highest probability setups only",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "To study charts: go through every stock in US market on monthly timeframe; look at those that traded at least few billion dollars/month; study every big move",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Build pattern database by studying stocks that doubled or went up 300-500%+ in a year that were liquid; ignore illiquid",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The hard part of trading is managing trades and position sizing - learning setups is the easy part",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Use stop: if daily intraday move (opening range low to high) exceeds ADR, skip the trade - skews risk-reward; don't count the gap",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Never look at level 2 for momentum swing trading - complete waste of time",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Intraday vs swing: shorts are usually day trades due to buying power constraints; longs are held for weeks/months",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Momentum trading across market cycles: different leading sectors each cycle but if you focus on leading stocks of any sector you'll do well",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't use limit orders - use stop (buy/sell) orders; limit orders will disappoint you",
+      "category": "entry",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "base_breakout",
+      "description": "Study methodology: examine stocks from the 1920s through present that made big moves; same patterns repeat over 100 years",
+      "entry_criteria": "Look for multi-month flag on weekly/monthly chart; breaking out with above average volume",
+      "exit_criteria": "Trail with 10 and 20 day moving averages",
+      "keywords": [
+        "historical study",
+        "100 years",
+        "same patterns",
+        "weekly monthly chart"
+      ]
+    },
+    {
+      "setup_type": "parabolic_short",
+      "description": "Stock that has gone parabolic: wait for stock to go much higher (better setup), then short on confirmed weakness",
+      "entry_criteria": "Must be up hundreds of percent; waiting for vwap fail and lower highs; size only after confirmation",
+      "exit_criteria": "Cover on waterfall; target 10-20 day EMA",
+      "keywords": [
+        "parabolic",
+        "higher = better setup",
+        "wait for confirmation",
+        "vwap fail"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "position_sizing",
+      "metric": "dollar_volume",
+      "threshold": "0.2-0.5% account risk per trade; rarely exceed 1%; 10-20% account per position overnight",
+      "operator": "max",
+      "direction": "maximum"
+    },
+    {
+      "setup_type": "screening",
+      "metric": "dollar_volume",
+      "threshold": "few billion dollars/month minimum for pattern database study",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "SPWR",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Shook out at 18s thinking would break down; now at 23-24; another example of not following sell rules; should have held"
+    },
+    {
+      "ticker": "JUMIA",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Covered when broke 30 range; perfect cover; one that worked on crack day"
+    },
+    {
+      "ticker": "XPEV",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Missed overnight gap down by not holding; had perfect pre-market entries; covered intraday too aggressively; missed 3M potential"
+    }
+  ],
+  "market_regime_notes": "Post-EV crack day. Stocks bounced back overnight causing missed short opportunity. AMD still failing to break out after multiple attempts. Growth stocks (KOOPA, SQUARE, MELEE) working well. Crypto (GBTC, MARA, RIOT) on fire. MSTR becoming interesting as crypto proxy. Market cycle discussion: currently growth/tech era; next cycle may be commodities.",
+  "key_quotes": [
+    "Risk 0.2-0.5% on most trades; rarely more than 1%; position sizing 10-20% of account overnight",
+    "The hard part of trading is managing the trades, position sizing - learning setups is the easy part",
+    "To scale into parabolic moves you're gonna blow up - black swans will get you",
+    "Only play aces and kings when shorting",
+    "Don't use limit orders - they will disappoint you",
+    "Every day I talk about setups, position sizing, psychology, risk management, stop management - it's all here",
+    "The higher they go the better - I hope the EVs keep going higher to give an even better opportunity"
+  ],
+  "video_date": "2020-11-25",
+  "video_title": "Happy thanksgiving",
+  "recap_num": 236
+}

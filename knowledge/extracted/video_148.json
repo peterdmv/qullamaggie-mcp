@@ -1,0 +1,296 @@
+{
+  "video_id": 148,
+  "youtube_url": "https://www.youtube.com/watch?v=QBZO0UglZ8w",
+  "topics": [
+    "live trading session",
+    "position switch from short to long",
+    "sector rotation",
+    "shorting overextended COVID names",
+    "breakout buying",
+    "fat fingering",
+    "chasing the chase",
+    "range break buying vs dip buying",
+    "efficient market hypothesis criticism",
+    "importance of studying setups"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "APT",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Raised stop. Mask maker, thinks it could be a multibagger. Sector is hot. Blowout earnings."
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Switched from short 3900 shares to long 2300 shares in seconds. Went from $6M short to $4M long - biggest position switch ever. Followed the breakout candle. Up ~350k on the trade."
+    },
+    {
+      "ticker": "DDOG",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Bought yesterday, looking good. Found support on rising 20 EMA on 60-min chart."
+    },
+    {
+      "ticker": "TWTR",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Gapping up. Selling 10k shares (10% of position)."
+    },
+    {
+      "ticker": "LAC",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Bought 20k shares in smallest account. Seriously being pumped, could be a multibagger."
+    },
+    {
+      "ticker": "SPXL",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Bought yesterday, gapping up. Sold some."
+    },
+    {
+      "ticker": "JD",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Bought yesterday, sold some pre-market. Fading."
+    },
+    {
+      "ticker": "NVX",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Held small overnight. Covering aggressively on weakness."
+    },
+    {
+      "ticker": "HDPX",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Shorted on opening range lows. 67k shares. Made ~46k total after first loss."
+    },
+    {
+      "ticker": "IBIO",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Shorted 50k shares (quarter/third size). Covered on way down. Made ~44k."
+    },
+    {
+      "ticker": "BILI",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "43k shares. Looks great, took out highs of day."
+    },
+    {
+      "ticker": "CRSP",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Stopped out, 30k loss."
+    },
+    {
+      "ticker": "CODX",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Breaking out. Fat fingered 40k shares, wanted 30k. Scalped 12k extra shares for 1 penny profit. Coming out of huge range with higher lows for 4-5 months."
+    },
+    {
+      "ticker": "PE",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Champion stock. Broke out June 30th. Now up ~80% since breakout."
+    },
+    {
+      "ticker": "ROKU",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Working nicely. Good entry at opening range highs. Looks similar to SQ from 3-4 months ago."
+    },
+    {
+      "ticker": "BE",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Average at $9.65, up over 300k. One of biggest percentage winners."
+    },
+    {
+      "ticker": "BNTX",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Bought at 53-54 area breakout, got stopped out, rebought. Now up 70% since rebuy."
+    },
+    {
+      "ticker": "DKNG",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Broke out 3 days ago. Buying here is not good - entry was 3 days ago on range break."
+    },
+    {
+      "ticker": "OMI",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Mask maker going straight up. Big miss - no volume at open, then volume came in."
+    },
+    {
+      "ticker": "NCLH",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Weakest cruise line. Broke down on 60-min and daily. Worst balance sheet - most likely to go bankrupt first."
+    },
+    {
+      "ticker": "RIG",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Oil name. Made 145% move in 3 sessions in June. Could go to $3 if oil keeps going up. Pretty much bankrupt though."
+    },
+    {
+      "ticker": "SRNE",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Good setup with big volume day. Good news flow."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Range break buying and short selling range breaks works best because you have defined stops and let the stock tell you what it wants to do",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Buying dips is a much harder game because you're anticipating instead of reacting",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You need well-defined setups and conviction to be able to switch positions fast when the market speaks",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If you're asking if something is a buy, you probably should stop trading and spend a thousand hours studying setups first",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't buy a stock if it's up more than its ATR on the day (unless it gaps on earnings)",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Need to spend thousands of hours developing your own setups, confidence and conviction",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When holding into earnings, be at your computer when numbers are released and ready to sell if it gaps down in after-hours",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Chasing is bad, but chasing a chase is even worse",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Cover shorts in increments (5000 share chunks) as the stock drops",
+      "category": "exit",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "position_switch",
+      "description": "Switching from short to long on a liquid stock when it breaks out of a tight range",
+      "entry_criteria": "When stock shows big straight-up candle (sign of aggressive pop buying), reclaims VWAP, takes out highs. Have stop orders ready to switch.",
+      "exit_criteria": "Low of day for new long position",
+      "keywords": [
+        "position switch",
+        "tight range",
+        "breakout",
+        "aggressive buying",
+        "VWAP reclaim"
+      ]
+    },
+    {
+      "setup_type": "breakout",
+      "description": "Stock breaking out of multi-month base with higher lows",
+      "entry_criteria": "Buy on range break with volume. Stock should have been building higher lows for months.",
+      "exit_criteria": "Low of day",
+      "keywords": [
+        "range break",
+        "higher lows",
+        "multi-month base",
+        "volume"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "general",
+      "metric": "daily_move_percent",
+      "threshold": "ATR",
+      "operator": "max",
+      "direction": "maximum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "TSLA",
+      "setup_type": "position_switch",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "When market speaks (big breakout candle, reclaims VWAP), you must act fast. Went from $6M short to $4M long. Made ~350k in half a day. Need well-defined setups to execute this."
+    },
+    {
+      "ticker": "CODX",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "Fat fingered extra shares, scalped them for 1 penny. Chased the chase. Coming out of huge range with higher lows is a 5-star setup in hot sector."
+    },
+    {
+      "ticker": "HDPX",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Shorted opening range lows. Covered in increments as it went down. Made 46k. Wished he had more size."
+    },
+    {
+      "ticker": "PE",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Broke out June 30, had weakness next day which was scary, but stock went 80% higher. Patience with breakouts pays off."
+    }
+  ],
+  "market_regime_notes": "Getting rotation into oils, commodities, Latin American names, small caps, China stocks. Software names partly pulling back but still strong. Market not as aggressive as previous 4 months. Went from 10M short to 10M long - biggest portfolio shuffle ever. Covered TQQ and FNGU shorts for ~300k combined profit before market went higher.",
+  "key_quotes": [
+    "I find range break buying works best because then you have defined stops and you let the stock tell you what it wants to do.",
+    "If you're asking if something is a buy, you probably should stop trading and spend a thousand hours just studying setups.",
+    "You need well-defined setups. That's why it's so important to have conviction in your setups, otherwise you won't be able to do stuff. You're gonna freeze and you're gonna panic.",
+    "Don't buy a stock if it's up more than its ATR, unless it gaps up on earnings or something.",
+    "I don't want to be a filthy alert service. I want to teach you guys how to trade for real."
+  ],
+  "video_date": "2020-07-21",
+  "video_title": "Momentum leaders leading, laggards lagging",
+  "recap_num": 158
+}

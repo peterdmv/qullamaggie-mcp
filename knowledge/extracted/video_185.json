@@ -1,0 +1,324 @@
+{
+  "video_id": 185,
+  "youtube_url": "https://www.youtube.com/watch?v=bwR7HYxkEAo",
+  "topics": [
+    "live trading session",
+    "choppy market navigation",
+    "short setups",
+    "flag patterns",
+    "high tight flag",
+    "market regime",
+    "leading stocks",
+    "breakout review"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "CRWD",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "stopped out when it took out Friday lows, re-bought higher when it broke out taking out Friday highs"
+    },
+    {
+      "ticker": "MDB",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "bought coming out of nice flag on weekly chart"
+    },
+    {
+      "ticker": "ESTC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "re-bought after being stopped out previous week"
+    },
+    {
+      "ticker": "ZS",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "had been long for a while, bought on earnings"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "bought late day, Elon tweeted and gapped down; half to third size; used pre-market lows as final stop"
+    },
+    {
+      "ticker": "FSLY",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "bought half size as had to chase; nice pattern on weekly"
+    },
+    {
+      "ticker": "CALX",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "short on random stock showing high tight flag squeeze potential"
+    },
+    {
+      "ticker": "NIO",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "stopped out on undercut of 20 day; watching for potential setup in a few days"
+    },
+    {
+      "ticker": "PINS",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "tempted to add; building higher lows"
+    },
+    {
+      "ticker": "TWTR",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "on watch list; building higher lows"
+    },
+    {
+      "ticker": "OSTK",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "surfing 20 day, building higher lows; classic triangle pattern"
+    },
+    {
+      "ticker": "DKNG",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "draftkings, incredibly strong stock; new leader in gambling sector"
+    },
+    {
+      "ticker": "ROKU",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "painful miss; triggered opening range highs; mentioned bought 50k shares in imaginary account at 166.81"
+    },
+    {
+      "ticker": "TSM",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "building higher lows, getting tighter; 50 day caught up"
+    },
+    {
+      "ticker": "APPS",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "consolidating, building higher lows; could go to 40-50"
+    },
+    {
+      "ticker": "AMZN",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "setting up, getting tighter on weekly"
+    },
+    {
+      "ticker": "SPOT",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "bouncing off 100 day, trying to break little range"
+    },
+    {
+      "ticker": "ZM",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "watching as potential short in a couple days; straight line up"
+    },
+    {
+      "ticker": "PTON",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "straight up; potential epic short eventually; watching"
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "mentioned sector (fuel cell)"
+    },
+    {
+      "ticker": "SQ",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "very strong, choppy; needs 3-5 more days to tighten"
+    },
+    {
+      "ticker": "SHLL",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "building high tide flag; surfing 20 day"
+    },
+    {
+      "ticker": "PEN",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "setting up as casino stock"
+    },
+    {
+      "ticker": "LVGO",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "holding up really well; needs to tighten"
+    },
+    {
+      "ticker": "TRUP",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Trupanion surfing 20 day building higher lows"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "If a stock takes out your stop (e.g. Friday lows), get out and only re-buy if it starts breaking out again on its own merits",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Use pre-market lows as the final stop on a position",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Buy half or starter size when chasing a breakout (not ideal entry)",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If a setup already gapped up, it is too late to buy it the next day; focus on stocks that haven't moved yet",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "In a choppy market, take smaller size and pass on more setups rather than modifying sell rules",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Follow the 3-to-5-day rule: sell a third to half after 3-5 days, then move stop to break even",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Never put more than 20-25% of your account in any single stock or ETF overnight",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Generally keep overnight positions at 10-20% of account to manage overnight risk",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Triangles (higher lows + lower highs), flat tops, and channels are the main patterns to focus on in leading stocks",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "A good breakout should go straight up from entry and never make you second-guess it",
+      "category": "entry",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "The worst type of market is when there are good setups but they don't follow through; easiest markets are straight-up bull runs or free falls",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Stocks with heavily shorted floats can have big squeezes; be aware of short interest",
+      "category": "screening",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "high_tight_flag",
+      "description": "Stock with a high tide (tightly surfing a moving average) flag pattern; relentlessly building higher lows along a rising moving average with the range tightening. Very powerful setup.",
+      "entry_criteria": "Break above the tight range",
+      "exit_criteria": "3-5 day rule: sell third to half after 3-5 days, then use 10-day MA as trailing stop",
+      "keywords": [
+        "high tide flag",
+        "surfing 20 day",
+        "higher lows",
+        "tightness"
+      ]
+    },
+    {
+      "setup_type": "flag_pattern",
+      "description": "Classic triangle or channel with lower highs and higher lows; stock builds tightness after a big move. Study thousands of leading stocks to recognize pattern.",
+      "entry_criteria": "Buy at opening range highs when stock breaks out of the range",
+      "exit_criteria": "3-5 day rule then trailing 10-day MA",
+      "keywords": [
+        "triangle",
+        "channel",
+        "higher lows",
+        "tighter",
+        "breakout"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "general",
+      "metric": "dollar_volume",
+      "threshold": "10-15 million minimum daily dollar volume",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "general",
+      "metric": "adr_percent",
+      "threshold": "5%+",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "CRWD",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "stopped_out_then_re-entered",
+      "lesson": "When stopped out of a leading stock that immediately breaks out again, re-buy higher; relative strength is the signal"
+    },
+    {
+      "ticker": "ROKU",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "missed",
+      "lesson": "Great breakouts should be bought at opening range highs; if you miss them you miss the big move"
+    }
+  ],
+  "market_regime_notes": "Choppy, post-correction bounce market. Market bounced off lows before testing 100-day, which was seen as premature. Leading stocks breaking out but market struggling to follow through at declining moving averages. Hard penny market expected to continue possibly for months. Many strong stocks breaking out despite index weakness.",
+  "key_quotes": [
+    "You could clearly see which stocks are strong and which are not",
+    "If you didn't buy these things that went up yesterday it's too late to buy them today",
+    "The worst type of market to trade is when you get a lot of good setups but they don't follow through",
+    "The easiest type of market is a market that goes straight up",
+    "Classic triangle - the leading stocks move this way, very easy pattern",
+    "Triangles - you've studied thousands of leading stocks, this is how they move, very easy very easy pattern"
+  ],
+  "video_date": "2020-09-22",
+  "video_title": "Setups are here, but will the market help",
+  "recap_num": 195
+}

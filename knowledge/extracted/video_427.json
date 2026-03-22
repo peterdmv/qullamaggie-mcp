@@ -1,0 +1,171 @@
+{
+  "video_id": 427,
+  "video_date": "2021-11-16",
+  "video_title": "$LCID Lucid hit $50 finally",
+  "recap_num": 410,
+  "source": "fewmoredays.io",
+  "youtube_url": null,
+  "topics": [
+    "short_selling",
+    "parabolic_shorts",
+    "position_sizing_mistakes",
+    "stop_placement",
+    "ev_sector",
+    "crypto_stocks",
+    "moving_average_support"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "RIVN",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "loss",
+      "notes": "Shorted too early; stopped out twice with $1.3M total loss on two shorted attempts; up 77% in 4 sessions for a $100B+ market cap — parabolic move; sized too aggressively, stop too narrow, should have used HODs with smaller size; re-entered short at half size; now going down, expects 130s"
+    },
+    {
+      "ticker": "LCID",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Target of 50 hit; had a big long position from entry in the 30s/37.90s area"
+    },
+    {
+      "ticker": "GGPI",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "stopped_out",
+      "notes": "Added on enormous volume day; got stopped out before the close; building higher lows on 60-min which is good sign"
+    },
+    {
+      "ticker": "COIN",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Really strong, holding up really well; most other crypto names down"
+    },
+    {
+      "ticker": "QS",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Bouncing off 10-day for first test since breaking out of bottom base; watching"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Nice run; will sell if closes lower than current level"
+    },
+    {
+      "ticker": "MARA",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Cut through 10-day and 20-day and closed weak; had to sell into close; sold 34% off the highs; still a good overall gain of 55% from entry; sometimes they just won't bounce off the 20-day"
+    },
+    {
+      "ticker": "PROG",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Nice little flag setup going on"
+    },
+    {
+      "ticker": "RBLX",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Banned from discussing; disappointed with the name"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Shorting is much harder than going long; there are far more shakeouts and head fakes and the numbers work against you",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When shorting a parabolic, size in smaller and use HOD as your stop; avoid hyper-aggressive large size with tight stops — it works sometimes but often does not",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Wait for more of the chart to develop before shorting a parabolic move; being too early with aggressive size is the main mistake on parabolic shorts",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "A megacap stock up 77-80% in 4 sessions is a parabolic move and a potential short setup, even if day 2 of the move",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a stock cuts through both the 10-day and 20-day MA and closes weak, sell into the close — do not hold hoping for a bounce",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a stock has enormous volume and builds higher lows on the 60-minute chart, that is a sign of strength",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Always keep track of in-play stocks; RIVN from the entry in the 112s went up 42% — in-play stocks always come back into play",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If a stock gets stopped out of a short, reassess at half size and wait for a better setup rather than abandoning the trade idea entirely",
+      "category": "risk_management",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Accepting a loss on shorts when stopped out is part of the process; even a 34%-off-highs sale can still be a good overall gain if you managed the long side correctly",
+      "category": "psychology",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "parabolic_short",
+      "description": "Large-cap or mega-cap stock up 70-80%+ in 3-4 sessions — unprecedented move for that market cap — after which the move is exhausted and a short setup forms",
+      "entry_criteria": "Short after more of the chart has developed showing exhaustion; use HOD as stop; smaller size than you might think appropriate; do not short too early",
+      "exit_criteria": "Cover if it makes new HODs and shakes you out; re-enter at half size if setup still valid",
+      "keywords": ["parabolic", "megacap", "extended", "short", "hod_stop"]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "parabolic_short",
+      "metric": "price_move_in_sessions",
+      "threshold": "70-80% in 3-4 sessions for a $100B+ market cap stock",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "RIVN",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "Shorted too early with too much size and too narrow a stop; got stopped out twice for $1.3M loss; the correct approach was smaller size, HOD as stop, and waiting for more of the chart to develop"
+    },
+    {
+      "ticker": "MARA",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "When a stock cuts through both the 10-day and 20-day MA and closes weak, sell into the close; sold 34% off the highs but was still a 55% overall gain — proper exit execution even when not perfect"
+    }
+  ],
+  "market_regime_notes": "November 16 2021; LCID hit $50 target; EV sector parabolic; crypto names mostly weak except COIN; strong late-year bull environment",
+  "key_quotes": [
+    "I took a nice loss on it twice, should have just kept my long.",
+    "Shorting is just so much harder than going long, any r*tard can go long it's super simple, but shorting it's just so much harder, so many more shakeouts and headfakes and numbers work against you.",
+    "The problem is I sized in too early, I should have waited for more of the chart to develop, I was just very aggressive.",
+    "My stop was probably too narrow, I should have used hods, I should have been more patient with smaller size, instead I was hyper aggressive with large size, it works sometimes, sometimes it doesn't.",
+    "Always keep track of in-play names — this is why you always keep track of in-play stocks."
+  ]
+}

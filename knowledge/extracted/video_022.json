@@ -1,0 +1,229 @@
+{
+  "video_id": 22,
+  "youtube_url": "https://www.youtube.com/watch?v=Ax5a_ouJMKU",
+  "topics": [
+    "earnings season trading",
+    "PCG short trade",
+    "position management",
+    "thin stock liquidity concerns",
+    "PDT rule workarounds",
+    "growth stock screening",
+    "micro-cap opportunity",
+    "peloton and uber analysis"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "EVER",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "Looks good but too thin - some days trades less than 100K shares. Recent IPO building higher lows all year"
+    },
+    {
+      "ticker": "BABA",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Bought more, now 2700+ shares. Building higher lows for past month on 60-min chart. Heavy China exposure (~1/3 of account in JD and BABA)"
+    },
+    {
+      "ticker": "PCG",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "stopped_out",
+      "notes": "Up 130% in 6 sessions. Shorted 50,000 shares at 7.80 avg, risking $5K with stop at 7.89. Got stopped out when it reclaimed VWAP"
+    },
+    {
+      "ticker": "IQ",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "China stock having another agreement with US company"
+    },
+    {
+      "ticker": "SHAK",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Shake Shack - down 20% on day. Same store sales growth guided lower. Viable entry with lower-of-day stop on weekly. Breaking out of year-long range"
+    },
+    {
+      "ticker": "AMD",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Sick move from breakout couple weeks ago and from last earnings"
+    },
+    {
+      "ticker": "ISEE",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Could be short below $3.16 or long above $3.48. Ideally keeps going to $5+ for a better short setup later"
+    },
+    {
+      "ticker": "AHRX",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Stalking for short. Up 500% in 5 sessions. Volume big, already bigger than day before. Would love to see it go to $3+ before shorting"
+    },
+    {
+      "ticker": "APPS",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Long-term position, pulling back a little but growth is good"
+    },
+    {
+      "ticker": "RGYI",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Taking new highs since bought. Selling more gradually"
+    },
+    {
+      "ticker": "MNK",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Sold about a third below 3.15"
+    },
+    {
+      "ticker": "ENDP",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Fading, close below rising 20-day would trigger more selling"
+    },
+    {
+      "ticker": "DVB",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Thinner stock but looks great on weekly - coming out of 3-month range"
+    },
+    {
+      "ticker": "PTON",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Loss-making growth stock with increasing losses - not what you want to see. Lost 3x more than consensus. Revenue growth good but losses bad"
+    },
+    {
+      "ticker": "UBER",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Loss-making machine. Both UBER and LYFT can take a long time before they bottom - so much air in these stocks"
+    },
+    {
+      "ticker": "TLDM",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Flagging after year-long base after 2100% move in 2018-2019. Thinks if breaks higher goes up 50% very fast"
+    },
+    {
+      "ticker": "GSX",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "Ultra fast growing China education stock. 441% revenue growth. High multiple but insane growth. Very thin but almost $4B market cap"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Stocks trading less than 100,000 shares on some days are untradable for larger accounts - liquidity is critical",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When shorting a parabolic stock, risk small (10 cents) with hard stop. Use VWAP as key reference - if reclaims VWAP, get out",
+      "category": "risk_management",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Don't blindly trust market cap numbers on data providers - always double-check",
+      "category": "screening",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "For loss-making growth stocks: increasing losses is a red flag even with good revenue growth",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "PDT rule workaround: use offshore brokers (Sure Trader, Trade Zero - Bahamas-based) to day trade with under $25K",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Micro-cap stocks offer much more opportunity for tiny accounts - stocks that can double or triple easily with good earnings",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When you have too much exposure already, don't add more. Manage what you have",
+      "category": "risk_management",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "parabolic_short",
+      "description": "Stock up 130%+ in less than a week, extended from all moving averages",
+      "entry_criteria": "Short when building lower highs after parabolic move, use VWAP rejection as entry signal. Risk small with tight stop",
+      "exit_criteria": "Cover if reclaims VWAP. Target fade back to moving average support",
+      "keywords": [
+        "parabolic",
+        "lower highs",
+        "VWAP rejection",
+        "overextended",
+        "mean reversion"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "other",
+      "metric": "dollar_volume",
+      "threshold": "100000",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "PCG",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "stopped_out",
+      "lesson": "Shorted at 7.80, 50K shares, stop at 7.89. Up 130% in 6 days. Got stopped out when it reclaimed VWAP. Only risked $5K"
+    },
+    {
+      "ticker": "PTON",
+      "setup_type": "other",
+      "direction": "watching",
+      "outcome": "unknown",
+      "lesson": "Loss-making growth stock with increasing losses is a red flag - lost 3x more than consensus. Revenue growth alone not enough"
+    },
+    {
+      "ticker": "EVER",
+      "setup_type": "episodic_pivot",
+      "direction": "watching",
+      "outcome": "unknown",
+      "lesson": "Good setup but too thin to trade for larger accounts - some days under 100K shares volume"
+    }
+  ],
+  "market_regime_notes": "Middle of earnings season, very busy. Gas very strong, small caps strong, oil related strong. Gold is weak, backed into range. Software names down quite a bit. Brazilian stocks having haircuts pre-market on political news. Still bullish overall but stressed about being 20 minutes behind schedule.",
+  "key_quotes": [
+    "For me it's untradable - some days it trades less than 100,000 shares",
+    "Guys with tiny accounts - there's so much more opportunity in micro-caps than for me. Stocks that can double or triple with the earnings on the table",
+    "There's literally 500 stocks that are better trades than this one - you want to find the most explosive stocks",
+    "You want to find stocks that are expected to grow 20, 30, 50 percent - there's literally nothing there for me on a stock growing 3-5%"
+  ],
+  "video_date": "2019-11-05",
+  "video_title": "Earnings, SaaS weakness, China breakouts",
+  "recap_num": 22
+}

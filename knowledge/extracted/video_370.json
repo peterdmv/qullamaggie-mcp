@@ -1,0 +1,157 @@
+{
+  "video_id": 370,
+  "video_date": "2020-01-15",
+  "video_title": "Markets just keep grinding higher",
+  "recap_num": 49,
+  "source": "fewmoredays.io",
+  "youtube_url": null,
+  "topics": ["swing_trading", "short_selling", "market_overbought", "microcaps", "position_management", "higher_lows"],
+  "tickers_discussed": [
+    {
+      "ticker": "VSTM",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Flagging nicely, building HLs; about to break out; target mid 2s for next leg higher"
+    },
+    {
+      "ticker": "MNK",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "win",
+      "notes": "Got in previous day; looks really good on weekly with lots of room to run; sold a piece to lock in some profits"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "stopped_out",
+      "notes": "Short since previous day; 1900 shares; gapping down today; willing to add; thinks potentially $100 downside over next few weeks; added to 2800 shares; support area from prior day acted as resistance today; stopped out of adds"
+    },
+    {
+      "ticker": "BYND",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Still short 2400 shares; covered some premarket; target $100 to be all out; bounced perfectly off rising EMA; then showing weakness building LHs the past hour"
+    },
+    {
+      "ticker": "NIO",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "stopped_out",
+      "notes": "Bought some; looks like it wants to stop out; added if it took out ORHs; crazy volume on 60-min; stopped out; after stop-out it has been building HLs since opening dip, staying above vwap; bought 100k shares total with risk a little over 20k"
+    },
+    {
+      "ticker": "FCEL",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Not going away; tight flag surfing the range; coming out of the range; tempted to add more; looks so good"
+    },
+    {
+      "ticker": "GSX",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "watching",
+      "notes": "Will be a short candidate soon; up 72% from breakout two months ago going straight up; not this week but maybe next; needs to speed up and get more volume; one of many stocks that look like this"
+    },
+    {
+      "ticker": "CETX",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "Enormous volume; historically fades its gains every single time in past 5-6 occurrences; maybe today is different but pattern is clear"
+    },
+    {
+      "ticker": "TEVA",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Follow through from previous day; straight up; looks perfect on weekly: HLs bottomed, built a few months of HLs, popped about 70%, pulled back to rising 20-week, now having a second leg higher"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Every indicator of market overbought conditions — put/call ratios, percentage of stocks over 200-day — can all be at extremes and the market can still keep going higher; be very selective on longs in that environment, especially in microcap names",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "In an overbought market, microcap names are usually the ones that run last; when everyone has missed the rally they want to buy into pump stocks",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a prior support area gets violated and then the stock gaps up, the old support often acts as resistance on the next test",
+      "category": "entry",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Historical pattern recognition: a stock that has faded its gains 5-6 times in a row is likely to do so again; track recurring patterns in individual stocks",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "A stock building HLs after an opening dip while staying above vwap is showing buy-the-dip strength; this can be an entry signal even after being stopped out earlier",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On a potential short candidate like GSX: wait for it to speed up (acceleration in price) and get more volume before shorting; do not short just because it is extended",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Lock in partial profits (sell a piece) when a position is working; then let the rest run",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On weekly chart long setup: look for stock that bottomed, built HLs for several months, had first leg higher of ~70%, pulled back to rising 20-week MA, and is now having a second leg higher",
+      "category": "entry",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "second_leg_higher_weekly",
+      "description": "On the weekly chart: stock bottoms, builds HLs for several months, has a first leg higher (~70%), pulls back to the rising 20-week MA, then launches a second leg higher",
+      "entry_criteria": "Buy when the stock has pulled back to the rising 20-week MA and shows follow-through (second leg); the weekly chart confirmation is the trigger",
+      "exit_criteria": "Trail stops on weekly MAs; sell into strength on the second leg",
+      "keywords": ["weekly_chart", "second_leg", "20_week_ma", "higher_lows", "two_legs"]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "general",
+      "metric": "total_risk_dollars",
+      "threshold": "20000",
+      "operator": "max",
+      "direction": "maximum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "TEVA",
+      "setup_type": "second_leg_higher_weekly",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Perfect weekly setup: bottomed, built months of HLs, first leg of 70%, pulled back to rising 20-week, now on second leg higher; straight-up follow through"
+    },
+    {
+      "ticker": "NIO",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Initial stop-out on 100k shares; after stop-out it built HLs from the open staying above vwap — showing strength; re-entered and risked a little over 20k total"
+    }
+  ],
+  "market_regime_notes": "January 2020: markets just keep grinding higher despite every overbought indicator being at extremes (put/call ratios, percentage of stocks over 200-day). Must be very selective on longs. Microcaps typically run last in an extended bull market when latecomers want to buy anything they missed.",
+  "key_quotes": [
+    "Not a market to be aggressive on the long side rn — every indicator is over bought, put/call ratios, the amount of stocks over the 200-day etc — everything very overbought.",
+    "Certain stocks could work — have to be very selective though, especially microcap names — those are usually the ones that run last.",
+    "FCEL not going away — so tight flagging so nicely here.",
+    "TEVA follow through from yesterday straight up — looks how perfect it looks on the weekly."
+  ]
+}

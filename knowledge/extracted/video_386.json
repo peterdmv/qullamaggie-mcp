@@ -1,0 +1,174 @@
+{
+  "video_id": 386,
+  "video_date": "2021-05-21",
+  "video_title": "Semiconductors very strong",
+  "recap_num": 348,
+  "source": "fewmoredays.io",
+  "youtube_url": null,
+  "topics": [
+    "episodic_pivot",
+    "breakout",
+    "sector_strength",
+    "flag_pattern",
+    "ipo_breakout",
+    "patience",
+    "volume_analysis"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "SOXL",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Bought on encouraging signs; wished for better entry by identifying strength earlier"
+    },
+    {
+      "ticker": "IGV",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Bought with SOXL on encouraging signs; wished for better entry"
+    },
+    {
+      "ticker": "SM",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "watching",
+      "notes": "Fell back into range but still building higher lows; had a false breakout; getting tighter — constructive"
+    },
+    {
+      "ticker": "PANW",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "watching",
+      "notes": "Could be an EP — breaking a multi-month range, previously in uptrend; almost traded full avg daily volume in first 5-10 mins; expected ~3M volume total (same as previous big move day)"
+    },
+    {
+      "ticker": "ALB",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "Potential pocket pivot; building non-stop higher lows for 2-3 months — looks great"
+    },
+    {
+      "ticker": "DASH",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "watching",
+      "notes": "Decent flag after earnings; building higher lows getting tighter; overall chart looks bad but good since earnings"
+    },
+    {
+      "ticker": "ANVS",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "watching",
+      "notes": "Potential EP — phase 2 Alzheimer's game-changing news"
+    },
+    {
+      "ticker": "RBLX",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "watching",
+      "notes": "Classic IPO breakout; showing relative strength for several weeks; wished the range was tighter; missed it due to focus on ETFs"
+    },
+    {
+      "ticker": "IWM",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "watching",
+      "notes": "5-star setup on the weekly; not ready yet on the daily — needs a few more days sideways; looks like a rocket launch site"
+    },
+    {
+      "ticker": "GME",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "No edge currently — too random unless there is heavy volume and it breaks a key range; on the weekly it is flagging but needs heavy volume to matter"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Identify sector/market strength early to get better entries — waiting too long results in chasing",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "A false breakout that falls back into range while continuing to build higher lows is still a constructive setup",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For an EP, validate with volume: the stock should trade nearly a full day's average volume in the first 5-10 minutes",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Compare EP day volume to prior big move days on the same stock to assess conviction",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Swing trading requires patience — sometimes waiting weeks on end; if you lack patience, day trading may be more suitable",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Patience can be developed over time — it grows with confidence in the market",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Do not trade a stock that feels random (no edge) just because it is moving — wait for a clear setup with heavy volume",
+      "category": "entry",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "episodic_pivot",
+      "description": "Stock in previous uptrend that has consolidated in a multi-month range, now breaking out on a significant news catalyst with high volume",
+      "entry_criteria": "Enter when stock breaks multi-month range with near full-day average volume in the first 5-10 minutes",
+      "exit_criteria": "Not specified in this recap",
+      "keywords": ["multi_month_range", "uptrend_prior", "high_volume", "catalyst", "breakout"]
+    },
+    {
+      "setup_type": "ipo_breakout",
+      "description": "Recent IPO showing relative strength for several weeks and breaking out of its base",
+      "entry_criteria": "Enter on breakout from IPO base with relative strength already established",
+      "exit_criteria": "Not specified in this recap",
+      "keywords": ["ipo", "relative_strength", "base_breakout"]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "intraday_volume_in_first_5_10_min",
+      "threshold": "full average daily volume",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "PANW",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "Compare current EP day volume to the volume on the prior big move day to gauge conviction"
+    },
+    {
+      "ticker": "RBLX",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "Missed classic IPO breakout by being too focused on ETFs — important to scan individual setups too"
+    }
+  ],
+  "market_regime_notes": "May 2021: Semiconductors showing strength. Encouraging signs emerging after a choppy period. IWM described as a 5-star setup on the weekly — potential rocket launch site. Conditions slowly improving.",
+  "key_quotes": [
+    "IWM, this is a 5* setup on the weekly, not ready yet on the daily hopefully it goes sideways a few more days in this area, but man this thing looks great, rocket launch site.",
+    "Swing trading is harder in that way you've gotta have the ability to wait, sometimes weeks on end, and if you don't have that you should probably go for daytrading.",
+    "Patience is something that can definitely be developed, I wasn't patient either in the beginning but it's something I've gotten better at, as I've grown more confident in the markets.",
+    "I don't see any edge here — maybe if it has a gap up on news or something, heavy heavy volume comes in and it breaks this range maybe then but idk, rn too random."
+  ]
+}

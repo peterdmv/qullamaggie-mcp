@@ -1,0 +1,291 @@
+{
+  "video_id": 164,
+  "youtube_url": "https://www.youtube.com/watch?v=0uj98guIOpA",
+  "topics": [
+    "tesla long entry",
+    "position management",
+    "scanning setup walkthrough",
+    "ADR formula in TC2000",
+    "NVAX home run short trade",
+    "overstock short management",
+    "jesse livermore trading rules",
+    "market regime analysis",
+    "importance of studying past winners"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "TSLA",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Bought 1300 shares at low 1500s, third size. Wanted to buy more but couldn't get setup. Up ~25% on it."
+    },
+    {
+      "ticker": "NVAX",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Almost 700k-1M trade. Covered 2/3, kept 4500 shares. Went down 40%."
+    },
+    {
+      "ticker": "OSTK",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Short 29-35k shares. Added 6000 shares. Expecting pullback to 70-60 bucks."
+    },
+    {
+      "ticker": "FVRR",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Covered last 3000 shares as it bounced off 10 day."
+    },
+    {
+      "ticker": "PINS",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "20k shares left, very bullish price action - undercut 10 day then reclaimed. Could go to 50+."
+    },
+    {
+      "ticker": "TQQ",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Took 45k loss. Markets very strong."
+    },
+    {
+      "ticker": "AMZN",
+      "direction": "watching",
+      "setup_type": "high_tight_flag",
+      "outcome": "unknown",
+      "notes": "4 star setup developing. ADR only 3.1%. Could go to 4000 if breaks out."
+    },
+    {
+      "ticker": "WKHS",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Watching as potential short - similar to NKLA pattern. Made big move, going sideways a month, 10/20 MA turning lower."
+    },
+    {
+      "ticker": "SNAP",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Surfing below 50 day, building higher lows, getting tighter. Could be setup in few days."
+    },
+    {
+      "ticker": "W",
+      "direction": "long",
+      "setup_type": "high_tight_flag",
+      "outcome": "win",
+      "notes": "Still long quarter size 2500 shares from breakout. Up 1100% from March lows, relentless demand."
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Gapping up, may get rejected at 20 day. Building base around 50 day."
+    },
+    {
+      "ticker": "PRPL",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Had 5-star setup earlier. Needs more time to set up again."
+    },
+    {
+      "ticker": "TUP",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Clean mover, setting up. Could be good in couple days."
+    },
+    {
+      "ticker": "SCDG",
+      "direction": "watching",
+      "setup_type": "high_tight_flag",
+      "outcome": "unknown",
+      "notes": "Building potential high tight flag in solar sector."
+    },
+    {
+      "ticker": "PDD",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Setting up for next week."
+    },
+    {
+      "ticker": "PTON",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Needs to go sideways. Surfing 20 day."
+    },
+    {
+      "ticker": "CVNA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Could be setup next week. Can't get below 10 day."
+    },
+    {
+      "ticker": "TTD",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "stopped_out",
+      "notes": "Got stopped out when it closed below 20 day."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Use ADR (Average Daily Range) in your scans. Filter for at least 5-6% ADR for smaller accounts.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Dollar volume cutoff should be at least 5-10 million. Multiply your account size by 50 to get your volume cutoff.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You shouldn't get more than 50-60 results in any scan. If you do, increase dollar volume, ADR, or ranking criteria.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Run 3 scans: 1-month, 3-month, and 6-month top gainers, with ADR and dollar volume filters.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Every year there's incredible opportunities. As a short-term trader there's no excuse to make less than 100% per year.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When 10-day MA trends higher, 20-day trends higher, and 10 is above 20 - good conditions for swing trading. When reversed, don't trade breakouts.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Breakouts don't work when market is extended near highs for a while. Wait for pullback to rising support (20, 50, 100 day) for better follow-through.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Stop is at the low of the breakout day for longs. If breakout doesn't work, get stopped out - no second guessing.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Risk 0.2 to 0.5 percent of account on most trades. Rarely risk more than 1%. Smaller accounts should risk no more than 1.5-2% per trade.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Never put more than 20-25% of your money in any individual stock (not including margin).",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If you haven't made at least a few million trading stocks, you have no business trading options.",
+      "category": "risk_management",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "high_tight_flag",
+      "description": "A stock makes a big move, then consolidates tightly near highs with the 10/20 day MAs catching up to price.",
+      "entry_criteria": "Stock surfing 10 or 20 day MA, building higher lows, tight consolidation, range breakout",
+      "exit_criteria": "Low of breakout day as stop. Trail with 10 day MA.",
+      "keywords": [
+        "high tight flag",
+        "surfing",
+        "higher lows",
+        "tightness",
+        "moving averages catching up"
+      ]
+    },
+    {
+      "setup_type": "parabolic_short",
+      "description": "Short momentum stocks that have gone parabolic (up thousands of percent) once they show weakness.",
+      "entry_criteria": "Opening range lows breakdown, declining 10 EMA rejection, lower highs on 60-min chart",
+      "exit_criteria": "Cover into weakness, trail stops. Target is 50 day MA or further.",
+      "keywords": [
+        "parabolic",
+        "extended",
+        "declining 10 EMA",
+        "opening range lows"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "breakout",
+      "metric": "adr_percent",
+      "threshold": "5-6",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "breakout",
+      "metric": "dollar_volume",
+      "threshold": "10000000",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "scanning",
+      "metric": "daily_move_percent",
+      "threshold": "93",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "position_sizing",
+      "metric": "dollar_volume",
+      "threshold": "account_size_x_50",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "NVAX",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "One big home run short trade pays for many small losses. Almost 1M dollar trade. Covered 2/3 into weakness."
+    },
+    {
+      "ticker": "TSLA",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "Only got third size due to two weak days before announcement messing up the clean breakout. Shows how timing matters for size."
+    },
+    {
+      "ticker": "TTD",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Got stopped out when it closed below 20 day, then stock went straight up the next day. Following stop rules is essential even when frustrating."
+    }
+  ],
+  "market_regime_notes": "Choppy swing trading market. Markets extended near highs but breakouts lacking follow-through for past 2-3 weeks. Many good setups forming but need patience. Tesla stock split news driving action. Short trades (NVAX, OSTK) working much better than longs currently.",
+  "key_quotes": [
+    "Every year there's incredible opportunities to make money. As a short-term trader you really have no excuse to make less than 100% per year.",
+    "Risk 0.2 to 0.5 percent of my account on most trades. Rarely risk more than 1%.",
+    "Never put more than 20-25% of your money in any individual stock.",
+    "If you haven't made at least a few million trading stocks you have no business trading options.",
+    "When the 10-day and 20-day start sloping lower and the 10 day is below the 20 day, that's when you sit and wait."
+  ],
+  "video_date": "2020-08-13",
+  "video_title": "Good setups are coming back",
+  "recap_num": 174
+}

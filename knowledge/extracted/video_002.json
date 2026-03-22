@@ -1,0 +1,243 @@
+{
+  "video_id": 2,
+  "youtube_url": "https://www.youtube.com/watch?v=e49j7sjdMFE",
+  "topics": [
+    "live_trading_session",
+    "beaten_down_stocks",
+    "flag_breakouts",
+    "position_sizing",
+    "risk_reward_ratio",
+    "swing_vs_day_trading",
+    "earnings_gap_setups",
+    "dollar_volume_vs_share_volume",
+    "broker_recommendations",
+    "average_true_range_filter"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "MNK",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Bought 50K shares at $2.55, stop at $2.47. Opioid stock news. Got stopped out, lost $6K. Volume was low compared to previous rally."
+    },
+    {
+      "ticker": "MELI",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Bought 10K shares, stop at $551. Amazon of South America, dominant in its market. Risking $10K to potentially make $100K+ over months. Institutional quality name."
+    },
+    {
+      "ticker": "ENDP",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Opioid stock gapping up on same news as MNK. Performed better than MNK."
+    },
+    {
+      "ticker": "TEVA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Opioid stock up on same news basket."
+    },
+    {
+      "ticker": "ROKU",
+      "direction": "watching",
+      "setup_type": "earnings_gap",
+      "outcome": "unknown",
+      "notes": "One of the main growth stock leaders. Earnings gap setup in May was best example of his preferred setup type."
+    },
+    {
+      "ticker": "EMPH",
+      "direction": "long",
+      "setup_type": "earnings_gap",
+      "outcome": "still_holding",
+      "notes": "Held since April on earnings gap. Scaled out on the way up. Close to stop."
+    },
+    {
+      "ticker": "JCP",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Very beaten down stock, flagging with higher lows. Position sizing based on 1% of average daily volume."
+    },
+    {
+      "ticker": "TEN",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Beaten down auto parts stock. Cleaner chart pattern than similar stocks."
+    },
+    {
+      "ticker": "XRT",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Retail ETF looked like great breakout but failed. Example of breakouts not working in choppy markets."
+    },
+    {
+      "ticker": "SHOP",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Recent leader, growth stock. Pulling back finding support."
+    },
+    {
+      "ticker": "NUGT",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Triple gold ETF. Had great trades earlier in the year. ADR much higher than underlying gold."
+    },
+    {
+      "ticker": "USLV",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Silver triple ETF. Had a perfect high tight flag a few months ago that went up 40% in two weeks."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Position sizing: no more than 1% of the average daily volume so if you have to buy and sell the same day you're not more than 2% of daily volume",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't buy a stock that's already up more than its Average True Range from previous close",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Use dollar volume not share volume for liquidity filtering - share volume is irrelevant",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "In swing trading, aim for 5-10x potential reward over risk on every trade, accept ~30% win rate",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Day trading requires higher win rate (>50%) but lower risk/reward (2-3x); swing trading is opposite",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Flag breakouts are the setup that has made the most money throughout trading career",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The cleaner the chart pattern, the better - look for defined, clean moves vs choppy action",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If you have to trade one setup only, it would be stocks gapping up on surprisingly good earnings with high volume",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For earnings gap breakouts, look at 1-min and 5-min candles for entry. Buy on break of first candle, stop below the low of that candle.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "95% of trading is price action - fundamentals and news are 5% at most",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Adapt to what's working - if beaten down names are moving instead of growth leaders, trade what works",
+      "category": "market_regime",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Never short low float stocks on day one - usually short day two or three. Day one shorts work 4/5 times but the 5th time you get run over.",
+      "category": "entry",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "flag_pattern",
+      "description": "Beaten-down stocks that have made a big move off lows, then consolidate in a flag with higher lows. Works on all timeframes (intraday to daily to weekly).",
+      "entry_criteria": "Buy when stock breaks out of the flag range with above-average volume. Stop below the flag low.",
+      "exit_criteria": "Risk 5-10x reward. For swing trades, trail stops. Lock in partials at 2-3x risk for day trades.",
+      "keywords": [
+        "flag",
+        "higher_lows",
+        "consolidation",
+        "breakout",
+        "volume"
+      ]
+    },
+    {
+      "setup_type": "earnings_gap",
+      "description": "Stocks gapping up on surprisingly good earnings with high volume, breaking out of a long base.",
+      "entry_criteria": "Buy pre-market if liquid enough, or on break of 1-min/5-min opening candle. Stop below that candle's low.",
+      "exit_criteria": "Trail using moving averages. Scale out as it moves up.",
+      "keywords": [
+        "earnings",
+        "gap",
+        "volume",
+        "breakout",
+        "opening_range"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "general",
+      "metric": "dollar_volume",
+      "threshold": "15-20",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "general",
+      "metric": "adr_percent",
+      "threshold": "2.5",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "general",
+      "metric": "daily_move_percent",
+      "threshold": "ATR from previous close",
+      "operator": "max",
+      "direction": "maximum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "MNK",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Volume was not confirming the move compared to the previous rally. Didn't add because volume was low."
+    },
+    {
+      "ticker": "MELI",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "Risk $10K to potentially make $100K+. This is a dominant company (Amazon of South America) at support - combines fundamentals and technicals."
+    }
+  ],
+  "market_regime_notes": "Market has been choppy for past few months. Breakouts have not been working. Indices near all-time highs but stocks underneath are very weak. He had only about 20% exposure, mostly in beaten-down names rather than his usual growth stock leaders. Sectors rotating from high-flying growth to beaten down value.",
+  "key_quotes": [
+    "If I only had to trade one setup it would be stocks that gap up on surprisingly good earnings with high volume",
+    "Flag breakouts - that's the type of setup that's been working best for me, that's where I made most of my money in my trading career",
+    "The cleaner the chart, the better - you have to train your eyes. I've been doing this for eight years looking at maybe a thousand charts daily",
+    "95% is price action, everything else is irrelevant",
+    "Dollar volume is what you gotta look at - share volume is irrelevant",
+    "Trading is all about risk taking - if you don't put any real money on the table you won't make any real money"
+  ],
+  "video_date": "2019-10-01",
+  "video_title": "My FIRST trading stream",
+  "recap_num": 1
+}

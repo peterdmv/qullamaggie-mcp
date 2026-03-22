@@ -1,0 +1,140 @@
+{
+  "video_id": 408,
+  "video_date": "2021-10-19",
+  "video_title": "Easy money is back",
+  "recap_num": 391,
+  "source": "fewmoredays.io",
+  "youtube_url": null,
+  "topics": [
+    "biotech_gap_down_setup",
+    "biotech_data_calendar_risk",
+    "relative_weakness_in_BTC_miners",
+    "ADR_origin_story",
+    "mobile_trading",
+    "SNAP_wash_and_recovery"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "AVIR",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Nice 70% gap down; ORHs was entry for gap-down reversal; up 45% since ORHs; this setup works sometimes - most of the time they don't bounce"
+    },
+    {
+      "ticker": "NET",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "Not a parabolic but up many days in a row; potential mean reversion setup"
+    },
+    {
+      "ticker": "SI",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Finding support right on the rising 20-day; sign of strength"
+    },
+    {
+      "ticker": "MSTR",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "Down while BTC up; showing relative weakness vs BTC; if BTC starts downticking these will get crushed"
+    },
+    {
+      "ticker": "MARA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "Down while BTC up; lagging; considering exit if it keeps lagging"
+    },
+    {
+      "ticker": "HUT",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "BTC miner; lagging while BTC up; considering exit"
+    },
+    {
+      "ticker": "MNDY",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "watching",
+      "notes": "Recent IPO; looks great; very explosive; just doubled; surfing 50-day"
+    },
+    {
+      "ticker": "DIDI",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "watching",
+      "notes": "Recent IPO; been building HLS; slammed by China regulatory environment; but China waking up; DIDI may wake up too"
+    },
+    {
+      "ticker": "SNAP",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Big washout yesterday but good sign: big wick on the candle; flushed, built a HL, then closed inside the range; positive sign"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "For biotech stocks with binary data events: check sites that track when data is due to be released; never be long a small biotech during the month their data is expected",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When BTC miners (MSTR, MARA, HUT) show relative weakness vs BTC (miners down while BTC is up), consider selling; if BTC starts declining, these leveraged plays will get crushed",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "ADR (Average Daily Range) is used to scan for stocks that make big moves; stocks that make big moves will have high ADR by definition; use it as a filter to narrow thousands of stocks",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "A stock finding support right on the rising 20-day moving average is a sign of strength",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Do not get emotionally attached to one stock; there are thousands of stocks and getting attached to one has a big opportunity cost",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You can trade effectively from a mobile phone; most important action is at the open (first 30 minutes); trade the open from a computer then use phone for the rest of the day",
+      "category": "psychology",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "other",
+      "description": "Big gap down reversal: stock gaps down 50-70%, trades at ORLs, then reverses and trades through ORHs; entering at ORHs gives strong R/R on the rare occasions it works",
+      "entry_criteria": "Enter at ORHs after a very large gap down (50-70%); most of the time these do not work but occasionally they can rally 40-50%",
+      "exit_criteria": "Not specified; treat as short-term trade",
+      "keywords": ["gap down", "ORHs", "reversal", "biotech", "large gap"]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "AVIR",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "70% gap down; orhs was the entry; up 45% since. This gap-down reversal setup works only sometimes - most of the time they don't bounce. This was one of the few that did."
+    }
+  ],
+  "market_regime_notes": "Crypto and crypto-related names seeing some rotation - miners lagging while BTC rises, possibly due to BITO ETF launch attracting direct BTC buying. Recent IPOs (MNDY) looking excellent. Market still functioning well for swing traders. SNAP big washout with long wick is constructive sign.",
+  "key_quotes": [
+    "AVIR up 50% since the open, this is also a setup I used to play earlier days, sometimes these big gap downs they can rally, but most of the time they don't",
+    "There are sites that track when data is to be released on these small bios, so if there is data due to be released during October, you're not gonna be long during October or you're begging for it",
+    "ADR is something I learnt from a guy named Muddy back in 2011/2012, that I implemented into my own scans bc it resonated",
+    "Getting emotionally attached to one stock will come at a big opportunity cost",
+    "Most of the action is gonna be at the open anyways, you can just trade the open from your comp and be on your phone the rest of the day"
+  ]
+}

@@ -1,0 +1,303 @@
+{
+  "video_id": 210,
+  "youtube_url": "https://www.youtube.com/watch?v=1gmFq2IsTYY",
+  "topics": [
+    "market correction",
+    "short selling defense",
+    "market regime filter",
+    "position management",
+    "patience",
+    "sell rules",
+    "market bottom signals"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "LVGO",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Insane setup; building higher lows on weekly; big range; reports after close"
+    },
+    {
+      "ticker": "TDOC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Same as LVGO (T-Doc bought LiveOngo); reports after close; looks great"
+    },
+    {
+      "ticker": "CELH",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Celsius looks great; building higher lows; holding up during correction"
+    },
+    {
+      "ticker": "TTD",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Beautiful setup; reports next week; 5th Nov big earnings day"
+    },
+    {
+      "ticker": "SC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Took starter; got stopped out; couldn't resist despite poor market"
+    },
+    {
+      "ticker": "JD",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "stopped_out",
+      "notes": "Bought after previous 2 stopped-out attempts; got stopped out again; China names showing some weakness"
+    },
+    {
+      "ticker": "BILI",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "stopped_out",
+      "notes": "Bought; stopped out; showing weakness"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Short 23k shares from various entries; kept getting stopped out and re-entering; target 100-day or lower"
+    },
+    {
+      "ticker": "ZM",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Still short; building lower highs; used opening range lows as entry; entry ~510; target 50-day then 100-day"
+    },
+    {
+      "ticker": "PTON",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Short from ~127; approaching 20-day support; building higher lows recently"
+    },
+    {
+      "ticker": "AMZN",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Miss - should have shorted opening range lows when broke big range; 14% downside to 100-day"
+    },
+    {
+      "ticker": "NIO",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Had long; sold when everything else breaking down"
+    },
+    {
+      "ticker": "TWLO",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Still one of few holding up"
+    },
+    {
+      "ticker": "SNAP",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "still_holding",
+      "notes": "Mentioned as episodic pivot from prior week"
+    },
+    {
+      "ticker": "FSLR",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "win",
+      "notes": "Found support at 20-day; sign of strength; building higher lows"
+    },
+    {
+      "ticker": "CDNA",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "still_holding",
+      "notes": "Good earnings; opened flat then took out range - perfect entry; stop is entry day lows"
+    },
+    {
+      "ticker": "SQ",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Still holding at support"
+    },
+    {
+      "ticker": "SPWR",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Solar name building higher lows"
+    },
+    {
+      "ticker": "EMPH",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Solar name; reported; looking strong"
+    },
+    {
+      "ticker": "CGC",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Good setup; coming out of first base"
+    },
+    {
+      "ticker": "PLTR",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Recent IPO; strong"
+    },
+    {
+      "ticker": "SNOW",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Recent IPO; building higher lows"
+    },
+    {
+      "ticker": "TQQQ",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Considering short TQQQ if late-day breakdown"
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Fuel cell stock; building higher lows"
+    },
+    {
+      "ticker": "XPEV",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "win",
+      "notes": "Bought 50k shares at opening range highs; good China EV play"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Short entries: ZM at opening range lows when it broke a long-time trend line; TSLA at opening range lows when it broke big range; PTON at first signs of breaking long-term trend",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Never chase stocks that have already gone straight down without specific entry setups - all the entry points are gone",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Simple market filter: 10-day above 20-day both sloping higher = good; 10-day below 20-day = cautious; 10-day sloping down = more cautious; both down and 10 below 20 = no breakouts",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The mistake was trying to buy breakouts when both 10 and 20-day were crossed over and declining - should have followed own market filter",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On shorts, cover some into weakness as trailing stop; use 10-day MA or 10/20 EMA on 60-minute chart as trailing stop",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When stock loses 50-day firmly, sell it - LAC example",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Drawdowns come after big runs - if you doubled your account and then have 20% drawdown it's manageable",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Best markets to capitalize on are after 10-20% corrections, not after 6-month historic runs",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If you made 100%+ and then have 20% drawdown, it's not the end of the world - key is drawdowns after big runs",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Slow grinds lower are the worst type of correction; fast violent selloffs are easier to navigate and bounce from",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Pay attention to stocks that are breaking down on the daily - they often have much more downside to the 50 or 100-day",
+      "category": "entry",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Don't sell tqqq or similar if getting strong breakout from election catalyst - sometimes big catalysts start multi-month runs",
+      "category": "market_regime",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "parabolic_short",
+      "description": "Extended leader that breaks long-time trend lines or big intraday ranges",
+      "entry_criteria": "Opening range lows when stock breaks a long-held trend line or range; clean range break to downside",
+      "exit_criteria": "Use 10-day MA or 10/20 EMA on 60-minute chart; cover into weakness",
+      "keywords": [
+        "trend break",
+        "opening range lows",
+        "range breakdown",
+        "lower highs",
+        "declining MAs"
+      ]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "ZM",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Entry at opening range lows when it broke a long-time trend line. Average 510. Used 10-day MA on daily and 10/20 EMA on 60-minute as trailing stop."
+    },
+    {
+      "ticker": "TSLA",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Entry at 400-405 opening range lows when it broke big range while building lower highs. Multiple re-entries as stock was choppy. Nearing half-million profit at 100-day target."
+    },
+    {
+      "ticker": "AMZN",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "unknown",
+      "lesson": "Missed opening range lows short when it broke below big range - gapped down on good earnings. Such a clean range break on weekly chart. Would have been 7-14% move to 50/100-day."
+    }
+  ],
+  "market_regime_notes": "Heavy correction. Nasdaq down 8% from highs approaching 10% correction zone. All leading stocks breaking down. Shorting parabolics (TSLA, ZM, PTON) profitable. Buying any breakouts was a mistake despite some looking good. After this correction ends (could go to 150 or 200-day), expecting significant year-end rally. Good shakeout followed by rally would be ideal setup. Market filter: 10 and 20-day both crossed and declining = do not buy breakouts.",
+  "key_quotes": [
+    "The past few months from March to August was the easiest money in at least 20 years - we're just digesting that move now",
+    "The best time to buy stocks is after a 10-20% correction, not after a 6-month historic run",
+    "I want this to get worse so we can get great buying opportunities - 10% down would be great",
+    "The mental part of this game, the patience part, is the hardest - that's what separates successful traders",
+    "An easy market filter: if the 10-day is above the 20-day and both are sloping higher, that's a very good market. If the 10-day gets below the 20-day, be cautious. If both are sloping down and 10 is below 20, don't buy any breakouts",
+    "Slow grinds lower - I hate slow grinds lower; the best pullbacks are swift and violent"
+  ],
+  "video_date": "2020-10-30",
+  "video_title": "The last of the leaders breaking down now",
+  "recap_num": 220
+}

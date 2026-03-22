@@ -1,0 +1,224 @@
+{
+  "video_id": 55,
+  "youtube_url": "https://www.youtube.com/watch?v=NYt6LZjxuLI",
+  "topics": [
+    "Tesla short management",
+    "gap down trading frustration",
+    "60-minute chart support levels",
+    "swing trade conviction",
+    "fuel cell stocks",
+    "Ethereum trust trade",
+    "beyond meat flag pattern",
+    "position management across scenarios"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "TSLA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Short 4600 shares, held 3000 overnight plus added 800 pre-market. Target sub-600 for million dollar trade. Frustrated by gap downs instead of gap pops. Covered some on opening range highs, added back on fades. 60-minute chart white line support holding."
+    },
+    {
+      "ticker": "TWTR",
+      "direction": "watching",
+      "setup_type": "earnings_gap",
+      "outcome": "unknown",
+      "notes": "Up 9% premarket on earnings. Big miss on EPS, beat on revenue. Not impressed by numbers but acting positively. Every spike gets sold back down."
+    },
+    {
+      "ticker": "BYND",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Not going away, expects another 20-30% leg higher. On watchlist."
+    },
+    {
+      "ticker": "BLDP",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Building very powerful flag pattern with higher lows. If breaks 10.90, could go to 14-15 dollars. Thin stock."
+    },
+    {
+      "ticker": "DGAS",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Flagging nicely, looking for continuation to 400+."
+    },
+    {
+      "ticker": "ETCG",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Ethereum trust, new position. Last flag breakout tripled in 1.5 months. Expects potential double. Bought 2000 shares in smallest account with wide stop."
+    },
+    {
+      "ticker": "INO",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Had offering at $3.07 (30% below close), only down 4%. Building higher lows, could run above $4.50."
+    },
+    {
+      "ticker": "NIO",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Wants to go green, interesting action."
+    },
+    {
+      "ticker": "SPCE",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Bit intriguing. If breaks below 18, tempted to short."
+    },
+    {
+      "ticker": "SAVA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Not going away, looks like wants to go to low-mid teens."
+    },
+    {
+      "ticker": "IQ",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Really strong, triggering again on weekly. Previously had 50% move in 3-4 weeks. Fuel cell related sector."
+    },
+    {
+      "ticker": "BABA",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Super strong, long-term holding."
+    },
+    {
+      "ticker": "AVLR",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Reports earnings in a month, looks great."
+    },
+    {
+      "ticker": "SC",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Looks great, grinding higher."
+    },
+    {
+      "ticker": "AXSM",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "New highs."
+    },
+    {
+      "ticker": "VVPR",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Violated first stop level slightly, trading off weekly chart."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "On gap down shorts, cover pre-market positions if stock takes out highs of the day, accepting small profit on pre-market and small loss on opening range lows entries",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Be prepared for every scenario - stock could easily bounce to resistance or continue fading. Very important to be ready for different potential scenarios.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't take a lot of small losses on adds when you believe in a larger move - keep a clear head and hold core position for the big target",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "To make big money you gotta have some conviction - willing to hold swing short for months if necessary",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On very thin stocks, use a pretty wide stop since position size is limited anyway",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Gap down days on shorts are frustrating - gap up then continuation down is the ideal pattern for short trades",
+      "category": "entry",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "flag_continuation_long",
+      "description": "Stock builds flag pattern with higher lows after initial run, then breaks out for continuation move",
+      "entry_criteria": "Higher lows forming over days/weeks, breakout above flag resistance with volume",
+      "exit_criteria": "Trail stop using daily moving averages",
+      "keywords": [
+        "flag",
+        "higher_lows",
+        "continuation",
+        "breakout"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "parabolic_short",
+      "metric": "daily_move_percent",
+      "threshold": "28",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "flag_pattern",
+      "metric": "daily_move_percent",
+      "threshold": "200",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "TSLA",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "still_holding",
+      "lesson": "Gap downs are frustrating for shorts - gap pop then continuation lower is preferred. Was up biggest day ever on yesterday's trade (1.5-2x previous best day). Target sub-600 for million dollar trade but accepting stock may not get there."
+    },
+    {
+      "ticker": "ETCG",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "Last flag breakout on ETCG tripled in ~2 months. Taking speculative position with wide stop due to thin volume, targeting potential double."
+    },
+    {
+      "ticker": "IQ",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "Previously traded this for 50% gain in 3-4 weeks. Now triggering again on the weekly chart in same sector."
+    }
+  ],
+  "market_regime_notes": "Strong bull market but many growth stocks selling off after big runs from last earnings season (up 30-68% in months). Tesla down ~28% from top but still above Monday lows. Fuel cell and crypto names showing strength. Coronavirus plays starting to appear (APT). Opening range lows day-trading setups working well on extended stocks.",
+  "key_quotes": [
+    "To make big money you gotta have some conviction",
+    "I still need this thing to go down to sub 600 to make a million so I'm spoiled",
+    "Super important very very important to be ready for these different potential scenarios",
+    "I had my best day also yesterday - it was probably 1.5 maybe even two times my best day",
+    "You don't get these kinds of opportunities often especially not on a super liquid stock like that"
+  ],
+  "video_date": "2020-02-06",
+  "video_title": "$TSLA bounce day",
+  "recap_num": 62
+}

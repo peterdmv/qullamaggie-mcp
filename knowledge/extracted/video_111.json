@@ -1,0 +1,290 @@
+{
+  "video_id": 111,
+  "youtube_url": "https://www.youtube.com/watch?v=7tIk1NhphuQ",
+  "topics": [
+    "bear flag shorts",
+    "position management",
+    "short selling",
+    "vaccine stocks",
+    "pump stocks",
+    "level 2 order book",
+    "big shift in exposure",
+    "relative strength",
+    "loss management"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "NVAX",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Took $48k loss on short, super strong, couldn't break down"
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Got stopped out at $66, took losses, super strong wants to go higher"
+    },
+    {
+      "ticker": "VTIQ",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Took $115k loss shorting it, sold long at 21 and it doubled to 40+, worst sell decision"
+    },
+    {
+      "ticker": "W",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Took $26k loss on short, incredibly strong, barely pulls back"
+    },
+    {
+      "ticker": "FAS",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Triple financials ETF, financials broke down, covering near open"
+    },
+    {
+      "ticker": "CREX",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Had contract news but price action not good"
+    },
+    {
+      "ticker": "FCEL",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Trailing stop"
+    },
+    {
+      "ticker": "RCL",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Had offering, gapping up slightly but below stop"
+    },
+    {
+      "ticker": "TDOC",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Sold half late day Friday, still holding rest"
+    },
+    {
+      "ticker": "AAL",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Covered into weakness, bear flags breaking lower"
+    },
+    {
+      "ticker": "BA",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Bear flag breaking lower"
+    },
+    {
+      "ticker": "MARK",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "130k shares, using rising 10-day as stop, building higher lows on 60-min"
+    },
+    {
+      "ticker": "CODX",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Sold at 16.50, went to 26+, left major money on table"
+    },
+    {
+      "ticker": "AYTU",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Bought 100k shares breaking range on 60-min, risking 10 cents"
+    },
+    {
+      "ticker": "PSTD",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Copy pump with nice looking chart, higher lows for over a month"
+    },
+    {
+      "ticker": "PDD",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Hitting new highs, very strong"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Looks interesting, could double if goes sideways a few days"
+    },
+    {
+      "ticker": "IBIO",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Bought 150k shares, laggard in COVID sector, added more at highs of day"
+    },
+    {
+      "ticker": "NCLH",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Down almost 20% in 2 hours"
+    },
+    {
+      "ticker": "OKTA",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "New highs, software leader"
+    },
+    {
+      "ticker": "NET",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Cloud name, very strong"
+    },
+    {
+      "ticker": "DDOG",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "If builds base over next few weeks could go to 150"
+    },
+    {
+      "ticker": "PTON",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Almost at new highs, incredibly strong"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Don't look at Level 2 or time and sales on stocks you normally trade - it's all algos trading back and forth, no edge there. Only useful for micro cap trading where there's a big actor pushing price.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Only briefly look at Level 2 to see the spread when about to enter or exit a trade",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The greatest thing with a pullback is you get to play the weak stocks going down AND see relative strength in strong stocks",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Shift exposure based on what's working - went from 130-140% net long to 30-40% net long in a few hours when bear flags started breaking",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If stocks you short keep going higher, the setups will be even better for shorting later - not a bad thing",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Pay attention to bear flag breakdowns as signals - when all stalked bear flags break at once, it's a significant market shift",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Trading requires a special type of mentality - constant mind fucks can really get to you, its 2% skill 98% mental",
+      "category": "psychology",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "other",
+      "description": "Bear flag short on 60-minute chart for airlines, cruise lines, financials",
+      "entry_criteria": "Stock in downtrend builds bear flag, breaks below support on 60-min chart, enter opening range lows or breakdown",
+      "exit_criteria": "Cover into weakness, trail stop",
+      "keywords": [
+        "bear flag",
+        "opening range lows",
+        "breakdown",
+        "60 minute"
+      ]
+    },
+    {
+      "setup_type": "flag_pattern",
+      "description": "Vaccine stock bull flag for potential explosive move",
+      "entry_criteria": "MRNA/NVAX going sideways building higher lows, wait for breakout over range resistance",
+      "exit_criteria": "If goes to 80-90 (MRNA) would be million dollar setup on short side",
+      "keywords": [
+        "vaccine",
+        "higher lows",
+        "bull flag",
+        "sideways"
+      ]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "VTIQ",
+      "setup_type": "other",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "Sold long position at $21, then shorted it, took $115k loss. Left $150k+ on table by selling long too early. The stock doubled in 4 sessions. Sometimes the best trade is not selling."
+    },
+    {
+      "ticker": "NVAX",
+      "setup_type": "other",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "Took $48k loss shorting vaccine name that refused to break down. When blue chip leaders in a sector hold up, the laggards can explode."
+    },
+    {
+      "ticker": "MRNA",
+      "setup_type": "other",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "Lost money on short, super strong stock. If these vaccine names keep going higher, they will eventually be million-dollar short setups."
+    },
+    {
+      "ticker": "W",
+      "setup_type": "other",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "Took $26k loss, incredibly strong stock that doesn't even pull back two days in a row. Keep underestimating strength in a bull market."
+    },
+    {
+      "ticker": "CODX",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Sold at 16.50, stock went to 26+. Along with VTIQ, left half a million on table. Sometimes the best trade is not selling something you own."
+    }
+  ],
+  "market_regime_notes": "Big shift happening - got rid of a third of long exposure and added heavy short exposure in one day. Went from 130-140% net long to 30-40% net long. Bear flag stocks in airlines, cruise lines, financials all breaking lower simultaneously - 35 alerts triggered at once. Software/cloud names still incredibly strong showing relative strength. SPY bouncing off rising 20-day which is a sign of strength. Two-speed market with growth leaders up and bear flag names breaking down.",
+  "key_quotes": [
+    "I could have made half a million but just sitting and doing nothing. Sometimes the best trade is not selling something you own.",
+    "Trading is 2% skill 98% mental. You really need to be a special type of person to make it in trading.",
+    "The greatest thing with a pullback is you get to play the weak stocks that go down and then you also get to see the relative strength in the strong stocks.",
+    "I don't give a shit about Level 2. It's just all algos trading back and forth. I don't think there is an edge there unless maybe on micro caps.",
+    "We come back every single day to get f***ed again and deep down we enjoy it. We will never admit it but we all enjoy it deep down."
+  ],
+  "video_date": "2020-05-13",
+  "video_title": "Finally about to get a base building period after straight up panic buying",
+  "recap_num": 118
+}

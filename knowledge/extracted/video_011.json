@@ -1,0 +1,246 @@
+{
+  "video_id": 11,
+  "youtube_url": "https://www.youtube.com/watch?v=FcXJZ3Y98YU&t=3171s",
+  "topics": [
+    "weed stocks",
+    "Netflix earnings gap",
+    "micro-cap momentum cycles",
+    "Brazil stocks",
+    "beaten-down names",
+    "scaling out with moving averages",
+    "day trading vs swing trading boredom",
+    "flag pattern power",
+    "SaaS stock shorting thesis",
+    "Brexit news"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "CRON",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Cronos - going to operate in Australia. Trading at 100x sales (25M sales, 2.8B market cap). Needs money."
+    },
+    {
+      "ticker": "CGC",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Canopy Growth - news related. Almost red on the day."
+    },
+    {
+      "ticker": "NFLX",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "Earnings gap up on very low expectations. Sideways for 2 years, recently had big pullback. Still growing nicely. Decided not to trade - afraid it stops at declining moving averages. Gave it all back by end of day - not a great sign."
+    },
+    {
+      "ticker": "BRZU",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "loss",
+      "notes": "Brazil ETF. Bought half size (10K shares), ultra tight 15-cent stop. Starting to come out of big flag/range. Gap and crap - lost ~$500."
+    },
+    {
+      "ticker": "NDP",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Insane follow-through from yesterday. Sold some at ~20-25% profit. Needed this winner after many small losses."
+    },
+    {
+      "ticker": "SCS",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Gapping up unfortunately. Bounced from $8 to almost $10 in 3 minutes. Missed the bounce trade."
+    },
+    {
+      "ticker": "HEPA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Biotech with mouse/rat data published. Up big, reclaimed VWAP multiple times with higher lows. Would have bought 30K shares if seen earlier. Very volatile - prediction: goes to 6 or goes to 3."
+    },
+    {
+      "ticker": "MKS",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Semi name, really strong. Earnings-driven slow-moving large/mid-cap."
+    },
+    {
+      "ticker": "JCP",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Still building higher lows every single day. Trying to get out of range but no volume."
+    },
+    {
+      "ticker": "FRAN",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Up huge, multi-month run. Had 70% run last year, now in another multi-month run. Too thin to trade with size. Example of beaten-down stock with huge explosive moves."
+    },
+    {
+      "ticker": "MNK",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Mallinckrodt. Trying to reclaim declining 100-day MA. Air pocket up to $10 if it reclaims. Weekly chart shows reclaiming 20-period weekly MA - historically led to 42% moves."
+    },
+    {
+      "ticker": "STNE",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "StoneCo - building higher lows for 6 months. Starting to take out range on weekly and daily charts."
+    },
+    {
+      "ticker": "ZTO",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "China-related name. Slow and steady grower, strong."
+    },
+    {
+      "ticker": "TEAM",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Riding 200-day MA, bounced off it multiple times. Very clean support pattern."
+    },
+    {
+      "ticker": "TTD",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "stopped_out",
+      "notes": "Stopped out of last shares."
+    },
+    {
+      "ticker": "TWLO",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "stopped_out",
+      "notes": "Twilio stopped out. Didn't work but ROKU (which he was shaken out of) still holding near highs."
+    },
+    {
+      "ticker": "SDN",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Going higher, question is about follow-through."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "The bigger the first leg higher, the bigger the second leg is going to be. If first leg is 50%, second leg could easily be 50%. If first leg is 10%, second leg probably won't be 50%.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Flag patterns are very powerful, and they're more powerful the bigger the first leg higher is",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Scaling out: sell into strength (20-25%), then sell a third or quarter on first close below 10-day MA, another third on close below 20-day, rest on close below 50-day. For explosive fast stocks use 10-day and 20-day (50-day too late).",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Micro-cap momentum goes in cycles - can be dead for months then suddenly wake up. One stock sparks many others.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Day trading is tiring. Swing trading is much easier to make money but the hard part is waiting - sometimes multiple months doing nothing.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You want to trade high beta stocks. Slow-moving mature businesses are not trading stocks.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Beaten-down stocks that people think will go bankrupt can have explosive moves (double, triple, quadruple) when evidence shows they won't - sometimes even more explosive than the best growth stocks",
+      "category": "screening",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "flag_pattern",
+      "description": "Stock has big first leg higher, then goes sideways/flat building higher lows. The bigger the first move, the more powerful the flag breakout. Works on all timeframes - daily, intraday, weekly.",
+      "entry_criteria": "Buy breakout from flag with volume. Can also use intraday opening range highs on gap-up stocks.",
+      "exit_criteria": "Sell into strength (20-25% of position), then use 10/20/50 day MA closes to scale out remainder. For fast stocks use shorter MAs.",
+      "keywords": [
+        "flag",
+        "higher lows",
+        "first leg",
+        "consolidation",
+        "breakout"
+      ]
+    },
+    {
+      "setup_type": "other",
+      "description": "Beaten-down deep value reversal: stocks down 90%+ that people think will go bankrupt. When evidence emerges they won't die, they can have explosive multi-hundred-percent moves.",
+      "entry_criteria": "Look for higher lows forming, reclaiming key weekly moving averages (20-period weekly, declining 100-day daily)",
+      "exit_criteria": "Scale out using moving averages",
+      "keywords": [
+        "beaten down",
+        "bankruptcy",
+        "reversal",
+        "higher lows",
+        "moving average reclaim"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "flag_pattern",
+      "metric": "first_leg_percent",
+      "threshold": "50",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "BRZU",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Gap and crap - even tight flag patterns on ETFs can fail. Lost only ~$500 due to ultra-tight 15-cent stop and half size."
+    },
+    {
+      "ticker": "NDP",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Patience paid off. Needed winner after many small losses. Sold some into strength at 20-25% profit."
+    },
+    {
+      "ticker": "FRAN",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "Beaten-down stocks can have huge multi-month runs. First leg was 70%, now in second multi-month run. Too thin to trade with meaningful size though."
+    }
+  ],
+  "market_regime_notes": "Indices very close to all-time highs (SPX reclaimed 3000, 0.4% from ATH). QQQ building higher lows for 2 years. But action below surface not matching - narrow rally. Micro-cap momentum cycling back on after months of being dead. Some SaaS/software names starting to break down (Atlassian, Twilio). Brexit deal potentially removing uncertainty. Believes great Q4 possible if indices break out of ranges. Very slow, lowest volume day since 2017 recently.",
+  "key_quotes": [
+    "The bigger the first leg higher, the bigger the second leg is going to be.",
+    "Flag patterns are very powerful and they're more powerful the bigger the first leg higher is.",
+    "Day trading is tiring. It's so much easier to make money swing trading. The hard part is you have to wait, sometimes multiple months doing very little.",
+    "Trading doesn't have to be complicated - just these simple things that you do over and over again and the money will compound, with long periods of extreme boredom in between. That's trading in a nutshell.",
+    "You want to trade high beta. Slow-moving mature businesses - you probably shouldn't even look at them.",
+    "Sometimes it's the stocks that have gone up the most that are going to keep going up the most."
+  ],
+  "video_date": "2019-10-17",
+  "video_title": "Markets finally out of range. Follow through",
+  "recap_num": 11
+}

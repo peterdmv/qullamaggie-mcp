@@ -1,0 +1,209 @@
+{
+  "video_id": 387,
+  "video_date": "2021-05-27",
+  "video_title": "I love being in laggards",
+  "recap_num": 352,
+  "source": "fewmoredays.io",
+  "youtube_url": null,
+  "topics": [
+    "episodic_pivot",
+    "laggards",
+    "position_sizing",
+    "trailing_stops",
+    "short_selling",
+    "meme_stocks",
+    "fundamentals_vs_momentum",
+    "black_swan_trades"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "IWM",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Looks like it is going; bought TNA as proxy"
+    },
+    {
+      "ticker": "TNA",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "stopped_out",
+      "notes": "Stopped out first time with 400k shares; now back in with only 200k shares"
+    },
+    {
+      "ticker": "OMI",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "EP back in July 2020 when it traded 60M shares (its entire float); has tripled since. EPs on big thematic news can last for years"
+    },
+    {
+      "ticker": "PANW",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "stopped_out",
+      "notes": "Planning to sell — ADR only 2.4%, too slow; would rather be in something faster unless it goes straight up"
+    },
+    {
+      "ticker": "BNTX",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "watching",
+      "notes": "Still building higher lows but no momentum yet; 173M float — no wonder it is not moving fast"
+    },
+    {
+      "ticker": "TITN",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "watching",
+      "notes": "Earnings EP also breaking out of a big flag — described as the best combination. Good setup."
+    },
+    {
+      "ticker": "XME",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "ETF looks beautiful; wished he had not missed opening range highs"
+    },
+    {
+      "ticker": "COPX",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "Found support on the 50-day again — looks good"
+    },
+    {
+      "ticker": "ALB",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Bought on breakout"
+    },
+    {
+      "ticker": "BYND",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "watching",
+      "notes": "Setting up as a short for tomorrow; very similar to previous short setup seen on 2020-01-13"
+    },
+    {
+      "ticker": "PLBY",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Described as a perma buy; sympathy stock with DKS"
+    },
+    {
+      "ticker": "DKS",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "Sympathy stock with PLBY"
+    },
+    {
+      "ticker": "AMC",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "Up 4 days in a row, starting second leg higher. Will watch for short potential. At 230 would be ~100B mcap (2x TWTR for a peaked business)"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Prefer positions in laggards that have not yet made their big move over leaders that have already run",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "EPs especially on game-changing thematic news can be traded on multiple timeframes: intraday, multi-month, and sometimes years",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Exit positions in stocks with low ADR (below ~2.5%) in favor of faster-moving names",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "A large float (e.g. 173M shares) will slow down a stock's movement — factor float into expected speed of move",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The best EP setups are those that also involve breaking out of a large flag pattern on the same day",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Momentum trumps everything including story — but awareness of fundamentals helps on shorter timeframes",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Always trail at least part of your position using a trailing stop — you never know when you will catch a black swan on the right side",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "One or two black swan trades on the right side can make your entire year",
+      "category": "risk_management",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "episodic_pivot",
+      "description": "EP on game-changing thematic news (e.g. entire float traded in a single day) that initiates a multi-year trend",
+      "entry_criteria": "Enter on the EP day; can be traded intraday or swing held for months/years",
+      "exit_criteria": "Trail using appropriate timeframe stop; do not randomly sell full position",
+      "keywords": ["entire_float_traded", "thematic_news", "multi_year", "ep"]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "volume_vs_float",
+      "threshold": "100% of float",
+      "operator": "equals",
+      "direction": "target"
+    },
+    {
+      "setup_type": "general",
+      "metric": "adr_percent",
+      "threshold": "2.4%",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "OMI",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "EP that traded 60M shares (entire float) — launched a multi-year tripling move. EPs on big thematic news last for years."
+    },
+    {
+      "ticker": "TNA",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Stopped out with 400k shares first time; re-entered with only 200k — position sizing reduction after stop-out"
+    },
+    {
+      "ticker": "AMC",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "Trailing some shares through the meme stock move — the one trade that catches a black swan makes your year; never sell all without trailing"
+    }
+  ],
+  "market_regime_notes": "May 2021: IWM starting to look like it is going. Meme stocks (AMC) in second leg higher, money rotating between meme stocks and crypto. DOGE money moving into AMC. Same speculative capital looking for a new home.",
+  "key_quotes": [
+    "I love being in laggards.",
+    "EPs especially when there is some game changing thing like some big theme, you can trade these things intraday, a few month timeframe, sometimes these EPs can last for years.",
+    "At the end of the day momo trumps everything, no matter if there is a story or not.",
+    "This is like, any type of stock you wanna use some type of trailing stop always when swing trading, at least for part of your position, bc you never know when you're gonna catch something like this.",
+    "You catch the right side of a black swan and that one or two trades will make your year."
+  ]
+}

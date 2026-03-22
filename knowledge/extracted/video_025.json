@@ -1,0 +1,219 @@
+{
+  "video_id": 25,
+  "youtube_url": "https://www.youtube.com/watch?v=pomzmadhQV0",
+  "topics": [
+    "earnings season review",
+    "portfolio management",
+    "multi-year base breakouts",
+    "emerging market stocks",
+    "equity curve and drawdown history",
+    "position sizing and conviction betting",
+    "watchlist cleaning"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "BGNE",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Bought 2000 shares of China biotech breaking out of long consolidation. Partnerships with Amgen and Hutchison. Higher lows, long range breakout on big volume. Compared to prior move with Celgene partnership that led to 200% gain in a year."
+    },
+    {
+      "ticker": "PGE",
+      "direction": "long",
+      "setup_type": "earnings_gap",
+      "outcome": "unknown",
+      "notes": "Had earnings plus big partnership. Burning cash. Slow moving company, more of an investing stock than trading stock."
+    },
+    {
+      "ticker": "XNET",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "stopped_out",
+      "notes": "Took $7000 loss. Was up $40-50K at spike but couldn't sell in time. Breaking higher low trendline, potential start of fade."
+    },
+    {
+      "ticker": "ORGE",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Making new highs, sold some in low tens. Sold about half of initial 20-25K shares position in tranches: first on strength, then on close below 10-day MA."
+    },
+    {
+      "ticker": "PRCU",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Bouncing back, took out highs of the day."
+    },
+    {
+      "ticker": "INMD",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Potential great technical short if it keeps going up for a few more days."
+    },
+    {
+      "ticker": "NDP",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Sold 70-75% of position. Closing below 10-day and 20-day MAs. Found sellers at declining 150-day MA instead of reaching 200-day target."
+    },
+    {
+      "ticker": "TTD",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Growth has totally stopped, expected only 12% growth next year. Removed from watchlist."
+    },
+    {
+      "ticker": "GH",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Medical company with accelerating revenue growth over past four quarters. But estimating larger loss for next year which is a negative sign."
+    },
+    {
+      "ticker": "MSTR",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Very beaten down but starting to turn around. Passed on it after getting stopped out twice previously."
+    },
+    {
+      "ticker": "ACAD",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Still flagging with higher lows. If breaks over 44 area, breaks a 4-year range. Had positive Phase 3 data. Planning to rebuy if it breaks out."
+    },
+    {
+      "ticker": "AAXN",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Taser company. Good reaction on decent earnings, good estimates. Building a base over past 2 years. Passed on it."
+    },
+    {
+      "ticker": "BABA",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Weekly chart looks good, just breaking out of range. Very strong considering China was down."
+    },
+    {
+      "ticker": "MU",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Near highs of the day, bouncing slightly."
+    },
+    {
+      "ticker": "BGEN",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Mentioned 66000% gain over 13 years as example of monster stock."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Never have static risk. The higher conviction the more you should bet. To get conviction you need experience, and to get experience you need to make a lot of mistakes.",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Sell in tranches: sell some into strength, sell more on close below 10-day moving average, and have a final hard stop level.",
+      "category": "exit",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "When stocks gap down and bounce back from the open, that's a good sign for the market.",
+      "category": "market_regime",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Use the lows of the day as a stop level on new entries in thin stocks.",
+      "category": "risk_management",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Focus on growth stocks with good earnings growth, revenue growth, and positive estimates combined with bullish chart formations (especially multi-year higher-low bases). That's a winning scenario.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Turnaround stocks are not ideal setups. Prefer growth stocks to turnarounds.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't get excited about slow, thin-moving stocks even with good earnings. They are investing stocks, not trading stocks.",
+      "category": "screening",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "When you expect a market pullback in the short term, hold your strongest positions and look for new setups to emerge in stocks you're not yet in.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "base_breakout",
+      "description": "Multi-year base (1.5-2+ years) with higher lows breaking out on big volume, combined with good earnings/revenue growth and positive estimates.",
+      "entry_criteria": "Buy when price breaks out of the multi-year range on above-average volume with a catalyst (earnings, partnerships, news).",
+      "exit_criteria": "Trail using 10-day and 20-day moving averages. Sell tranches into strength and on closes below key moving averages.",
+      "keywords": [
+        "multi-year base",
+        "higher lows",
+        "volume",
+        "breakout",
+        "earnings growth"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "base_breakout",
+      "metric": "days_in_base",
+      "threshold": "365",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "XNET",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Was up $40-50K on spike but couldn't sell in time because it was too fast. Need to be ready to take profits on quick spikes."
+    },
+    {
+      "ticker": "NDP",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Declining 150-day MA acted as resistance. When a stock closes below both 10-day and 20-day MAs, it's time to sell most of the position."
+    },
+    {
+      "ticker": "BGNE",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "Similar pattern to prior Celgene partnership move that led to 200%+ gain over a year. Higher lows + long range break + big volume news = potential multi-quarter mover."
+    }
+  ],
+  "market_regime_notes": "Short-term expecting a pullback to test the rising 20-day or even 50-day in SPY. After a one-month straight-up run with a spinning top candle. Strongest stocks will hold up during pullback. Next few weeks expected to be slow except for earnings plays. Earnings season (heavy part) passing, but some exciting foreign stock reports coming.",
+  "key_quotes": [
+    "You should never have static risk. Never ever. That's how you make money. The higher conviction the more you should bet.",
+    "To get conviction you need experience and to get experience you need to make a lot of mistakes.",
+    "Earnings is what is driving stocks over the long term. So if you can find good charts with good earnings growth, revenue growth and estimates, that's a winning scenario.",
+    "My drawdowns are getting overall smaller and they take longer time to incur. I don't have any big one-day drawdowns anymore because I don't do crazy sized momentum small-cap names like I used to."
+  ],
+  "video_date": "2019-11-08",
+  "video_title": "Slow earnings day",
+  "recap_num": 25
+}

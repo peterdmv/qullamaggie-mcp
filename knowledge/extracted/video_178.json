@@ -1,0 +1,192 @@
+{
+  "video_id": 178,
+  "youtube_url": "https://www.youtube.com/watch?v=z5NvNXmHmfE",
+  "topics": [
+    "patience during corrections",
+    "no good long setups",
+    "dead cat bounce caution",
+    "dip buying strategy",
+    "opening range lows for shorts",
+    "IPO flag setup",
+    "CVAC example",
+    "market needs washout"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "TSLA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "9000 shares short, no support until 50-day, easily 5-10% more downside. Showing relative weakness, can't bounce with the QQQs. Covered pre-market and added back on failed bounces."
+    },
+    {
+      "ticker": "TQQQ",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "21000 shares short, watching opening range lows, covered some and re-shorted"
+    },
+    {
+      "ticker": "CVAC",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Five-star setup - IPO high tight flag. Was looking at it but hard to buy breakouts with market tanking."
+    },
+    {
+      "ticker": "DOKU",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Trying to break below 50-day, not great"
+    },
+    {
+      "ticker": "PEAKS",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Setting up nicely, maybe later this week"
+    },
+    {
+      "ticker": "WKHS",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Strong, can't go down. Very few stocks going up in correcting market."
+    },
+    {
+      "ticker": "SHOP",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Right at bounce area, definitely not a good short here"
+    },
+    {
+      "ticker": "PEN",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Could be setup later this week, needs to tighten up more"
+    },
+    {
+      "ticker": "SILO",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Still holding"
+    },
+    {
+      "ticker": "JD",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Still holding"
+    },
+    {
+      "ticker": "LAC",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Position trade"
+    },
+    {
+      "ticker": "BILI",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Stopped out for small profit"
+    },
+    {
+      "ticker": "NFE",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Doesn't think it's a good setup, patience is best"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Don't be eager to dip buy. It's much better to wait for something to bottom out and then buy a range break rather than trying to catch the exact bottom.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "In a correcting market, there are very very few stocks going up. It's not a market you want to swing trade on the long side.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Recent IPOs may not correlate much with the market since they're usually not in index funds.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Less is more during corrections. No need to push buttons. Be patient, not aggressive.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For a tradable bounce, want to see a real washout - undercut of 50-day and then rally. Don't trust bounce attempts that come too easily.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You need to spend 500-1000 hours just studying setups before you start trading.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If you want to short breakdowns, do it on momentum leader stocks like Tesla or Zoom, not random stocks.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The faster the market goes down, the better it is for bulls. Quick washouts create better base-building opportunities.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "ipo_flag",
+      "description": "Recent IPO building a high tight flag pattern near IPO highs. Five-star setup when market conditions are right.",
+      "entry_criteria": "Breakout of flag near IPO highs, best after market has bottomed",
+      "exit_criteria": "Close below 10 or 20-day depending on speed",
+      "keywords": [
+        "IPO",
+        "high tight flag",
+        "five star",
+        "recent IPO"
+      ]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "TSLA",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Showing relative weakness - QQQs bouncing but Tesla can't. That's the signal. Getting stopped out on small size intraday attempts is fine - the overall trend is your friend."
+    },
+    {
+      "ticker": "CVAC",
+      "setup_type": "ipo_flag",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "Five-star IPO high tight flag setup, but hard to buy breakouts when market is tanking. Better to wait until after market washout for these setups to trigger."
+    }
+  ],
+  "market_regime_notes": "Market trying to bounce but not trusted. Only two good days of selling in major indices - expects more. Wants a real washout to 100-day or 9500-10000 on Nasdaq. Faster it happens the better for getting new long setups. No good breakout setups - time for patience. Maybe starting next week some setups could form if market cooperates.",
+  "key_quotes": [
+    "Don't be eager to dip buy things. Dip buying is really not a great strategy. It's much better to wait for something to bottom out and then buy a range break.",
+    "Less is more. No need to sit there and push buttons. Really no need.",
+    "If you're looking for breakouts in this market, you're probably gonna blow up.",
+    "You need to spend like 500 to 1000 hours just studying setups.",
+    "The faster the market goes down, the better. If you're a bull and you like to buy breakouts, you want that to happen.",
+    "When there are very few stocks going up, it's just not a market you want to swing trade on the long side."
+  ],
+  "video_date": "2020-09-08",
+  "video_title": "Markets nearing bounce territory",
+  "recap_num": 188
+}

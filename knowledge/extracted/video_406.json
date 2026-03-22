@@ -1,0 +1,202 @@
+{
+  "video_id": 406,
+  "video_date": "2021-10-14",
+  "video_title": "Small caps end of year run? $IWM $TNA",
+  "recap_num": 389,
+  "source": "fewmoredays.io",
+  "youtube_url": null,
+  "topics": [
+    "IWM_small_cap_breakout",
+    "institutional_ownership_indicator",
+    "RS_line_utility",
+    "SNAP_weekly_setup",
+    "parabolic_short_dats",
+    "year_end_bullish_outlook",
+    "stock_selection_focus",
+    "10day_surfing"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "CELH",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "watching",
+      "notes": "Breakout from HTF; not a 3/4x if only had more patience; would have required enduring 40% drawdown; surfing 20day building HLS"
+    },
+    {
+      "ticker": "TNA",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "watching",
+      "notes": "Bought ORHs as IWM breaks to upside; 330k shares; looks like gap and crap so far; wants it to go to 120"
+    },
+    {
+      "ticker": "EDU",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "watching",
+      "notes": "Too big a market cap to pump easily; not a low floater; could bounce but probably a dead stock; good R/R theoretically"
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "loss",
+      "notes": "No follow through; hit 50-week and crapped; hit 200-day premarket"
+    },
+    {
+      "ticker": "AMR",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "watching",
+      "notes": "Already very extended; base on a base on a base on a base; very prone to failure up here"
+    },
+    {
+      "ticker": "XENE",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "watching",
+      "notes": "First breakout"
+    },
+    {
+      "ticker": "RENN",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "watching",
+      "notes": "Probably too late; too short a base for a big move; but was super tight so R/R was incredible"
+    },
+    {
+      "ticker": "SNAP",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "watching",
+      "notes": "Very excited; super powerful on the weekly; relentlessly building HLS; base on a base; sideways since late Feb 2021; earnings next week; target 100"
+    },
+    {
+      "ticker": "ARKK",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "watching",
+      "notes": "Risk-on indicator; tried to break down, built another HL on the weekly, now coming back into range; positive sign"
+    },
+    {
+      "ticker": "GROM",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "watching",
+      "notes": "Setting up; needs to build another HL"
+    },
+    {
+      "ticker": "PALT",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "watching",
+      "notes": "5-star: holding above 10-day after 2/3/4x; most things that pump pull back below 10-day; holding and surfing 10-day is very strong sign; like LEDS in May 2021 which went up 300%"
+    },
+    {
+      "ticker": "EVC",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "watching",
+      "notes": "Decent setup; nice flag; slow-moving stock; surfing 50-day; not appropriate for sub-$10M accounts"
+    },
+    {
+      "ticker": "SURF",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "watching",
+      "notes": "Looks good"
+    },
+    {
+      "ticker": "AXSM",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Great setup 11/10/2021: big move then orderly pullback, very tight surfing 20-day, then range expansion"
+    },
+    {
+      "ticker": "DATS",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Should have traded this; wanted one more day; down 41% from ORLs in two sessions"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "The Marketsmith institutional ownership indicator is useless - it is a lagging indicator updated only once per quarter; by the time you see it the price has already moved",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The RS (Relative Strength) line in Marketsmith can be very useful as a guide; strongest stocks will always show RS leadership",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "After a 2/3/4x move in a volatile stock, if it holds and surfs the 10-day (instead of pulling back below it), that is a very strong sign for continuation",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Most stocks that 2/3/4x in a few days then pull back below the 10-day are usually done; avoid re-entering those",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For sub-$10M accounts, do not waste time on slow-moving stocks; there are so many faster-moving names available",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You want to feel like you are missing out on things - seeing a lot of things breaking out simultaneously is a sign of a good market; do not buy breakouts when only one or two are occurring",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Focus is the key to success; stay away from mediocre setups and focus only on the best ones",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Base on a base on a base makes a stock very prone to failure; avoid extended stacking bases for new entries",
+      "category": "entry",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "flag_pattern",
+      "description": "Stock makes a 2/3/4x move then holds tight above the 10-day moving average instead of crashing back below; surfing the 10-day with tight action is continuation signal",
+      "entry_criteria": "Buy when stock holds and surfs the 10-day after a large initial move; analogous to LEDS May 2021",
+      "exit_criteria": "Exit if stock loses the 10-day",
+      "keywords": ["surfing 10day", "holding above 10day", "big initial move", "tight", "continuation"]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "PALT",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "watching",
+      "lesson": "5-star: after 2/3/4x, holding and surfing 10-day instead of crashing. Most of the time these things pull back below 10-day and die - the fact it is holding is very strong. Like LEDS May 2021 which then went up 300%"
+    },
+    {
+      "ticker": "DATS",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Should have pulled the trigger; waited for one more day that never came; down 41% from ORLs in two sessions. When the setup is clear, do not wait for perfection"
+    }
+  ],
+  "market_regime_notes": "Growing bullish into year end. IWM finally breaking to upside after long consolidation. Many things breaking out - good sign for market health. ARKK (risk-on indicator) tried to break down but built another HL on weekly and coming back. More and more positive signs setting up. Speculative names starting to come back.",
+  "key_quotes": [
+    "The marketsmith indicator of institutional ownership, it's a lagging indicator, totally useless indicator that gets updated once per quarter",
+    "The RS line I think can be very useful, you don't need it bc you can see yourself which stocks are the strongest",
+    "PALT: most of the time these things that 2/3/4x in a few days they pull back below the 10day and they're usually toast; the fact it's holding and surfing the 10day is a really good sign",
+    "You want to feel like you're missing out on things - that's a sign of a good market",
+    "Focus is the key to success, not being around mediocre stuff, focus, focus on the best ones",
+    "EVC: if you have a sub 10M account don't look at these stocks there's no need to, there's so many faster moving names"
+  ]
+}

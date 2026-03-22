@@ -1,0 +1,293 @@
+{
+  "video_id": 285,
+  "youtube_url": "https://www.youtube.com/watch?v=Bgy9eaOqDZw",
+  "topics": [
+    "GME meme stock trade",
+    "episodic pivot execution",
+    "position building technique",
+    "home run trades",
+    "trailing stop methodology",
+    "scan building explained",
+    "MRNA breakdown trade",
+    "position sizing on momentum"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "GME",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "win",
+      "notes": "Up ~300% from entry of ~$48 avg; bought 200k shares; started buying when it broke declining trendline; added on higher lows above VWAP; sold mostly in high double digits; kept small portion into triple digit; underestimated the move; was still long at $200+"
+    },
+    {
+      "ticker": "AMC",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Tight 4-day consolidation; bought on breakout; day 4 up; sold near $6.30 overriding stop; stop was at ~$5.90-6.00; regrets - it went to $10-12"
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "short",
+      "setup_type": "breakdown",
+      "outcome": "still_holding",
+      "notes": "Shorted at opening range lows when it broke ~$20-day; entry at gapped below 20-day, pushed to 20-day, got rejected; took out lows of the day; 10-day looping down"
+    },
+    {
+      "ticker": "TESLA",
+      "direction": "short",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Tesla made mother of all mean reversion setups at 100-day when it hit lows to the penny; still short core from mid-800s"
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "short",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Mean reversion setup at 100-day; still short core"
+    },
+    {
+      "ticker": "RVLV",
+      "direction": "watching",
+      "setup_type": "earnings_gap",
+      "outcome": "unknown",
+      "notes": "Potential EP; breaking out of IPO base; big eps beat; 117% EPS growth but negative revenue; big analyst beat"
+    },
+    {
+      "ticker": "ARKK",
+      "direction": "short",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Took out highs of the day - missed the add when it lost VWAP"
+    },
+    {
+      "ticker": "TKQ",
+      "direction": "short",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Gap down ruined the 5-star short setup into declining MAs"
+    },
+    {
+      "ticker": "TWITTER",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Potential double revenue by 2023 announcement; going to subscription model; not really an EP since it's not a new surprise"
+    },
+    {
+      "ticker": "ROKU",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Building lower highs; next stop could be 150-day or declining 100-day in low 300s"
+    },
+    {
+      "ticker": "SQUARE",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Acting well on earnings gap down; reclaiming levels; one of leading stocks showing strength"
+    },
+    {
+      "ticker": "DDS",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Still intriguing; building higher lows; needs a few more days"
+    },
+    {
+      "ticker": "PLL",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Set up yesterday; hit 50-day and rebounded; building higher lows above 50-day; showed incredible strength on sell-off day"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Losing 20-day moving average; sold it"
+    },
+    {
+      "ticker": "SILVER",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Still intriguing; relentlessly building higher lows vs gold building lower highs"
+    },
+    {
+      "ticker": "COSTS",
+      "direction": "short",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Building lower highs below VWAP; tried to get locate on 100k shares; cost $77k - passed"
+    },
+    {
+      "ticker": "GSX",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "One of short interest squeeze stocks; laggard compared to AMC/GME; maybe 3-star setup"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Never sell everything into strength - always trail some shares on momentum stocks because outlier moves happen AFTER the big moves",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Home run trades come from maybe 10-15% or even less of all trades - that's where all the money comes from; be a home run trader not a small profit trader",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On long side: sell some into strength after 3-5 days; trail the rest using 10/20-day moving averages as trailing stop",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Never override your trailing stops - AMC: broke own rules selling before stop; stock went higher; rules are there for a reason",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Position building: buy initial position, add on higher lows above VWAP, add more when it takes out highs of the day",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a stock is thin/illiquid buy smaller initial size so slippage doesn't hurt on stop out",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Episodic pivot on meme/short squeeze: look for relative strength on big down days (stock green or tight while market -20-50%) - that's the tell",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "GME tell: two days ago when market was down a lot GME was green or inside day - that was the signal; once it reclaims declining 10-day, fireworks happen",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "About a quarter of career profits came from two GME trades (one short, one long) - snowball/exponential effect from building on past success",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Data analysis basics: if you could just avoid your 5 biggest losers each year you would make 2-3x more money; cut losses fast",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For MRNA short: stock broke 20-day, bounced into it (resistance), got rejected - short when it takes out lows of the day; opposite of long setup",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Short squeeze stocks: fuel is high short interest; buy the setup and manage risk same as any other momentum setup",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Fuel for stock moves: earnings/revenue growth; OR sexy story with future potential; OR high short interest squeeze; identify the fuel first",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Earnings reaction matters - the numbers themselves don't matter if they are already known; it has to be a surprise that can drive the stock higher for weeks/months",
+      "category": "entry",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "breakdown",
+      "description": "MRNA-type breakdown: stock breaks 20-day MA, bounces back to it (now resistance), gets rejected. Short when it takes out the lows of the intraday range. This is the opposite of a long breakout setup.",
+      "entry_criteria": "Break below 20-day MA; bounce into declining 20-day; rejection confirmed by taking out lows of day",
+      "exit_criteria": "Reclaims 20-day moving average; trailing stop at 10-day",
+      "keywords": [
+        "breakdown",
+        "20-day as resistance",
+        "bounce short",
+        "lower highs",
+        "VWAP loss"
+      ]
+    },
+    {
+      "setup_type": "other",
+      "description": "Short squeeze/meme stock setup: high short interest stock builds relative strength (green or tight when everything else crashes). When it reclaims declining 10-day moving average, explosive move higher likely.",
+      "entry_criteria": "Break of declining 10-day moving average; build higher lows above VWAP; add on new highs of day",
+      "exit_criteria": "Trail with 10-day or 20-day; sell portions into extreme strength",
+      "keywords": [
+        "short squeeze",
+        "relative strength",
+        "declining 10-day",
+        "high short interest",
+        "meme stock"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "relative_volume",
+      "threshold": "5-10x+ average daily volume",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "any",
+      "metric": "float",
+      "threshold": "47M for GME (reference)",
+      "operator": "range",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "daily_move_percent",
+      "threshold": "15-30%+",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "GME",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Bought ~200k shares at ~$48 avg; sold most in high double digits; held small portion into 200+; up ~300% from entry. Underestimated the move - should have held more. The tell was GME being green on a -30% down day for everything else. Quarter of career profits from this trade + short GME trade."
+    },
+    {
+      "ticker": "AMC",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Broke own sell rules by selling before stop was hit. Stop was at ~$5.90-6.00; sold at $6.30 thinking it was weak. It went to $10-12. NEVER override trailing stops."
+    },
+    {
+      "ticker": "MRNA",
+      "setup_type": "breakdown",
+      "direction": "short",
+      "outcome": "still_holding",
+      "lesson": "Revenue grew from $8M to $600M in one year due to COVID vaccine contracts. This KNOWN revenue made it a poor EP candidate. Entry: gap below 20-day, bounce to 20-day, rejection, take out lows of day."
+    }
+  ],
+  "market_regime_notes": "Mixed market (early March 2021). GME had an epic squeeze (~300% from entry). Some mean reversion setups working on both sides. DDS, PLL, and other reopening stocks setting up. Most tech/growth still weak. MRNA and TESLA are profitable shorts. This is the '3rd day bounce attempt' that failed (gap down) ruining many short setups that needed the gap up into declining MAs.",
+  "key_quotes": [
+    "You should never sell everything into strength - always trail some because sometimes the big moves come after the big moves",
+    "About 10% of trades generate essentially all the money - be a home run trader; if you sell everything into strength you'll miss your best trades",
+    "About a quarter of my career profits have come from those two trades - short GME and long GME; that's the snowball effect",
+    "Fuel for stocks: earnings/revenue growth; sexy story with future potential; or high short interest - identify the fuel first",
+    "Earnings reaction is what matters - not the numbers themselves; it has to be a surprise that can drive the stock higher for weeks/months",
+    "The tell was GME being green when everything else was down 20-50%; that's the highest quality relative strength signal"
+  ],
+  "video_date": "2021-02-25",
+  "video_title": "Memestocks back in play",
+  "recap_num": 294
+}

@@ -1,0 +1,276 @@
+{
+  "video_id": 288,
+  "youtube_url": "https://www.youtube.com/watch?v=Zn2_lTzgT_M&t=21s",
+  "topics": [
+    "hard penny market vs easy dollar market",
+    "market conditions",
+    "adapting to difficult markets",
+    "parabolic shorts",
+    "bear flags",
+    "psychology",
+    "when to sit out"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "GME",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Market sentiment indicator; mentioned as meme stock driver"
+    },
+    {
+      "ticker": "RKT",
+      "direction": "long",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Had insane run; held partial position, not day one short candidate"
+    },
+    {
+      "ticker": "DKNG",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Draftkings working nicely early then faded; went from decent gainer to breakeven"
+    },
+    {
+      "ticker": "GMBL",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Watching as a potential setup"
+    },
+    {
+      "ticker": "APHA",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "stopped_out",
+      "notes": "Five-star setup that failed; told you it's a selective market"
+    },
+    {
+      "ticker": "TLRY",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "stopped_out",
+      "notes": "Not a great setup, stopped out"
+    },
+    {
+      "ticker": "MJ",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "stopped_out",
+      "notes": "Not a great setup, stopped out"
+    },
+    {
+      "ticker": "ROKU",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Potential bear flag or building higher lows around 50-day; too early to tell"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Re-shorted; down 40% from highs on short core from mid-800s; bear flag potential"
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Potential bear flag; next stop 100-day"
+    },
+    {
+      "ticker": "LYFT",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Really good setup but market bad; this is what happens to good setups in bad markets"
+    },
+    {
+      "ticker": "AMBA",
+      "direction": "watching",
+      "setup_type": "earnings_gap",
+      "outcome": "unknown",
+      "notes": "Nice little earnings breakout if you got it at opening range highs"
+    },
+    {
+      "ticker": "OCG",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Nice flag break"
+    },
+    {
+      "ticker": "FNGU",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Triple ETF short; sized down a little; positioned for another leg lower"
+    },
+    {
+      "ticker": "TQQQ",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Covered when it closed strong; then went lower; should have followed own rules"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Building higher lows around the day; potential good setup"
+    },
+    {
+      "ticker": "SMDL",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Below 10-day and 20-day; could be bear flag; too early to tell"
+    },
+    {
+      "ticker": "LKCO",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Mean reversion long setup; down 50% in 4 sessions, bounced off 50-day; opening range highs, stop at lows of day"
+    },
+    {
+      "ticker": "UWMC",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Interesting gap from yesterday"
+    },
+    {
+      "ticker": "TTD",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Breaking down"
+    },
+    {
+      "ticker": "AMZN",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Long sideways consolidation, about to lose 200-day; could have big move down"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "In a hard penny market (high fail rate on setups), you have to adapt: decrease size, trade less, sell more aggressively.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Good setups should be obvious, screaming in your face. If you need a microscope to find them, don't trade them.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "A five-star setup failing tells you the market is very selective and fail rate is much higher than normal.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Never short a parabolic stock on day one of the run.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You make more money in a few days in a good market than in a few months in a hard penny market; better to sit back and wait.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When conditions are not in favor of your setup, do not trade that setup. Identifying favorable vs unfavorable conditions only comes from experience.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Do not keep doing the same thing in a market where it obviously isn't working; adapt.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "There should be no difference in your behavior between a mild pullback and a multi-year bear market; same discipline applies.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "A constant stream of small losses means you haven't identified the market conditions as unfavorable for your setup.",
+      "category": "risk_management",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Shorting triple ETFs works better mathematically than going long them most of the time.",
+      "category": "entry",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "mean_reversion_long",
+      "description": "Stock down 40-50% in a few sessions bouncing off a key moving average like the 50-day",
+      "entry_criteria": "Opening range highs after bounce off 50-day",
+      "exit_criteria": "Stop at lows of the day",
+      "keywords": [
+        "mean reversion",
+        "50-day",
+        "opening range highs",
+        "bounce"
+      ]
+    },
+    {
+      "setup_type": "parabolic_short",
+      "description": "Stock that has made a huge multi-week run starting to show backside weakness",
+      "entry_criteria": "Never short on day one; wait for backside to develop",
+      "exit_criteria": "Cover on way down; trail with 20-day",
+      "keywords": [
+        "parabolic",
+        "backside",
+        "day one rule",
+        "never short day one"
+      ]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "APHA",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Five-star setups failing is a strong signal the market is in a hard penny regime; fail rate is much higher than usual"
+    },
+    {
+      "ticker": "RKT",
+      "setup_type": "parabolic_short",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Held through parabolic run; sized down to one third; day one rule prevents premature shorts"
+    },
+    {
+      "ticker": "LKCO",
+      "setup_type": "mean_reversion_long",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Down 50% in 4 sessions, bounced off 50-day; opening range highs entry, lows of day as stop"
+    }
+  ],
+  "market_regime_notes": "Hard penny market - high fail rate on breakouts. Many leading stocks building lower highs or bear flags. Energy and financials are leading sectors. Mixed picture with some stocks looking good but many breaking down. Not the relentless buying environment of November-February. Waiting for washout to 200-day on Nasdaq for tradeable bottom.",
+  "key_quotes": [
+    "It's called a hard penny market versus an easy dollar market and we're definitely in a hard penny market.",
+    "Good setups should be screaming in your face. You shouldn't be looking with a microscope for trades.",
+    "You should only trade a certain setup when the conditions are good for that setup.",
+    "In a good market you will make more money in a few days than you would make in a few months in a hard penny market.",
+    "Never short a parabolic stock on day one.",
+    "I'd rather play Hearts of Iron 4 than trade in a hard penny market."
+  ],
+  "video_date": "2021-03-04",
+  "video_title": "Bunch of bear flags",
+  "recap_num": 298
+}

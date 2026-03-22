@@ -1,0 +1,318 @@
+{
+  "video_id": 303,
+  "youtube_url": "https://www.youtube.com/watch?v=7jPFXy_nrBE",
+  "topics": [
+    "live trading stream",
+    "choppy market",
+    "NFT speculations",
+    "parabolic short setup criteria",
+    "episodic pivot follow-through",
+    "silver setup",
+    "market leadership analysis",
+    "developing patience"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "UPST",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "win",
+      "notes": "Sold 20% of position; watching for continuation to $200; using 20-day as trailing stop once it catches up"
+    },
+    {
+      "ticker": "GME",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Not going to miss it this time; watching AMC and GME"
+    },
+    {
+      "ticker": "AMC",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Not marginable in main account, couldn't short it; holding strong, won't miss next breakout"
+    },
+    {
+      "ticker": "TESLA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "stopped_out",
+      "notes": "Short initiated, tight stop, expected to stop out; was below declining 20-day"
+    },
+    {
+      "ticker": "ROKU",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Losing 100-day, bear flagging; short with tight stop"
+    },
+    {
+      "ticker": "MARA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Needs more time, setting up for next week"
+    },
+    {
+      "ticker": "RIOT",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Setting up for next week; wants more sideways"
+    },
+    {
+      "ticker": "TILRAY",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Setting up if can hold; cannabis"
+    },
+    {
+      "ticker": "CGC",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Cannabis, setting up"
+    },
+    {
+      "ticker": "APHA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Cannabis, needs more time"
+    },
+    {
+      "ticker": "CCL",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Cruise, might build a nice base if holds 20-day"
+    },
+    {
+      "ticker": "RCL",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Cruise, surfing 20-day building higher lows — very good setup"
+    },
+    {
+      "ticker": "AIRBNB",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "All over the place, needs more time"
+    },
+    {
+      "ticker": "HEQ",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Silver ETF, silver getting tight, potential big setup if silver breaks out; HEQ went up 155% last silver breakout"
+    },
+    {
+      "ticker": "SNAP",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Watching, needs to build base"
+    },
+    {
+      "ticker": "CLVS",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "Phase 3 news, highest volume ever, traded avg daily vol in first few minutes"
+    },
+    {
+      "ticker": "TCAT",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Started watching for short — potential parabolic setup"
+    },
+    {
+      "ticker": "GMBL",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Two weeks in position, incredible flag, expects big move on breakout"
+    },
+    {
+      "ticker": "BAIDU",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Watching, hoped it would go back to range and build higher low for breakout next week"
+    },
+    {
+      "ticker": "SQUARE",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Needs a few more days to tighten up"
+    },
+    {
+      "ticker": "TME",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "One of very few stocks actually moving higher right now"
+    },
+    {
+      "ticker": "W",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "stopped_out",
+      "notes": "Bought, stopped out"
+    },
+    {
+      "ticker": "GRWG",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Cannabis-adjacent growth, episodic pivot example provided"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Failed breakouts provide valuable information — if a failed breakout then puts in a higher low, that's valuable data about the base building",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Do not short just because something is going down a lot — you need a short SETUP: tight range break, not random short selling",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For parabolic shorts, never short on day one or two — wait for second leg, multiple down days at the right count",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "95% of breakouts fail in a choppy market; stop buying mediocre setups — be super selective",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The traders who can withstand boredom the best will come out winning; people always looking for action won't last long",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The easiest money is made AFTER a market pullback — but you have to survive the pullback",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When you see ONE stock working but 95% of breakouts failing, you are not capturing the real picture",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Never short AMC or GME type meme stocks — impossible to borrow, unpredictable moves can ruin your account",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The stock market works in a way that confuses most people most of the time — stocks go up on bad news and down on good news",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Having a balanced lifestyle (other things to do besides trading) helps develop patience in choppy markets",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Studying past setups (when they worked, when they didn't) is always a good use of time, especially after the first hour",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Episodic pivot — volume is the key indicator; look at the volume on the EP day",
+      "category": "entry",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "parabolic_short",
+      "description": "Stock up 2300% in two weeks on nothing but hype (company itself said they have no idea why stock is up). Setup: first leg higher, goes sideways, second leg higher. Short on day 2 of the second leg — that's the timing. Similar to GME setup.",
+      "entry_criteria": "Wait for at least the second leg higher. Each time the stock goes sideways, the count resets. Enter on day 2 of the next leg up after confirming weakness — lower highs, VWAP fails, etc.",
+      "exit_criteria": "Trail with intraday MAs; cover into decline",
+      "keywords": [
+        "second leg",
+        "count the days",
+        "multiple legs",
+        "hype stock",
+        "no news",
+        "parabolic"
+      ]
+    },
+    {
+      "setup_type": "episodic_pivot",
+      "description": "GRWG example — stock shows triple digit earnings in first EP, starts huge multi-week move. Look at volume on the EP day — highest ever volume means maximum urgency from institutions.",
+      "entry_criteria": "Opening range highs on the EP day; big volume in first few minutes is mandatory",
+      "exit_criteria": "Hold for weeks; trail with 10 or 20-day MA",
+      "keywords": [
+        "triple digit earnings",
+        "highest volume ever",
+        "opening range highs",
+        "ep day"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "relative_volume",
+      "threshold": "trades average daily volume within first few minutes after open",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "other",
+      "metric": "adr_percent",
+      "threshold": "HEQ (silver ETF) went up 155% when silver broke out last time — high ADR is critical for crypto/commodity ETFs",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "HEQ",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Silver broke out previously, HEQ went up 155%. Now silver setting up in big flag again — same potential setup. Last time he traded it he bought here and sold there, that's what trading is all about."
+    },
+    {
+      "ticker": "SNAPCHAT",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "First EP started the massive move, then follow-through EP also worked — EPs on leading stocks can launch multi-month moves"
+    },
+    {
+      "ticker": "CLVS",
+      "setup_type": "episodic_pivot",
+      "direction": "watching",
+      "outcome": "unknown",
+      "lesson": "Phase 3 data catalyst, traded average daily volume in first few minutes — this is the volume signature you want to see on EPs"
+    }
+  ],
+  "market_regime_notes": "Very dangerous market for swing traders. Many things fading, large caps can't get going. NFT names are the only real game in town. Market trend is downward for nasdaq/former leaders. VERY few long setups. Multiple sectors (solar, weed, crypto) starting to set up in potential flags but haven't confirmed yet. Market shows bearish AND bullish setups simultaneously — getting chopped up is the risk. Must be extremely patient and selective. The easy money will be made AFTER a real washout — hoping for undercut of 200-day on Nasdaq.",
+  "key_quotes": [
+    "The traders who can withstand the boredom the best will be the one who comes out winning on the other side.",
+    "The easiest money is made after a market pullback, but you gotta survive the pullback.",
+    "95% of those breakouts will fail — the odds of you capturing that one stock that goes are slim.",
+    "The stock market works in a way that confuses most people most of the time — that's why it's so important to have specific entry and exit rules.",
+    "The best traders are always the most boring stiffs.",
+    "You can never really take a vacation — you always have to stalk the market because things can look like shit one day and then two days later you have massive breakouts."
+  ],
+  "video_date": "2021-03-19",
+  "video_title": "Crypto setups for next week",
+  "recap_num": 309
+}

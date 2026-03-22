@@ -1,0 +1,136 @@
+{
+  "video_id": 342,
+  "youtube_url": "https://www.youtube.com/watch?v=6Qm_RbDtb-A&t=2362s",
+  "topics": [
+    "live trading session",
+    "silver breakout",
+    "triple ETF trading",
+    "AMC short setup",
+    "Druckenmiller philosophy"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "HEQ",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Added pre-market, silver breaking out of big flag"
+    },
+    {
+      "ticker": "AGQ",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Silver ETF going big"
+    },
+    {
+      "ticker": "SLV",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Silver breaking out of big flag"
+    },
+    {
+      "ticker": "BRCU",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Brazil ETF, nice move since Friday"
+    },
+    {
+      "ticker": "EDC",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Triple emerging markets, finally going"
+    },
+    {
+      "ticker": "EEM",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Breaking out of long multi-month flag with lot of potential"
+    },
+    {
+      "ticker": "AMC",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Plan to short on weakness, if gets back to 20"
+    },
+    {
+      "ticker": "NRGU",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "watching",
+      "notes": "Triple oil ETF considering"
+    },
+    {
+      "ticker": "ERX",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "watching",
+      "notes": "Triple oil ETF considering"
+    },
+    {
+      "ticker": "FAS",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Triple financials ETF, broke out on Thursday, today would be day 3 - pass"
+    },
+    {
+      "ticker": "BNTX",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Still building higher lows"
+    },
+    {
+      "ticker": "DQ",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Potential building pocket pivot on weekly"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Druckenmiller philosophy: ability to change your mind is the most important trait for a trader",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For day 3+ of breakout setup: typically pass unless setting up perfectly again",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Silver triple ETF: can do unlimited size pretty much with no slippage - key scalability advantage",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "EEM type setups: long multi-month base breakouts in ETFs can have enormous potential",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "AMC short: wait for it to show weakness back to 20 before shorting, not chasing down",
+      "category": "entry",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [],
+  "quantitative_criteria": [],
+  "trade_examples": [],
+  "market_regime_notes": "Silver breaking out of big flag - very bullish for precious metals sector. Triple ETFs across many sectors triggering simultaneously (silver, emerging markets, Brazil, energy). This is the type of broad-based move that can run for months.",
+  "key_quotes": [
+    "Druckenmiller: most people would benefit from thinking more like him, especially his philosophy about being able to change his mind",
+    "Read and listen to everything about Druckenmiller - watch every interview you can find with him",
+    "Silver triple ETF: can do unlimited size pretty much with no slippage"
+  ],
+  "video_date": "2021-06-01",
+  "video_title": "Several potential $10M trades on the hook",
+  "recap_num": 353
+}

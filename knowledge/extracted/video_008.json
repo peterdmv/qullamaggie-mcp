@@ -1,0 +1,216 @@
+{
+  "video_id": 8,
+  "youtube_url": "https://www.youtube.com/watch?v=A_0Sj3Hi9Jw",
+  "topics": [
+    "gold trades",
+    "day trading opening range",
+    "sushi trading lesson",
+    "VWAP for momentum shorts",
+    "China trade thesis",
+    "options vs stocks",
+    "position sizing based on liquidity",
+    "big winners review"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "NUGT",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "stopped_out",
+      "notes": "Got back in after Fed meeting breakout to daily highs. 30,000 shares. Lost ~$14,000 on two starter size losses in AM, then re-entered late day. Two of his biggest trades this year were ROKU ($300k) and NUGT ($300k at peak)."
+    },
+    {
+      "ticker": "HMY",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Small cap gold stock, bought small position."
+    },
+    {
+      "ticker": "ORGY",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Flagging on daily, room on weekly chart. Tight stop, anticipating break above $7/6.90 to go to $8-9."
+    },
+    {
+      "ticker": "NAT",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Day trade short. Up 4 days, 65% move. Shorted on first signs of weakness, covered at $3.47 for $1,400 profit. Entry missed partially due to eating sushi - cost him ~$4,200 in missed fills."
+    },
+    {
+      "ticker": "SNAP",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Watching for short if breaks opening range. Only up ~55% over 3-4 sessions, wanted it higher. Beaten down name, big move potential."
+    },
+    {
+      "ticker": "ROKU",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Breaking out. One of two $300K trades this year. Bought opening range highs, risked ~$2, ran up $100. Up 40-50x initial risk."
+    },
+    {
+      "ticker": "NFLX",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Getting rejected at declining 20-day. Dead money for 2 years after going up 6-10 years straight. Short looks weak."
+    },
+    {
+      "ticker": "IPH",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Raising stop, building higher lows pattern."
+    },
+    {
+      "ticker": "JCP",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Holding up nicely, looks pretty strong."
+    },
+    {
+      "ticker": "ASHR",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "China ETF - 200-day turned higher, found support on rising 200-day, breaking higher. Triangle formation with higher lows for 5-6 months. Tiny position, 12 cent risk."
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Could be both bull flag and bear flag. Rumored to start Gigafactory production Oct 14. One of the stocks he's traded most over the years. Looking for tight $2-3 stop for potential $20-30 move."
+    },
+    {
+      "ticker": "DVIS",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Bought 2,500 shares based on potential infinity squeeze thesis from Twitter. 70% short interest, tiny tradeable float. Ultra thin stock."
+    },
+    {
+      "ticker": "GLD",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Gold bull flagging nicely. Last big gold move was 2005-2011. Betting on potential multi-year move."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Don't eat in the first 30 minutes after market open - not a good idea even on slow days",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You don't need huge position size to make big money - if you risk 0.5% of account and it goes up 30x your risk, you're up 15% overall",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Options are not ideal - time decay and complexity make it easier to lose money. Regular stock leverage (400% intraday, 100% overnight) is more than enough",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "VWAP works magically on extended momentum stocks for short entries - something magical about it even if you don't understand why",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For opening range, can use first 1-minute, 5-minute, or 15-minute candle. Goal is to get as tight a stop as possible",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Can add up in layers: buy some pre-market, buy opening range highs on 1-min candle, add more on 5-min candle breakout",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For volatile large caps, you can buy and sell multi-million dollar positions with market orders without moving price - these are the best stocks to trade with a bigger account",
+      "category": "screening",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "parabolic_short",
+      "description": "Stock up multiple days in a row (65%+), wait for first signs of weakness on extended day. Short when it takes out previous 5-min candle lows after failed push higher.",
+      "entry_criteria": "Stock up 4+ days, gapped down or went green then showed weakness. Short below previous 5-min candle lows or below VWAP rejection.",
+      "exit_criteria": "Cover into weakness, look for 40-50 cent moves on low-price stocks",
+      "keywords": [
+        "extended",
+        "VWAP",
+        "opening range",
+        "weakness",
+        "momentum"
+      ]
+    },
+    {
+      "setup_type": "episodic_pivot",
+      "description": "Big earnings winner with strong growth, pulls back to rising moving averages, builds base, then range break. Buy opening range highs or pre-market.",
+      "entry_criteria": "Opening range highs on 1-min or 5-min candle after earnings gap or breakout from base near rising MAs",
+      "exit_criteria": "Tight stop initially, can run 30-50x initial risk on big winners",
+      "keywords": [
+        "earnings",
+        "opening range",
+        "moving average",
+        "breakout",
+        "gap"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "risk_reward_ratio",
+      "threshold": "30-50",
+      "operator": "range",
+      "direction": "maximum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "NAT",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Don't eat sushi while trading - missed fills cost $4,200 in opportunity. Covered for $1,400 instead of potential $5,000."
+    },
+    {
+      "ticker": "ROKU",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Risked ~$2 per share on opening range highs, ran up $100 - 40-50x initial risk. One of his biggest trades at $300K peak profit."
+    },
+    {
+      "ticker": "NUGT",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Bought breakout, almost tripled. Was up $300K at one point. Demonstrates gold can be uncorrelated to market."
+    }
+  ],
+  "market_regime_notes": "Market in a range. SPY 200-day is the key level - breaks lead to flushes. Trade deal headlines making it hard for swing traders. China building triangle formation with higher lows for 5-6 months. Very slow for swing trading but opportunities exist in gold and day trading.",
+  "key_quotes": [
+    "You don't even need to take huge amount of size to make big money - if you catch something like this you don't need to take a lot of risk.",
+    "If you risk half a percent of your account on a trade and it goes up 30 times your risk, you're up 15% overall.",
+    "You catch a few big movers like this per year, after not that many years you don't have to work a day in your life.",
+    "Don't eat in the first 30 minutes after market open - not a good idea even on slow days.",
+    "There is something magical about VWAP on extended momentum stocks. I don't even know what it is but it works.",
+    "Options are not for me. The leverage you can get from a normal broker - 400% intraday, 100% overnight - that's more than enough. You'll blow up if you use more."
+  ],
+  "video_date": "2019-10-09",
+  "video_title": "$4200 Sushi is what you get for eating near the market open",
+  "recap_num": 7
+}

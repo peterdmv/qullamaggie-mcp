@@ -1,0 +1,307 @@
+{
+  "video_id": 280,
+  "youtube_url": "https://www.youtube.com/watch?v=Q8TrrG1jVFk",
+  "topics": [
+    "correction environment",
+    "short setups",
+    "market breadth deterioration",
+    "no long setups signal",
+    "extended stocks reversals",
+    "patience in choppy markets",
+    "broker issues",
+    "FNGU short",
+    "risk management"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "SOS",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Covered a ton at close because it held up well; gap down but covered; frustrated with outcome"
+    },
+    {
+      "ticker": "FNGU",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Covered FNGU; triple FANG ETF; gap down annoyed because covered at wrong time"
+    },
+    {
+      "ticker": "RIOT",
+      "direction": "short",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Potential 10M dollar trade setup; gap down makes it harder; riot was one of most liquid stocks in market; 36% downside to 10-day"
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "short",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Nice trade developing; target mid-30s (100-day/last base); approaching home run territory"
+    },
+    {
+      "ticker": "TESLA",
+      "direction": "short",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "High tight flag failed - not good sign; target 100-day near mid-600s; perfect risk/reward ~6 risk for ~130 gain"
+    },
+    {
+      "ticker": "MARA",
+      "direction": "short",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "18% downside to 10-day vs RIOT 36%; RIOT is better risk/reward"
+    },
+    {
+      "ticker": "ARKK",
+      "direction": "short",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Covered a third after hours; still short; expects flash crash potential"
+    },
+    {
+      "ticker": "NNDM",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Entry: failed VWAP intraday after building lower highs ~20 minutes; entered high 13s"
+    },
+    {
+      "ticker": "LAC",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Breaking down; got rid of it; waiting for 50-day"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Still long; small position; bouncing off 10-day"
+    },
+    {
+      "ticker": "ETHG",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Ethereum trust; one of few remaining longs; very small"
+    },
+    {
+      "ticker": "TWITTER",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Possible short but not convinced - not best setup"
+    },
+    {
+      "ticker": "GME",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Volume completely gone; not shortable for size"
+    },
+    {
+      "ticker": "CCIV",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Pipe offering at $15 - disaster; buy the rumor sell the news; still has downside"
+    },
+    {
+      "ticker": "FBIO",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "One of very few long setups; undercut 20-day reclaimed, building higher lows"
+    },
+    {
+      "ticker": "PALANTIR",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Big volume; many buying at open as bounce play"
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "short",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Potential short if loses 20-day and confirms weakness"
+    },
+    {
+      "ticker": "SNAPCHAT",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Still strong; one of few leaders holding up"
+    },
+    {
+      "ticker": "ROKU",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Still grinding higher nicely"
+    },
+    {
+      "ticker": "WIX",
+      "direction": "watching",
+      "setup_type": "earnings_gap",
+      "outcome": "unknown",
+      "notes": "Breaking out of long 6-8 month flag from earnings"
+    },
+    {
+      "ticker": "TTD",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Watch for setup after earnings"
+    },
+    {
+      "ticker": "UAVS",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Pump and dump; known to be useless company but follow price action"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "When there are no long setups and the market is in a correction, the best move is to take a step back and wait; doing nothing in bad markets is an edge",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Best shorts are in bull markets not bear markets; bear markets have more volatility making them harder to trade short",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If you keep mindlessly buying breakouts when the market is tired you will get your ass handed to you - be very selective",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When no long setups exist and you see many extended stocks fading on low volume, this is a warning sign - reduce exposure",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "As a parabolic short: if multiple sectors are doing the same thing (reversal candles, weakness) put the pieces together - multiple sector weakness is confirming signal",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When choosing between similar short setups pick the one with the bigger percentage downside to next support",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Riot: 36% downside to 10-day is better than MARA 18% downside - same setup type but more range on RIOT",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Break of 10-day is a trailing stop signal on short positions - when it reclaims 10-day, cover",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "In market corrections, do not try to buy breakouts until you see proliferation of good quality setups - that is the buy signal",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "High tight flag breakdown: when a high tight flag fails and breaks down it often makes a big move to the downside",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Most beginners should not short - they will blow up quickly; it requires specific setups and experience",
+      "category": "risk_management",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "breakdown",
+      "description": "Extended leaders that have been surfing 10/20-day MAs break down below those MAs. Short on bounce into declining MAs or on intraday range break.",
+      "entry_criteria": "Break of daily 10-day or 20-day MA; or VWAP failure with lower highs building for 20+ minutes intraday",
+      "exit_criteria": "Stock reclaims the declining moving average",
+      "keywords": [
+        "breakdown",
+        "declining MA",
+        "VWAP failure",
+        "lower highs",
+        "extended"
+      ]
+    },
+    {
+      "setup_type": "mean_reversion",
+      "description": "Stock that has been in uptrend opens very weak, below key levels. Long when it reclaims VWAP or opening range - playing the bounce back to declining MAs.",
+      "entry_criteria": "Opening range lows as entry on short side; opening range highs on bounce/mean reversion long",
+      "exit_criteria": "Stop at lows of the day",
+      "keywords": [
+        "mean reversion",
+        "gap down",
+        "VWAP reclaim",
+        "bounce",
+        "opening range"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "short",
+      "metric": "adr_percent",
+      "threshold": "36% downside to 10-day for RIOT vs 18% for MARA",
+      "operator": "range",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "short",
+      "metric": "daily_move_percent",
+      "threshold": "down 25% from day high",
+      "operator": "range",
+      "direction": "maximum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "TESLA",
+      "setup_type": "flag_pattern",
+      "direction": "short",
+      "outcome": "still_holding",
+      "lesson": "High tight flag failure on extended stock; ~6 risk for ~130 potential gain to 100-day. Risk/reward extremely favorable on failed high tight flags."
+    },
+    {
+      "ticker": "PLUG",
+      "setup_type": "flag_pattern",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Approaching home run territory with target at mid-30s (100-day/last base breakout area). Extended stocks that break key levels can go back to where they broke out from."
+    },
+    {
+      "ticker": "RIOT",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "still_holding",
+      "lesson": "Gap down ruined the setup; was prepared for a potential $10M trade. Gap down makes it hard to short - ideal is gap up into declining MAs to provide entry and then fail."
+    }
+  ],
+  "market_regime_notes": "Deep correction in progress (Feb/Mar 2021 correction). Very few long setups. Qullamaggie is net short: TSLA, PLUG, RIOT, MARA, ARKK, SOS, FNGU. Long exposure only GBTC and ETHG at tiny size. The market breadth has been deteriorating for weeks - fewer stocks participating in each rally leg. This is a classic setup for a larger correction. Indices only down 2.8% from highs but leading stocks down 20-50%.",
+  "key_quotes": [
+    "The best time to buy breakouts is when the market comes out of a loan consolidation or of a decent correction - not up here",
+    "I'm net short since yesterday - that's all you need to know what I think about this market",
+    "Don't be that guy - be the guy who realizes these things go in cycles; same patterns over again just the players change",
+    "The market is trying to tell us something - there's been no setup for the past couple of weeks, that's not a good sign",
+    "If you keep mindlessly buying breakouts you know you're gonna get your ass handed to you - be really really selective",
+    "I'm 80% short maybe 15-20% long - haven't had this type of ratio in a long time"
+  ],
+  "video_date": "2021-02-18",
+  "video_title": "Know when your setups work and don’t work",
+  "recap_num": 289
+}

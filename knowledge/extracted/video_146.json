@@ -1,0 +1,292 @@
+{
+  "video_id": 146,
+  "youtube_url": "https://www.youtube.com/watch?v=H6Zu-9jwlyo",
+  "topics": [
+    "live trading session",
+    "position management",
+    "following rules vs being smart",
+    "shakeouts and undercut reclaims",
+    "growth stocks vs beaten-down names",
+    "FOMO",
+    "sector rotation",
+    "twitter breakout from year-long base"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "VXRT",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "High tight flag on 60-minute chart. If starts breaking higher could go to low 20s easily."
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Looks like it's fading initially but then found support on 60-min chart."
+    },
+    {
+      "ticker": "NVX",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Shorted 13k shares. Went straight down 10% very fast. Covered a quarter, then half. Below 20 and 10 day MAs."
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Tightest range ever on 60-min chart. Short 1000 shares. Expects 300-500 point move either direction. Earnings Wednesday after hours."
+    },
+    {
+      "ticker": "WKHS",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Watched for short, right on rising 20 day. Shorted 75k shares, added more. Got stopped out with 55k loss. Bounced off rising 20 day."
+    },
+    {
+      "ticker": "LMND",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "New position from Friday when it broke intraday highs. Bought 10k shares."
+    },
+    {
+      "ticker": "BNTX",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Long for a month or two. Gapping up big."
+    },
+    {
+      "ticker": "CRSP",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Bought starter, thinks it's gonna fail."
+    },
+    {
+      "ticker": "CODX",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Got stopped out."
+    },
+    {
+      "ticker": "TWTR",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Bought 100k shares. Coming out of year-long or two-year base. Reminds him of ROKU breakout from long range. Risking 100k on trade."
+    },
+    {
+      "ticker": "CHWY",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Bought 33-35k shares. Beaten down stock coming out of range. Amazon/Square/PayPal of Africa potential. Extreme pump potential."
+    },
+    {
+      "ticker": "DDOG",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Rebought 20k shares. Couldn't help himself."
+    },
+    {
+      "ticker": "SC",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Never really closed below 20 day. Should still be in it but got scared."
+    },
+    {
+      "ticker": "TWLO",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Never closed below 20-day MA. At new highs. Should still be in it."
+    },
+    {
+      "ticker": "FSLY",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Got stopped out. Reclaimed and went higher. Never actually closed below the 20 day."
+    },
+    {
+      "ticker": "LVGO",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Never even violated rising 10-day. Should still be in it. Went up 45% in a few days."
+    },
+    {
+      "ticker": "NCLH",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Breaking a big level on weekly. Big bear flag on 60-min chart."
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Building a very nice range/flag. Strong."
+    },
+    {
+      "ticker": "INO",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Found support on rising daily 20 MA."
+    },
+    {
+      "ticker": "AIM",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Had great entry last week when it broke out. Buying now is chasing."
+    },
+    {
+      "ticker": "SPOT",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Strong. Having follow through."
+    },
+    {
+      "ticker": "TQQ",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Covered with 200k profit. Couldn't risk giving back profits."
+    },
+    {
+      "ticker": "FNGU",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Covered with over 100k profit."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Wait for the first close below the 20-day moving average before selling a leading stock",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "It's better to follow the rules than try to be smart - trying to be smart leads to missing big moves",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't anticipate breakouts - let stocks tell you what they want to do",
+      "category": "entry",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "If you're buying a stock that already had its entry days ago, you're not gonna last long in the trading game",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Focus on momentum leaders - that's where the money is",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "FOMO (fear of missing out) is a stronger feeling than losing money - be aware of it",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When you can't get a good read on the market, it's best to be cautious and reduce size",
+      "category": "risk_management",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "If a stock fails to follow through on a breakout, look to re-enter on next setup rather than holding",
+      "category": "entry",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "base_breakout",
+      "description": "Stock breaking out of a year-plus-long base/range on good volume",
+      "entry_criteria": "Buy when stock takes out highs of the range with solid volume. Twitter reminds him of ROKU which also came out of a year-plus long range.",
+      "exit_criteria": "Stop at low of the day",
+      "keywords": [
+        "base breakout",
+        "year-long base",
+        "volume",
+        "range break"
+      ]
+    },
+    {
+      "setup_type": "high_tight_flag",
+      "description": "Tight consolidation on 60-minute chart after a big move up",
+      "entry_criteria": "Buy when stock starts breaking higher out of the tight flag",
+      "exit_criteria": "Low of day",
+      "keywords": [
+        "high tight flag",
+        "60-minute chart",
+        "tight consolidation"
+      ]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "NVX",
+      "setup_type": "other",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "When a stock is below 20 and 10 day MAs and gets rejected, it can fade very fast - 10% quickly. Cover in increments."
+    },
+    {
+      "ticker": "WKHS",
+      "setup_type": "other",
+      "direction": "short",
+      "outcome": "stopped_out",
+      "lesson": "Stock bounced perfectly off rising 20-day, unlike NKLA which broke through. Don't assume similar patterns always play out the same way."
+    },
+    {
+      "ticker": "SC",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Got scared and sold despite stock never closing below 20-day MA. Violated his own exit rules. Should have waited for first close below 20 day."
+    },
+    {
+      "ticker": "TWLO",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Sold prematurely - stock never closed below 20 day and went to new highs. Following rules would have kept him in."
+    },
+    {
+      "ticker": "LVGO",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Sold despite stock never violating rising 10-day. Hard to hold conviction when stock goes up 45% in days, but rules say hold."
+    }
+  ],
+  "market_regime_notes": "Market feels sluggish. Growth/software/internet names still the strongest sector. Not seeing aggressive rotation like previous 4 months. Airlines and cruise lines keep trying to break down but bouncing. A lot of momentum leaders bounced off rising 20-day MAs. Covered ETF shorts (TQQ, FNGU) because fighting the trend was costing money.",
+  "key_quotes": [
+    "It's better to follow the rules than try to be smart. I keep preaching wait for the first close below the 20 day and I'm not even following my own rules.",
+    "Losing money is easier than missing out on profits. It's kind of funny how it works but the FOMO is a strong feeling.",
+    "I only care what the momentum leaders do. That's where the money is.",
+    "The markets only go up - I've been trading wrong the past 10 years. It's different this time."
+  ],
+  "video_date": "2020-07-18",
+  "video_title": "Next leg in the markets going to be up or down",
+  "recap_num": 156
+}

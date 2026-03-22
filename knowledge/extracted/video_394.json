@@ -1,0 +1,164 @@
+{
+  "video_id": 394,
+  "video_date": "2021-09-13",
+  "video_title": "Back after a break (again)",
+  "recap_num": 377,
+  "source": "fewmoredays.io",
+  "youtube_url": null,
+  "topics": [
+    "market_breadth",
+    "small_cap_edge",
+    "episodic_pivot",
+    "short_setups",
+    "crypto_stocks",
+    "market_regime_analysis",
+    "ipo_breakout"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "IWM",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "Small caps lagging for 6 months but showing relative weakness. If it loses the 200-day again could have a nice flush."
+    },
+    {
+      "ticker": "ASAN",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "win",
+      "notes": "Beautiful IPO breakout on 2/9/2021 with follow through. Small account edge highlighted."
+    },
+    {
+      "ticker": "UPST",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "win",
+      "notes": "Caught perfectly, sold it Friday. Up 75% or so after entry. Best trade of the earnings season. One of the few large-cap names that made big moves."
+    },
+    {
+      "ticker": "ISEE",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "watching",
+      "notes": "Up on bad APLS data (competitor data). EP on competitor failure catalyst."
+    },
+    {
+      "ticker": "BTCM",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Several great setups. 5-star setup on 20/8/2021 and another 5-star setup on 31/8/2021. Small account edge - so many setups, can compound so fast."
+    },
+    {
+      "ticker": "HUT",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Another great setup on 27/8/2021. Small account edge in crypto mining stocks."
+    },
+    {
+      "ticker": "ATER",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "watching",
+      "notes": "Potential short watch for tomorrow. Not extended enough yet. Had a 5-star setup on 9/9/2021 - not on the daily but on the 60-min: higher lows and got very tight."
+    },
+    {
+      "ticker": "CEI",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "Did not have a setup on the daily but on the 60-min it got really tight just below the $1 mark."
+    },
+    {
+      "ticker": "URA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "watching",
+      "notes": "Has been extreme (uranium). Not participating because it ran too far. Hoping in a few weeks to get some sideways, MAs catch up and get a flag to buy."
+    },
+    {
+      "ticker": "TQQQ",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "Things really tanking."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "If you did not identify a 5-star setup the day before it happens, you should either stop trading or work harder",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "In a very low breadth environment where indices grind higher but very few stocks are participating, be very cautious and avoid getting chopped up",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Unless we get a big breadth thrust, be very cautious when fewer stocks are setting up and going higher",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Small and micro cap stocks offer massive small-account edge due to abundance of setups - you can compound very fast",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a stock is not extended enough yet, wait for the proper extension before shorting - do not be early",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The 60-min chart can show valid setups (tight higher lows) even when the daily chart does not show a clear setup",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a sector (uranium, crypto) runs too far without consolidating, wait for it to go sideways so MAs can catch up and a flag can form before entering",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "After a long period of bouncing off the 50-day (7 times in 9 months), be prepared - one of these days it will not hold and many market participants will not be ready",
+      "category": "market_regime",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "flag_pattern",
+      "description": "Stock makes an initial big move then goes sideways surfing the 10/20-day building higher lows and tightening. On the 60-min chart this is especially visible as the range tightens before a breakout.",
+      "entry_criteria": "Buy the 60-min breakout when higher lows have formed and price has gotten very tight. Also valid as a daily setup.",
+      "exit_criteria": "Trail with 10/20-day moving average.",
+      "keywords": ["flag", "higher_lows", "tight", "60min", "range_expansion", "10day", "20day"]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "UPST",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Best trade of the earnings season - caught perfectly, up 75% after entry. One of the few large-cap names that made a big move in a choppy market. Sold it Friday at peak gains."
+    },
+    {
+      "ticker": "BTCM",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Two 5-star setups within days of each other in crypto mining stocks - these small account setups are abundant and can compound capital very quickly."
+    }
+  ],
+  "market_regime_notes": "Small caps lagging for 6 months. Fewer stocks setting up and going higher. Very low breadth environment - indices grind higher but very few stocks participating. Without a big breadth thrust, caution warranted. SPY has been bouncing off the 50-day 7 times in 9 months - historically strong but could be setting up for a breakdown. Potential flush to the 200-day possible. Market is difficult for swing traders - easy to get chopped up.",
+  "key_quotes": [
+    "If you didn't identify this setup the day before you should either stop trading or work harder.",
+    "Small account edge - so many setups, you can compound so fast.",
+    "It's easy to get chopped up in a very low breadth environment where the indices are kinda grinding higher but very few stocks are.",
+    "We've been bouncing off the 50-day 7 times in the past 9 months - one of these days it's not gonna hold."
+  ]
+}

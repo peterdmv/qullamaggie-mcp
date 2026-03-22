@@ -1,0 +1,257 @@
+{
+  "video_id": 31,
+  "youtube_url": "https://www.youtube.com/watch?v=6XgAT5LW9Ks",
+  "topics": [
+    "portfolio management",
+    "position sizing and trimming",
+    "intraday short setups",
+    "bounce trading on beaten-down stocks",
+    "biotech sector strength",
+    "earnings season watch"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "ICPT",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Watching for bounce setup on the long side after 64-75% decline from highs. Down 64% from Friday highs. Needs further washout for ideal bounce entry."
+    },
+    {
+      "ticker": "MTMB",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Has 70,000 shares, added more. Director bought 100,000 shares on open market. Looking for breakout above 132 area."
+    },
+    {
+      "ticker": "CSTR",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Has 50,000 shares, watching for breakout above 221 area. Volume okay but not as high as previous day."
+    },
+    {
+      "ticker": "LK",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Up over six figures on it. Second stock with six-figure profit. First six-figure trade since mid-September."
+    },
+    {
+      "ticker": "TEVA",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Up almost 40% on position. Sold about two-thirds. First six-figure trade mention along with LK."
+    },
+    {
+      "ticker": "BABA",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Lightened position 10-15% due to sluggish action post-earnings. Expected stronger action."
+    },
+    {
+      "ticker": "SHADY",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Lightened position 10-15% due to sluggish action. Sold some pre-market."
+    },
+    {
+      "ticker": "KRTX",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "loss",
+      "notes": "Up 450% in one day. Shorted on lower highs pattern on 60-min chart. Took $4,000 loss when stopped out at 100. Monster stock with dollar spreads."
+    },
+    {
+      "ticker": "ROKU",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Made back losses late day, went green on late day fade. Covered before close due to buying power constraints. Textbook intraday short - failed bounce, hit resistance, declining MAs, lower highs."
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Has 50,000 shares, up 10%. Holding position."
+    },
+    {
+      "ticker": "BLDP",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Had another strong day. Part of fuel cell/clean energy sector."
+    },
+    {
+      "ticker": "PAGS",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "Reports after hours. Very fast-growing stock, exciting potential episodic pivot."
+    },
+    {
+      "ticker": "SPNE",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "Reports Thursday. Another interesting earnings name to watch."
+    },
+    {
+      "ticker": "SC",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Perfect touch of rising 200-day. Up 30-40% since. Had it on back watchlist Oct 21. Broke out of rising flag pattern and holding above."
+    },
+    {
+      "ticker": "DDOG",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Recent IPO up 50% in 4-5 sessions. Having big down candles on volume. Needs to close above 39 to hold overnight."
+    },
+    {
+      "ticker": "PDR",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Sold for breakeven. Stock closed below 10-day and 20-day MAs. Already sold two-thirds before."
+    },
+    {
+      "ticker": "MVR",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Watching for potential bounce on bankruptcy-bound stock if it gets to 10 cents. Very liquid."
+    },
+    {
+      "ticker": "CHK",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Watching for potential bounce on bankruptcy-bound stock. Slowly bleeding."
+    },
+    {
+      "ticker": "CRSP",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Setting up as potential short. Up 60% on buyout rumors. Gene editing sector showing strength."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "When a stock closes below both the 10-day and 20-day moving averages, lighten the position significantly",
+      "category": "exit",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Sell sluggish positions after earnings if they don't show the expected strength",
+      "category": "exit",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "On intraday shorts, look for failed bounce at resistance, declining moving averages, and lower highs pattern",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On parabolic shorts, use very tight stops based on 60-minute chart lower highs - small risk for potentially large reward",
+      "category": "risk_management",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Be careful with position size on volatile stocks with wide spreads - dollar spreads and $5 candles limit safe position sizing",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On beaten-down stocks near zero, the risk is limited to the share price while upside can be 300-400% on a bounce",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "A sideways or pullback period would be healthy for the markets after an extended run for a potential next leg higher",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't hold weak positions overnight - take small losses rather than hope",
+      "category": "exit",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "parabolic_short",
+      "description": "Short setup on a stock that has gone parabolic, using 60-minute chart to identify lower highs forming",
+      "entry_criteria": "Series of lower highs on 60-min chart, failed bounce at resistance/declining moving averages",
+      "exit_criteria": "Stop above recent lower high. Very tight stop for small risk vs large potential reward",
+      "keywords": [
+        "lower highs",
+        "60-minute chart",
+        "declining moving average",
+        "range break"
+      ]
+    },
+    {
+      "setup_type": "other",
+      "description": "Bounce trade on deeply beaten-down stocks near zero that are likely going bankrupt but can still bounce",
+      "entry_criteria": "Stock near extreme lows (e.g., 10 cents), very liquid, risk is limited to share price",
+      "exit_criteria": "Looking for 200-400% bounce. Risk is if stock goes to zero",
+      "keywords": [
+        "beaten-down",
+        "bounce",
+        "bankruptcy",
+        "liquid",
+        "risk-reward"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "parabolic_short",
+      "metric": "daily_move_percent",
+      "threshold": "450",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "KRTX",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "Even with a clean lower highs setup, parabolic stocks can squeeze through stops. Keep position small due to wide spreads and violent moves."
+    },
+    {
+      "ticker": "ROKU",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Textbook intraday short: failed bounce, hit resistance at declining MAs, put in lower highs, then broke range to downside."
+    },
+    {
+      "ticker": "PDR",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "When a stock closes below both the 10-day and 20-day MAs, size down aggressively. Sold two-thirds earlier, exited the rest at breakeven."
+    }
+  ],
+  "market_regime_notes": "Indices a little stretched to the upside. Has been saying for weeks/months that sideways or pullback action would be healthy. Biotech sector very strong - lots of biotech names on scans. Gene editing stocks (CRSP, EDIT) showing strength on buyout rumors. Micro caps in portfolio gapping down. Earnings season winding down with only a couple more interesting names to report.",
+  "key_quotes": [
+    "I haven't had a six-figure trade since early mid-September... now I have two. It's nice to be getting some traction again.",
+    "On beaten-down stocks near zero, your risk is ten cents if they go to zero, and if they can bounce and double triple quadruple, that's pretty decent risk reward.",
+    "This thing can move five bucks in one candle so you know... be careful with size on volatile stocks with wide spreads."
+  ],
+  "video_date": "2019-11-19",
+  "video_title": "Two 6-figure trades in the portfolio",
+  "recap_num": 30
+}

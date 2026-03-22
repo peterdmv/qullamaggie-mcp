@@ -1,0 +1,335 @@
+{
+  "video_id": 199,
+  "youtube_url": "https://www.youtube.com/watch?v=iobRxNCyEk0",
+  "topics": [
+    "live trading session",
+    "trimming and trailing phase",
+    "IPO base breakout",
+    "primary vs continuation breakouts",
+    "resistance is imaginary",
+    "round numbers meaningless",
+    "support levels",
+    "SNOW IPO",
+    "crypto stocks",
+    "chart pattern database",
+    "earning setups"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "TSLA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "sold at break even from pre-market; tesla lagging past couple weeks; wait for new setup"
+    },
+    {
+      "ticker": "SNOW",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "IPO base; bought 10k shares at opening range highs ~246; very expensive at 100x revenue like Zoom; stop at lows of day"
+    },
+    {
+      "ticker": "ZM",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "trailing with 10 day; had a disappointing start but watching"
+    },
+    {
+      "ticker": "LVGO",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "big flag getting really tight; wants to go to 200"
+    },
+    {
+      "ticker": "TDOC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "same sector as LVGO; sub 229; setting up nicely"
+    },
+    {
+      "ticker": "MARA",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "still_holding",
+      "notes": "crypto related; bought Thursday when broke range; sector episodic pivot on PayPal/Square news"
+    },
+    {
+      "ticker": "RIOT",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "still_holding",
+      "notes": "crypto related; bought Thursday when broke range"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "still_holding",
+      "notes": "crypto ETF; sector going mainstream; bought after Square news"
+    },
+    {
+      "ticker": "DADA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "good follow-through on Friday; catalyst needed"
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "getting tight; hot sector COVID vaccine"
+    },
+    {
+      "ticker": "NVX",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "broke out; bought at 113-114 opening range highs; hot sector; now follow cell rules"
+    },
+    {
+      "ticker": "IGMS",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "very clean setup; but too thin to trade personally"
+    },
+    {
+      "ticker": "CRWD",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "eating new highs; showing great strength"
+    },
+    {
+      "ticker": "TWTR",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "strong; no pullback"
+    },
+    {
+      "ticker": "NVDA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "strong"
+    },
+    {
+      "ticker": "SXSL",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "triple semiconductor ETF short; took starter 13k shares; extended stock, below VWAP, building lower highs; risk ~2.5, potential 40 lower"
+    },
+    {
+      "ticker": "PTON",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "watching for short setup; did a tiny starter but not excited"
+    },
+    {
+      "ticker": "WKHS",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "triggered on Friday; missed the entry"
+    },
+    {
+      "ticker": "RMG",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "battery-related SPAC; setting up"
+    },
+    {
+      "ticker": "PINS",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "missed primary breakout at 38; continuation move"
+    },
+    {
+      "ticker": "NIO",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "bought 2-3 weeks ago; building higher lows"
+    },
+    {
+      "ticker": "APPS",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "needs another 5 days minimum to set up a short"
+    },
+    {
+      "ticker": "GSX",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "China stock; fraud reports; multiple good breakouts but too scared due to Muddy Waters report"
+    },
+    {
+      "ticker": "RH",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "slower stock; losing 20 day now; setup degrading"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Primary breakouts are where the big money is made; continuation setups have much lower odds; always try to get primary breakouts",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Resistance is imaginary for momentum stocks; do not use the word resistance if you are a swing trader on the long side - only care about support",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Round numbers are meaningless; there is no edge in focusing on them; setups are what matter",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Support from moving averages (10, 20, 50, 100, 200 day) is real and has worked for 100 years; round numbers are not real support",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Build a chart pattern database: use Evernote or folders; organize by year and theme; review thousands of winners; this is how you learn patterns; cannot share - you must do the work yourself",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "It is too late to buy if a stock has already broken out 2-3 days ago and moved significantly; wait for new setup or add spot",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Use logarithmic scale only for beaten-down stocks to see recent price action better; use linear for momentum stocks where you want high resolution on recent action",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The 'not tight it's not right' rule: if it isn't tight it's not ready; tightness is required before a valid breakout setup",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Pay attention to which stocks hold up best on down days; that is where relative strength shows itself",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "A good bull market with good setups and correct risk management: you only need this once to become very wealthy",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When things are not working and you have many losses: keep size small; when things start working, gradually increase exposure",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Entries for IPO setups: after a few weeks of trading, stock builds an IPO base; buy at opening range highs when it breaks the IPO base",
+      "category": "entry",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "base_breakout",
+      "description": "IPO base: stock trades for a few weeks after IPO, builds a base (going sideways, building higher lows), then breaks out. High-growth names like SNOW can trade at extreme valuations (100x revenue) because momentum trumps valuation.",
+      "entry_criteria": "Opening range highs on day of breakout from IPO base",
+      "exit_criteria": "Lows of the day as initial stop; then 10-day MA trailing stop",
+      "keywords": [
+        "ipo base",
+        "breakout",
+        "recent ipo",
+        "opening range highs"
+      ]
+    },
+    {
+      "setup_type": "parabolic_short",
+      "description": "Extended stock (triple ETF or momentum stock) building lower highs and below VWAP. Risk is small (2-3 dollars) with potential for large move to 10-day MA (40+ dollars lower). Look for backside after extended run.",
+      "entry_criteria": "Below VWAP, building lower highs; opening range lows; starter size first",
+      "exit_criteria": "Cover at lows of day or 10-day MA target; hard stop at opening range highs",
+      "keywords": [
+        "extended",
+        "lower highs",
+        "below vwap",
+        "backside",
+        "parabolic"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "general",
+      "metric": "adr_percent",
+      "threshold": "5%+ strongly preferred",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "general",
+      "metric": "dollar_volume",
+      "threshold": "10-15 million minimum",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "SNOW",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "IPO at extreme valuation (100x revenue) but momentum trumps valuation; bought at opening range highs on IPO base breakout; same logic as Zoom at extreme valuation"
+    },
+    {
+      "ticker": "NVX",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Hot sector (COVID vaccine), tight setup, bought 113-114 at opening range highs; now up nicely; follow cell rules and don't overthink it"
+    },
+    {
+      "ticker": "TSLA",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Sold pre-market at break even; tesla lagging for couple weeks; wait for new tight setup; don't hold dead money"
+    },
+    {
+      "ticker": "GSX",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "missed",
+      "lesson": "Multiple 5-star breakouts but fraud reports from Citron and Muddy Waters made too scary; sometimes better to pass on high-risk situations even when setup is good"
+    }
+  ],
+  "market_regime_notes": "Still bull run but some leaders fading (TSLA, FSLY gapping down). Trimming and trailing phase. Crypto sector waking up (PayPal/Square news). COVID vaccine stocks (NVX, MRNA) hot. EV stocks strong. Software leaders (ZM, LVGO, TDOC) setting up for new legs. SNOW IPO creating buzz. Some weakness in solar names.",
+  "key_quotes": [
+    "Resistance is imaginary - you can get that word out of your vocabulary if you are a swing trader",
+    "If it isn't tight it isn't right",
+    "Primary breakouts are where the big money is; continuation setups have much lower odds",
+    "Round numbers are totally meaningless - there is no edge in focusing on them",
+    "You can get rich from following just these moving averages; they have worked for 100 years",
+    "You want to make tens of millions: buy setups HERE (primary breakout); if you want mediocre results: buy continuation setups",
+    "My goal is for every one of you to stop looking at my stream - learn from me and when you can stand on your own two legs, get lost"
+  ],
+  "video_date": "2020-10-12",
+  "video_title": "Now is the time to sit and profit from the swing setups from weeks ago",
+  "recap_num": 209
+}

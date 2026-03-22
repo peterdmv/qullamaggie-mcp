@@ -1,0 +1,230 @@
+{
+  "video_id": 20,
+  "youtube_url": "https://www.youtube.com/watch?v=BqGwSzbGS10",
+  "topics": [
+    "earnings review",
+    "bull flag setups",
+    "position management",
+    "Alibaba breakout",
+    "China stocks thesis",
+    "volume analysis",
+    "annual returns discussion",
+    "market regime bullishness",
+    "portfolio leverage"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "BABA",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Multi-year bull flag, going sideways 2 years, building higher lows for 1 year. Expected to grow 26% next year. Risk $2 to potentially make $50+. Bought position on breakout"
+    },
+    {
+      "ticker": "NIO",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "China biotech with very good revenue growth, coming out of bull flag. 8 billion market cap"
+    },
+    {
+      "ticker": "FTNT",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Slow-moving software stock coming out of long bull flag, building higher lows for a year and a half"
+    },
+    {
+      "ticker": "NUGT",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Added to 30,000 shares. Gapping down unfortunately"
+    },
+    {
+      "ticker": "IPH",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Set sell order at $73, thinks it goes to $100. Sold shy of 10% of shares at +3%"
+    },
+    {
+      "ticker": "PBR",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Up 10%+ from entry, breaking out of weekly range. Building higher lows for 3 years. A keeper - long bull flag"
+    },
+    {
+      "ticker": "BRCU",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Almost at new highs, big volume. Breaking out above 2-year range on weekly. Thinks it goes to $200"
+    },
+    {
+      "ticker": "TDOC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Had biggest volume up-day ever. Weekly chart shows a pool flat breakout setup"
+    },
+    {
+      "ticker": "GIN",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Bought 10,000 shares with ultra tight stop - risking 10 cents to make $5. Opening range breakout"
+    },
+    {
+      "ticker": "ENDP",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Starting to come out of range, breaking declining 150-day. Next stop $6"
+    },
+    {
+      "ticker": "ANET",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Arista Networks - growth slowing from 30-50% to 20-10%, valuation contraction PE from 50 to 25"
+    },
+    {
+      "ticker": "PDD",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Beat earnings but revenue guidance very bad - consensus 686 vs guiding 550. Down almost 30%"
+    },
+    {
+      "ticker": "OLED",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Would be nice if it goes to mid-high $200s"
+    },
+    {
+      "ticker": "BRAD",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Breaking out of two-month bull flag off lows, about to reclaim 200-day. Could double"
+    },
+    {
+      "ticker": "TNA",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Triple Russell ETF - good alternative for those who don't want individual stock risk. Could go to $200 on Russell breakout"
+    },
+    {
+      "ticker": "MU",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Will sell some at $50"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Risk $2 to potentially make $50 - look for asymmetric risk/reward setups where stop is tight relative to potential upside",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Ultra tight stops like risking 10 cents to make $5 are ideal - the risk/reward is extremely favorable",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "SPY going higher on lower volume is NOT a valid bearish argument - volume has been declining for 10 years while SPY tripled",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You should be able to at least double your money every year - 100% per year minimum as a benchmark for swing/day traders",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When fully invested and the market is in a multi-month/quarter rally, just ride positions - sell into strength and raise stops",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For stocks breaking out of multi-year ranges - want to see the stock close above prior resistance to confirm breakout",
+      "category": "entry",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "The first earnings gap is usually the best one for trading",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Want to see new highs in price AND new highs in earnings - not pay a higher multiple for same or lower earnings",
+      "category": "screening",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "flag_pattern",
+      "description": "Multi-year bull flag where stock goes sideways building higher lows after a significant prior move, then breaks out",
+      "entry_criteria": "Buy when stock breaks out of the bull flag range with conviction and volume",
+      "exit_criteria": "Trail stops; sell into strength on the way up",
+      "keywords": [
+        "bull flag",
+        "higher lows",
+        "multi-year",
+        "range breakout",
+        "volume"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "breakout",
+      "metric": "dollar_volume",
+      "threshold": "above average daily volume",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "BABA",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "Multi-year bull flag with higher lows - risk $2 to potentially make $50. Ideal risk/reward"
+    },
+    {
+      "ticker": "GIN",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "Ultra tight stop - risking 10 cents to make $5 on opening range highs"
+    },
+    {
+      "ticker": "ANET",
+      "setup_type": "other",
+      "direction": "watching",
+      "outcome": "unknown",
+      "lesson": "When growth slows from 30-50% to 10-20%, PE contracts (from 50 to 25) and stock declines"
+    }
+  ],
+  "market_regime_notes": "SPY and Nasdaq at new all-time highs. Very bullish - fully invested at about 150% (using some margin). Believes we're on the verge of a multi-month or multi-quarter rally. Many stocks breaking out of multi-year ranges. China stocks setting up well. Dismisses bearish arguments about low volume - shows volume has been declining for a decade while market tripled.",
+  "key_quotes": [
+    "I really think this is a scenario where you can risk $2 to potentially make $50 plus - I really do with a little bit of patience",
+    "At least 100% per year minimum - that's been my benchmark and I've hit it for the past 6 years",
+    "The first earnings gap is usually the best one",
+    "I can't believe these people who are bearish right now - I've been reading the same types of articles for the past nine years about the upcoming crash yet the market keeps going up",
+    "I just know that if I see a setup that has been building higher lows for two years and taking out a 2-year range - I just know that's a bullish thing. That's all I know",
+    "When you're on the verge of a multi-month or even multi-quarter rally, you just ride your positions"
+  ],
+  "video_date": "2019-11-01",
+  "video_title": "Earninss, earnings, earnings",
+  "recap_num": 20
+}

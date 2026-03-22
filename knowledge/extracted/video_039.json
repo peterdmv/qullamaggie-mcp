@@ -1,0 +1,210 @@
+{
+  "video_id": 39,
+  "youtube_url": "https://www.youtube.com/watch?v=1X0J9XbF7I4&t=4s",
+  "topics": [
+    "new year trading session",
+    "high tight flag setups across multiple names",
+    "shorting LARW and AXSM",
+    "beaten-down stock speculation strategy",
+    "fuel cell sector tracking",
+    "position management with 32 positions",
+    "scanning methodology and strongest stock scans",
+    "5G stocks"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "AXSM",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Got stopped out break-even Tuesday after-hours. Looking for re-entry. Straight up 700%. Hope to get full-size (7K shares at 101)."
+    },
+    {
+      "ticker": "LARW",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Got about 1/3 size fill. Going straight down on the breakdown."
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Gapping up a little on the day. High tight flag setup."
+    },
+    {
+      "ticker": "CNST",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "High tight flag, really tight on 60-minute chart."
+    },
+    {
+      "ticker": "DOYU",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Also high tight flag. Lots of high tight flags in this market."
+    },
+    {
+      "ticker": "FCEL",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Jumping up again. Really hopes it goes to mid-threes. If it goes to 3-4-5 bucks, bringing the hammer for a short. Won't short today. Below trendline will start looking for short."
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Got stopped out break-even on the penny. Had short from 20X area. Stock at 428.00, stop was 428.01."
+    },
+    {
+      "ticker": "AVLR",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Building position. Looks great on weekly and daily. Longer term hold. Great growth story executing well. Been building higher lows for a year, coming out of range."
+    },
+    {
+      "ticker": "RNG",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Very tight. Not a breakout type - more a pullback buy. High tight flag is explosive."
+    },
+    {
+      "ticker": "SDN",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Doubled position - bought another 5K shares. A bit of a chase. Thinks it could make a big move."
+    },
+    {
+      "ticker": "SAVA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "100K shares short on small swing. Risking about 25 cents to make a dollar. Expensive to locate - $4-5K for locates. Only located 100K, wanted 200-300K."
+    },
+    {
+      "ticker": "BILLY",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Up 10-14% on no news. Random big move like HDHD had. Very strong China stocks."
+    },
+    {
+      "ticker": "MNK",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Looks amazing on weekly chart. Could double if it breaks this flag. Going back on watchlist."
+    },
+    {
+      "ticker": "NIO",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Very risky - could run out of money any day. Not interested long. No good short setup either. If financing announced could be long entry."
+    },
+    {
+      "ticker": "ONCTY",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Had an upgrade. Watching closely. Entry was in 5.50-5.60 area. Only found 8K shares, wanted 30K."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "When you get stopped out 3 times on the same stock, it becomes extremely frustrating. Consider whether it's worth continuing to trade that name.",
+      "category": "psychology",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Locate costs matter for shorts - paying $4-5K in locate fees for 100K shares of a low-priced stock. Only locate what you can afford and size accordingly.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If a stock chasing - bought 50-80 cents higher than ideal - it's okay if the thesis is strong and you think the stock makes a big move",
+      "category": "entry",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Having 32 positions makes you a portfolio manager. Ideal is 10-15 positions. Around 30 things get stressful, too many things moving up and down, get confused.",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Categorize positions by energy level: 1/3 are no-headache winners (BABA), 1/3 are tiny micro-cap speculative (breakeven stops), 1/3 are new active positions. Most are low-energy.",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "A lot of high tight flags in the market simultaneously is a bullish sign - there are still many opportunities setting up even after months of strong action",
+      "category": "market_regime",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "flag_pattern",
+      "description": "High tight flag: stock has a big move (100%+), pulls back sideways building higher lows on 60-minute chart, very tight consolidation. Multiple names showing this pattern simultaneously.",
+      "entry_criteria": "Breakout of the tight flag range with volume. Higher lows tightening into range.",
+      "exit_criteria": "Trail stops. Target based on prior move magnitude - can double or triple.",
+      "keywords": [
+        "high tight flag",
+        "higher lows",
+        "60-minute",
+        "tight consolidation",
+        "coiled"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "parabolic_short",
+      "metric": "daily_move_percent",
+      "threshold": "700",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "TSLA",
+      "setup_type": "other",
+      "direction": "short",
+      "outcome": "stopped_out",
+      "lesson": "Got stopped out on the penny - stock hit 428.00 and his stop was 428.01. Extremely close. Shows the importance of stop placement precision."
+    },
+    {
+      "ticker": "SAVA",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "still_holding",
+      "lesson": "Locate costs are a real consideration - wanted 200-300K shares but only located 100K because fees were $4-5K. Risking 25 cents to make a dollar. Size your short based on what you can afford to locate."
+    },
+    {
+      "ticker": "AVLR",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "Building position over time in a name with great growth story. Higher lows for a year coming out of range. This is a longer-term hold, not a trade. Read up on fundamentals."
+    }
+  ],
+  "market_regime_notes": "First trading day of new year. Everything gapping up. Amazing market - enjoy it while it lasts. A lot of high tight flags setting up. China stocks strong. 32 positions now - officially a portfolio manager. This level of positions historically signals a pullback coming. Market has been the strongest since late 2017/early 2018.",
+  "key_quotes": [
+    "Having these many positions is pretty stressful. I think around 10-15 positions is the ideal amount. Closer to 30, things start getting stressful - too many things moving up and down, you get confused.",
+    "Most of these are low energy positions. About a third are no-headache winners, a third are tiny micro-cap speculative stocks with breakeven stops, and a few are new active positions.",
+    "While this action lasts you have to capitalize on it because most of the time the markets are not this good.",
+    "God I love it when everything goes straight up. God I love it."
+  ],
+  "video_date": "2020-01-02",
+  "video_title": "New yeart starts with lots of opportunities already",
+  "recap_num": 41
+}

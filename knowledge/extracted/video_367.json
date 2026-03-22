@@ -1,0 +1,131 @@
+{
+  "video_id": 367,
+  "video_date": "2019-12-20",
+  "video_title": "Biotech CRAZINESS continues",
+  "recap_num": 38,
+  "source": "fewmoredays.io",
+  "youtube_url": null,
+  "topics": ["biotech", "hot_sector", "flag_pattern", "momo_stocks", "position_management", "swing_trading"],
+  "tickers_discussed": [
+    {
+      "ticker": "CBIO",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "watching",
+      "notes": "Bought previous day on breakout; huge volume; closed really strong; but not acting as strong next day as hoped; volume enormous; feels like it could have another leg higher but not doing anything now; waiting a couple of sessions"
+    },
+    {
+      "ticker": "FCEL",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Gapping on financing news; had 100% move already; could fuel another 100% move; bought some premarket; chart has flag-in-flag pattern with HLs; added at ORHs; eventually not liking the action (below vwap); perked back up trying to reclaim vwap"
+    },
+    {
+      "ticker": "RAD",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "watching",
+      "notes": "Breaking prior day's highs; massive volume candle prior day and insane volume today; missed the move; a couple more up days and it will be a prime short candidate; looks great on weekly with that volume"
+    },
+    {
+      "ticker": "HTHT",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Big move; selling some to take profits"
+    },
+    {
+      "ticker": "AMZN",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "watching",
+      "notes": "Looks good on weekly; long multi-year flag; similar to TCEHY; big move from 2009 bottom, pulled back, went sideways for years, now building a range; AMZN pulled back sideways and now building a range"
+    },
+    {
+      "ticker": "MNK",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Initial position at 2.70s; added at 3.60s; selling a tiny bit when it hits 4.10; up 10% on the adds"
+    },
+    {
+      "ticker": "CEI",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "watching",
+      "notes": "Had a big move off lows (450%), now going sideways; in a hot market with momo these kinds of stocks can have another leg higher of 50-100%; days/weeks from bankruptcy but momo doesn't care"
+    },
+    {
+      "ticker": "NLNK",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "watching",
+      "notes": "Got Ebola approval; had opportunity to buy but didn't thinking it was a chatroom pump; had real news; missed it"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "When a stock with a big prior move gaps up again on financing news, it could fuel another move of equal magnitude; the flag-in-flag pattern with HLs is an add point",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "A stock below vwap with weak action even after a big prior move is a warning sign; wait for it to reclaim vwap before adding",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a stock has enormous volume on a breakout day (like RAD) and another day of insane volume, it becomes a prime short candidate after a couple more up days",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Never underestimate momo in a hot market; stocks that could be days or weeks from bankruptcy can still 2-3x very fast if momentum is in their favor",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When you think a stock is a chatroom pump, check for actual news before dismissing it; missing an Ebola approval because you assumed it was a pump is a costly mistake",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Take partial profits when a stock hits a target level (e.g., selling a tiny bit at 4.10 when initial position was 2.70s and adds at 3.60s)",
+      "category": "exit",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "flag_in_flag",
+      "description": "A stock that has already made a big move (e.g., 100%) forms a flag, then within that flag forms another smaller flag with higher lows surfing the rising MA",
+      "entry_criteria": "Buy the inner flag breakout or at ORHs when the inner flag resolves; stop below the inner flag support",
+      "exit_criteria": "Sell into the next leg higher; trail stops",
+      "keywords": ["flag_in_flag", "nested_flag", "higher_lows", "rising_ma", "continuation"]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "FCEL",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "After a 100% move, financing news gapped it again; flag-in-flag with HLs; added at ORHs; watch for below-vwap action as a warning sign"
+    },
+    {
+      "ticker": "NLNK",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "Missed because it was assumed to be a chatroom pump; turned out to have real Ebola approval news; always verify the news before dismissing a move"
+    }
+  ],
+  "market_regime_notes": "December 2019: biotech craziness continues. Market is very hot. Sub-dollar stocks and near-bankrupt companies with momentum can make 50-100%+ moves. Sector momentum overrides fundamentals in a hot tape.",
+  "key_quotes": [
+    "These things can 2/3x very very fast, doesn't matter how sh*tty they are — they could be literally days/weeks from bankruptcy.",
+    "You should never underestimate momo.",
+    "A couple more up days like this and it's gonna be a prime short candidate."
+  ]
+}

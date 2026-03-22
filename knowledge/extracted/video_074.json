@@ -1,0 +1,286 @@
+{
+  "video_id": 74,
+  "youtube_url": "https://www.youtube.com/watch?v=VOIWwBeNFgI",
+  "topics": [
+    "TVIX overnight loss",
+    "coronavirus sector trading",
+    "market circuit breakers",
+    "TVIX premium unwind thesis",
+    "DWT oil ETF trading",
+    "INO massive short win",
+    "CODX short",
+    "triple leveraged ETF risks",
+    "market crash psychology",
+    "position sizing with profit cushion"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "TVIX",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "loss",
+      "notes": "Held 4000 shares short over weekend. Lost ~$500K overnight as it gapped up 50%. Covered pre-market. Re-entered with starters. Average around 285. Held 17600 shares. Looking for sub-150 target."
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Had 2000 shares short over weekend. Down $100 per share = $200K profit. Covered all shares."
+    },
+    {
+      "ticker": "INO",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Short 60K shares. Covered into massive flush. Down 46-51% from highs intraday. Made ~$350K. Picture-perfect fade from VWAP rejection with lower highs."
+    },
+    {
+      "ticker": "CODX",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Held 37K shares over weekend. Covered some into sub-10 flush. Target $8. Still has room to go lower."
+    },
+    {
+      "ticker": "APT",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Holding short. Looking for VWAP reclaim to cover. Fading with other corona names."
+    },
+    {
+      "ticker": "DWT",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Short 70K shares. Oil triple inverse ETF. Failing at VWAP. Looking for breakdown."
+    },
+    {
+      "ticker": "GUSH",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Bought 100K shares for fun at $1.57-58. Triple leveraged oil bull ETF. Could go up 50-100%. Risking $12K."
+    },
+    {
+      "ticker": "ERX",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Bought some. Oil bounce play. Could make 30-50%."
+    },
+    {
+      "ticker": "SPY",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Market halted - circuit breaker triggered. Down 7%+. First time seeing market halt in his career."
+    },
+    {
+      "ticker": "AIM",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Shaping up with big volume. Potentially biggest volume day. Corona name holding up."
+    },
+    {
+      "ticker": "SPEC",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Going to have highest volume day ever. Not going away."
+    },
+    {
+      "ticker": "PDD",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Near range break at $137.50. Earnings in 2 days. Higher lows on weekly. If breaks out on earnings could be a buy."
+    },
+    {
+      "ticker": "GSX",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Ultra strong Chinese education stock. 406% revenue growth, 1000%+ EPS growth. Building higher lows throughout selloff."
+    },
+    {
+      "ticker": "IBIO",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Fading back after bounce. Corona name."
+    },
+    {
+      "ticker": "LPTH",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Near highs of day. Only corona play really going higher."
+    },
+    {
+      "ticker": "TDOC",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Telehealth stock. Trump mentioned telehealth in Friday speech. Could have blowout earnings. Showing incredible strength."
+    },
+    {
+      "ticker": "ZM",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Most amazing stock in market. Bull flagging with higher lows all the way. Remote work beneficiary."
+    },
+    {
+      "ticker": "BILI",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Bounced off rising 50-day. Chinese name showing strength."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Don't overnight crazy triple ETFs - don't do it, long or short. Trust me, I talk from experience.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When markets are highly correlated, it's more important to get overall market direction right rather than picking the right stock. Better to trade ETFs only.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Always pyramid into winners - start small, add as it works and you can tighten stops. Never go 100% into a position out of the blue.",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Never average down. Always average up. Pyramid up not down. If you pyramid down you're gonna blow up sooner rather than later.",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "In trading you always have to reframe things in a positive way, otherwise you're never gonna make it. The only thing guaranteed in financial markets are hardships and setbacks.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If you're scared, don't trade. There is nothing wrong with not trading.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "New traders should stay away from extreme volatility or trade minimal/tiny size. Just observe.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "To do size you need conviction. If you don't have conviction, don't do size.",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Overnight positions should generally be 10-20% of account. Rarely more than 20% in any given stock or ETF.",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Can be heavy intraday (50-100% of account) but always with automatic stops in place.",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "These mathematically-calculated volatility ETFs are programmed to go towards zero - that's all you need to know.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Cover into flushes on short positions - don't try to cover all at the bottom.",
+      "category": "exit",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "parabolic_short",
+      "description": "INO backside short after parabolic move. Fade from VWAP with lower highs pattern.",
+      "entry_criteria": "Stock bounces to VWAP, fails to reclaim, builds lower highs, then breaks lower. Risk 20-30 cents for multi-dollar downside.",
+      "exit_criteria": "Cover into flushes. Trail stops. Stock dropped 46-51% from highs intraday.",
+      "keywords": [
+        "VWAP rejection",
+        "lower highs",
+        "coronavirus",
+        "parabolic",
+        "backside"
+      ]
+    },
+    {
+      "setup_type": "other",
+      "description": "TVIX premium unwind short when market shows signs of bottoming",
+      "entry_criteria": "TVIX showing relative weakness vs SPY (SPY not near lows but TVIX near lows). Below declining VWAP. Market building higher lows.",
+      "exit_criteria": "Cover into flushes. Target 50% pullback. No support until sub-200.",
+      "keywords": [
+        "TVIX",
+        "volatility premium",
+        "relative weakness",
+        "unwind"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "parabolic_short",
+      "metric": "daily_move_percent",
+      "threshold": "50",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "other",
+      "metric": "daily_move_percent",
+      "threshold": "10",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "TVIX",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "Held 4000 shares short over weekend. Lost $500K overnight on gap up. Black swan overnight risk in triple leveraged ETFs. Don't overnight these instruments."
+    },
+    {
+      "ticker": "INO",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Short 60K shares. ~$350K profit. Perfect VWAP rejection with lower highs then flush. Could have done twice the size. Cover into flushes."
+    },
+    {
+      "ticker": "GUSH",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "Fun trade - 100K shares risking $12K for potential 50-100% upside on oil bounce. Asymmetric risk/reward on beaten-down triple leveraged ETF."
+    }
+  ],
+  "market_regime_notes": "Extreme fear - market circuit breaker triggered (level 1 halt, first time he'd seen one). SPY down 7%+, total drawdown ~28-29%. TVIX at highest since 2008. VIX higher than early 2009. Fastest bear market ever. No safe havens - gold, silver, Bitcoin all down. Everything highly correlated. China markets already bouncing (were up prior week). Lower rates and lower oil ultimately good for economy. Expects market to chop for weeks/months then go higher mid-late year. Many stocks will have blowout earnings from COVID (ZM, TDOC, delivery services, streaming).",
+  "key_quotes": [
+    "Don't overnight these crazy triple ETFs - don't do it, long or short. Trust me, I talk from experience.",
+    "I'm still up on the month. Like literally I think 98% of people in the world are down on the month. I'm up on the month.",
+    "The only thing that is guaranteed in the financial markets are hardships and setbacks, and it's how you handle those that determine your future success.",
+    "Never average down. You should always average up. If you pyramid down you're gonna blow up sooner rather than later.",
+    "If you're scared, don't trade. There is nothing wrong with not trading.",
+    "To do size you need conviction. If you don't have conviction, don't do size.",
+    "Overnight my rules are generally 10 to 20 percent of my account. I rarely do more than 20 percent in any given stock or ETF.",
+    "I always pyramid when I do size. I never do it out of the blue."
+  ],
+  "video_date": "2020-03-09",
+  "video_title": "$TVIX INSANE volatility. Down $500K to…",
+  "recap_num": 81
+}

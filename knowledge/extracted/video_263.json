@@ -1,0 +1,262 @@
+{
+  "video_id": 263,
+  "youtube_url": "https://www.youtube.com/watch?v=D1NMXfSXpYk",
+  "topics": [
+    "live trading session",
+    "plug power continued short",
+    "bitcoin collapse below 20-day",
+    "mara and riot shorts",
+    "airbnb stop out",
+    "breakout criteria review",
+    "market cautious phase",
+    "BNTX flag setup",
+    "EH parabolic short potential"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "MARA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Third or half size; working really well; incredibly annoyed not to have gotten full fill"
+    },
+    {
+      "ticker": "RIOT",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Shorted when it had mid-late day push, then fading off tight consolidation; good risk reward; covered bunch"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Gapping below stop — 20-day lost; tiny position; sold last partial"
+    },
+    {
+      "ticker": "CBTC",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "stopped_out",
+      "notes": "Closed below 20-day but also well above day highs; held it; then gapping down below stop; decided to sell"
+    },
+    {
+      "ticker": "AIRBNB",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Stopped out, only 10-day was the stop for this one"
+    },
+    {
+      "ticker": "TAN",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Looks like it may stop me out today"
+    },
+    {
+      "ticker": "PINTEREST",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Bought yesterday; had a little breakout; surfing the moving averages nicely; kind of a pocket pivot inside range breakout"
+    },
+    {
+      "ticker": "NFLX",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "win",
+      "notes": "Good follow-through; had 30M volume on day one vs expected 25M — that's what an EP is supposed to do; goes right away"
+    },
+    {
+      "ticker": "BLDP",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Holding up really well"
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Got shaken out; too strong; started a small short on bounce; if weakens later could fade to 20 and maybe 50 day; plug won't stop"
+    },
+    {
+      "ticker": "FUBO",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Surfing 50-day, may need more time"
+    },
+    {
+      "ticker": "BNTX",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Looking like gearing for another move; pretty good setup; a bounce off a key moving average originally; now a flag"
+    },
+    {
+      "ticker": "EH",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Hope it goes to 90-100 in next few sessions for an epic short; but only if breaks out with volume since it's a micro cap"
+    },
+    {
+      "ticker": "TESLA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Getting really tight; if loses 10-day not a good thing; hoping for breakout to upside"
+    },
+    {
+      "ticker": "BILLY",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Fading, building lower highs; added almost full size at opening range lows; potential downside to 20 and maybe 50 day"
+    },
+    {
+      "ticker": "TTD",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Had potential setup yesterday — pulled back within range, got tight, broke out again; not Qullamaggie's type but valid setup type"
+    },
+    {
+      "ticker": "LASER",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Really really strong; was long last week but now too wide and random"
+    },
+    {
+      "ticker": "PAVM",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "No pre-existing trend — sideways for a year; cannot be a breakout setup without a trend"
+    },
+    {
+      "ticker": "QEP",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Had great setup two weeks ago — all oil gas names broke out together; no new setups in oil/gas land now"
+    },
+    {
+      "ticker": "BBIG",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Movie Pass related PR — up 300% despite terrible business model"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "For breakout setups: there must be a pre-existing trend. A stock going sideways for a year with no trend cannot be a breakout setup.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Micro cap stocks with parabolic moves usually need a PR catalyst to sustain — no institutional support, need a pump or PR to get going.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If a stock closes below the 20-day but also closes well above the lows of the day, it may be worth holding rather than stopping out automatically.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When bitcoin is free-falling and losing the 20-day, next support is the 50-day — crypto proxy stocks will follow.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The difference between being cautious and bearish: cautious means waiting for better setups, not shorting everything; there will be a little pullback after a big multi-month run.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Do not short micro cap stocks — one good PR and they gap up 50%; horrible setup quality for shorts.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Sector breakouts happen together — when the whole oil/gas complex broke out two weeks ago, that was the time; no new setups in that sector now.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If a stock is too strong and stops you out too many times, move on and look for cleaner setups — do not fight the tape.",
+      "category": "psychology",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "flag_pattern",
+      "description": "TTD pulled back within a big range, got tight, broke out of the range again — not Qullamaggie's typical setup but it is a valid setup type. Stock was in a major uptrend, pulled back to form range, then broke out.",
+      "entry_criteria": "Range break after pullback within a pre-existing uptrend",
+      "exit_criteria": "Close below range breakout level",
+      "keywords": [
+        "range break",
+        "pullback",
+        "uptrend",
+        "continuation"
+      ]
+    },
+    {
+      "setup_type": "parabolic_short",
+      "description": "BILLY: fading, building lower highs; added almost full size at opening range lows. Potential downside to 20 and maybe even 50-day moving average. This is how to build into a parabolic short with multiple entries.",
+      "entry_criteria": "Building lower highs, fails at key levels, take out opening range lows for add point",
+      "exit_criteria": "Reclaims VWAP or breaks to new highs",
+      "keywords": [
+        "lower highs",
+        "opening range lows",
+        "full size",
+        "20-day target",
+        "50-day target"
+      ]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "NFLX",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Had 30M volume on day one instead of expected 25M. That's what a real EP is supposed to do — goes right away. Volume confirmation is key for EP quality assessment."
+    },
+    {
+      "ticker": "MARA",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Working really well with 3rd/half size. Very annoyed couldn't get full fill. Lesson: when you have conviction on a setup, always try to get full fill from the start."
+    },
+    {
+      "ticker": "PAVM",
+      "setup_type": "other",
+      "direction": "watching",
+      "outcome": "unknown",
+      "lesson": "This does not look like a remotely good setup. Missing key factor: no pre-existing trend. Stock has been going sideways for a year. For breakout setup there MUST be a pre-existing trend."
+    }
+  ],
+  "market_regime_notes": "Bitcoin free-falling, losing 20-day, heading to 50-day. Crypto proxy stocks (MARA, RIOT, GBTC) breaking down. Short side setups developing in crypto names. Long side scarce — few good setups. Tesla holding the 10-day is critical for overall market. Caution but not bearish. Small caps had big multi-month run — a little pullback expected. Market still in bull mode but getting exhausted in many sectors.",
+  "key_quotes": [
+    "For breakout setup there needs to be a pre-existing trend — this thing has been going sideways for a year, there is no trend here.",
+    "Bitcoin is really free falling now — lost the 20-day, next up is going to be the 50-day.",
+    "There's a difference between being cautious and bearish — cautious means we've had a big run, a little bit of pullback isn't crazy.",
+    "NFLX had 30 million in volume — that's what an EP is supposed to do, it's supposed to go right away.",
+    "Do not short micro cap stocks — one good PR and it's up 50% pre-market, horrible setup for shorts.",
+    "If Tesla loses the 10-day here it's hard to tell — as long as Tesla is holding up I think the market is going to be fine."
+  ],
+  "video_date": "2021-01-21",
+  "video_title": "Bitcoin nearing the 50-day! Major support",
+  "recap_num": 271
+}

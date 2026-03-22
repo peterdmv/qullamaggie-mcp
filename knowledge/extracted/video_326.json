@@ -1,0 +1,137 @@
+{
+  "video_id": 326,
+  "youtube_url": "https://www.youtube.com/watch?v=msSOCRgzwjc&t=795s",
+  "topics": [
+    "live trading session",
+    "parabolic shorts",
+    "reverse splits",
+    "meme stocks",
+    "silver ETF",
+    "struggling trader review"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "NSPR",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Reverse split 1-15, platform not adjusted yet, potential parabolic short if goes to 35"
+    },
+    {
+      "ticker": "AMC",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Bloated meme stock, not sure about magic tricks this time"
+    },
+    {
+      "ticker": "GME",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Meme stock still active"
+    },
+    {
+      "ticker": "HEQ",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Triple silver ETF, thinking about doubling or tripling position"
+    },
+    {
+      "ticker": "CROCS",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "Earning EP, 10-bagger in a year but too thin, 3 months sideways building higher lows"
+    },
+    {
+      "ticker": "NVAX",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Broke out previous day, decent setup"
+    },
+    {
+      "ticker": "CARVANA",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Broke out previous day, big weekly breakout"
+    },
+    {
+      "ticker": "TWITTER",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Looks good but reports in 2 days, problem holding into data"
+    },
+    {
+      "ticker": "UNFI",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Decent setup but not super exciting"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Never short a reverse split in the early going - lost half of account pre-market on a reverse split short in 2014",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Never hold into data/expected news events - you should know when data is coming and avoid holding through it",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't short parabolic moves on day one - be very cautious, wait for evidence of top",
+      "category": "entry",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Market must be very selective - can't get a good rally when everything looks extended",
+      "category": "market_regime",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Be careful of stocks building higher lows but not in a strong uptrend anymore - more difficult setup",
+      "category": "screening",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "parabolic_short",
+      "description": "Stock that has gone up parabolic and shows signs of exhaustion/reversal",
+      "entry_criteria": "Wait for clear exhaustion, not day one - prefer when stock is extended and showing weakness",
+      "exit_criteria": "Cover at support or if stock resumes trend",
+      "keywords": [
+        "reverse split",
+        "parabolic",
+        "exhaustion",
+        "extended"
+      ]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "NSPR",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "2014 reverse split short: shorted against parabolic move on reverse split, kept adding as it went higher, lost half of account before market open - never go full risk on parabolic shorts against momentum"
+    }
+  ],
+  "market_regime_notes": "Market needs to be very selective. Many stocks extended. Earnings season winding down. Silver/commodity sector showing strength.",
+  "key_quotes": [
+    "Never go full [risk] on a parabolic short",
+    "You should never hold into data like - wasn't the data expected this quarter",
+    "The market gotta be so selective right now"
+  ],
+  "video_date": "2021-04-27",
+  "video_title": "Slowest bull run in a long time",
+  "recap_num": 333
+}

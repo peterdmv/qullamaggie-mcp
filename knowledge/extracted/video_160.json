@@ -1,0 +1,295 @@
+{
+  "video_id": 160,
+  "youtube_url": "https://www.youtube.com/watch?v=aTIADs82W_k",
+  "topics": [
+    "opening_range_candles",
+    "position_management",
+    "market_regime",
+    "sector_rotation",
+    "adr_vs_atr",
+    "parabolic_short_setups",
+    "market_conditions",
+    "momentum_leaders"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "KODK",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Sold pre-market on bad news, lost $47k, had to chase down in thin pre-market. Pure pump stock, not institutional quality"
+    },
+    {
+      "ticker": "Z",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Swinging since last week, gapping up on earnings, sold some after hours"
+    },
+    {
+      "ticker": "WKHS",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Sold half yesterday, gapping up, bounced off rising 10-day. Re-bought 50000 shares. 100000 shares total"
+    },
+    {
+      "ticker": "TTD",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Swinging from last week, gapping up on earnings, raising stop trailing 10-day"
+    },
+    {
+      "ticker": "LVGO",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Still short from couple days ago"
+    },
+    {
+      "ticker": "NVAX",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Short from yesterday"
+    },
+    {
+      "ticker": "OSTK",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "loss",
+      "notes": "Took $53k loss, not going down. Will retry next week. Eventually gonna have big 20-30% pullback"
+    },
+    {
+      "ticker": "GSX",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Shorted starter, added to 15000 shares then 20000, building lower highs. Half million to million dollar opportunity"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Range is just insane, 500-point move coming either way. Between mid 1400s and low 1500s. Will do enormous size 4000-6000 shares"
+    },
+    {
+      "ticker": "W",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "win",
+      "notes": "Selling some into strength, trailing 10-day, home run trade"
+    },
+    {
+      "ticker": "MARA",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Selling last 80000 shares, half million dollar trade. But shelf offering of $100M on $35M market cap company forced exit"
+    },
+    {
+      "ticker": "SRNE",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "win",
+      "notes": "Home run, almost double from entry in 2 weeks"
+    },
+    {
+      "ticker": "LAKE",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "loss",
+      "notes": "Sold, fading completely"
+    },
+    {
+      "ticker": "SHOP",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Getting tight, building high tight flag, 10-day catching up, watching for next week. Could go to 1200-1300"
+    },
+    {
+      "ticker": "PTON",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Bought on good setup day"
+    },
+    {
+      "ticker": "PINS",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Broke out on 60-minute range"
+    },
+    {
+      "ticker": "JMIA",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Could re-buy on setup next week"
+    },
+    {
+      "ticker": "UAVS",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Good setup for next week, surfing 20-day, building higher lows, for small accounts"
+    },
+    {
+      "ticker": "SPG",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Bought 31000 shares, coming out of low range, sector momentum play in beaten-down names"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Opening range highs/lows can be the first 1-minute, 5-minute, or 60-minute candle. 1 and 5-minute have lower accuracy but get you in earlier",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When stocks print red candles in after-hours or pre-market, you just gotta get out - especially non-institutional pump stocks that could gap down 50%",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When fundamentals change (like massive shelf offering on tiny market cap), you have to get out regardless of technical setup",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Commission-free brokers have shitty executions because they're selling your order flow - there is no free lunch, no such thing as free trading",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "ADR (Average Daily Range) is more useful than ATR (Average True Range) because it measures intraday moves excluding gaps - which is what matters for stop placement",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Good swing trading market: 10-day and 20-day sloping higher, 10-day above 20-day on Nasdaq. No long swing trades when both slope lower and 10-day below 20-day",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Pro tip: Do not go on vacation when 10-day is sloping higher, 20-day is sloping higher, and 10-day is above 20-day",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Every year you get 1-2 major bull runs and maybe a couple minor ones, then market can be bad for months - sit on your hands during bad times",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "I always buy breakouts - no range trading, no buying bottom of ranges. Has to be some type of breakout",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If you want to make millions you gotta trade good setups - otherwise you're probably gonna blow up eventually",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You don't need to trade every day or every week. The big money is in waiting for really good setups",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On parabolic shorts: the 10 and 20-day are 25-38% below the stock price, indicating extreme extension",
+      "category": "entry",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "GSX - knowing too much about fundamentals (fraud allegations) worked against taking the long trade. Sometimes too much knowledge hurts",
+      "category": "psychology",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "base_breakout",
+      "description": "The same core setup: big move, pullback to moving average, higher lows, tight range, breakout",
+      "entry_criteria": "Opening range highs (1-min, 5-min, or 60-min). Stop at lows of day",
+      "exit_criteria": "Sell 1/3 to 1/2 after 3-5 days, trail rest on 10-day MA",
+      "keywords": [
+        "breakout",
+        "higher_lows",
+        "tight_range",
+        "surfing",
+        "moving_average"
+      ]
+    },
+    {
+      "setup_type": "high_tight_flag",
+      "description": "Stock has massive move, then builds tight flag pattern surfing 10 and 20-day moving averages with higher lows all the way",
+      "entry_criteria": "Buy breakout of the flag pattern. Same entry rules as base breakout",
+      "exit_criteria": "Same as base breakout",
+      "keywords": [
+        "high_tight_flag",
+        "massive_move",
+        "surfing",
+        "higher_lows"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "parabolic_short",
+      "metric": "daily_move_percent",
+      "threshold": "25-38% above 10/20-day MA",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "KODK",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Lost $47k. Non-institutional pump stocks can gap down 50% overnight. When you see red candles in pre-market, just get out"
+    },
+    {
+      "ticker": "MARA",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Half million dollar trade in 2 weeks. But had to sell when they announced $100M shelf offering on $35M market cap - fundamentals changed"
+    },
+    {
+      "ticker": "OSTK",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "Lost $53k. Stock not going down yet despite being up 3200%. Patience needed on parabolic shorts - don't fight strong momentum"
+    },
+    {
+      "ticker": "GSX",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "unknown",
+      "lesson": "Knew about fraud allegations (Citron, Muddy Waters) but was too afraid to buy the long setup. Knowing too much worked against him. Now shorting as it extends. The higher it goes, the better the eventual short"
+    }
+  ],
+  "market_regime_notes": "Sector rotation happening - beaten-down names (airlines, cruise lines, oil stocks) rallying while QQQ/Nasdaq tech names weakening. Covid stocks also weakening. Classic rotation day. Still in a good swing trading market overall but seeing rotation out of growth into value/reopening plays.",
+  "key_quotes": [
+    "I always buy breakouts. I don't do any range trading or stuff like that. I don't buy any bottom of ranges. Has to be some type of breakout.",
+    "If you want to make millions you gotta trade good setups, otherwise you're probably gonna blow up eventually.",
+    "You don't need to trade every day, you don't need to trade every week. The big money is in waiting for really good setups.",
+    "ADR is more useful than ATR because I'm more interested in the intraday moves, not the gaps.",
+    "Commission-free brokers have shitty executions because they're selling your order flow. There is no free lunch.",
+    "Pro tip: you do not go on vacation when the 10-day is sloping higher, 20-day is sloping higher, and 10-day is above 20-day.",
+    "Sometimes knowing too much is working against you."
+  ],
+  "video_date": "2019-11-06",
+  "video_title": "Earnings season",
+  "recap_num": 23
+}

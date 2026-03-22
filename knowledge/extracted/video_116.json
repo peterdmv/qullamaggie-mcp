@@ -1,0 +1,348 @@
+{
+  "video_id": 116,
+  "youtube_url": "https://www.youtube.com/watch?v=Ql4nFb4oPpA",
+  "topics": [
+    "live trading session",
+    "market gap up management",
+    "portfolio rebalancing",
+    "opening range trades",
+    "airline and cruise line trades",
+    "short selling extended names",
+    "financial ETF trading",
+    "alert management system",
+    "relative strength and weakness",
+    "Chuck Norris jokes and Cameo"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "MTC",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Mentioned at open, earnings report from Friday"
+    },
+    {
+      "ticker": "INIS",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Big gap up"
+    },
+    {
+      "ticker": "LK",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Worst possible open, waiting for midday tight range, could go to low 20s"
+    },
+    {
+      "ticker": "SRN",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Analyst upgrades and news pump, could get halted, won't trade"
+    },
+    {
+      "ticker": "CCL",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Bought 50k shares opening range highs, first resistance 19, room to 25, risk 60 cents to make 4-6"
+    },
+    {
+      "ticker": "LUV",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Starter short 15k shares, rejected off 50-day MA, risk $1 to make $4-6 on downside"
+    },
+    {
+      "ticker": "SPR",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Coming out of range reclaiming 50-day, potential buy opening range highs"
+    },
+    {
+      "ticker": "BA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Gapping up after stopping him out, watch for potential short, up almost 100% in 7-8 sessions"
+    },
+    {
+      "ticker": "AAL",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Weakest airline coming out of range, doesn't think much follow through"
+    },
+    {
+      "ticker": "DFS",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Looks good, tight tight range breakout, hitting new highs"
+    },
+    {
+      "ticker": "SYF",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Very tight range, coming out together with DFS"
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Added short on mid-67 area opening range, going straight down"
+    },
+    {
+      "ticker": "SC",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "One of biggest trades this year, up total 350k, starting to get extended, sold some pre-market"
+    },
+    {
+      "ticker": "MARK",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Sold 30k shares pre-market, has 380k left, thinks could go to 4-5 bucks"
+    },
+    {
+      "ticker": "NVAX",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Took 200k loss pre-market, considering re-shorting, stock up 1200% this year"
+    },
+    {
+      "ticker": "VTIQ",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Sold some into gap up, raised stop"
+    },
+    {
+      "ticker": "FAS",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "loss",
+      "notes": "Triple financial ETF, bought 30k shares then stopped out for 14k loss, risk 40 cents to make 4"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "If breaks 834 area will buy, high tide flag, unbelievably good looking"
+    },
+    {
+      "ticker": "BLDP",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Runaway market, bought small position"
+    },
+    {
+      "ticker": "ZM",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Continuing breakdown, stay-at-home theme stocks breaking down"
+    },
+    {
+      "ticker": "TDOC",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Breaking down, work-from-home theme weakening"
+    },
+    {
+      "ticker": "NCLH",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Biggest position, watching for lows of day to size down"
+    },
+    {
+      "ticker": "PEN",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Next target mid-20s, building lower highs on intraday"
+    },
+    {
+      "ticker": "COUPE",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Sold for small profit"
+    },
+    {
+      "ticker": "DDOG",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Stopped out, 27k loss, super extended names getting shelled"
+    },
+    {
+      "ticker": "TTD",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Stopped out near breakeven"
+    },
+    {
+      "ticker": "FMCI",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Warrants hitting new highs, stock going sideways, thinks something brewing"
+    },
+    {
+      "ticker": "BMRN",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Big breakout over 5-year highs, don't short stocks hitting new highs"
+    },
+    {
+      "ticker": "ACB",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "In tight range past 3 sessions about to break lower, passed on it"
+    },
+    {
+      "ticker": "SHOP",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Missed textbook short - very extended, 3rd/4th day short setup fail"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "When the market is getting extended, start selling some positions into strength gap ups and raise stops",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Use trendline alerts on breakout and breakdown levels since you can't watch 100 stocks - maintain hundreds of alerts (195 active)",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't short stocks that are just about to hit new highs - you're not gonna be long-lasting in this game",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If a stock breaks down below a key level, don't buy it on weakness - buy on strength instead",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Balance long and short exposure when market gets extended - short positions hedge against long exposure",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When normalcy stocks (airlines, cruise lines) rally and stay-at-home stocks break down, it signals sector rotation",
+      "category": "market_regime",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Risk a dollar to potentially make 4-6 dollars is a good risk/reward ratio on shorts",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When people start getting really optimistic after being skeptical, that's where rug pulls happen",
+      "category": "market_regime",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "flag_pattern",
+      "description": "High tide flag pattern on strong momentum stocks that have been building higher lows",
+      "entry_criteria": "Wait for tight consolidation flag, buy on break of flag highs with volume",
+      "exit_criteria": "Trail stop using moving averages",
+      "keywords": [
+        "high tide flag",
+        "higher lows",
+        "tight consolidation",
+        "volume"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "parabolic_short",
+      "metric": "daily_move_percent",
+      "threshold": "100%",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "base_breakout",
+      "metric": "dollar_volume",
+      "threshold": "60000000",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "SC",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "350k total profit - probably biggest trade of the year. Momentum stock in fastest growing category. Let winners run."
+    },
+    {
+      "ticker": "FAS",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Stopped out for 14k, risked 40 cents to make 4 bucks. Sometimes breakouts fail and that's fine - small loss, big potential."
+    },
+    {
+      "ticker": "SHOP",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "unknown",
+      "lesson": "Missed textbook short setup - very extended stock on 3rd or 4th day, opening range lows was the entry. Missed opportunities happen constantly."
+    },
+    {
+      "ticker": "NVAX",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "Took 200k loss covering pre-market, then stock went even lower. Pre-market panic covering can be costly."
+    },
+    {
+      "ticker": "DDOG",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "27k loss - super extended growth names getting sold off while beaten-down names rally. Sector rotation risk."
+    }
+  ],
+  "market_regime_notes": "S&P 500 above 200-day. Huge gap up day with 32 alerts triggering at open. Sector rotation underway - normalcy stocks (airlines, cruise lines) rallying while stay-at-home theme (ZM, TDOC) breaking down. Market getting extended, starting to see people get really optimistic. Rug pull risk increasing. Chinese growth names incredibly cheap but sentiment terrible.",
+  "key_quotes": [
+    "This is where rug pulls happen - right when things look great, this is where things go to shit.",
+    "Don't short stocks that are just about to hit new highs. You're not gonna be long-lasting in this game.",
+    "I have 195 active alerts. That's pretty much my alerts explained.",
+    "If you're a technical trader, let the price action dictate - you don't have to think.",
+    "I'm heavily long right now, so shorting PEN, adding to MRNA short, and shorting LUV - just balancing things up a little bit."
+  ],
+  "video_date": "2020-05-26",
+  "video_title": "Trading and Chuck Norris",
+  "recap_num": 123
+}

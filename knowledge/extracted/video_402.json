@@ -1,0 +1,139 @@
+{
+  "video_id": 402,
+  "video_date": "2021-10-01",
+  "video_title": "Give us Black Monday",
+  "recap_num": 385,
+  "source": "fewmoredays.io",
+  "youtube_url": null,
+  "topics": [
+    "weak_breakout_market",
+    "short_selling",
+    "scanning_habits",
+    "parabolic_short_cei",
+    "triple_etf_shorts",
+    "swing_trader_patience"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "SI",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "watching",
+      "notes": "Nice breakout on the weekly a couple of days ago"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Bought opening range high breakout (ORHS)"
+    },
+    {
+      "ticker": "MRK",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Breaking out of a long long range; super low ADR - bought some pullback"
+    },
+    {
+      "ticker": "GLBE",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "watching",
+      "notes": "5-star setup, looks incredible, but market conditions are poor; very prone to failure"
+    },
+    {
+      "ticker": "BNTX",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "Probably should have stayed short"
+    },
+    {
+      "ticker": "PALT",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Went parabolic; shorted ORLs after gap up; price target 2.50; covered 1/4 going into weekend"
+    },
+    {
+      "ticker": "CEI",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Waited for momo shift (2 days prior), shorted ORLs on gap up; price target 2.50"
+    },
+    {
+      "ticker": "METC",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Had a great setup on 2/9/2021; no setup after that"
+    },
+    {
+      "ticker": "MRVI",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "watching",
+      "notes": "Would never short - biotech, could announce news and go up 50%"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "For parabolic shorts: wait for the momentum to shift (1-2 days of weakness), then short ORLs on a gap up day",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Always do scans and set alerts even when market conditions are bad; you must stay on top of what is going on",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Never short biotech stocks because a news announcement can cause a 50% gap up with no warning",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When only one or two good setups exist in the entire market, breakout attempts are very prone to failure; best time to buy breakouts is when many are occurring simultaneously",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "In weak or dangerous markets, swing traders should not fanatically trade unless already short via triple ETFs; there is just not much to do",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For parabolic short positions held over the weekend, consider covering 1/4 if the borrow is cheap enough to hold the rest",
+      "category": "risk_management",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "parabolic_short",
+      "description": "Stock goes parabolic then shows a momentum shift (lower highs over 1-2 days), then gaps up providing short entry",
+      "entry_criteria": "Wait for momentum shift confirmed over 1-2 days, then short ORLs on the next gap-up day",
+      "exit_criteria": "Set a price target based on prior support levels; cover partial position before weekend",
+      "keywords": ["parabolic", "momentum shift", "ORLs", "gap up", "price target"]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "CEI",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Waited for momo to shift (2 days prior), then on gap up shorted ORLs. Price target 2.50. Proper entry after confirming momentum shift, not chasing the initial parabolic"
+    }
+  ],
+  "market_regime_notes": "Dangerous market for breakout traders. Most things look poor. When only one or two good setups exist (GLBE), the market is very prone to failure. Not a market to fanatically trade unless already short in triple ETFs. Swing traders who want to make big money have very little to do here.",
+  "key_quotes": [
+    "Most things look like sh*t, you wanna buy breakouts when there's a lot of setups, when there is only one or two good looking things it's a market that's very prone to failure",
+    "Of course I do scans and set alerts, gotta stay on top of things man, doesn't matter that the market conditions are bad",
+    "This is not a market to fanatically trade unless you're a day trader",
+    "CEI setup: I waited for the momo to shift which it did two days ago, then yday it gapped up and I shorted some orls"
+  ]
+}

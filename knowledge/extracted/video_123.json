@@ -1,0 +1,267 @@
+{
+  "video_id": 123,
+  "youtube_url": "https://www.youtube.com/watch?v=io4TknSgkUk&t=6296s",
+  "topics": [
+    "shorting momentum stocks - timing and patience",
+    "GNUS parabolic short trade in real-time",
+    "airline and financial short setups",
+    "penny stock mania as market top indicator",
+    "VWAP rejection entries for shorts",
+    "high tight flag setups on multiple names",
+    "Shopify short setup",
+    "market pullback anticipation",
+    "VISL micro-cap pump trade"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "GNUS",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Shorted 100k shares, $300k profit. Waited for VWAP rejection, added on bounces. Stock went from +46% to -40% on the day. Halted multiple times."
+    },
+    {
+      "ticker": "SAVE",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "loss",
+      "notes": "Shorted 60k shares, stopped out twice, $59k total loss. Airlines too strong."
+    },
+    {
+      "ticker": "NKLA",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Now called Nicola (was VTIQ), only 1/6 position left, trailing stop"
+    },
+    {
+      "ticker": "DFS",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "loss",
+      "notes": "Shorted 20k shares, stopped out. Financials not breaking down."
+    },
+    {
+      "ticker": "SYF",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "loss",
+      "notes": "Shorted 25k shares, stopped out. $46-47k total loss on SYF and DFS."
+    },
+    {
+      "ticker": "LUV",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "loss",
+      "notes": "Shorted 20k shares, stopped out"
+    },
+    {
+      "ticker": "DDOG",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "loss",
+      "notes": "Took $54k loss, stopped out from previous day's buy"
+    },
+    {
+      "ticker": "ZM",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Sold for small profit, hoped it would go straight up"
+    },
+    {
+      "ticker": "SHOP",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Shorted 2000 shares, losing 20-day MA. Risking $10 to potentially make $100. Market leader breaking down = trouble."
+    },
+    {
+      "ticker": "LVGO",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Bouncing off rising 20MA on 60-min, breakout holding so far"
+    },
+    {
+      "ticker": "VISL",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Bought 400k shares, textbook intraday range breakout, up 107k. Chasers market play."
+    },
+    {
+      "ticker": "XSPA",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Bought 140k shares, was long 1M shares previous week, micro-cap play"
+    },
+    {
+      "ticker": "BYND",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "watching",
+      "notes": "Setting up nicely for tomorrow, high tight flag"
+    },
+    {
+      "ticker": "SC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Could short it at extended 5th day up, but long-term long still holding"
+    },
+    {
+      "ticker": "MELI",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "About to hit new highs, bounced perfectly off rising 65 EMA on 60-min"
+    },
+    {
+      "ticker": "FSLY",
+      "direction": "long",
+      "setup_type": "earnings_gap",
+      "outcome": "still_holding",
+      "notes": "Slicing down a bit, getting mixed signals on software"
+    },
+    {
+      "ticker": "MARA",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Bought 100k shares in case Bitcoin gets going"
+    },
+    {
+      "ticker": "DKNG",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Covered some, may get stopped out"
+    },
+    {
+      "ticker": "NCLH",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Cruise line position, looks like it wants to go higher"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Don't get in front of momentum stocks going up. Wait for them to squeeze out as much as possible, then look for weakness to short.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The setups where you almost can't lose money - that's the key to shorting momentum stocks. Wait for those.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Buy stocks that are going up and short stocks that are going down. Don't try to find tops if shorting or bottoms if going long.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When you see penny stocks and shitty stocks gapping up big in pre-market, that's a sign we're nearing a short-term pullback.",
+      "category": "screening",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "If shorting, risk $10 to potentially make $100. Good risk-reward is essential for short swing trades.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When you get euphoria in micro-caps after a long run, that's usually a good sign of approaching pullback.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "First 60-minute candle is always 30 minutes by design, giving you 7 candles throughout the day.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Playing defense by sizing down when feeling a pullback is near - selling into strength on longs, getting short exposure.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Up at least 3 million in past two months, refuses to give any of it back.",
+      "category": "psychology",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "parabolic_short",
+      "description": "Wait for momentum stock to squeeze out to a point where it almost can't go higher, then start looking for weakness. Use VWAP rejection as entry trigger.",
+      "entry_criteria": "Stock gets rejected at VWAP on bounce after initial breakdown, or first red 5-min candle break",
+      "exit_criteria": "Cover into flushes, take partial profits on way down",
+      "keywords": [
+        "VWAP rejection",
+        "parabolic",
+        "squeeze",
+        "first red candle",
+        "halted"
+      ]
+    },
+    {
+      "setup_type": "intraday_range_breakout",
+      "description": "Micro-cap stock builds range with higher lows intraday, then breaks out on big volume. Textbook chasers market play.",
+      "entry_criteria": "Breakout above intraday range with higher lows and volume confirmation",
+      "exit_criteria": "Lows of the range",
+      "keywords": [
+        "intraday",
+        "range",
+        "higher lows",
+        "volume",
+        "micro-cap"
+      ]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "GNUS",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Shorted 100k shares with 200k located. $300k profit. Waited for the stock to get rejected at VWAP, added on bounces. Key: waited for it to reach 10-12 instead of shorting at 5.50 the day before. Stock went from +46% to -40%."
+    },
+    {
+      "ticker": "SAVE",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "Took $59k total loss on two attempts. Airlines were too strong. Don't fight relentless buying."
+    },
+    {
+      "ticker": "VISL",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Bought 400k shares at 99 cents, textbook intraday range breakout with higher lows. Up $107k. In chasers market, these micro-cap setups work well."
+    },
+    {
+      "ticker": "SHOP",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "still_holding",
+      "lesson": "Market leader losing 20-day MA. Risking $10 to make $100. If this starts breaking down, market may be in trouble."
+    }
+  ],
+  "market_regime_notes": "Chasers market - both strong and weak stocks working. Seeing worrisome signs: software names breaking down, beaten-down names in full FOMO mode. When beaten-down names pull back, nothing to hold markets up. Getting close to a rug pull. Playing defense by sizing down longs and adding short exposure. Up 4-5 million in past two months.",
+  "key_quotes": [
+    "You want to get them to squeeze out as much as possible so you don't get chopped up on them. You want them to squeeze out to a point where they almost can't go higher and then you start looking for weakness.",
+    "Buy stocks that are going up and short stocks that are going down. Don't try to find tops if you're shorting or bottoms if you are going long.",
+    "When you get euphoria like we've gotten in certain stocks, like micro-caps after a long run, that's usually a good sign of approaching pullback.",
+    "If Shopify starts breaking down we may be in trouble. It is a market leader.",
+    "I refuse to give any of it back. I just refuse."
+  ],
+  "video_date": "2020-06-04",
+  "video_title": "THE best daytrading setup",
+  "recap_num": 130
+}

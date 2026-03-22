@@ -1,0 +1,247 @@
+{
+  "video_id": 15,
+  "youtube_url": "https://www.youtube.com/watch?v=n8SWEpUNylE",
+  "topics": [
+    "earnings screening methodology",
+    "growth estimates analysis",
+    "gold and silver bull flag breakout",
+    "beyond meat short",
+    "services for earnings screening",
+    "large cap gap up fading pattern"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "IGV",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Multi-month or multi-quarter hold, up about 3%, covered 10% of shares"
+    },
+    {
+      "ticker": "SNAP",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "Quadrupled during the year, beat EPS and revenue slightly, but good earnings are not a surprise anymore for software names"
+    },
+    {
+      "ticker": "TWTR",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Decelerating growth, expected 53% less money next year - removed from watchlist as not the type of growth stock he looks for"
+    },
+    {
+      "ticker": "BYND",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Straight down 25% from trend break. Opening range lows entry was the play. Risk $3-4 to make $20 intraday. Ultra liquid."
+    },
+    {
+      "ticker": "PYPL",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "Champion earnings grower but slow now. Has gapped up and faded multiple times historically - not great to buy on earnings"
+    },
+    {
+      "ticker": "USLV",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "stopped_out",
+      "notes": "Silver ETF gapping up, bought 25,000 shares. Took $2,000 loss when stopped out. Illiquid."
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Fuel cell sector hot, small position with wider stop using yesterday's lows"
+    },
+    {
+      "ticker": "BLDP",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Same fuel cell theme, small position, wants exposure to the theme"
+    },
+    {
+      "ticker": "NUGT",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "3x gold miners ETF, bought 10,000 shares as starter. If gold goes up 5%, NUGT goes up 50%. Added more later."
+    },
+    {
+      "ticker": "GLD",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Gold building higher lows, surfing 20-week (100-day) moving average, same pattern as 2005-2011 bull run"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "loss",
+      "notes": "Shorted pre-market, lost $9K on first trade. Short 1500 shares for swing. At weekly resistance area 290-295."
+    },
+    {
+      "ticker": "BRCU",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Pre-market selling, still holding up. Up 10% on position."
+    },
+    {
+      "ticker": "PBR",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Brazilian oil name, strong follow-through"
+    },
+    {
+      "ticker": "ACAD",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Fading back but still on rising white line support"
+    },
+    {
+      "ticker": "MNK",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Added 20,000 more shares at $7.70, still holding higher lows"
+    },
+    {
+      "ticker": "RDTR",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "3,000 shares short, building lower highs on 5-min chart. Stop at 185.31. Volume declining each day from gap up."
+    },
+    {
+      "ticker": "MELI",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "Surfing 200-day, found support twice. Earnings next Thursday. Would buy if gaps up over 575 on good earnings."
+    },
+    {
+      "ticker": "DIS",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Monthly chart shows 3-year flag with higher lows, gapped up on streaming service news, held gap support"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "I'm looking for explosive earnings, big surprises, big numbers coming out of big bases on big volume",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Growth estimates are extremely important since the market is a forward-looking mechanism",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Usually interesting growth stocks report in mid and late earnings season, not early. Early season is mostly industrials, banks, big oil, larger caps.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The longer the time frames you use, the more fundamental analysis plays a role. You need earnings power or some kind of driver.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a large cap stock gaps up 30-40%, most of the time they can't hold it. Such a big move usually happens over a year, not overnight.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Use Options Hawk (optionshawk.com) and Jaguar Analytics for morning earnings newsletters to shortlist earnings gaps",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "I'm afraid of leverage. The leverage I get in retail margin accounts is more than enough. Leverage is what kills accounts.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "episodic_pivot",
+      "description": "Screening methodology: look at gap ups, check growth numbers, flag in TC2000, go through individually",
+      "entry_criteria": "Big growth numbers, gapping up on volume, out of a base, analyst beat",
+      "exit_criteria": "Trail stops on daily/weekly pivots",
+      "keywords": [
+        "growth",
+        "gap up",
+        "analyst beat",
+        "base",
+        "volume"
+      ]
+    },
+    {
+      "setup_type": "breakout",
+      "description": "Gold/silver bull flag breakout - multi-month bull flags in precious metals with 20-week MA as support, same pattern as 2005-2011 gold bull run",
+      "entry_criteria": "Buy when price breaks out of bull flag range above 20-week MA",
+      "exit_criteria": "Trail using 20-week (100-day) moving average",
+      "keywords": [
+        "gold",
+        "silver",
+        "bull flag",
+        "moving average",
+        "weekly chart"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "daily_move_percent",
+      "threshold": "30",
+      "operator": "max",
+      "direction": "maximum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "BYND",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "unknown",
+      "lesson": "Missed the short - large cap up 40% overnight usually can't hold. Opening range lows short with lower highs was the play. $50-200K intraday opportunity."
+    },
+    {
+      "ticker": "TSLA",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "Lost $9K on pre-market short without proper stop. Holding swing short but position small."
+    },
+    {
+      "ticker": "USLV",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Small $2K loss on silver ETF - tiny position, tiny loss. Breakout failed initially."
+    }
+  ],
+  "market_regime_notes": "Early earnings season with mostly slow growers reporting. SaaS names have hefty valuations and good earnings are no longer a surprise. Interesting growth stocks report in mid-to-late season. Gold and silver building beautiful bull flags. 15 positions total with many small ones. Market failed on upper trendline range again.",
+  "key_quotes": [
+    "I'm looking for explosive explosive earnings, big surprises, big numbers coming out of big bases on big volume. That's pretty much what I'm looking for.",
+    "Growth estimates are extremely important since the market is a forward-looking mechanism.",
+    "The longer the time frames you use, the more fundamental analysis plays a role. You need earnings power or some kind of driver for a stock.",
+    "Leverage is what kills accounts."
+  ],
+  "video_date": "2019-10-23",
+  "video_title": "Swing trades starting to work again",
+  "recap_num": 15
+}

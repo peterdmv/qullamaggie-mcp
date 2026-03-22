@@ -1,0 +1,215 @@
+{
+  "video_id": 380,
+  "video_date": "2021-03-02",
+  "video_title": "Some setups emerging again",
+  "recap_num": 297,
+  "source": "fewmoredays.io",
+  "youtube_url": null,
+  "topics": ["setup_quality", "breakout", "episodic_pivot", "earnings_gap", "mean_reversion", "crypto_stocks", "sector_rotation", "swing_trading", "stock_selection"],
+  "tickers_discussed": [
+    {
+      "ticker": "W",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "watching",
+      "notes": "Regrets not buying it; coming out of a base; not as tight as preferred but the overall pattern justified buying; for long bases breaking out you have to look at the overall pattern not just tightness"
+    },
+    {
+      "ticker": "APPS",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "watching",
+      "notes": "Not tight when it broke out; prefers tight breakouts; can sometimes work but tight breakouts are preferred"
+    },
+    {
+      "ticker": "RIOT",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Covered half; keeping other half in case it gets rejected off the 10-day; will cover other half if it looks like reclaiming; day 3 bounce setup for daytraders"
+    },
+    {
+      "ticker": "GMBL",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Bought with wide stop; gambling stocks the hottest sector currently"
+    },
+    {
+      "ticker": "SE",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "Not a good setup here; this is the type of stock that's better to buy weakness (pulls back to 50-day then goes); up 650% in one year for a market-cap stock; can't really expect straight up from entry"
+    },
+    {
+      "ticker": "APHA",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Bought some; 5-star or 5.5-star setup: clean trend, orderly pullback to 20-day, undercut retest undercut reclaim, higher lows all the way, two tight days with yesterday very tight"
+    },
+    {
+      "ticker": "PERI",
+      "direction": "watching",
+      "setup_type": "earnings_gap",
+      "outcome": "watching",
+      "notes": "Up because they pre-announced; pre-announcements and earnings are two of his favorite types of episodic pivot"
+    },
+    {
+      "ticker": "TUP",
+      "direction": "watching",
+      "setup_type": "earnings_gap",
+      "outcome": "watching",
+      "notes": "Earnings coming soon; HTFing on the weekly; building higher lows getting tighter; needs to break out on earnings to make the big move"
+    },
+    {
+      "ticker": "FSR",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "Had EP on PR memorandum understanding; very big volume; hot sector (EV); building higher lows in long base; EV names (TSLA, NIO, XPEV, LI) have made big moves and this one is coming out of a long base on big volume"
+    },
+    {
+      "ticker": "RKT",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Bought yesterday; broke a long base (5-6 months) with higher lows; big volume on breakout"
+    },
+    {
+      "ticker": "UUUU",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "watching",
+      "notes": "Good-looking setup today; also had a nice setup recently; uranium sector"
+    },
+    {
+      "ticker": "ZM",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "watching",
+      "notes": "Building a nice flag on the weekly; surfing the 200-day after huge move last year; if it tightens up and breaks out targets 600-700; insane growth for over a year; would buy breakout"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "For long bases breaking out, you must look at the overall pattern, not just tightness; a stock coming out of a big base with higher lows justifies entry even if not as tight as ideal",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Prefer tight breakouts; loose breakouts can sometimes work but tight is preferred",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The day 3 bounce setup (mean reversion) is the most profitable daytrading setup: big mover, goes down, bounces, on day 3 gaps up into supply — short it as it slams lower",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Some stocks (like SE) are better to buy on weakness (pullback to 50-day) rather than on breakout; know which type of stock you have",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "A 5-star setup criteria: clean trend, orderly pullback to 20-day, undercut-retest-undercut-reclaim, higher lows all the way, two consecutive tight days before entry",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Earnings pre-announcements and regular earnings beats are among the best episodic pivot catalysts",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "To narrow the universe of stocks: focus on (1) the highest momentum stocks, or (2) the highest momentum stocks with triple-digit earnings growth",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Triple-digit earnings growth stocks are better for slightly longer time frames because there are fundamental reasons for them to go up for years",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For a hot sector (EV, gambling, uranium), even if the individual catalyst is a memorandum of understanding (not hard news), big volume in a hot sector on a long base is a valid entry signal",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If starting fresh with a small account, do 3-5-10 day swing trades long and short in the highest ADR/momentum stocks; do not day trade; compound very fast",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Always want to buy things coming out of big big bases on volume",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When there are few setups visible, it is not a great sign; the best time to buy breakouts is when you have many setups and have to pass on things",
+      "category": "market_regime",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "mean_reversion_short",
+      "description": "Day 3 bounce setup: a big mover drops, bounces, then on day 3 it gaps up into supply overhead. It slams straight down. The most profitable daytrading setup.",
+      "entry_criteria": "Day 3 gap-up into supply; short as it shows rejection at supply area",
+      "exit_criteria": "Straight down; cover into the slam",
+      "keywords": ["day3_bounce", "gap_up_into_supply", "mean_reversion", "parabolic"]
+    },
+    {
+      "setup_type": "base_breakout",
+      "description": "Stock in a 5-6 month base with higher lows getting progressively tighter; breaking out on big volume. Best when combined with hot sector or fundamental catalyst.",
+      "entry_criteria": "Buy when stock breaks out of the long base on big volume; if you want tightness look for 2 consecutive tight days before the break",
+      "exit_criteria": "Use 10/20-day MA as trailing stop",
+      "keywords": ["long_base", "higher_lows", "volume", "breakout", "5_star_setup"]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "general",
+      "metric": "swing_trade_hold_time_days",
+      "threshold": "3-10",
+      "operator": "equals",
+      "direction": "target"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "APHA",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "Described as 5.5-star setup: clean trend, orderly pullback to 20-day, undercut-retest-undercut-reclaim, higher lows all the way, two tight days. This is the template for the highest-quality long setup."
+    },
+    {
+      "ticker": "FSR",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "EP on memorandum understanding (soft catalyst) but hot sector (EV) with very big volume and long base with higher lows. Lesson: hot sector + big volume on any meaningful news in a long base is a valid EP entry."
+    },
+    {
+      "ticker": "RIOT",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "still_holding",
+      "lesson": "Covered half; keeping other half against the 10-day as resistance target. Day 3 bounce behavior noted — same as MARA the prior week."
+    }
+  ],
+  "market_regime_notes": "Not many good setups emerging — only a few setups here and there, which is 'usually not a great sign'. Some stocks very extended or sloppy after months-long runs. Gambling stocks (GMBL) the hottest sector. Uranium stocks (UUUU, UEC, URG, CCJ) starting to set up. Solar sector soft (TAN below 20-day — not a good time for Solar breakouts). Crypto-adjacent stocks (RIOT, MARA) in mean-reversion phase. ZM surfing 200-day building weekly flag.",
+  "key_quotes": [
+    "I always want tightness.",
+    "For long bases breaking out you have to look at the overall pattern.",
+    "If you learn one setup as a daytrader that's it [the day 3 bounce/mean reversion].",
+    "If you want to narrow the universe of stocks, you can just focus on one, the highest momo stocks, or two, the highest momo stocks with triple digit earnings.",
+    "I just don't see anything like 'wow this looks good', like there's a few setups here and there but it's usually not a great sign, the best time to buy stocks is when you have a lot of setups.",
+    "If I had to start again with a small account I would definitely swing trade. I would probably do like 3/5/10day type of swing trading, and just compound very fast.",
+    "You always want to buy things coming out of big big bases."
+  ]
+}

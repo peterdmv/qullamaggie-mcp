@@ -1,0 +1,379 @@
+{
+  "video_id": 298,
+  "youtube_url": "https://www.youtube.com/watch?v=56Q8WjpUFK8",
+  "topics": [
+    "airline and commodity setups",
+    "uranium sector",
+    "copper stocks",
+    "episodic pivot volume criteria",
+    "GME vwap short setup",
+    "ETF liquidity discovery",
+    "Japanese traders (SIS and BNF)",
+    "mean reversion day trading",
+    "short float considerations",
+    "sector rotation"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "GME",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Shorted on VWAP fail; caught little fade; held some overnight; down 50% in 20-25 minutes is incredible move; missed the main move but caught pieces"
+    },
+    {
+      "ticker": "RKT",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Had a wide candle yesterday; not ready yet; watching for setup in coming days"
+    },
+    {
+      "ticker": "PEN",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Wish had bought yesterday; regret; was on watch list"
+    },
+    {
+      "ticker": "DKNG",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Wish had bought yesterday; whole sector strong"
+    },
+    {
+      "ticker": "WIN",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Potential setup in reopening theme"
+    },
+    {
+      "ticker": "MGM",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Potential setup in reopening theme"
+    },
+    {
+      "ticker": "CCJ",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Uranium sector; good setup"
+    },
+    {
+      "ticker": "URA",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Uranium ETF; really really good setup; sector looking very good"
+    },
+    {
+      "ticker": "UU",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Uranium name; okay setup"
+    },
+    {
+      "ticker": "CCT",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Uranium name; pretty good setup"
+    },
+    {
+      "ticker": "FCX",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Freeport-McMoRan; best copper name; strong sector; decent setup but long trend already"
+    },
+    {
+      "ticker": "SCCO",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Copper stock"
+    },
+    {
+      "ticker": "TRQ",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Copper stock"
+    },
+    {
+      "ticker": "HBM",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Copper name"
+    },
+    {
+      "ticker": "JWN",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Very good setup; retail reopening theme"
+    },
+    {
+      "ticker": "M",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Macy's broke out like three days ago; retail reopening theme"
+    },
+    {
+      "ticker": "KSS",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Breaking out with retail reopening theme"
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Potential setup; covers some shorts"
+    },
+    {
+      "ticker": "NVX",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Watching; decent setup"
+    },
+    {
+      "ticker": "JETS",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Airline ETF; went full on it; max shares allowed in main account; very liquid ETF discovered"
+    },
+    {
+      "ticker": "ICE",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "stopped_out",
+      "notes": "Covering short; volume dying off; need to get out while liquidity is there"
+    },
+    {
+      "ticker": "TME",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "One that held up well during correction"
+    },
+    {
+      "ticker": "UAL",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Airline; watching for five-star setup if stays sideways another day"
+    },
+    {
+      "ticker": "RCL",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Cruise line; watching for five-star setup"
+    },
+    {
+      "ticker": "NCLH",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Cruise line sector"
+    },
+    {
+      "ticker": "CCL",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Cruise line; five-star potential if stays sideways one more day"
+    },
+    {
+      "ticker": "BUMBLE",
+      "direction": "watching",
+      "setup_type": "earnings_gap",
+      "outcome": "unknown",
+      "notes": "Recent IPO; EP candidate but volume not inspiring; recent IPOs don't need five-star setups to move"
+    },
+    {
+      "ticker": "HEQ",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Discovered ETF liquidity: was 20-25% of volume; filled with penny slippage on 53-54 stock; insanely liquid"
+    },
+    {
+      "ticker": "VIRO",
+      "direction": "watching",
+      "setup_type": "earnings_gap",
+      "outcome": "unknown",
+      "notes": "EP candidate; too thin to take worthwhile position"
+    },
+    {
+      "ticker": "SPLK",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Good setup mentioned; shippers breaking out"
+    },
+    {
+      "ticker": "SAVE",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Airline setup"
+    },
+    {
+      "ticker": "AAL",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Strongest airline; wish had done this one"
+    },
+    {
+      "ticker": "TLRY",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "20-day coming down; may be ready setup for tomorrow"
+    },
+    {
+      "ticker": "APHA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Along with TLRY; good setup possibility"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "A good episodic pivot trades average daily volume in the first 5-10-15 minutes. Barely reaching average volume after 50 minutes means it is not an ideal EP.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Recent IPOs do not need five-star setups to move big; they can make big moves on less than normal setup quality.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Test ETF liquidity by putting in an order for 10% of average volume; if filled with minimal slippage it is liquid and can market order aggressively.",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Some ETFs are incredibly liquid despite low average daily dollar volume; test them before assuming they cannot absorb size.",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Always want to be in the strongest stocks in a sector; buying laggards means worse risk/reward.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When covering shorts (parabolic type), cover as volume dies off while liquidity is still there; don't wait until it squeezes on low volume.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On a VWAP fail short setup, use highest of the day as stop for any add; core position can use wider stop.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If cruise lines and airlines can go sideways one more day the setups will be five-star; forced patience when almost-there but not ready.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Stick to the strongest name in each sector; in copper that is FCX, the leading producer.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Do not go long something that looks like crap just because it has high short interest; you need a specific setup.",
+      "category": "entry",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "base_breakout",
+      "description": "Airline/cruise line/uranium sector stocks building tight ranges after correction; whole sector acting well; wait for 4-5 star tightness before entry",
+      "entry_criteria": "Stock goes sideways enough to get tight; sector confirms; buy on breakout",
+      "exit_criteria": "Stop below range lows",
+      "keywords": [
+        "airline",
+        "uranium",
+        "tight range",
+        "sector confirmation",
+        "wait for tightness"
+      ]
+    },
+    {
+      "setup_type": "episodic_pivot",
+      "description": "Recent IPO or quality company gaps up on earnings; even without five-star setup recent IPOs can make big moves",
+      "entry_criteria": "Opening range highs; volume must confirm quickly in first 5-10 minutes",
+      "exit_criteria": "Sell partial into initial move; trail remaining",
+      "keywords": [
+        "recent IPO",
+        "earnings gap",
+        "volume confirmation",
+        "opening range highs"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "relative_volume",
+      "threshold": "Average daily volume in first 5-10 minutes of open",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "GME",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Shorted VWAP fail; down 50% in 20-25 minutes is incredible move; missed the main move but caught pieces around VWAP failures"
+    },
+    {
+      "ticker": "JETS",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "Airline ETF discovered to be very liquid; HEQ similarly liquid despite low ADV; test ETF liquidity before assuming cannot absorb size"
+    },
+    {
+      "ticker": "AAL",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "Strongest airline; should have bought the strongest one not the second best"
+    }
+  ],
+  "market_regime_notes": "Transitioning from hard penny market to potential new bull leg. Sector rotation into reopening plays (airlines, cruises), commodities (uranium, copper), and ongoing crypto strength. Still selective - uranium looked really good a few days ago, airlines/cruises maybe 3.5-4 stars today, need one more day of consolidation for five-star. Very selective market with few setups everywhere.",
+  "key_quotes": [
+    "A good episodic pivot trades average daily volume in the first 5-10-15 minutes. If barely reaching average volume after 50 minutes, it is not ideal.",
+    "Recent IPOs don't need five-star setups to move big; they can move on less.",
+    "When you see a whole sector acting like this it is usually a good sign.",
+    "When covering shorts, get out while the liquidity is there. Do not wait.",
+    "Always be in the strongest stock in the sector; buying the laggards is wrong risk/reward.",
+    "I now have the biggest long exposure in a month."
+  ],
+  "video_date": "2021-03-11",
+  "video_title": "SETUPS ARE BACK – BUT NOT IN THE USUAL SUSPECTS",
+  "recap_num": 304
+}

@@ -1,0 +1,254 @@
+{
+  "video_id": 37,
+  "youtube_url": "https://www.youtube.com/watch?v=0Ew3DImAZlw&t=4s",
+  "topics": [
+    "live portfolio review and position management",
+    "shorting parabolic runners (RAD)",
+    "selling exposure when market momentum weakens",
+    "fundamental vs technical reasons for holding (BABA vs MU)",
+    "institutional accumulation patterns",
+    "biotech short candidates and catalyst calendars",
+    "gold breakout missed opportunity"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "RAD",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Up 5 days in a row, almost a triple. Shorted 65,000 shares at ~65 cent avg (from the move top). Went from $30K loss to $70K profit. Swing trade target 17-18 bucks. Compared to CLVS short where he lost $150K before making it back."
+    },
+    {
+      "ticker": "FCEL",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Up 100% from entry before Christmas. Increased smallest account by a third on this one trade. Selling into strength, half left from mid-70 cent entry."
+    },
+    {
+      "ticker": "STRL",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "loss",
+      "notes": "Only thing not working. Stepping down. Similar to AR trade and CHK - beaten-down gap names with news. Up 47% quick but now fading."
+    },
+    {
+      "ticker": "MNK",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Sold more than half after it closed below 20-day moving average. Tried to break out of range and couldn't."
+    },
+    {
+      "ticker": "MU",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Sold all. Cyclical stock - expected to earn $5 next year vs $12 in 2018. No fundamental reason to keep going up. Doesn't see upside to 60."
+    },
+    {
+      "ticker": "BABA",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Kept BABA but sold MU. Growth stock expecting record earnings next year and 2021. Target 250-300. Straight up from entry, 20%+ gain."
+    },
+    {
+      "ticker": "AMD",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Tightened stops. Extended on weekly, vulnerable to pullback. Less than half size remaining (5K shares from original 20K)."
+    },
+    {
+      "ticker": "VLDB",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Three losses on it. Got stopped out multiple times. Annoying name."
+    },
+    {
+      "ticker": "TTPH",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Up 30% from entry yesterday. Quick momentum prop trade - couple day hold, either goes up 30-100% or get out."
+    },
+    {
+      "ticker": "CCPH",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Up 600% in last few months. Potential short candidate. Risking $2 to potentially make $10+."
+    },
+    {
+      "ticker": "FPSB",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Up 200%. Also a short candidate. Had offering at 35, stock at 43."
+    },
+    {
+      "ticker": "AXSM",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Really wants to short but has Phase 3 data due Q4/Q1. Up over 1000% this year. Need to check biotech catalyst calendar before shorting."
+    },
+    {
+      "ticker": "HDHD",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "80% of shares from low 37. Institutional accumulation pattern - years of higher lows, big move, sideways pullback, breakout. Record earnings expected next year. Target 50+."
+    },
+    {
+      "ticker": "CLVS",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Trying to break below trendline. Similar to LARW - both put in triangles on 60-min chart. Referenced $150K loss on earlier CLVS short."
+    },
+    {
+      "ticker": "LK",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Up 20% from entry. Revenue growth 517% - highest in market. Thinks a lot more upside. Compared to SFBF in 2012-2013 (3000% move)."
+    },
+    {
+      "ticker": "GLD",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Missed the flag break twice. Passed because had too much exposure already. Regretful."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Don't short opening range lows on parabolic runners - wait for the stock to go sideways for a couple of hours near the lows, then add when it takes another leg lower (pipe setup)",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When comparing two stocks to hold, prefer the one with record earnings expected over the next couple of years (growth stock) over a cyclical stock where earnings are below prior peaks even if the stock price is at similar levels",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On parabolic shorts, hope the trade is clean - don't want to lose $100-150K before making it back like CLVS. Being too eager on the front side is the usual mistake",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When the market starts showing weakness and many things are pulling back, move stops to breakeven and reduce exposure - last thing you want is to give back profits",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Always check biotech catalyst calendars before shorting biotech stocks - data readouts can cause huge gap ups that destroy short positions",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The institutional accumulation pattern: years of building higher lows, a big move with sideways pullback, then breakout with good earnings estimates - this is what you're looking for",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Bull market trading: keep your stops and wait. Cut losses fast and let winners run. Bull runs can last longer than anyone thinks possible",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Quick momentum prop trades: buy beaten-down stocks with news/gaps, hold a couple of days - either they go up 30-50-100% or you get out",
+      "category": "entry",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "parabolic_short",
+      "description": "Short stocks that are up multiple days in a row and have nearly tripled. Wait for pipe setup - sideways near lows for a couple hours then break lower. Swing trade targeting multi-dollar moves down over several sessions.",
+      "entry_criteria": "Stock up 5+ days in a row, near triple. Wait for sideways consolidation near lows (pipe setup). Don't short opening range lows.",
+      "exit_criteria": "Target rising 20-day moving average or key support levels (e.g., RAD target 17-18 from 22+). Trail stops.",
+      "keywords": [
+        "parabolic",
+        "pipe setup",
+        "swing short",
+        "multi-day",
+        "triple"
+      ]
+    },
+    {
+      "setup_type": "base_breakout",
+      "description": "Institutional accumulation over many years with higher lows, big move, sideways pullback, breakout. Must have good earnings estimates.",
+      "entry_criteria": "Years of higher lows, sideways pullback after big move, breakout point. Record earnings expected. Revenue growth accelerating.",
+      "exit_criteria": "Target new highs. Trail stops on pullback handles.",
+      "keywords": [
+        "institutional accumulation",
+        "higher lows",
+        "years",
+        "record earnings",
+        "revenue growth"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "parabolic_short",
+      "metric": "daily_move_percent",
+      "threshold": "200",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "base_breakout",
+      "metric": "daily_move_percent",
+      "threshold": "500",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "RAD",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Went from $30K loss to $70K profit. Shorted 65K shares. Key was waiting for pipe setup rather than shorting opening range lows. Swing trade with target at prior day's lows (17). Don't be too eager on the front side like with CLVS."
+    },
+    {
+      "ticker": "CLVS",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "Took $150K loss across two short attempts before making it back on the way down. Didn't have enough size when it finally cracked. Overall roughly breakeven. This is why you want a clean trade entry."
+    },
+    {
+      "ticker": "FCEL",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Up 100% from entry. Increased smallest account by a third from one trade. Selling into strength at predefined levels. This is what bull market trading looks like."
+    },
+    {
+      "ticker": "MU",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Sold because cyclical stock - expected earnings of $5 vs $12 in 2018 peak, but stock at same price. No fundamental reason to keep going. Compare to BABA which has record earnings ahead - keep the growth stock, sell the cyclical."
+    }
+  ],
+  "market_regime_notes": "Strong bull market with $102K realized and $400K unrealized gains. Most things working. Notes that large unrealized gains typically signal market near a short-term top. Starting to see weakness - moving stops to breakeven and reducing exposure. Still many opportunities on both long and short side.",
+  "key_quotes": [
+    "I very much hope that RAD is not a CLVS. I took a $150,000 loss on CLVS like two losses. I want a clean trade. I rarely get a clean trade because I'm usually a little bit too eager on the front side.",
+    "This is what you're looking for - institutional accumulation over many years, a big move with sideways pullback, building higher lows per year, and breakout with good earnings estimates.",
+    "This is bull market trading - keep your stops and then we just wait. Cut your losses fast and let winners run because bull runs can last for longer than anyone thinks is possible.",
+    "Technical analysis works great. That's all I have to say.",
+    "The reason I'm keeping BABA but selling MU - BABA is a growth stock expecting record earnings. MU is cyclical - expected to earn $5 next year, in 2018 they earned $12. Why should the stock go to 60?"
+  ],
+  "video_date": "2019-12-27",
+  "video_title": "Great trading opportunities everywhere",
+  "recap_num": 39
+}

@@ -1,0 +1,213 @@
+{
+  "video_id": 79,
+  "youtube_url": "https://www.youtube.com/watch?v=X3g9WO5T3bo",
+  "topics": [
+    "live trading session",
+    "corona virus stocks",
+    "shorting halted stocks",
+    "TVIX trading",
+    "grocery store sector strength",
+    "fast-moving markets",
+    "commission costs for new traders"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "AYTU",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Bought pre-market, got stopped out, then it firmed up later"
+    },
+    {
+      "ticker": "HTBX",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Virus stock with PR, took 100K shares starter, eventually stopped out with no juice"
+    },
+    {
+      "ticker": "BMRA",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Halted repeatedly, down 26-33% from highs, extremely hard to trade due to halts"
+    },
+    {
+      "ticker": "APRN",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Epic short - stock down 47% from highs, made six figures on a starter, covered all. Down 40% from entry. Incredibly fast - less than one minute window to enter"
+    },
+    {
+      "ticker": "WTRH",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Same trade as APRN but lower priced and less liquid, chose to pass on it"
+    },
+    {
+      "ticker": "TVIX",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Looking for backside, had starter since pre-market with wide stop. Building higher lows on 60-min chart"
+    },
+    {
+      "ticker": "TLRY",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Down almost 90% in past month"
+    },
+    {
+      "ticker": "CODX",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Had a PR, looked good on daily and 60-min charts"
+    },
+    {
+      "ticker": "PMRA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Covered on dips, stock down significantly. Tried to short at VWAP level of 25"
+    },
+    {
+      "ticker": "SPY",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Bouncing off key support level on 60-min chart, ADR increased from 0.5% to almost 5%"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Had a nice bounce, big candle"
+    },
+    {
+      "ticker": "UBER",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Large cap stock up 20% from opening range, nice opening range breakout"
+    },
+    {
+      "ticker": "GILD",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Up over 30%"
+    },
+    {
+      "ticker": "PNTX",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Was looking at a formation but didn't trade it"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "When stocks are halted repeatedly and trade for only seconds at a time, they are essentially untradable unless you already have a position with great entries",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Prefer to short higher-priced, more liquid names over sub-$5 stocks",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Sometimes the best shorts are ones already down 50% - opening range lows on already-crashed stocks",
+      "category": "entry",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Use VWAP as a key level for re-entry on shorts - look for bounces back to VWAP to reshort",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When there are too many things moving simultaneously, focus on the names you are most familiar with",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The best way to learn trading is to actually trade with real money (even small amounts like $1000), not paper trading",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Use declining 20-period moving average on 60-minute chart as resistance for shorts",
+      "category": "entry",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "It is completely okay not to trade if you are unsure about the market",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Stocks near 52-week highs or all-time highs after big bounces into declining moving averages can be great shorting opportunities",
+      "category": "screening",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "parabolic_short",
+      "description": "Shorting stocks that have had massive multi-day runs and are now halting repeatedly on the downside",
+      "entry_criteria": "Short on breaks of previous 5-minute candle lows or opening range lows, use VWAP as re-entry level",
+      "exit_criteria": "Cover into flushes, cover when stock goes red or hits support levels",
+      "keywords": [
+        "halted",
+        "parabolic",
+        "VWAP",
+        "corona stocks",
+        "virus stocks"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "other",
+      "metric": "adr_percent",
+      "threshold": "5%",
+      "operator": "range",
+      "direction": "maximum",
+      "notes": "SPY ADR went from 0.5% to nearly 5%, a 10x increase - indicates extreme volatility environment"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "APRN",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "In extremely fast markets, having even a starter position is critical - made six figures on just a starter because the stock dropped 47% from highs. Full size would have been much more profitable but you had less than one minute to enter."
+    },
+    {
+      "ticker": "WTRH",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "unknown",
+      "lesson": "Passed on this trade in favor of APRN because APRN was higher priced and more liquid - generally avoid shorting sub-$5 names"
+    }
+  ],
+  "market_regime_notes": "Extreme volatility environment during COVID-19 crash. SPY daily range expanded from 0.5% to nearly 5% (10x normal). Hundreds of trading halts in a single day. Stocks moving 50-60% in a session. Too many names moving simultaneously. One of the fastest markets ever seen - need to have four hands, two heads, and eight monitors. Grocery stores emerged as a surprising leading sector.",
+  "key_quotes": [
+    "Sometimes the best shorts are the ones that are already down 50%",
+    "If you miss this like literally one minute window you miss the 35 percent fade",
+    "It's completely okay not to trade if you're unsure",
+    "The best way to learn how to trade is to actually trade",
+    "This is probably one of the fastest markets I've ever seen",
+    "I'm kind of fatigue there's just so many things moving and I'm starting to lose focus"
+  ],
+  "video_date": "2020-03-19",
+  "video_title": "$100K missed opportunities because I’m too slow",
+  "recap_num": 86
+}

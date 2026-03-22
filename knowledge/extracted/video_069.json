@@ -1,0 +1,258 @@
+{
+  "video_id": 69,
+  "youtube_url": "https://www.youtube.com/watch?v=c60pzLWGL_I",
+  "topics": [
+    "Tesla mean reversion short",
+    "CODX short continuation",
+    "TVIX short swing positioning",
+    "STND IPO base breakout",
+    "NIO and LK as five-star flag setups",
+    "relative strength reading",
+    "KWEB China ETF",
+    "accumulation and higher lows pattern",
+    "remote working theme stocks",
+    "Fed rate cut 50 basis points"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "TSLA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Short 3,000 shares from 800-850 area. Added at opening range lows. Could have been $200k trade. Textbook mean reversion - 3-day bounce into support then fades on third day. 737 is big breakdown level."
+    },
+    {
+      "ticker": "CODX",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Annoying - was up $200k, turned into $40k trade. Gave back $150k. SSR on making it hard. Building lower highs on 5-min for 2 days. Doing exactly what SPCE did. Key level 14.20-14.30."
+    },
+    {
+      "ticker": "TVIX",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Short from yesterday, fading. Positioning for market stabilization. Will unwind big time once fear leaves market. Building position over several days."
+    },
+    {
+      "ticker": "STND",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Bought 10,000 shares at ~$43. Building higher lows for over a year, about to hit all-time highs. Five-star setup. Super thin fills. Brazil market."
+    },
+    {
+      "ticker": "NIO",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Five-star flag. Surfing rising 50-day. Incredibly explosive pattern. Tripled/quadrupled then pulled back, holding higher lows. Could go up 50-100% on breakout. Trigger area 424-430."
+    },
+    {
+      "ticker": "LK",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Five-star flag. 3-month flag building higher lows. Chinese stock showing extreme relative strength during coronavirus shutdown. Market threw everything at it and it won't go down. Trigger high 40s. Reports next week."
+    },
+    {
+      "ticker": "KWEB",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "China ETF, longer-term entry watch. China showing relative strength. Building higher lows since August with rising trendline."
+    },
+    {
+      "ticker": "APT",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Bounced off rising VWAP. Down 70% from Friday highs. Maybe bounce watch later."
+    },
+    {
+      "ticker": "AHPI",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "If it goes lower could be interesting."
+    },
+    {
+      "ticker": "TQQ",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Still holding 6,500 shares. Rejected at 65 EMA on 60-min chart."
+    },
+    {
+      "ticker": "ZM",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Still holding, great."
+    },
+    {
+      "ticker": "DXCM",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Surfing 20-day MA, starting to raise stops."
+    },
+    {
+      "ticker": "ENPH",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Strongest sector - solar names super strong."
+    },
+    {
+      "ticker": "SCDG",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Strongest sector overall - solar."
+    },
+    {
+      "ticker": "VTIQ",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Electric vehicle reverse merger, something to keep an eye on."
+    },
+    {
+      "ticker": "WK",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Building IPO base, found support on rising 20-day. Remote working theme."
+    },
+    {
+      "ticker": "TEAM",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Remote working theme. More of a buy-on-pullback stock, not breakout type."
+    },
+    {
+      "ticker": "GILD",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Almost mega cap but moves like small cap. Peaked at 75.50 for 3 days. Could risk 50 cents to make $5-10. Only company with potentially working coronavirus vaccine (Remdesivir)."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "When markets throw everything at a stock and it can't go down (bad news, market selloff, sector shutdown), that shows accumulation - next time markets breathe, these stocks will break higher.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Higher lows over months = buyers coming in at higher levels every time the stock dips = accumulation underneath.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Stock shouldn't come back a lot after breakout - if it's gonna go, it should not pull back significantly.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For short-term shorts, build position over several days rather than going full size immediately.",
+      "category": "position_sizing",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Textbook mean reversion short setup: big multi-day bounce into support, then fades on the third day. Most profitable day/swing trading setup there is.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Triple leveraged ETFs like TVIX are programmed to go toward zero due to contango. Great long-term shorts but understand the risk - can go up 150%+ during fear spikes.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Never go all-in on one stock. You always have overnight risk with any stock. That's why you have a portfolio.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Identify relative strength/weakness by comparing stocks to the broader market - e.g., TVIX making abnormal move vs SPY shows fear is present.",
+      "category": "screening",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "flag_pattern",
+      "description": "Five-star flag setup: high momentum stock building higher lows for months during bad market, showing extreme relative strength. Wait for range break to the upside.",
+      "entry_criteria": "Break above defined range (e.g., high 40s for LK, 424-430 for NIO) after months of higher lows",
+      "exit_criteria": "Stop below recent higher low",
+      "keywords": [
+        "five-star",
+        "flag",
+        "higher lows",
+        "relative strength",
+        "accumulation",
+        "tight pattern"
+      ]
+    },
+    {
+      "setup_type": "parabolic_short",
+      "description": "Tesla textbook mean reversion: 3-day bounce into resistance/support then fades on third day. Ultra profitable swing/day trading setup.",
+      "entry_criteria": "Third day of bounce, opening range lows, VWAP rejection",
+      "exit_criteria": "Cover into weakness, re-add on bounces",
+      "keywords": [
+        "mean reversion",
+        "3-day bounce",
+        "opening range lows",
+        "textbook"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "flag_pattern",
+      "metric": "days_in_base",
+      "threshold": "3-4 months",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "TSLA",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Textbook mean reversion - 3-day bounce into support then fades. Most profitable day/swing trading setup. Bounced right into support, big bounce, then fades on third day."
+    },
+    {
+      "ticker": "CODX",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "still_holding",
+      "lesson": "Was up $200k, gave back $150k, ended as $40k trade. Doing exactly what SPCE did - needs a few more days of range building before crack."
+    },
+    {
+      "ticker": "STND",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "Building higher lows for over a year, about to hit ATH. Five-star setup but very thin - hard to get fills."
+    }
+  ],
+  "market_regime_notes": "Fed cut 50 basis points causing market reaction. Third day of bounce from lows. Market in no-man's land - could go higher or lower. Very dangerous market for buying breakouts. Lots of whipsaws. Could take weeks to months to resolve. Software, solar, and biotech strongest sectors. China showing relative strength vs US.",
+  "key_quotes": [
+    "When the markets throw everything at a stock and it can't go down - where do you think it's gonna go? Probably higher.",
+    "Higher lows over months means buyers are coming in at higher levels every time the stock dips - that's accumulation underneath.",
+    "This is like the most profitable day trading and swing trading setup there is. Bounced right into support, big bounce, then fades on the third day. It can't become more textbook.",
+    "Never go all-in on one stock. You always have that risk overnight no matter what. That's why you have a portfolio.",
+    "These triple ETFs are programmed to go toward zero. But understand the risk - they can go up 150% in days.",
+    "It's relative strength and momentum. That's it."
+  ],
+  "video_date": "2020-03-02",
+  "video_title": "Still getting big opportunities trading virus stocks",
+  "recap_num": 76
+}

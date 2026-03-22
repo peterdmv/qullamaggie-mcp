@@ -1,0 +1,157 @@
+{
+  "video_id": 377,
+  "video_date": "2020-07-29",
+  "video_title": "How to lose 1.5 million by accident…",
+  "recap_num": 164,
+  "source": "fewmoredays.io",
+  "youtube_url": null,
+  "topics": ["fat_finger_trade", "parabolic_short", "trading_mistakes", "risk_management", "halts", "stop_orders", "position_sizing", "earnings_gap", "trailing_stops"],
+  "tickers_discussed": [
+    {
+      "ticker": "DXCM",
+      "direction": "long",
+      "setup_type": "earnings_gap",
+      "outcome": "stopped_out",
+      "notes": "Great earnings report; going sideways 2 months building higher lows; bought half size orhs (4500 shares); almost no volume and $6 spread; stopped out; then had huge washout and built another higher low — bullish price action"
+    },
+    {
+      "ticker": "DT",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "watching",
+      "notes": "Great report; surfing 50-day; gapped down then faded and undercut 50-day then reclaimed range and built another higher low; called bullish action; potential great setup in coming sessions if tightens in range"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Shorted late day when it broke a range; saw relative weakness vs QQQs; built position; used HODs as stop"
+    },
+    {
+      "ticker": "KODK",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "loss",
+      "notes": "Up 700% in two sessions; had 50K shares located; shorted 50K shares; stock halted down then up multiple times; took 87K loss on intended trade; then accidentally double-clicked short button (fat finger) and ended up short 85K shares in a halt; down 350K-1.467M at various points; covered as soon as possible after unhalts; largest career loss at the time"
+    },
+    {
+      "ticker": "BA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Building lower highs, cannot rally; 10K share starter then added 15K more; follow-through to downside"
+    },
+    {
+      "ticker": "LRN",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "watching",
+      "notes": "Identified as a HTF (high tight flag); perfect entry at low 48s on the 60-min"
+    },
+    {
+      "ticker": "BE",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Watching if it can reclaim or will close below 20-day; sized down on break of 60-min candle; still holding ~40% of initial shares"
+    },
+    {
+      "ticker": "NVAX",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "watching",
+      "notes": "Looks good on 60-min; no short setup here; would need to see 10/20 EMAs start acting as resistance before shorting; randomly picking tops does not work"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "A big washout followed by building another higher low is bullish price action, even if the stock is still down on the day",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When you see relative weakness in a stock (e.g., TSLA vs QQQs at HODs but TSLA way off highs), that is a clue for a potential short",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Always take your stop losses immediately; do not second-guess or hesitate when stopped out — take the loss and move on",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When stuck in a halt on the wrong side, cover immediately when it unhalts; hesitating to cover in a halt can turn an 87K loss into a 1.467M loss",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Never average up on a losing short position to try to make it back; that is how you blow up",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "After a big loss from a fat finger or unexpected event, do not trade the same stock to try to make it back — ignore it, step away",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "After a big loss, just forget it and move on; every time you take a big loss and survive, your trading goes to the next level",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Scaling up means experiencing new record losses as well as new record gains; you must get used to this as account size grows",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For a parabolic short, do not randomly pick the top; wait for the 10/20 EMAs to start acting as resistance before considering a short",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For a stock already up 700%+ in two sessions, this creates a parabolic short opportunity but halts make execution extremely difficult; borrow also required",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When entering earnings gap-up with little volume and wide spread, the trade is higher risk; getting stopped out is acceptable",
+      "category": "entry",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Do not rely on stop orders working perfectly in halted or illiquid conditions; be ready to manually cover when stock unhalts",
+      "category": "risk_management",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "KODK",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "Stock up 700% in two sessions; had intended short of 50K shares; fat finger double-clicked short button creating 85K share position; stock halted repeatedly on the upside; took 1.467M loss, largest career loss. Key lessons: (1) cover immediately when a halt unhalts, (2) never average up on shorts, (3) fat finger mistakes can compound in halted stocks, (4) always take the loss and move on."
+    },
+    {
+      "ticker": "DXCM",
+      "setup_type": "earnings_gap",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Great earnings and great chart (building higher lows 2 months); bought orhs half size; almost no volume and $6 spread; stopped out. Lesson: low volume and wide spread on an orhs entry is a warning sign."
+    }
+  ],
+  "market_regime_notes": "Market showing some late-day weakness which Qullamaggie noted he never likes. QQQs near all-time highs. Individual stocks showing dispersion — some with relative weakness vs QQQs.",
+  "key_quotes": [
+    "This is why you take your losses guys, you don't think, you don't start second guessing, you just take it and move on, that's exactly the reason.",
+    "Never experienced anything like this, and that's the thing with trading, you gotta be prepared for literally anything to happen, every year something crazy happens to you in trading.",
+    "There's always gonna be these wtf moments, and this is just one of them.",
+    "Every time I take a big loss, my trading goes to the next level.",
+    "If you're gonna scale your trading up right... you're always gonna take new record losses, that's how you scale your trading, both record gains and record losses, you gotta get used to it.",
+    "I wasn't even supposed to make the trade, I black swanned myself, on a black swan.",
+    "I've never been stuck in a halt like this on the wrong side."
+  ]
+}

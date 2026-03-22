@@ -1,0 +1,203 @@
+{
+  "video_id": 393,
+  "video_date": "2021-08-24",
+  "video_title": "Some EPs",
+  "recap_num": 376,
+  "source": "fewmoredays.io",
+  "youtube_url": null,
+  "topics": [
+    "episodic_pivot",
+    "breakout_setups",
+    "small_cap_edge",
+    "market_breadth",
+    "ipo_setups",
+    "earnings_plays",
+    "flag_patterns"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "PANW",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "watching",
+      "notes": "May be an EP, breaking out of a 6-month base."
+    },
+    {
+      "ticker": "IWM",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "Held 200-day but now running into declining 50-day. Considers it chop unless it can get over 225 area."
+    },
+    {
+      "ticker": "MDB",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "watching",
+      "notes": "Sideways for 8-9 months, had this flag, beautiful breakout yesterday."
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "watching",
+      "notes": "Building higher lows since early Mar 2021, big flag on the weekly. ADR has fallen off a cliff. Getting tighter - could make a move if it breaks out of the 730 area."
+    },
+    {
+      "ticker": "RBLX",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "Thinking about entry before the close but preferred a little more tightness."
+    },
+    {
+      "ticker": "DOCU",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "win",
+      "notes": "Insane EP, went up 42% in about 1.5 months. Described as the dream trade."
+    },
+    {
+      "ticker": "LC",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "watching",
+      "notes": "In the smaller space, always plenty of EPs. Small/micro cap space - can compound very fast."
+    },
+    {
+      "ticker": "DOCS",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "watching",
+      "notes": "Recent IPO, IPO flag then EP. Was looking at it but way too thin for his size."
+    },
+    {
+      "ticker": "M",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "watching",
+      "notes": "Big EP on 19/8/2021, enormous volume. Saw it too late."
+    },
+    {
+      "ticker": "NVDA",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "win",
+      "notes": "One of the best stocks past few months. Broke out of weekly, straight up since. Another earnings breakout last week (19/8/2021) - undercut the 50-day, reclaimed, and straight up since."
+    },
+    {
+      "ticker": "AMD",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "win",
+      "notes": "Good EP on 28/7/2021, up 30% in a week. Not bad for a megacap stock."
+    },
+    {
+      "ticker": "CRWD",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "watching",
+      "notes": "Bounced off 100-day, building higher lows then range break. Part of the software space showing nice breakouts."
+    },
+    {
+      "ticker": "TTD",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "watching",
+      "notes": "Off the 50-day breakout."
+    },
+    {
+      "ticker": "SQ",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "watching",
+      "notes": "Out of a little flag."
+    },
+    {
+      "ticker": "SNAP",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "watching",
+      "notes": "In a long flag."
+    },
+    {
+      "ticker": "PLTR",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "watching",
+      "notes": "In a big flag."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Small and micro cap stocks offer so many setups every earnings season that a small account trader can compound very fast",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If IWM cannot break out, most individual stocks will not make big moves - they will just try to break out and pull back into bases",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "A recent IPO that forms an IPO flag and then has an EP is a valid setup but check liquidity - if too thin for your size, skip it",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Avoid taking profits after only 3-5 days on a strong momo stock if you are trying to catch big moves - use trailing stops instead",
+      "category": "exit",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Going sideways for extended periods with the market: keep win rate up by taking shorter-term profits after 3-5 days and trailing the rest",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "In a choppy market where momo stocks are going sideways building higher lows for 6 months, those consolidations set up future big breakouts",
+      "category": "market_regime",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "episodic_pivot",
+      "description": "A catalyst (earnings, FDA approval, major news) causes a large gap up breaking out of a base or range. For small/micro caps this happens every earnings season. Can be 30-40%+ in a single day on huge volume.",
+      "entry_criteria": "Buy at the open or on ORHs. Look for enormous volume confirming institutional participation.",
+      "exit_criteria": "For a 5-star setup hold for 30-42%+ move; trail with the 10-day.",
+      "keywords": ["ep", "earnings_gap", "breakaway_gap", "catalyst", "huge_volume", "base_breakout"]
+    },
+    {
+      "setup_type": "flag_pattern",
+      "description": "Momo stock that made an initial big move, then went sideways for 6+ months with higher lows, getting tighter. MAs (10/20/50-day) catch up to price. Then a range expansion breakout.",
+      "entry_criteria": "Buy the range expansion after the consolidation. Look for stock surfing the 10/20-day with tightening price action.",
+      "exit_criteria": "Trail with the 10-day; sell some into strength.",
+      "keywords": ["flag", "consolidation", "higher_lows", "tight", "range_expansion", "10day", "20day", "50day"]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "DOCU",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "EP that went up 42% in about 1.5 months is the dream - EP setups in strong names can produce massive sustained moves."
+    },
+    {
+      "ticker": "NVDA",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Undercut of 50-day followed by reclaim before earnings breakout is a strong setup pattern - stock went straight up after reclaiming."
+    }
+  ],
+  "market_regime_notes": "Multiple momo stocks have been going sideways for 6 months building higher lows and getting tighter (CRWD, TTD, SQ, SNAP, PLTR, MDB, TSLA). IWM held 200-day but faces declining 50-day resistance at 225. Unless IWM can break out, individual stocks likely won't make big moves. Market has been choppy since mid-March - Qullamaggie has been going sideways/slightly up-down in a range, unable to find a lot of big winners. Win rate has been lower because he always goes for home runs rather than scalping.",
+  "key_quotes": [
+    "DOCU had an insane EP, went up 42% in like 1.5 months - that's the dream.",
+    "In the smaller space there's always plenty, that's why you guys have it so much easier - you can always catch a bunch every earnings season in the small/micro cap space.",
+    "Scalping is just the most uninteresting thing in the world to me, I want big moves on big size.",
+    "I've been going sideways since mid March - I haven't been able to find a lot of big ones, my win rate has been lower because I'm always going for these home runs."
+  ]
+}

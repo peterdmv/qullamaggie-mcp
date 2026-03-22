@@ -1,0 +1,119 @@
+{
+  "video_id": 385,
+  "video_date": "2021-05-14",
+  "video_title": "Zzzzo boring",
+  "recap_num": 343,
+  "source": "fewmoredays.io",
+  "youtube_url": null,
+  "topics": [
+    "market_regime",
+    "index_analysis",
+    "short_selling",
+    "psychology",
+    "swing_trading_vs_daytrading",
+    "market_stalking"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "SMH",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "On the rising 150-day, still in an uptrend, still building a higher low"
+    },
+    {
+      "ticker": "IWM",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "Still building a higher low — uptrend still intact"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Short since 2 days ago; broke down below high 42 range; not a big position; keeping in case it goes lower"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "Showing a lot of weakness; down while QQQ was unchanged; undercut the 200-day — potential support there"
+    },
+    {
+      "ticker": "SPY",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "Held the 50-day like a champ; running into the declining 10/20-day — watching how it acts"
+    },
+    {
+      "ticker": "AMC",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "watching",
+      "notes": "Broke out of a big flag"
+    },
+    {
+      "ticker": "GME",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "watching",
+      "notes": "Kinda flagging too"
+    },
+    {
+      "ticker": "BNTX",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "watching",
+      "notes": "Flagging nicely; if it goes sideways a few more days it will be holding up really well — potential setup"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "For swing traders, when there are no good setups you must wait for the big opportunities — do not force trades",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You must monitor the markets every day because you never know when slow periods will end or when explosive periods will begin",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Even on vacation, stay connected to the markets — missing the best month of the year is costly",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The 200-day moving average can act as support when a stock undercuts it — watch for potential bounce",
+      "category": "entry",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "When price is running into a declining 10/20-day moving average, watch how it reacts before committing",
+      "category": "entry",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "GBTC",
+      "setup_type": "other",
+      "direction": "short",
+      "outcome": "still_holding",
+      "lesson": "Small short position on breakdown below key range; keep small unless clear downside continuation"
+    }
+  ],
+  "market_regime_notes": "May 2021: Very quiet, boring conditions for swing traders. SMH and IWM still in uptrends and building higher lows. TSLA showing notable weakness vs QQQ. Just 3 months earlier conditions were overwhelmingly busy — reinforces that market character can change rapidly and unpredictably.",
+  "key_quotes": [
+    "For swing traders there's just not much going on, you gotta wait for the big opps, you can scalp the small opps or you can swing the big opps, that's a decision you have to make.",
+    "Just 3months ago I was feeling a little bit burned out bc there was so many things going on, now I'm almost falling asleep in my chair.",
+    "You can never know when these periods come, you never know when things die off and when things go crazy again, you kinda have to watch things every day.",
+    "Even if you're on vacation, if you miss the best month of the year, that kinda sucks right."
+  ]
+}

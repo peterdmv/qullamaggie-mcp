@@ -1,0 +1,254 @@
+{
+  "video_id": 83,
+  "youtube_url": "https://www.youtube.com/watch?v=Q1ip6XwoJxY",
+  "topics": [
+    "mean reversion shorts",
+    "opening range lows technique",
+    "first red 5-minute candle entry",
+    "relative weakness screening",
+    "bear market rally shorting",
+    "waiting for setups",
+    "fast entry windows"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "MGM",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Main short of the day. Shorted on relative weakness - SPY hitting highs but MGM building lower highs. Down 20% from highs in 15 minutes. Covered about 40%. Casino names showing relative weakness vs market"
+    },
+    {
+      "ticker": "BA",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Opening range lows short. Slower stock, down almost 10% in 20-25 minutes. Covered about 15%. Wished he had shorted Tesla instead - BA was slowest of all his shorts"
+    },
+    {
+      "ticker": "NCLH",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Shorted at 17.20s on break of first red 5-min candle with stop at 17.30. Down 17.5% from highs. Covered about 1/3. No support on downside"
+    },
+    {
+      "ticker": "HTZ",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Added to overnight short position. Down 21% from highs in 15 minutes. Covered some. Textbook reversal"
+    },
+    {
+      "ticker": "SABR",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Bought on range break yesterday, went up 30%, halted to upside. Sold about 15% into the halt/flush. Most beaten down name"
+    },
+    {
+      "ticker": "TVIX",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Not on watch today for first time in weeks. Was positively correlated with SPY yesterday, could go back to 500-600-700 if markets fail. Big trade potential later this week. Over 400 now, almost double from yesterday's lows"
+    },
+    {
+      "ticker": "PEN",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Up 250% from lows, stalking 14.50 area range break to downside on 60-min chart. Only half size"
+    },
+    {
+      "ticker": "SOX",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Long-term swing, added more, now has position. Closed red on day"
+    },
+    {
+      "ticker": "OIH",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Red on day, longer-term position"
+    },
+    {
+      "ticker": "UBER",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Large cap doubled in 5-6 days. Should have shorted instead of BA. Opening range lows would have been nice. Relative weakness"
+    },
+    {
+      "ticker": "CMG",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Already took out yesterday's lows, textbook reversal"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Should have shorted instead of BA - faster, higher-priced, more liquid favorite trading vehicle"
+    },
+    {
+      "ticker": "SPY",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Had 14-15% bounce from Monday's lows. Gap into resistance on 60-min chart. Now selling off. Question is if bounce continues or fails"
+    },
+    {
+      "ticker": "PIE",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Tweeted about range break on 60-min chart, went up 45% in a few days"
+    },
+    {
+      "ticker": "ZTO",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "China stock breaking higher, China stocks very strong"
+    },
+    {
+      "ticker": "GSX",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "China education stock, strongest stock in market, not going away"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "For mean reversion shorts, don't short right out of the gate - wait for opening range lows to form or the first red 5-minute candle as your trigger",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Use the highs of the day or highs of the first red candle as your stop when shorting opening range lows or first red candle breaks",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Always need a set risk on trades, preferably as tight as possible for good risk-reward",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't chase shorts that are already down 8% on a large cap stock - that's too much of a chase. The entry window on these fast stocks is about 5 minutes",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Look for relative weakness vs the market index to identify which stocks to short - SPY hitting highs while individual stock builds lower highs is the signal",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Swing short positions through close if they close weak; cover if they close strong to avoid getting caught in continued bounce",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When everything is highly correlated (all stocks moving in tandem), there's no point doing scans - just focus on the names you already have",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "After big violent moves, let stocks digest - wait for bounces that fail at VWAP or new range breaks to downside for re-entry",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Stocks up 3-5 days in a row bouncing 50-100% are bread and butter short setups when they reverse",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Come prepared to every trading day with scans and watchlists ready - always adapt",
+      "category": "screening",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "other",
+      "description": "Mean reversion short on stocks that bounced 50-200% in 3-5 days during bear market rally, reversing at declining moving averages",
+      "entry_criteria": "Wait for opening range lows break or first red 5-minute candle. Look for relative weakness vs SPY (SPY making highs while stock builds lower highs). Stop at highs of the day",
+      "exit_criteria": "Cover into flushes (25-40% of position), swing rest if closes weak. Cover all if closes strong. Cover on way down",
+      "keywords": [
+        "mean reversion",
+        "opening range lows",
+        "first red candle",
+        "relative weakness",
+        "bear market rally"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "other",
+      "metric": "daily_move_percent",
+      "threshold": "50-200%",
+      "operator": "range",
+      "direction": "minimum",
+      "notes": "Stocks bouncing 50-200% from lows in 3-5 sessions are prime mean reversion short candidates"
+    },
+    {
+      "setup_type": "other",
+      "metric": "daily_move_percent",
+      "threshold": "17-21%",
+      "operator": "range",
+      "direction": "minimum",
+      "notes": "MGM, HTZ, NCLH all dropped 17-21% from highs in 15-25 minutes after entry - showing the magnitude of mean reversion moves"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "MGM",
+      "setup_type": "other",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "First stock to identify via relative weakness - SPY hitting highs but MGM already peaking and building lower highs. Shorted on opening range lows. Down 20% from highs in 15 minutes. Key: use relative weakness vs market index to identify which stocks to short first."
+    },
+    {
+      "ticker": "NCLH",
+      "setup_type": "other",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Shorted on break of first red 5-minute candle at 17.20s with very tight stop at 17.30 (10 cents risk). Down 17.5% from highs. Demonstrates tight risk management - always have a set stop."
+    },
+    {
+      "ticker": "BA",
+      "setup_type": "other",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Wished he had shorted Tesla instead - BA was the slowest of all his shorts. Lesson: in fast markets, choose the fastest-moving, highest-priced, most liquid names for maximum profit potential."
+    },
+    {
+      "ticker": "UBER",
+      "setup_type": "other",
+      "direction": "short",
+      "outcome": "unknown",
+      "lesson": "Someone asked about shorting through lows of day when already down 8% - this is too much of a chase on a large cap. The entry was at highs near 27, not at current levels. Wait for range breaks instead of chasing."
+    }
+  ],
+  "market_regime_notes": "Bear market rally showing signs of failing. SPY had 14-15% bounce from Monday's lows then gap into resistance on 60-min chart. Individual stocks that bounced 50-200% in 3-5 days now showing textbook mean reversion reversals. Everything still highly correlated. Entry windows extremely short - about 5 minutes to get positioned. Casino names (MGM), cruise lines (NCLH), airlines (BA) among the weakest relative to market. China stocks and software/SaaS remain strongest. TVIX showing character change (positive correlation with SPY) for first time in weeks.",
+  "key_quotes": [
+    "You don't short things right out of the gate - you wait for some kind of a range to build so you can have a set stop",
+    "These are not day trades for me, I'm gonna swing them",
+    "Don't chase these things - the entry was like 20 minutes ago",
+    "You had a period of maybe five minutes to short most of these - if you missed that window you're done",
+    "It's important to see which stocks show relative strength and which show relative weakness and play them accordingly",
+    "I always scan every single day - you need to come prepared to the trading day"
+  ],
+  "video_date": "2020-03-25",
+  "video_title": "Bear market rally",
+  "recap_num": 90
+}

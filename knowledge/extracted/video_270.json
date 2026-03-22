@@ -1,0 +1,279 @@
+{
+  "video_id": 270,
+  "youtube_url": "https://www.youtube.com/watch?v=-fyEsUotcgs",
+  "topics": [
+    "broker selection",
+    "portfolio rebalancing",
+    "high tight flag setup",
+    "episodic pivot DT",
+    "PDT rule",
+    "swing vs day trading recommendation",
+    "shorting only for experienced traders"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "PLUG",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "5.5-star setup; stopped out; will rebuy on next breakout above $70 area; lost $605K"
+    },
+    {
+      "ticker": "GME",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Covered; looking for intraday setup for long bounce; building lower highs for now"
+    },
+    {
+      "ticker": "PDD",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Sold after hours to free buying power; went up the next day; mistake"
+    },
+    {
+      "ticker": "SILVER",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "stopped_out",
+      "notes": "Sold to free buying power"
+    },
+    {
+      "ticker": "BB",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Small short; broke 1150 range; target is 50-day, 20% lower"
+    },
+    {
+      "ticker": "DT",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "Good earnings, gapping up over 6-7 month base with higher lows into event; very good EP candidate; too thin"
+    },
+    {
+      "ticker": "GSX",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Covered; parabolic short worked"
+    },
+    {
+      "ticker": "SNOW",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Good setup; has earnings in 6 days which is fine"
+    },
+    {
+      "ticker": "PELOTON",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Good setup surfing 50-day"
+    },
+    {
+      "ticker": "CRWD",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Good setup; crowdstrike"
+    },
+    {
+      "ticker": "CRSP",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Surfing 50-day; looks nice"
+    },
+    {
+      "ticker": "FTCH",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "win",
+      "notes": "Great follow through from breakout"
+    },
+    {
+      "ticker": "TTD",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Good setup on 60-min"
+    },
+    {
+      "ticker": "CLSK",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Crypto-related; nice setup"
+    },
+    {
+      "ticker": "FCEL",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Decent breakout; still inside range after big move"
+    },
+    {
+      "ticker": "BEAM",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Very good setup: surfing 20-day, higher lows, breaking out of range"
+    },
+    {
+      "ticker": "SHOPIFY",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "win",
+      "notes": "Classic example: bought opening range highs, dipped slightly, then went up 35% in two weeks"
+    },
+    {
+      "ticker": "SNAP",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Beautiful breakout two days ago"
+    },
+    {
+      "ticker": "BITCOIN",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "win",
+      "notes": "Started breaking out; bought GBTC when broke out"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Swing trading will win over day trading in the long run. You do not have to watch every tick.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Only recommend beginners trade episodic pivots and breakouts. Shorting is too difficult for most - you will likely blow up.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't mention illiquid stocks in a public stream - people front-running is not what the community is about.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For large cap stocks on breakouts, volume doesn't need to be above average. Only for episodic pivots does volume matter.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For most traders you need pre-market and after-hours trading capability in your broker, but that's the ONLY special requirement.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't make excuses about broker limitations. With basic pre-market/after-hours, you can grow a small account to large.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If under PDT rule, open an offshore (Bahamas-based) broker account to trade actively until you reach $30-40K.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The best breakouts happen from near the 10 or 20-day moving average, not when stock is way above it.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On breakouts, sometimes the stock dips right after entry - that's okay if the setup is still valid. Stay in.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On episodic pivots, volume is key; it should be significantly above average unlike regular breakouts.",
+      "category": "entry",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "episodic_pivot",
+      "description": "Stock building higher lows for 6-7 months into a catalyst event (earnings), then gaps up strongly over the base",
+      "entry_criteria": "Gap up over the base on above-average volume; buy opening range highs",
+      "exit_criteria": "Trail with 10 or 20-day MA",
+      "keywords": [
+        "higher lows",
+        "earnings",
+        "gap up",
+        "long base",
+        "volume",
+        "opening range highs"
+      ]
+    },
+    {
+      "setup_type": "flag_pattern",
+      "description": "BEAM-style: stock surfing 20-day with higher lows, getting tighter, then range break",
+      "entry_criteria": "Buy range breakout when stock has been surfing 20-day with higher lows",
+      "exit_criteria": "Trail with 20-day",
+      "keywords": [
+        "surfing 20-day",
+        "higher lows",
+        "tighter",
+        "range break"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "general",
+      "metric": "adr_percent",
+      "threshold": "5+%",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "relative_volume",
+      "threshold": "significantly above average",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "PLUG",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Even a 5.5-star setup gets stopped out sometimes. That's the cost of doing business. Will rebuy when it breaks out above $70 with even more shares."
+    },
+    {
+      "ticker": "SHOPIFY",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Bought opening range highs, stock dipped almost to stop, someone in chat panicked. Then it found new bidders and went up 35% in two weeks. Best breakouts can be slow to start."
+    },
+    {
+      "ticker": "DT",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "Perfect EP: building higher lows for 6-7 months, gapping up over the entire base on earnings. Too thin to trade with size but a textbook example."
+    }
+  ],
+  "market_regime_notes": "Early February 2021. Post-meme-mania rebalancing. New setups emerging in growth stocks after they pulled back - SNAP, FTCH, TTD, CRWD, SNOW all setting up nicely. Crypto names breaking out. Leaders returning to strength. Better opportunity environment developing. Market had every chance to pull back and didn't - there are decent setups forming.",
+  "key_quotes": [
+    "Swing trading will win over day trading in the long run.",
+    "Only thing you need in a broker is pre-market and after-hours trading. Everything else is an excuse.",
+    "I don't recommend anyone to short. Most of you will blow up. Stick to episodic pivots and breakouts.",
+    "The best breakouts happen from near the 10 or 20-day MA, not when the stock is way above it.",
+    "For large cap breakouts, volume does not need to be above average. Only for episodic pivots does volume matter.",
+    "Sometimes the best breakouts are slow to start. You need to be able to withstand that initial volatility."
+  ],
+  "video_date": "2021-02-03",
+  "video_title": "bounce in memestocks soon",
+  "recap_num": 279
+}

@@ -1,0 +1,50 @@
+{
+  "video_id": 426,
+  "video_date": "2021-11-15",
+  "video_title": "zz",
+  "recap_num": 409,
+  "source": "fewmoredays.io",
+  "youtube_url": null,
+  "topics": [
+    "ev_sector",
+    "position_management",
+    "episodic_pivots"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "GGPI",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Bought some on the dip at VWAP; 150k shares; watching EV names going; broke out of consolidation on 60-min with big volume; wish had bought more"
+    },
+    {
+      "ticker": "RIVN",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Sold most on Friday; looks like it wants to go much higher"
+    },
+    {
+      "ticker": "PERI",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "Had a nice EP on 2021-10-25"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "When a stock in the leading sector breaks out of a consolidation on the 60-minute chart with big volume, buy on the dip back to VWAP",
+      "category": "entry",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [],
+  "quantitative_criteria": [],
+  "trade_examples": [],
+  "market_regime_notes": "November 15 2021; EV sector names (GGPI, RIVN) continuing higher; very brief recap with limited content",
+  "key_quotes": [
+    "GGPI, wish I'd bought more."
+  ]
+}

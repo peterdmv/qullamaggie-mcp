@@ -1,0 +1,230 @@
+{
+  "video_id": 211,
+  "youtube_url": "https://www.youtube.com/watch?v=VOGuzD4wFN8",
+  "topics": [
+    "market correction defense",
+    "short positions management",
+    "earnings setups",
+    "china stocks",
+    "patience",
+    "short database building"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "NIO",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Incredible delivery numbers; hoping it goes parabolic to 50 for a massive short opportunity; like TSLA was back at similar levels"
+    },
+    {
+      "ticker": "XPEV",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "Recent IPO with strong delivery numbers; whole sector strong but market shitty"
+    },
+    {
+      "ticker": "JD",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "One of the best looking setups; building higher lows; getting tighter"
+    },
+    {
+      "ticker": "BILI",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Building higher lows off rising 100-day; potential 46-47 range break"
+    },
+    {
+      "ticker": "ZM",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Still short 7,500 shares; covering some; target 50-day then 100-day 20% lower"
+    },
+    {
+      "ticker": "PTON",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Short from ~127; building higher lows recently is bullish for it"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Short from 400-405; still choppy; keeps rejecting at 20-day; potential to test 100-day"
+    },
+    {
+      "ticker": "AMZN",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Shorted intraday when broke lows after close; still short; showing relative weakness"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Bitcoin fund; only long position; not going down; looking for add point on flag"
+    },
+    {
+      "ticker": "SPWR",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Building high tide flag; reported earnings; needs to tighten few more days"
+    },
+    {
+      "ticker": "FSLR",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "win",
+      "notes": "Bounced off 20-day - sign of strength; building higher lows"
+    },
+    {
+      "ticker": "DQ",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "China solar stock - two strongest sectors combined; setting up"
+    },
+    {
+      "ticker": "LTHM",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Strong lithium stock; stalking for setup"
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Reports in couple days; finding support at 50-day; building higher lows"
+    },
+    {
+      "ticker": "BABA",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Setting up nicely if can tighten 1-2 more days; slow stock"
+    },
+    {
+      "ticker": "SHOP",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Bounced off 100-day; still potentially setting up"
+    },
+    {
+      "ticker": "JDEXPERT_XPEV",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "Tempted to buy but afraid of bad market stopping out"
+    },
+    {
+      "ticker": "CGC",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Good setup; coming out of first base; rest of sector crap so cautious"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Wait until NASDAQ reclaims its 10-day MA at minimum before buying breakouts - right now is sell-the-rally mode",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When you have a setup but only one good setup with no others around it, that's a bad sign for the market",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Do not buy breakouts right before potential major market events (election, civil unrest etc)",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "This is not a market to make a lot of money - it's a market to protect your money and wait for better opportunities",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Successful traders are built in corrections by not blowing up - the blowups happen in bad markets",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "To determine if a correction is a bear market or bull market pullback, you can't know for certain - follow the price action",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Stocks that are already broken need weeks or months to set up again; don't bottom fish them",
+      "category": "screening",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "When there are only 1-2 good setups visible, do not force trades - patience is required",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Using the 10-day as trailing stop on ZM short even if it means giving back most profit",
+      "category": "exit",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "high_tight_flag",
+      "description": "SPWR building a high tight flag after reporting earnings - big trend up, now tight consolidation",
+      "entry_criteria": "Break above tight range after consolidation; stock near highs and moving averages intact",
+      "exit_criteria": "10 or 20-day MA trailing stop depending on stock speed",
+      "keywords": [
+        "high tight flag",
+        "tight range",
+        "consolidation",
+        "earnings catalyst",
+        "higher lows"
+      ]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "NIO",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "unknown",
+      "lesson": "Watching NIO to go parabolic to 50 for a massive short opportunity - same as TSLA was earlier. The key is patience - wait for it to go parabolic, then short the backside."
+    },
+    {
+      "ticker": "JD",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "Bought twice, stopped out both times. Can't force it in a bad market. The setup is great but the market is the problem. Will try a third time when market improves."
+    }
+  ],
+  "market_regime_notes": "Very cautious/bearish environment. Nearly fully short with TSLA, ZM, PTON, AMZN as short positions. Only long GBTC as tiny position. China stocks strongest (JD, BILI, NIO, XPEV) but overall market too weak to buy breakouts. Election imminent (Tuesday). Market still in sell-the-rally mode - 10-day and 20-day both declining on NASDAQ. Best scenario: another week of selling then big year-end rally.",
+  "key_quotes": [
+    "This is not the time to make a lot of money guys - this is the market to protect your money and wait for better opportunities",
+    "These are the markets where successful traders are created - because they don't blow up",
+    "You shouldn't buy any breakouts until we can reclaim the 10-day MA at least, and preferably also the 20-day MA",
+    "I want nioh to go parabolic to 50 - it's going to be an insane short opportunity, just like Tesla was back here",
+    "Don't buy breakouts a day before civil war - pro tip"
+  ],
+  "video_date": "2020-11-02",
+  "video_title": "Chop chop chop in the markets",
+  "recap_num": 221
+}

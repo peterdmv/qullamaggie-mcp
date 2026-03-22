@@ -1,0 +1,277 @@
+{
+  "video_id": 135,
+  "youtube_url": "https://www.youtube.com/watch?v=kITl8W5eaEA",
+  "topics": [
+    "TASER as the perfect stock example",
+    "10 and 20-day moving averages methodology",
+    "high tight flag detailed walkthrough",
+    "SMA vs EMA preference",
+    "building a setup database in Evernote",
+    "1000 hours of chart study",
+    "Victor Niederhoffer and blow-ups",
+    "leverage and risk management lessons",
+    "Jesse Livermore comparison",
+    "sector momentum trading",
+    "momentum leaders vs second-rate stocks"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "FSLY",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Reshorted on breakdown, up close to $200K. First target low 70s (10-day), second target $60 area (20-day). Covered some, added back. Could be half million dollar trade."
+    },
+    {
+      "ticker": "INO",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "loss",
+      "notes": "Reshorted 50K shares, took $102K loss. Total ~$200K combined losses on INO and NVAX. These things kept bouncing back."
+    },
+    {
+      "ticker": "SHLL",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "win",
+      "notes": "Bought 50K at 19.94, sold a third. Up half million. Potential short in a few days."
+    },
+    {
+      "ticker": "NVAX",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "loss",
+      "notes": "Got stopped out, lost $77K on fat finger. Combined with INO losses, down ~$200K on shorts."
+    },
+    {
+      "ticker": "BILI",
+      "direction": "long",
+      "setup_type": "high_tight_flag",
+      "outcome": "win",
+      "notes": "Added 10K shares, now 40K total. New all-time highs. Chart was screaming relative strength. Initial buy at 12."
+    },
+    {
+      "ticker": "PDD",
+      "direction": "long",
+      "setup_type": "high_tight_flag",
+      "outcome": "still_holding",
+      "notes": "Similar setup to BILI. Took out tight candle on 60-min after building higher lows. Could go to 100."
+    },
+    {
+      "ticker": "BLDP",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Entry 14.26, breaking new highs. Hot sector (fuel cells)."
+    },
+    {
+      "ticker": "ZM",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Switched from long to short, 7K shares. Showing relative weakness. First stop rising 20-day (5% lower), potentially 20% downside."
+    },
+    {
+      "ticker": "FMCI",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Long 40K shares. If breaks 1850 area, adding more. Target 25-30."
+    },
+    {
+      "ticker": "GAN",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Bought some, up almost 10% from entry. Building range while DKNG pulled back."
+    },
+    {
+      "ticker": "WRTC",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Bought 15K shares. Non-lethal policing, riot play hot sector. Doubled then built higher lows for 2.5 weeks."
+    },
+    {
+      "ticker": "NKLA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Warrants becoming exercisable July 3. Intriguing setups developing for both long and short."
+    },
+    {
+      "ticker": "WKHS",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Stalking for short. Up almost 300% since sold long. Needs to extend to 20+ for short setup."
+    },
+    {
+      "ticker": "AXON",
+      "direction": "watching",
+      "setup_type": "high_tight_flag",
+      "outcome": "unknown",
+      "notes": "Formerly TASER. Used as historical example - went from 35 cents to $32 (almost 100-bagger) in one year following 10/20-day MAs."
+    },
+    {
+      "ticker": "DKNG",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Covered some into weakness."
+    },
+    {
+      "ticker": "SPXL",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Fat fingered exit, covered breakeven. Should have been profitable."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Use SMA (simple moving average), not EMA, on the daily chart. Back-tested thousands of charts and felt SMA works better.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Use EMA only on the 60-minute chart (specifically the 65 EMA on 60-minute).",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Spend at least 1000 hours studying setups. Go through every stock in the US markets, save 500 that went up 300-500% in a few years, and study how they acted.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Build your own database (Evernote or similar) of setups. This is non-negotiable for success.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "There's nothing new under the sun. The same setups repeat over and over again for 50-100+ years.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Follow the rising 10 and 20-day moving averages on momentum stocks. If you had used the 20-day as trailing stop on big winners, you wouldn't have lost profits.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Getting more conservative as accounts grow. Positions are smaller, less margin, more conservative with everything.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Fat fingering is dangerous when you don't realize it happened. Always verify your orders.",
+      "category": "risk_management",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "When a momentum stock is showing relative weakness and building lower highs intraday, those things can pull back a lot.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The first 60-minute candle is actually 30 minutes (9:30-10:00) because the 30-minute opening range high gives much better signal than 1-hour.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Set alarms 10 minutes before every even hour to check 60-minute candle development when not actively watching screens.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Past momentum is a very good indicator of future momentum. If the stock can double, it can double again.",
+      "category": "screening",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "high_tight_flag",
+      "description": "Demonstrated with TASER/AXON historical example. Stock surfs the rising 20-day MA, goes sideways building a flag with higher lows, then breaks out with volume. This pattern repeated 5-6 times as TASER went from $0.35 to $32 in one year.",
+      "entry_criteria": "Breakout from tight range/flag above rising 10 or 20-day MA with volume",
+      "exit_criteria": "Close below rising 20-day MA (or 10-day for faster stocks)",
+      "keywords": [
+        "surfing",
+        "rising 20-day",
+        "higher lows",
+        "tight range",
+        "flag",
+        "volume breakout"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "high_tight_flag",
+      "metric": "daily_move_percent",
+      "threshold": "Stock surfing 10-day or 20-day MA",
+      "operator": "range",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "screening",
+      "metric": "adr_percent",
+      "threshold": "4",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "parabolic_short",
+      "metric": "daily_move_percent",
+      "threshold": "First target: 10-day MA, Second target: 20-day MA",
+      "operator": "range",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "AXON",
+      "setup_type": "high_tight_flag",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "TASER went from $0.35 to $32 (8500%+) in one year 2003-2004 by repeatedly forming high tight flags along the rising 20-day MA. Each flag breakout led to 50-100% moves. All you needed was to follow the 10 and 20-day moving averages."
+    },
+    {
+      "ticker": "BILI",
+      "setup_type": "high_tight_flag",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Chart screamed relative strength during market pullback. Added on 60-minute tight candle breakout while market was down. Broke to new ATH."
+    },
+    {
+      "ticker": "INO",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "Lost $102K. These parabolic names can bounce violently even when extended. Cover into flushes aggressively."
+    },
+    {
+      "ticker": "FSLY",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Reshorted on 60-min range breakdown. First target 10-day (low 70s), second target 20-day ($60). Close to $200K profit. Patience on re-entries pays off."
+    }
+  ],
+  "market_regime_notes": "Mixed market signals. Growth leaders still mostly holding 10/20-day MAs but breakouts not as powerful. Large losses on short side (INO, NVAX) while longs doing well (SHLL, BILI, FSLY short). Even with $200K loss on INO/NVAX shorts, still green on day from other positions. Speculation money still flowing (GSX as proxy). Some stocks showing fatigue.",
+  "key_quotes": [
+    "This is the perfect stock. Follow the rising 10 and 20-day moving averages. Boom. I just saved you several hours of time and 4 bucks.",
+    "You need to spend at least a thousand hours studying setups.",
+    "The same setups repeat over and over and over again. Nothing new under the sun.",
+    "It doesn't matter how much money you make. If you use excessive leverage and have bad risk management, you are gonna blow up.",
+    "Jesse Livermore blew up four times and then committed suicide. There's just no point.",
+    "The stocks are screaming at you. All you have to do is listen. It's like someone literally screaming in your face.",
+    "Past momentum is a very good indicator of future momentum.",
+    "Stick to the momentum leaders if you want to make big money. You can't trade second or third-rate stocks.",
+    "I use SMA because I went back and looked at thousands of charts and felt SMA works really well."
+  ],
+  "video_date": "2020-06-29",
+  "video_title": "Many hight tight flags developing! Multi million dollar opportunities setting up",
+  "recap_num": 145
+}

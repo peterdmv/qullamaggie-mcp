@@ -1,0 +1,281 @@
+{
+  "video_id": 175,
+  "youtube_url": "https://www.youtube.com/watch?v=HUiY2C5jlEQ",
+  "topics": [
+    "market correction warning",
+    "parabolic shorts",
+    "position management during pullback",
+    "playing defense",
+    "market regime study",
+    "crypto pullback",
+    "intuition in trading"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "TSLA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Short 18000 shares, up 600k+, targeting 20-day and 50-day, lost 20 EMA on 60min chart"
+    },
+    {
+      "ticker": "TQQQ",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Short position targeting 10-day and 20-day, could have 10-25% downside"
+    },
+    {
+      "ticker": "OSTK",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Almost million dollar trade, shorted at 117 area when range broke down, down 32-35% since entry, waited for 10/20 EMAs to turn lower and lower highs to form"
+    },
+    {
+      "ticker": "JD",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Gapping up nicely, sold some pre-market for ~800k profit"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Position trade, will sell when closes below 50-day, sized down a bit"
+    },
+    {
+      "ticker": "W",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Sold last week when closed below 20-day, 49% total gain from 231 breakout"
+    },
+    {
+      "ticker": "BILI",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "China name acting great"
+    },
+    {
+      "ticker": "PDD",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Sold before stop hit, saved 20-30k using intuition, not acting well"
+    },
+    {
+      "ticker": "HUYA",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "China exposure"
+    },
+    {
+      "ticker": "DOYU",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "China exposure, sized down"
+    },
+    {
+      "ticker": "TWTR",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Weirdly strong, hitting new highs, 93000 shares from 100000 initially"
+    },
+    {
+      "ticker": "SILO",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Acting really well"
+    },
+    {
+      "ticker": "SHLL",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Setting up for potential short, wants it in the 70s before shorting"
+    },
+    {
+      "ticker": "NVAX",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Short position held"
+    },
+    {
+      "ticker": "MARA",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Stopped out, crypto momentum not there"
+    },
+    {
+      "ticker": "AGQ",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "70k loss"
+    },
+    {
+      "ticker": "RKT",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Sold at 25, went much higher afterward"
+    },
+    {
+      "ticker": "LVGO",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "loss",
+      "notes": "Lost 60k, breakout failed"
+    },
+    {
+      "ticker": "FSLY",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Patient with position"
+    },
+    {
+      "ticker": "UVXY",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Considering going long again"
+    },
+    {
+      "ticker": "CLDX",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Not a good setup"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "It's not the most active trader who wins, it's the most patient trader who wins at this game.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If you want to make tens of millions you need the ability to just stay out. You can't trade all the time.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't even look at breakouts when the market is extended and starting to fade. Breakouts are failing in euphoric markets.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When shorting parabolic stocks, avoid blowing up through risk management and setup selection.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Wait for the over-extension before shorting. Being too early when shorting is deadly.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Intuition and gut feeling takes many years and thousands of hours to develop. If you have less than 5 years experience, you don't have real intuition.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When you double your account, double your size. Risk 0.3-0.7% per trade systematically. Don't compare your size to someone else's.",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If you haven't made at least a few million, don't short stocks. It will just blow up.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Sell non-performers before stops are hit if you sense the market turning. Playing defense means weeding out weak longs and adding short exposure.",
+      "category": "exit",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "For recent IPO scanning in TC2000, look at US stocks with no 1-year price growth rate value, then filter by volume and volatility criteria.",
+      "category": "screening",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "parabolic_short",
+      "description": "Short over-extended momentum stocks that have gone parabolic, waiting for 10/20 EMAs to start turning lower and the stock to build lower highs before entry.",
+      "entry_criteria": "Wait for range break to downside after lower highs form, 10/20 EMAs turning lower on 60min chart",
+      "exit_criteria": "Target 20-day and 50-day moving averages on daily chart",
+      "keywords": [
+        "over-extended",
+        "lower highs",
+        "range break",
+        "backside",
+        "10 EMA",
+        "20 EMA"
+      ]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "OSTK",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Waited for 10/20 EMAs to turn lower and lower highs to form over 4 days. Shorted range break at 117 area. Down 32% since. Patience in waiting for the setup was key."
+    },
+    {
+      "ticker": "TSLA",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Shorted when it lost 20 EMA on 60min chart. Up 600k+. Playing for home run targeting 20-day and 50-day on daily."
+    },
+    {
+      "ticker": "TVIX",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "Lost a million dollars being too early on TVIX short. Went short over weekend, covered pre-market on 50% gap up Monday. Being too early when shorting is deadly."
+    },
+    {
+      "ticker": "PDD",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Sold before stop hit using intuition, saved 20-30k. Sometimes experience-based gut feeling helps avoid larger losses."
+    },
+    {
+      "ticker": "LVGO",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Lost 60k on breakout that failed. Breakouts fail in euphoric extended markets."
+    }
+  ],
+  "market_regime_notes": "Market is in euphoric extended phase after best 6-month run since late 90s. Expects several weeks or months of pullback/sideways. Not a time for breakouts. Historical study: Dow Jones went down only 14% of quarters over 102 years. Nasdaq favorable for swing trading 62% of time, unfavorable 38%. Average bull run 9.4 months, median 7 months. Currently 6 months into good period. Went heavily short TSLA and TQQQ while trimming longs.",
+  "key_quotes": [
+    "It's not the most active trader who wins, it's the most patient trader who wins at this game.",
+    "If you want to make tens of millions you need the ability to just stay out.",
+    "Don't even look at breakouts right now, you're gonna blow up.",
+    "If you're looking for breakouts now, I mean you're probably not gonna make it in trading.",
+    "If you haven't made at least a few million, it's just gonna blow up. Most of it will just blow up if you're gonna do parabolic shorts.",
+    "Intuition, you develop intuition and gut feeling, it takes a lot of years, a lot of years and thousands and thousands of hours.",
+    "You can't compare your size with someone else's. There's absolutely no difference if you risk half a percent when you have a 5000 dollar account versus a 10 or 20 million dollar account."
+  ],
+  "video_date": "2020-09-02",
+  "video_title": "Tesla and $TQQQ multi million dollar shorts",
+  "recap_num": 185
+}

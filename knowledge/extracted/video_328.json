@@ -1,0 +1,81 @@
+{
+  "video_id": 328,
+  "youtube_url": "https://www.youtube.com/watch?v=YBaCABc1-qo",
+  "topics": [
+    "live trading session",
+    "slow market",
+    "earnings reactions",
+    "goal setting",
+    "community building"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "TCAT",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Micro cap, wouldn't trade in current market, would have bought in Jan-Feb"
+    },
+    {
+      "ticker": "ROBLOX",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Many things hovering inside ranges, waiting for breakouts"
+    },
+    {
+      "ticker": "TNA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Russell triple ETF, still holding"
+    },
+    {
+      "ticker": "SNAP",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Keeps coming back, won't go away"
+    },
+    {
+      "ticker": "GME",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Mentioned as 'pyramid scheme with no value'"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Goal for the day is to make not a single trade unless forced to exit something",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Micro cap setups that worked in easy markets don't necessarily work in selective markets",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Things hovering inside ranges will make big moves once they break out",
+      "category": "entry",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Three-month waiting period before new members can chat filters out uncommitted people",
+      "category": "psychology",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [],
+  "quantitative_criteria": [],
+  "trade_examples": [],
+  "market_regime_notes": "Very slow earnings season - gapping down on earnings even with great numbers. Most stocks in ranges waiting to resolve. Not many breakouts. A lot of stocks have been basing for months.",
+  "key_quotes": [
+    "My goal is to make not a single trade today except if I have to exit something",
+    "These micro cap setups - it's not January or February, I'd rather wait to see if some of them start working before I take those types of setups"
+  ],
+  "video_date": "2021-04-30",
+  "video_title": "Slow but big bases are forming",
+  "recap_num": 335
+}

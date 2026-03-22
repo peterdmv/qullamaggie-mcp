@@ -1,0 +1,51 @@
+{
+  "video_id": 403,
+  "video_date": "2021-10-05",
+  "video_title": "Less is more",
+  "recap_num": 386,
+  "source": "fewmoredays.io",
+  "youtube_url": null,
+  "topics": [
+    "energy_trade",
+    "market_regime_poor_for_breakouts",
+    "position_sizing_regret",
+    "watchlist_management"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "NET",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "watching",
+      "notes": "Only remotely good setup available; when there is only one setup the market is not in a good place"
+    },
+    {
+      "ticker": "AFRM",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "watching",
+      "notes": "Needs a flat multi-day (FMD) but holding up really well in this market"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "When only one or two setups exist in the entire market, do not buy breakouts even if the individual setup looks good; this signals a poor market environment",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Regret not sizing up more when a trade is working (energy trade doing well but only 1/3 of funds allocated); commit appropriate size when the thesis is clear",
+      "category": "position_sizing",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [],
+  "quantitative_criteria": [],
+  "trade_examples": [],
+  "market_regime_notes": "Energy trade doing very well but only 1/3 of funds in it. Only one remotely good setup (NET) in the whole market, indicating a poor environment for breakout traders. Market has not been kind to breakout trading recently.",
+  "key_quotes": [
+    "Energy trade doing really really well, unfortunately I don't have more than 1/3 of my funds into them",
+    "Only remotely good setup is NET, which means the market is not in a good place",
+    "I will not be buying any breakouts, just bc there's one or two setups doesn't mean I'd trade them, this is not a market that's been kind to breakout traders"
+  ]
+}

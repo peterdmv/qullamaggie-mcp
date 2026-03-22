@@ -1,0 +1,137 @@
+{
+  "video_id": 357,
+  "youtube_url": "https://www.youtube.com/watch?v=WV6g9YSMzzw&t=111s",
+  "topics": [
+    "live trading session",
+    "AMC anticipation lesson",
+    "small cap opportunities",
+    "five-star setup recognition",
+    "getting back into shakeouts"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "AMC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Surfing 10 and 20 EMAs on 60-min on daily - very good sign; still anticipating like a loser previously"
+    },
+    {
+      "ticker": "BB",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Watching, building higher lows on weekly"
+    },
+    {
+      "ticker": "CLNE",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Setting up along with AMC"
+    },
+    {
+      "ticker": "SC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Got shaken out, now double from high again - should have gotten back in"
+    },
+    {
+      "ticker": "BEYOND MEAT",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Can't defend here, could be good short"
+    },
+    {
+      "ticker": "FASTLY",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Really good flag, looks really good"
+    },
+    {
+      "ticker": "BILLY",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Starting to break weekly range just like SNAP"
+    },
+    {
+      "ticker": "FUTURE",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Broke that range last week"
+    },
+    {
+      "ticker": "ALEX",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Five-star"
+    },
+    {
+      "ticker": "PIERCE",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Five-star, both beautiful"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "When shaken out of SC for the Nth time, it's going straight up - must get back in after shakeout when setup re-emerges",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "AMC: surfing 10 and 20 EMA on 60-min is very very very very good - that's the signal to stay in",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Anticipating like a loser - took loss trying to anticipate instead of waiting for the actual move",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Micro caps: so much opportunity for smaller accounts - five-star setups everywhere",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When stock going without you: donate to David (joke) - but key lesson is you must find a way to get back in",
+      "category": "psychology",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "SC",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Got shaken out again and again - it's a double from high now going without me. Lesson: must get back in when setup re-emerges after shakeout"
+    },
+    {
+      "ticker": "AMC",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "Anticipating like a loser: took loss trying to anticipate instead of waiting - lesson: don't anticipate, let the market tell you"
+    }
+  ],
+  "market_regime_notes": "Enormous amounts of five-star setups. Many things breaking out or about to. Small caps offering great opportunities. AMC still in focus. Micro cap moves everywhere.",
+  "key_quotes": [
+    "I'm sitting in AMC up 0.39% - it's blue chip investing now",
+    "AMC surfing the 10 and 20 EMAs on the 60-min - very very very very good",
+    "SC is a double from high and it's going without me - that's what happens when you don't follow your own rules"
+  ],
+  "video_date": "2021-06-24",
+  "video_title": "$AMC the greatest flag I’ve ever seen",
+  "recap_num": 368
+}

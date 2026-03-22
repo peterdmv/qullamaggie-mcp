@@ -1,0 +1,214 @@
+{
+  "video_id": 38,
+  "youtube_url": "https://www.youtube.com/watch?v=yGdp9C0n6DM&t=4s",
+  "topics": [
+    "last trading day of the year",
+    "RAD short recap - 2nd or 3rd best trade of the year",
+    "parabolic short day counting methodology",
+    "why not to short day one moves",
+    "fuel cell sector momentum (FCEL)",
+    "beaten-down stock speculation",
+    "market environment comparison to late 2017/early 2018",
+    "position sizing and having too many positions as a market top signal"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "RAD",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Over $300K profit, 2nd or 3rd best trade of the year. Had 105K shares short, got stopped out of 45K on late-day ramp, had 60K left. Would have been $400K+ without the late-day stop out. Very happy about it."
+    },
+    {
+      "ticker": "AXSM",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "loss",
+      "notes": "Shorted pre-market, took small loss on breakdown attempt. Retrying. Up 4000% this year. Wants 20-30% pullback."
+    },
+    {
+      "ticker": "CGM",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Bought at 43 cents, went up 35% quickly. Thinks it could double. Not selling unless it goes higher or stops out."
+    },
+    {
+      "ticker": "SAVA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Shorted at 6.22-6.23 on breakdown. Gapping lower."
+    },
+    {
+      "ticker": "FCEL",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Running again. If goes to 3+, could be couple hundred thousand dollar trade. Won't touch today but Thursday/Friday bringing the hammer for potential short."
+    },
+    {
+      "ticker": "LK",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Revenue growth over 500%. Compared to Roku (50% rev growth). In a league of its own. Can't go to $100 next year if sales growth continues."
+    },
+    {
+      "ticker": "ACSD",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Turned $40K winner into $35K loss. Bear raid on Dec 23, sold at lows of 118. Stock went up 130% from there. Very frustrating."
+    },
+    {
+      "ticker": "SDN",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Building higher lows all year. Had a nice run in Feb/March (almost doubled). Now flagging, tightening. Will double or triple position on breakout with volume."
+    },
+    {
+      "ticker": "ONCTY",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Going parabolic. Only found 8K shares to short. Watching for potential short if goes to $7 in straight line. First day up - won't short today."
+    },
+    {
+      "ticker": "NIO",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Had crazy move yesterday, 24% down day. Had two good short entries he missed. Traded 400M shares."
+    },
+    {
+      "ticker": "KRTX",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Made over $200K. Shorted on day 2 and day 3 of the move."
+    },
+    {
+      "ticker": "MTMV",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Already has a double. Higher low series, no reason to sell. Fish oil/heart medicine sector stock."
+    },
+    {
+      "ticker": "SPRA",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Going green on nonsense news (breakthrough designation). Best setups are stocks going up on nonsense news where fundamental shorts panic."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Day counting for parabolic shorts: count consecutive up days. When a stock goes sideways for 2 days, the counter resets. Short on day 3-7, not day 1.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Never short a first day move (day one). Even if they eventually go lower, they do so many stupid things on day one - fake breakdowns, V-reversals, reclaiming VWAP. Wait for exhaustion over multiple days.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When you have close to 30 positions, it's always been a signal of an immediate market pullback. This has happened every single time past 2-3 years. Be cautious.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Stocks that go up on nonsense news are the best short candidates because fundamental shorts pile in, don't understand momentum, and eventually panic - creating opportunities",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "In a strong market, even mediocre stocks can make enormous moves. Don't take things off your radar.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When the market is great, you can't take days off or go on vacation. You have to capitalize because most of the time markets are not this good. Can go sideways for 3-9 months.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Most of the year trading looks like September - making some money, losing it back. Only a few months per year have this kind of strong action. 2015 went sideways 9 months and still doubled the account.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Late day on a Friday with a million dollar short position is terrifying. Better to get stopped out and miss some profit than hold huge overnight risk into a weekend.",
+      "category": "risk_management",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "parabolic_short",
+      "description": "Short stocks after multiple consecutive up days. Day counter resets when stock goes sideways for 2 days. Best entries on day 3-7. Wait for defined setups rather than shorting day one moves.",
+      "entry_criteria": "Stock up 3+ consecutive days (counter resets after 2 sideways days). Look for pipe setups, declining resistance, or breakdowns below support on 5-min/60-min charts.",
+      "exit_criteria": "Cover into weakness over multiple sessions. Target rising 20-day moving average.",
+      "keywords": [
+        "day counting",
+        "consecutive up days",
+        "counter resets",
+        "sideways days",
+        "pipe setup"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "parabolic_short",
+      "metric": "daily_move_percent",
+      "threshold": "4000",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "RAD",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Over $300K profit, 2nd or 3rd best trade of year. Had 105K shares, got stopped out of 45K on late-day ramp before close, only had 60K when it cracked. Would have been $400K+ without late-day stop. Don't hold a million dollar position into a weekend."
+    },
+    {
+      "ticker": "KRTX",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Made over $200K. Shorted on day 2 and day 3. Example of the day-counting methodology working perfectly."
+    },
+    {
+      "ticker": "ACSD",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Turned $40K winner into $35K loss. Bear raid on Dec 23 - sold at the lows of 118, stock went up 130% from there in days. Trading can be really frustrating. Sometimes selling at the worst possible time."
+    },
+    {
+      "ticker": "NIO",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "unknown",
+      "lesson": "Perfect example of day-one chaos. Had 24% down day but did many stupid things first - reclaimed VWAP, took out highs and lows multiple times. This is why you don't short day one."
+    }
+  ],
+  "market_regime_notes": "Last day of the year. Amazing market - not going to do anything crazy. Most things working. Every time he has ~30 positions, it signals an immediate pullback. Compares current market to late 2017/early 2018 - last time everything worked this well. Lots of speculation money underneath. Even if market goes sideways, individual stocks can keep running.",
+  "key_quotes": [
+    "I almost never short day one. Even if they eventually go lower, they do so many stupid things. This is why I wait for stuff like RAD or KRTX - they're up several days in a row, big moves, let the move exhaust itself, then I just come in.",
+    "When the counter resets because it went sideways two days - FCEL is actually on day one. RAD was on day three. KRTX I shorted on day two and day three.",
+    "When I have close to 30 positions it happens like every single time past two or three years - that's when the market pulls back.",
+    "Most of the time the markets are not this good. Most of the time I just go sideways. In 2015 I went sideways for nine months and I still more than doubled my account.",
+    "When momentum trades work they really work. It's so easy to underestimate these things."
+  ],
+  "video_date": "2019-12-31",
+  "video_title": "$300K profit on $RAD short to end an already great year",
+  "recap_num": 40
+}

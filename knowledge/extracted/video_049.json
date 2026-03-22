@@ -1,0 +1,298 @@
+{
+  "video_id": 49,
+  "youtube_url": "https://www.youtube.com/watch?v=ZS0JjG1EfpU",
+  "topics": [
+    "position review",
+    "coronavirus sector plays",
+    "hedging with sector themes",
+    "earnings season outlook",
+    "market regime assessment",
+    "opening range trading"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "EPCM",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Classic sell the news event, covered most shares, close to $50k profit on 10,000 shares"
+    },
+    {
+      "ticker": "MNK",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Will sell if closes below 460"
+    },
+    {
+      "ticker": "CSX",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Extended stock pulling back, almost 20% pullback from highs, still holding 11k of 15k shares, could be six-figure trade"
+    },
+    {
+      "ticker": "TDOC",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Holding above rising 10-day, managing on weekly chart"
+    },
+    {
+      "ticker": "CGN",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Doubled then went sideways for weeks"
+    },
+    {
+      "ticker": "SHOP",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "One of sharpest stocks ever traded, about breakeven"
+    },
+    {
+      "ticker": "BABA",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Managing on weekly chart, pulling back on coronavirus fears"
+    },
+    {
+      "ticker": "RAD",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Iran play, volume drying up, expects another leg higher to low-mid teens"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Near rising 10-day, earnings coming, expects sell the news event"
+    },
+    {
+      "ticker": "AAPL",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Lot of air down to high fives, watching for breakdown below 690"
+    },
+    {
+      "ticker": "FB",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Coronavirus shouldn't affect FB, should be net positive"
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Gapping down slightly, watching 370 level"
+    },
+    {
+      "ticker": "SE",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Southeast Asia stock, coronavirus should be net positive for internet/gaming"
+    },
+    {
+      "ticker": "LAKE",
+      "direction": "long",
+      "setup_type": "gap_and_go",
+      "outcome": "still_holding",
+      "notes": "Coronavirus play, bought Friday, 5k shares as a bet on market weakness"
+    },
+    {
+      "ticker": "APT",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Coronavirus play, long since couple days ago, protective gear company"
+    },
+    {
+      "ticker": "NNVC",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Had offering at $3, up 400% in 3 days, shorted 14,400 shares at 15.70 with $2 stop"
+    },
+    {
+      "ticker": "TWXS",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Hedge position, 10k shares"
+    },
+    {
+      "ticker": "CBLI",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Coronavirus play up 100% premarket"
+    },
+    {
+      "ticker": "CODX",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Clean break at 280, wants higher lows on 60-min chart, very liquid"
+    },
+    {
+      "ticker": "DEAC",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Reverse merging with DraftKings, revenue over $200M"
+    },
+    {
+      "ticker": "LK",
+      "direction": "long",
+      "setup_type": "earnings_gap",
+      "outcome": "win",
+      "notes": "Crown jewel of last earnings season, up over 300k at one point, more than doubled"
+    },
+    {
+      "ticker": "TDOC",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "At new highs"
+    },
+    {
+      "ticker": "EXSM",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Flagging nicely"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Use coronavirus and sector fear plays as hedges to smooth equity curve - long growth stocks offset by short-term sector plays",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a sector theme lights up, many stocks get pumped and it's hard to know which ones to chase out of 19+ names",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Wait for 60-minute chart ranges with higher lows before buying coronavirus/sector plays",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Short stocks that are up the most (300%+) and have already had offerings, as they're likely to do another offering",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Expects next couple months to be very challenging for long swing position trading - more of a day trading and short-term swing trading environment",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Pay attention to the market regime - in some environments you just keep buying every good setup and get chopped around",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Keep fundamentally sound names (real businesses with institutional holding) and use speculative names as hedges",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "10-15 positions is the optimal amount to hold",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Earnings season quality depends on the number of good setups coming in - stocks building bases with higher lows for months before reporting",
+      "category": "screening",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "earnings_breakout",
+      "description": "Stocks that have built long bases with higher lows for months or a year, then break out on earnings",
+      "entry_criteria": "Long IPO base or sideways range with higher lows for 6+ months, then earnings catalyst triggers breakout",
+      "exit_criteria": "Breaking below rising 10-day moving average",
+      "keywords": [
+        "ipo_base",
+        "higher_lows",
+        "earnings_catalyst",
+        "range_break"
+      ]
+    },
+    {
+      "setup_type": "sector_theme_hedge",
+      "description": "Using sector theme plays (coronavirus) as hedges against long positions during market weakness",
+      "entry_criteria": "60-minute chart ranges with higher lows on sector theme stocks",
+      "exit_criteria": "Theme fading or stock breaking support",
+      "keywords": [
+        "coronavirus",
+        "hedge",
+        "sector_play",
+        "60_minute_range"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "parabolic_short",
+      "metric": "daily_move_percent",
+      "threshold": "300",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "earnings_breakout",
+      "metric": "days_in_base",
+      "threshold": "180",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "EPCM",
+      "setup_type": "other",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Classic sell-the-news event combined with market weakness creates good short opportunity"
+    },
+    {
+      "ticker": "LK",
+      "setup_type": "earnings_gap",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "IPO base breakout on earnings can more than double - was up $400k at one point. Sold when breaking below rising 10-day"
+    },
+    {
+      "ticker": "NNVC",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Short stocks up 400% in 3 days that have already had an offering - good chance of another offering"
+    }
+  ],
+  "market_regime_notes": "Expects the market to pull back or go sideways for 1-3 months after being extended. Next few months will be challenging for long swing position trading - more of a day trading and short-term swing trading environment. This earnings season won't be as good as last because not many nice setups coming in and market is already extended. Keeping neutral exposure with longs in quality growth names and shorts/hedges in speculative names.",
+  "key_quotes": [
+    "I pretty much am pretty much neutral exposure like I have some long exposure some short exposure so I'm not really making money either way right now",
+    "One thing I learned over the years is you really have to pay attention to the market",
+    "There are market environments where you just keep buying every good setup and you get chopped around really bad",
+    "I think next couple of months is gonna be a very challenging period for my type of long swing position trading",
+    "These are nice growth stocks real businesses lots of institutional holding and I think these things will be much higher over the course of this year unless the market goes in a bear market"
+  ],
+  "video_date": "2020-01-27",
+  "video_title": "My coronavirus plays gapping higher",
+  "recap_num": 55
+}

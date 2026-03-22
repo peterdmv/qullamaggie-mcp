@@ -1,0 +1,326 @@
+{
+  "video_id": 200,
+  "youtube_url": "https://www.youtube.com/watch?v=HGCjKEnCbzw",
+  "topics": [
+    "live trading session",
+    "short setups SOXS",
+    "portfolio management",
+    "selling weaker positions",
+    "tightness requirement",
+    "ADR filter",
+    "election uncertainty",
+    "gold and silver setups",
+    "watering flowers pulling weeds analogy"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "TSLA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "re-bought late day when took out previous day highs by pennies then immediately went down at close; sold for small loss"
+    },
+    {
+      "ticker": "ZM",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "disappointed; thought would go to 550-600; closed below 10 day; trailing with 10 day"
+    },
+    {
+      "ticker": "SOXS",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "triple semiconductor ETF short; starter 13k shares; risk 4 dollars potential 40-50; same risk/reward as yesterday; again rejected at VWAP"
+    },
+    {
+      "ticker": "PTON",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "stopped_out",
+      "notes": "took 83k total loss on shorts; found support at 10 EMA on 60-min; stopped out twice"
+    },
+    {
+      "ticker": "SILO",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "if closes below 20 day will sell all"
+    },
+    {
+      "ticker": "LVGO",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "rebought 10k shares after sizing down yesterday; still powerful"
+    },
+    {
+      "ticker": "FSLY",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "trailing with 10 day now since fast mover; stopped out eventually"
+    },
+    {
+      "ticker": "CRWD",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "entry 133 at range breakout; building higher lows; still intact"
+    },
+    {
+      "ticker": "DDOG",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "still building higher lows"
+    },
+    {
+      "ticker": "TWTR",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "slower stock; trailing with 20 day"
+    },
+    {
+      "ticker": "NVDA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "still holding"
+    },
+    {
+      "ticker": "NVX",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "breaking out; bought 113-114; hot sector"
+    },
+    {
+      "ticker": "MARA",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "still_holding",
+      "notes": "crypto sector still going"
+    },
+    {
+      "ticker": "RIOT",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "still_holding",
+      "notes": "crypto sector"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "still_holding",
+      "notes": "trailing with 10 day"
+    },
+    {
+      "ticker": "PLL",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "got stopped out; sold at close below 10 day"
+    },
+    {
+      "ticker": "BYON",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "beyond meat; bouncing off 10 day"
+    },
+    {
+      "ticker": "CRVNA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "carvana; explosive looking; bouncing off 20 day; tends to find support there"
+    },
+    {
+      "ticker": "SPOT",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "slower stock; trying to break out"
+    },
+    {
+      "ticker": "OSTK",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "building higher lows relentlessly; entry was 75-77 area"
+    },
+    {
+      "ticker": "WBTC",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "wayfare; setting up very nicely; not volatile at all; high conviction"
+    },
+    {
+      "ticker": "LAC",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "stopped_out",
+      "notes": "lithium trade went south; selling at close below 10 day"
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "COVID vaccine; breaking out; hot sector"
+    },
+    {
+      "ticker": "PRTS",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "good follow-through from breakout yesterday; surfing 100 day"
+    },
+    {
+      "ticker": "W",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "trying to break out; bouncing off 20 day; could be a setup"
+    },
+    {
+      "ticker": "MDGS",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "gained Amazon approval; went above opening range highs"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Watering the flowers and pulling weeds: sell weakest positions, keep strongest; this is portfolio management every day",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If it isn't tight it isn't right: tightness is required before a valid breakout setup",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Reverse ETFs (3x) are much harder to trade than regular stocks; much harder than long ETFs; avoid if possible",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Trailing stop for faster stocks: use 10-day MA; for slower stocks: use 20-day MA",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Reduce risk per trade as account grows; when had smaller account used to risk 1-2% per trade; now rarely risk more than 1%",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Size down to your sleeping point when uncertain about market; always be able to sleep at night",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Max drawdowns: 10-15% are fairly common (couple per year); try to keep under 20-25% maximum drawdown",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Do not trade external/non-US stocks; only US-listed stocks",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Do not scan for stocks with less than 10-15 million dollar volume daily; illiquid stocks waste time",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Getting to first million is the hardest; then compounding gets easier; 10k to first million requires 10,000%; but 1M to 2M only requires 100%",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Election and macro events are irrelevant to trading; just follow price action",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For trailing on stocks with 60 days of trading data: the faster it moves the faster the trailing MA to use",
+      "category": "exit",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "parabolic_short",
+      "description": "Triple semiconductor ETF (SOXS) extended run; rejected at VWAP multiple times; risk 4 dollars, potential 40-50 dollars lower; 10x+ risk reward on triple ETF short",
+      "entry_criteria": "Below VWAP, building lower highs; opening range lows; at VWAP rejection add",
+      "exit_criteria": "Stop at opening range highs; target 10-day MA area",
+      "keywords": [
+        "triple etf short",
+        "vwap rejection",
+        "extended",
+        "opening range lows"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "general",
+      "metric": "adr_percent",
+      "threshold": "5%+ strongly preferred; 3.6% too slow for aggressive compounding",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "general",
+      "metric": "dollar_volume",
+      "threshold": "10-15 million minimum",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "CRWD",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Entry at 133 when broke out of range; see it on 60-min chart; this is the magic of simple triangles and flags"
+    },
+    {
+      "ticker": "PTON",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "Took 83k total loss on two short attempts; it keeps finding support on 10 EMA on 60-min; not ready for short yet; need true backside"
+    },
+    {
+      "ticker": "SOXS",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "still_holding",
+      "lesson": "Risk 4 dollars, potential 40-50 = 10x risk reward; valid setup on rejection at VWAP after extended run"
+    }
+  ],
+  "market_regime_notes": "Mixed signals; some leaders (ZM, PTON, TSLA) disappointing while others (NVX, MARA) working. Sizing down on weakest positions. Going sideways as a market; indices in range. Some names getting extended, need bases. Solar names potentially setting up for new legs after consolidation. Crypto waking up. Election uncertainty but market following price action.",
+  "key_quotes": [
+    "Trading is like tending a garden: pull the weeds and water the flowers",
+    "If it isn't tight it isn't right",
+    "You should always get out of your losers first - if you hold losers you're going to be a loser",
+    "Reverse ETFs (3x) are much harder to trade - much harder than long ETFs",
+    "Size down to your sleeping point when uncertain",
+    "The first million is the hardest; once you're there the next million is much easier because the math gets easier"
+  ],
+  "video_date": "2020-10-13",
+  "video_title": "So many strong sectors all around",
+  "recap_num": 210
+}

@@ -1,0 +1,351 @@
+{
+  "video_id": 159,
+  "youtube_url": "https://www.youtube.com/watch?v=2f1nX_TGelQ&t=5890s",
+  "topics": [
+    "swing_trading_school",
+    "scanning_methodology",
+    "two_year_gainer_scan",
+    "breakout_setups",
+    "45_degree_angle",
+    "average_daily_range",
+    "market_conditions",
+    "parabolic_short_setups",
+    "moving_average_support"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "APPS",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Five-star breakout on July 30th, entry no higher than $13 out of tight range in high 12s"
+    },
+    {
+      "ticker": "ROKU",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Gapping down 20% on good earnings, bouncing off rising 20-day, building higher lows. Buy the rumor sell the news"
+    },
+    {
+      "ticker": "FSLY",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Gapping down, could be viable on opening range highs like AVLR, bouncing off 20-day"
+    },
+    {
+      "ticker": "AVLR",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "loss",
+      "notes": "Got stopped out, random gap down, offering at $127 below stop"
+    },
+    {
+      "ticker": "OSTK",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Up 3200%, watching as potential short, shorted 20000 shares, starter position"
+    },
+    {
+      "ticker": "FVRR",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Small position, thin stock, followed through from short"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Tiny starter short with very tight stop, got stopped out. Range bound, expecting 500-point move either way"
+    },
+    {
+      "ticker": "GSX",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "loss",
+      "notes": "10000 shares short, got stopped out. Higher it goes the better for eventual short"
+    },
+    {
+      "ticker": "SC",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Five-star short that he missed - opening range lows was the entry"
+    },
+    {
+      "ticker": "KODK",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Building higher lows on daily, bouncing off 10-day, but fading"
+    },
+    {
+      "ticker": "INO",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "loss",
+      "notes": "Bought yesterday, got stopped out, $85k loss"
+    },
+    {
+      "ticker": "NVAX",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Small starter short position, fading"
+    },
+    {
+      "ticker": "DDOG",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Not holding through earnings due to large 2.3M position and no profit cushion"
+    },
+    {
+      "ticker": "TTD",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Holding through earnings, bought 4 days ago at 443, has profit cushion"
+    },
+    {
+      "ticker": "W",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "win",
+      "notes": "Still holding, 4800 shares, trailing 10-day. 45-degree angle stock"
+    },
+    {
+      "ticker": "SHOP",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Five-star setup example: big move, surfing 20-day, higher lows, tight range breakout. Also later 45-degree angle example"
+    },
+    {
+      "ticker": "AMD",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Many good setups over the years, shown as examples. Missed the big move in 2017 because wasn't good at identifying setups then"
+    },
+    {
+      "ticker": "CVNA",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Going parabolic, could be good short setup tomorrow"
+    },
+    {
+      "ticker": "SQ",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Historical setups shown from 2017, five-star examples"
+    },
+    {
+      "ticker": "OSTK",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Historical 2017 setup examples shown - one of biggest winners that year"
+    },
+    {
+      "ticker": "EMPH",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Good setup shown: surfing 10 and 20 day, range break on big volume"
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Had a good setup, late day breakout on high volume"
+    },
+    {
+      "ticker": "OPK",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "3.5-4 star setup, bounced off 20-day, higher lows, homework assignment stock"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "The 10 and 20 day moving averages on the Nasdaq are the market indicator. When both slope higher and 10 is above 20, it's a good swing trading market",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The stop shouldn't be higher than the average true range from the lows of the day",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Only hold through earnings if you have a profit cushion - if you don't have profit cushion you're just gambling",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You should never buy stocks on weakness, always buy when they take out the range - on strength",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Scan for biggest 1-month, 3-month, and 6-month gainers. Formula: c/min(L,22) for 1-month, c/min(L,67) for 3-month, c/min(L,126) for 6-month",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If you get more than 50 results in any scan, tighten the criteria - increase dollar volume, ADR, or rank percentage",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Rank should be 90%+ or 95%+ for momentum scans",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The only indicators you need are volume and the 10-day, 20-day, and 50-day moving averages. Nothing else. Everything else is noise",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Stocks should go up at a 45-degree angle or steeper - the 10 and 20 day moving averages should be angling up at least 45 degrees",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Use simple moving averages on the daily chart and exponential moving averages on the 60-minute chart",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Dollar volume for scanning: use about 20-50 times your account size",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If you haven't made your first million yet, don't short. Ignore anything about shorting",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "As a new trader if you haven't made millions you can't trust your intuition - be as mechanical and systematic as possible",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The 10 and 20 and 50-day moving averages are as close to magic as you can get - almost like cheating",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Average annual return of 268% over 7 years is how you turn a few thousand into tens of millions",
+      "category": "psychology",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "base_breakout",
+      "description": "Core setup: big move, sideways/pullback to moving average, higher lows, tight range, breakout on volume. Stock should be moving at 45-degree angle or steeper",
+      "entry_criteria": "Buy opening range highs when stock breaks tight range while surfing 10/20/50-day MA. Stop at lows of day. Stop not wider than ATR",
+      "exit_criteria": "Sell 1/3 to 1/2 after 3-5 days. Move stop to breakeven. Trail rest on 10-day MA. First close below 10-day = sell",
+      "keywords": [
+        "45_degree_angle",
+        "higher_lows",
+        "tight_range",
+        "surfing",
+        "breakout",
+        "volume"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "base_breakout",
+      "metric": "dollar_volume",
+      "threshold": "80000000",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "base_breakout",
+      "metric": "adr_percent",
+      "threshold": "3.5%",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "base_breakout",
+      "metric": "days_in_base",
+      "threshold": "22",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "scanning",
+      "metric": "dollar_volume",
+      "threshold": "20-50x account size",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "AMD",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Had 50% of account in AMD on perfect entry with opening range lows, got shaken out. Stock then went up 96% over next couple months. Never got back in. The stop is always lows of entry day - don't anticipate, let the stock tell you"
+    },
+    {
+      "ticker": "AMD",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "Six-star setup on five-star scale - tight bouncing off 20-day. This is the type of setup to memorize. Traded on stream"
+    },
+    {
+      "ticker": "INO",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Took $85k loss. Good setups don't always work"
+    },
+    {
+      "ticker": "OPK",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Homework assignment stock - those who were prepared bought in low-mid 5.50s area. Entry should be identified day before, executed opening range highs next day"
+    },
+    {
+      "ticker": "DDOG",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "Not holding 2.3M position through earnings without profit cushion - that's gambling. Only hold through earnings with profit cushion"
+    }
+  ],
+  "market_regime_notes": "Good momentum market continues. Lots of growth stocks setting up. Some fading on earnings despite good numbers (buy the rumor sell the news). The past 4-5 months has been the best swing trading environment since the late 90s or maybe Q2-Q3 2009.",
+  "key_quotes": [
+    "Sometimes stocks go down on good news, sometimes stocks go up on bad news. A lot of people have a very hard time understanding that.",
+    "The only indicators you need are volume and the 10-day, 20-day, and 50-day moving averages. Nothing else. If you have anything else remove them.",
+    "My average annual return over the past seven years is just under 300 percent - 268 percent. This is how you turn a few thousand into tens of millions.",
+    "As a new trader if you haven't made millions you can't trust your intuition. Your intuition is probably shit.",
+    "The 10 and 20 and 50-day moving averages are as close to magic as you can get. It's almost like cheating.",
+    "Only hold through earnings if you have a profit cushion. If you don't, you're just gambling.",
+    "Stocks should go up at a 45-degree angle or steeper."
+  ],
+  "video_date": "2020-08-06",
+  "video_title": "Earnings season – finding the next big winners! -Swing trading school last 65 minutes",
+  "recap_num": 170
+}

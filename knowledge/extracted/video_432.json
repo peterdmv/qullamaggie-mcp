@@ -1,0 +1,93 @@
+{
+  "video_id": 432,
+  "video_date": "2021-11-26",
+  "video_title": "Do or die moment in the markets",
+  "recap_num": 415,
+  "source": "fewmoredays.io",
+  "youtube_url": null,
+  "topics": [
+    "covid_variant_impact",
+    "volatility_instruments",
+    "flag_patterns",
+    "moving_average_support",
+    "sector_rotation"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "MRNA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "watching",
+      "notes": "Running up into declining 50-day MA. Watching but BNTX described as technically stronger."
+    },
+    {
+      "ticker": "BNTX",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "watching",
+      "notes": "Technically stronger than MRNA. Undercut 200-day, building higher lows, flag breakout. Wished had bought - flag after selling down a lot, finding support on rising MA."
+    },
+    {
+      "ticker": "F",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "One of the leading stocks at the time. Expects more upside in a few days."
+    },
+    {
+      "ticker": "UVXY",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Bought opening range high breaks (orhs) on volatility spike. Profitable but gave back some profits near close Friday hoping for a gap-up."
+    },
+    {
+      "ticker": "LGVN",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "Just keeps building higher lows."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Volatility instruments like UVXY and VXX behave like lottery tickets - 90% probability of losing money if you pick wrong spots, but can 2-3x in a few days if they work.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Flag patterns that sell down a lot, find support on a rising moving average, and then break out can work very well.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When in volatility instruments (UVXY/VXX), sell into strength rather than holding hoping for gap-ups - take profits at key levels.",
+      "category": "exit",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "flag_on_rising_ma",
+      "description": "Stock sells off significantly, finds support on a rising moving average, consolidates in a flag pattern, then breaks out.",
+      "entry_criteria": "Buy the flag breakout when stock has undercut a key MA, reclaimed it, and is consolidating with higher lows.",
+      "exit_criteria": "Not specified",
+      "keywords": ["flag", "moving average", "higher lows", "support", "undercut"]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "UVXY",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Buying volatility instruments (UVXY) on opening range high breaks can be profitable but need to sell into strength - held too long hoping for gap-up and gave back profits."
+    }
+  ],
+  "market_regime_notes": "Market at a 'do or die' moment - new Covid variant (Omicron) causing uncertainty. Volatility spiked on Friday. Market breadth is thin but volatility instruments providing opportunity.",
+  "key_quotes": [
+    "These volatility instruments, they're like lottery tickets, if you pick your spots there's like a 90% probability you're gonna lose money, but if it works out it's gonna 2/3x in a few days.",
+    "When they kinda sell down a lot, find support on the rising MA and have a flag breakout - those types of flags can work really well sometimes."
+  ]
+}

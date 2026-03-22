@@ -1,0 +1,209 @@
+{
+  "video_id": 85,
+  "youtube_url": "https://www.youtube.com/watch?v=oOaOUgW1Hqk",
+  "topics": [
+    "bear_market_trading",
+    "short_selling",
+    "corona_virus_market_impact",
+    "gap_down_ruined_setups",
+    "opening_range_breakdowns",
+    "relative_weakness"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "TLRY",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Still long 10,000 shares, looking for move to $10-13 for a potential short opportunity later"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Short 1700 shares, considers it one of the most bloated mega cap stocks, added through opening range lows"
+    },
+    {
+      "ticker": "SPXL",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Shorted 40,000 shares on opening range lows, wanted to go big 100k shares on gap up but gap down ruined the setup"
+    },
+    {
+      "ticker": "PEN",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Short from yesterday, covered some"
+    },
+    {
+      "ticker": "SOXS",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Holding from a few days ago"
+    },
+    {
+      "ticker": "SABR",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Holding position"
+    },
+    {
+      "ticker": "BA",
+      "direction": "short",
+      "setup_type": "bear_flag",
+      "outcome": "loss",
+      "notes": "Covered before close, then it gapped down but missed the move"
+    },
+    {
+      "ticker": "AYTU",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "stopped_out",
+      "notes": "Bought 200,000 shares as starter, warrant sellers holding it down but holding up, eventually stopped out"
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Not a breakout market, corona hype but be careful of bear market rug pull"
+    },
+    {
+      "ticker": "INO",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Triggered alert, went higher - missed the perfect short pattern"
+    },
+    {
+      "ticker": "CCL",
+      "direction": "watching",
+      "setup_type": "bear_flag",
+      "outcome": "unknown",
+      "notes": "Was hoping for $20 push"
+    },
+    {
+      "ticker": "SYF",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Was hoping for $20 push"
+    },
+    {
+      "ticker": "CAKE",
+      "direction": "watching",
+      "setup_type": "bear_flag",
+      "outcome": "unknown",
+      "notes": "Bear flagging but not ready yet"
+    },
+    {
+      "ticker": "PLNT",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Tried to short but covered before close as it closed strong"
+    },
+    {
+      "ticker": "LIFT",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Closed strong, risky to hold overnight short"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Don't get too bullish or too bearish in a bear market environment - everything could turn either way quickly",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When the market gaps down and ruins your setups, don't force trades - wait for edge",
+      "category": "entry",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "In bear markets, be careful buying breakouts - they are very vulnerable to rug pulls",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "SPY up 20% in 3 sessions is a classic bear market rally - be very cautious",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Focus on the most liquid, higher priced large cap names in volatile markets - remove thin names from watchlist",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Need to get excited about trades to have conviction and take size",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If a planned gap up setup is destroyed by a gap down, don't force the trade - wait for the edge to return",
+      "category": "entry",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "In bear markets, ideal short entries come from selling into strength - gap ups over declining 20-day moving average",
+      "category": "entry",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "opening_range_breakdown",
+      "description": "Short stocks taking out opening range lows in bear market",
+      "entry_criteria": "Price breaks below opening range low with market weakness",
+      "exit_criteria": "Stop above opening range high or day high",
+      "keywords": [
+        "opening_range_lows",
+        "bear_market",
+        "short"
+      ]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "SPXL",
+      "setup_type": "opening_range_breakdown",
+      "direction": "short",
+      "outcome": "still_holding",
+      "lesson": "Wanted to go huge (100k+ shares) on gap up over 20-day but gap down destroyed the setup - took smaller starter instead"
+    },
+    {
+      "ticker": "AYTU",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Warrant sellers can keep holding a stock down even when the setup looks good technically"
+    },
+    {
+      "ticker": "INO",
+      "setup_type": "other",
+      "direction": "short",
+      "outcome": "unknown",
+      "lesson": "Perfect short pattern that was missed - dropped the ball by not acting"
+    }
+  ],
+  "market_regime_notes": "Full bear market mode. SPY up 20% in 3 sessions is a classic bear market rally. Very vulnerable to rug pull. Everything is correlated - hard to find individual stock setups. Most setups are on the short side. Not a breakout type of market. Waiting game for good opportunities.",
+  "key_quotes": [
+    "I really need to get excited about things to have conviction and to take size",
+    "This is just a bear market rally. I think we will retest the lows.",
+    "Be very careful buying things on breakouts - very careful. Doesn't mean it can't work but the odds are not there right now.",
+    "Focus on the most liquid ones like the higher priced liquid stocks like large cap names - just get rid of all thin names on your watch lists.",
+    "Don't get too bullish or too bearish either way right now - everything looks like shit but they could turn, we could go green in an hour."
+  ],
+  "video_date": "2020-03-27",
+  "video_title": "This gap down ruining my setups",
+  "recap_num": 92
+}

@@ -1,0 +1,325 @@
+{
+  "video_id": 96,
+  "youtube_url": "https://www.youtube.com/watch?v=T1oQYHFdW-Q",
+  "topics": [
+    "sell the news event",
+    "opening range trading",
+    "SPY at 50-day",
+    "Nasdaq at 100-day",
+    "shorting with conviction and size",
+    "MRNA short setup",
+    "buying beaten-down names",
+    "sector rotation to value",
+    "slippage on NYSE stocks",
+    "loss management",
+    "bull at heart"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "TQQQ",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Held half from Friday, TQQ weaker. Shorted with much more size than usual on reopening/Gilead sell-the-news thesis. Eventually stopped out on ads"
+    },
+    {
+      "ticker": "SPXL",
+      "direction": "short",
+      "setup_type": "opening_range_breakdown",
+      "outcome": "win",
+      "notes": "Shorted opening range lows with very tight 20-cent stop. SPY at declining 50-day. Got stopped out initially then re-entered when it broke lows of day"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Couldn't find good setup, stay-at-home stocks gapping down"
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Shorted on VWAP rejection with lower highs from pre-market. Risking 70 cents to potentially make 7 dollars (1:10 R/R). Target low 40s/high 30s. Stopped out"
+    },
+    {
+      "ticker": "CCL",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Bought 75,000 shares opening range highs as beaten-down cruise line with Saudi stake and financing. Got stopped out, lost $31,000. Regretted buying when expecting pullback"
+    },
+    {
+      "ticker": "XLCL",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "still_holding",
+      "notes": "Having follow-through from cancer news breakout"
+    },
+    {
+      "ticker": "SHOP",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Showing relative strength, near highs. Growth stock resilient"
+    },
+    {
+      "ticker": "NWAX",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Beast, selling some more into strength"
+    },
+    {
+      "ticker": "BA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Looks great on long side on 60-min, showing relative strength after 2 days of weakness"
+    },
+    {
+      "ticker": "GILEAD",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Fading on vaccine news - sell the news reaction"
+    },
+    {
+      "ticker": "FCEL",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Breaking higher but no volume"
+    },
+    {
+      "ticker": "BLDP",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Strong fuel cell name"
+    },
+    {
+      "ticker": "TLRY",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Going straight up, very good"
+    },
+    {
+      "ticker": "LVGO",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Should have sold, whatever"
+    },
+    {
+      "ticker": "ANET",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Breaking lower, slippage on NYSE stock stop"
+    },
+    {
+      "ticker": "SPR",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Getting calls, could rally 50-100%"
+    },
+    {
+      "ticker": "RCL",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Not taking out highs like CCL, different behavior"
+    },
+    {
+      "ticker": "NCLH",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Cruise line, worse looking chart than CCL"
+    },
+    {
+      "ticker": "DXCM",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Continuing higher, favorite name"
+    },
+    {
+      "ticker": "SC",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "At all-time highs, missed it again"
+    },
+    {
+      "ticker": "IMMU",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Had really good news weeks ago about halted trial for efficacy, building higher lows since, very strong"
+    },
+    {
+      "ticker": "SMH",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Semiconductor index weakest"
+    },
+    {
+      "ticker": "PLNT",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Planet Fitness will come stronger out of crisis as smaller gyms go bankrupt"
+    },
+    {
+      "ticker": "CHUY",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Stay-at-home stocks weak, CHUY having shitty day"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "When SPY is at declining 50-day and Nasdaq at 100-day, these are potential rejection areas - if they don't reject here, the rally is the strongest ever seen",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Risk 70 cents to potentially make 7 dollars is a 1:10 risk/reward - that's a pretty good risk/reward",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When you have conviction, you gotta act on it - this means sizing up",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't buy things when you think markets are gonna pull back - buying CCL while expecting pullback was a mistake",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Buying beaten-down turd stocks is dangerous even if setups look okay - sector rotation traps can be costly",
+      "category": "entry",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "NYSE stocks have terrible slippage on stops - lost 15k+ from slippage alone in one day",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't short day one of a big move - rarely works and has gotten him into trouble over the years",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Sell the news events: when market has been rallying on expectations and actual news comes out, that can trigger reversal",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "I'm a bull at heart - even when shorting a lot, natural tendency is to want to be long",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Tight ranges are key for entries - always look for tight ranges to trade",
+      "category": "entry",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "vwap_rejection_short",
+      "description": "Stock overshoots VWAP slightly but gets rejected, builds lower highs from pre-market/early session",
+      "entry_criteria": "Stock rallies to VWAP, gets rejected, builds lower highs. Short below first red 5-min candle after VWAP rejection",
+      "exit_criteria": "Stop above recent lower high or VWAP overshoot. Target mid-range of prior day or key support",
+      "keywords": [
+        "VWAP",
+        "rejection",
+        "lower highs",
+        "5-minute candle",
+        "MRNA"
+      ]
+    },
+    {
+      "setup_type": "sell_the_news",
+      "description": "Market rallies on anticipation of good news (reopening, vaccine), then sells off when news actually arrives",
+      "entry_criteria": "Market at resistance levels (50-day, 100-day), good news catalyst arrives after extended rally, short opening range lows",
+      "exit_criteria": "If market pushes to new highs",
+      "keywords": [
+        "sell the news",
+        "buy the rumor",
+        "resistance",
+        "50-day",
+        "100-day"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "vwap_rejection_short",
+      "metric": "daily_move_percent",
+      "threshold": "Risk 70 cents to make 7 dollars (1:10 R/R)",
+      "operator": "range",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "short_exposure",
+      "metric": "dollar_volume",
+      "threshold": "Almost 4 million in short exposure as sufficient for one trader",
+      "operator": "max",
+      "direction": "maximum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "MRNA",
+      "setup_type": "vwap_rejection_short",
+      "direction": "short",
+      "outcome": "stopped_out",
+      "lesson": "Good 1:10 R/R setup with VWAP rejection and lower highs. Even good setups get stopped out in strong markets"
+    },
+    {
+      "ticker": "CCL",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Lost $31,000 buying a cruise line while simultaneously believing markets would pull back - contradictory thesis leads to losses"
+    },
+    {
+      "ticker": "TQQQ",
+      "setup_type": "other",
+      "direction": "short",
+      "outcome": "stopped_out",
+      "lesson": "First time in 3 weeks with real conviction to short with size. Even conviction trades can get stopped out but the process was right"
+    },
+    {
+      "ticker": "ANET",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "NYSE stock slippage on stop order cost significant money - prefer Nasdaq-listed stocks for cleaner execution"
+    }
+  ],
+  "market_regime_notes": "Sell the news setup with reopening plan and Gilead vaccine news. SPY at declining 50-day, Nasdaq at 100-day - critical resistance levels. Today seeing rotation into beaten-down value stocks (airlines, cruise lines, banks, oil) while growth stocks taking a breather. First time in 3 weeks with real conviction. Historically overbought signals appearing. If markets don't reject at these resistance levels, it would be strongest market ever seen.",
+  "key_quotes": [
+    "If we can't reject from these areas that would be the strongest market I have ever seen.",
+    "When you have conviction you gotta act on it. I really believe that.",
+    "I knew the markets were gonna pull back and I just had to buy CCL. What can I say, I'm a bull at heart.",
+    "Don't short day one - it's not really my type of setup. First day shorting has got me into a lot of trouble over the years.",
+    "Tight ranges are key.",
+    "This is really the first time in three weeks or more that I actually have some conviction about the market and some individual setups."
+  ],
+  "video_date": "2020-04-20",
+  "video_title": "Bear market rally or 1st leg of a new bull",
+  "recap_num": 103
+}

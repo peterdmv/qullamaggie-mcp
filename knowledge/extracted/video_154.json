@@ -1,0 +1,382 @@
+{
+  "video_id": 154,
+  "youtube_url": "https://www.youtube.com/watch?v=TsI1kd_DHTU&t=3904s",
+  "topics": [
+    "live_trading",
+    "biggest_loss_aftermath",
+    "fat_finger_trade",
+    "kodak_short",
+    "tesla_short",
+    "airlines_shorts",
+    "choppy_market",
+    "swing_trading_school",
+    "high_tide_flag_teaching",
+    "win_rate_discussion",
+    "workhorse_USPS",
+    "position_sizing_basics"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "KODK",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Shorted 30k-60k shares after previous day's $1.5M fat finger loss. Emotional attachment, being careful with size. Located 50k shares at 21 cents borrow. Fading back, built lower highs, failed at VWAP. Similar to LFIN 2017 and AQXP 2016"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Shorted 3900 shares big position, right on 20-day MA. Very tight stop. Covered starter for loss, then re-shorted multiple times. Could go to 1200 if breaks 1475. Stuck in 1470-1540 channel for a month"
+    },
+    {
+      "ticker": "BA",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Home run from yesterday, still full 15k shares. Thinks can go sub 150. Covered 1000 shares into strength later"
+    },
+    {
+      "ticker": "UAL",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Shorted 60k shares, weakest airline. Multiple attempts, eventually stopped out"
+    },
+    {
+      "ticker": "AAL",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Big bear flag, risk 15 cents to make 3-4 dollars. Stopped out as airlines bounced"
+    },
+    {
+      "ticker": "SAVE",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Shorted 60k shares, $14k loss. Big bear flag, $16 major level. If breaks down goes to $10 (30%+ move)"
+    },
+    {
+      "ticker": "WKHS",
+      "direction": "long",
+      "setup_type": "high_tide_flag",
+      "outcome": "loss",
+      "notes": "Perfect looking high tide flag. Bought 150k shares (only filled 111k). Stopped out, lost $128k. Lordstown merging news. Market not cooperating"
+    },
+    {
+      "ticker": "TDOC",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "stopped_out",
+      "notes": "Great earnings, momentum growth leader. Bought 9k shares. Stopped out, rebought 10k shares later. Hot sector stock"
+    },
+    {
+      "ticker": "SILO",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "stopped_out",
+      "notes": "Stopped out for $20k loss overnight, rebought 10k shares. Keeps getting in and out"
+    },
+    {
+      "ticker": "INO",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Locked in smaller profit, had random news overnight"
+    },
+    {
+      "ticker": "TQQQ",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Shorted 20k shares on opening range lows break, covered for loss as market held range"
+    },
+    {
+      "ticker": "SQ",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Sold proactively before stop hit, still green. Reports in 2 days"
+    },
+    {
+      "ticker": "DDOG",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Five-star setup, follow-through from previous entry. 25k shares"
+    },
+    {
+      "ticker": "CNDY",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Should have shorted this instead of Kodak - taking out opening range lows and breaking down hard"
+    },
+    {
+      "ticker": "NVAX",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Insanely nice looking flag. CEO hasn't sold a single share vs MRNA mass insider selling. Bouncing off rising 10-day"
+    },
+    {
+      "ticker": "AMD",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Five-star setup on weekly chart. Higher lows for a year, clean range break. Looks like textbook high tide flag on weekly. Had fixed mindset it was choppy stock due to failed breakouts"
+    },
+    {
+      "ticker": "ZM",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "One of biggest growth stories in entire market. Regulatory concerns created flush and reclaim. Thinks 300+ 350+ in August"
+    },
+    {
+      "ticker": "OSTK",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Can extend to 90+ in next few sessions, then parabolic short candidate. Had several perfect high tide flag breakouts along the way"
+    },
+    {
+      "ticker": "PDD",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Reports tonight, great for next week"
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Chief medical officer sold all shares. Mass insider selling for months. Not a good sign"
+    },
+    {
+      "ticker": "IPHI",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Semi name, decent setup but reports Tuesday"
+    },
+    {
+      "ticker": "BE",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Totally broken chart, big red candle below 20-day. Sold throughout day every time it broke lows of previous 60-min candle"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "25% win rate last year and still made over 100% returns. It's all about small losses and big wins.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Fat finger trades happen at least a couple times per week. You just have to be fine with it. Can't adjust to where it never happens.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't try to make back yesterday's loss. Be careful with emotional attachment to stocks.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "No reason to be long software names when the software ETF (IGV) is hitting new lows.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When the market doesn't agree, it doesn't matter how good the setup is - it's not gonna work.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "I'm taking smaller risks than I used to but going for big multiples - like 10x initial risk minimum. Many swing longs can make 20-30-50x initial risk.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Risking around 0.3 to 0.5 percent of account per trade.",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On big winners, use 10 and 20-day MAs as trailing stops. Close below 10-day = sell. Biggest mistake is not waiting for this signal.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The best breakout setup ever: big move, higher lows, several week/month range break. Memorize it.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When you break your rules, you either take bigger losses than you should or miss out on profits. That's what happens.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Sell tiny pieces every 3-5% on momentum leaders. More aggressive selling now that market has had extended run.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Relative strength is key: in market weakness, stocks that can't be brought down are yelling at you to buy them.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "This is why swing trading > day trading: don't have to sit there and scalp for stupid small moves, sit around entry constantly. Just have patience.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Day trading is a huge waste of time because it's not scalable. Swing trading is much more scalable.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Every trade I take, if I can't realistically think I can make 10x my initial risk, I'm probably not going to take the trade.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Big money is made in the sitting. All my biggest winners: SC (160% in 3 months), FSLY (250% in couple months). They didn't go up in a day.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You gotta have your exit the exit should be clear even before you enter. The close below 10-day would have caught the full move on NVAX instead of selling randomly.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Market cycles have their own growth leaders: 2003-2007 was oil/gas/commodities/shippers/solar. 2013-2015 was biotechs. Now it's software and internet.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "high_tide_flag",
+      "description": "Big move, stock pulls back, finds support on rising 10/20/50-day MAs, builds higher lows getting tighter and tighter, then breaks out on high volume. The strongest find support on 10-day, strong on 20-day, slower on 50-day.",
+      "entry_criteria": "Buy opening range highs when breaking out of tight flag. Must be momentum leader in hot sector. Stock should be up less than its average true range on the day for ideal entry.",
+      "exit_criteria": "Sell half after 3-5 days, move stop to breakeven, trail rest with close below 10-day MA",
+      "keywords": [
+        "high_tide_flag",
+        "bull_flag",
+        "higher_lows",
+        "tighter_range",
+        "surfing_moving_averages",
+        "volume_breakout"
+      ]
+    },
+    {
+      "setup_type": "parabolic_short",
+      "description": "Stock up hundreds of percent on pure momentum/squeeze, like KODK (up on nothing), LFIN (2017), AQXP (2016). Halt on day 2 common.",
+      "entry_criteria": "Short on VWAP rejection, failed reclaim attempts. Can short on opening range lows break. Expensive borrows acceptable.",
+      "exit_criteria": "Cover into weakness, target 30-50% fade from peak",
+      "keywords": [
+        "parabolic",
+        "squeeze",
+        "halt",
+        "vwap_rejection",
+        "momentum_pump"
+      ]
+    },
+    {
+      "setup_type": "bear_flag_breakdown",
+      "description": "Stock building lower highs for extended period, losing key MAs. Airlines/cruise lines example with BA, AAL, SAVE, UAL.",
+      "entry_criteria": "Short when stock breaks below bear flag support. Very tight stop (risk 15 cents to make 3-4 dollars potential).",
+      "exit_criteria": "Cover into weakness. These breakdown trades can be choppy but if market weakens they accelerate.",
+      "keywords": [
+        "bear_flag",
+        "lower_highs",
+        "breakdown",
+        "relative_weakness"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "position_sizing",
+      "metric": "risk_per_trade_percent",
+      "threshold": "0.3-0.5%",
+      "operator": "range",
+      "direction": "maximum"
+    },
+    {
+      "setup_type": "general",
+      "metric": "risk_reward_minimum",
+      "threshold": "10x",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "entry_timing",
+      "metric": "adr_percent",
+      "threshold": "stock should be up less than 1 ATR on the day for ideal entry",
+      "operator": "max",
+      "direction": "maximum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "WKHS",
+      "setup_type": "high_tide_flag",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Perfect looking setup, bought 150k shares. Lost $128k because market didn't cooperate. In choppy market, even 5-star setups fail."
+    },
+    {
+      "ticker": "KODK",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "After $1.5M fat finger loss day before, was careful with size (30k shares vs potential 90k). Emotional attachment limiting correct sizing. Similar to LFIN 2017 and AQXP 2016."
+    },
+    {
+      "ticker": "NVAX",
+      "setup_type": "high_tide_flag",
+      "direction": "long",
+      "outcome": "partial",
+      "lesson": "Sold randomly at +70% instead of waiting for close below 10-day. Stock then doubled after he sold. Using the 10-day trailing stop would have captured the full move."
+    },
+    {
+      "ticker": "W",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Stock up 900% from March lows. In market weakness it barely pulled back - stock was literally yelling to go higher. Relative strength is key signal."
+    },
+    {
+      "ticker": "BA",
+      "setup_type": "bear_flag_breakdown",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Broke below bear flag, held position. Thinks can go sub 150-140 with time."
+    }
+  ],
+  "market_regime_notes": "Day after biggest career loss ($1.5M on Kodak fat finger). Very choppy market - breakouts not following through, breakdowns not following through. Worst type of market. Growth/software stocks very strong (IGV trying to reclaim 20-day). Airlines/cruise lines weak but not breaking down cleanly. Semis strongest sector with software/internet. Market gap and crap early then bounced. Multiple stop outs on both sides.",
+  "key_quotes": [
+    "I had a 25% win rate last year and yet I made over 100% returns. It's all about small losses and big wins.",
+    "Every trade I take, if I can't realistically think I can make 10x my initial risk, I'm probably not going to take the trade.",
+    "Risking around 0.3 to 0.5 percent of account per trade.",
+    "When the market doesn't agree, it doesn't matter how good the setup is. It's not gonna work.",
+    "This is what happens when you break your rules: you either take bigger losses than you should or you miss out on profits.",
+    "Day trading is a huge waste of time because it's not scalable. Swing trading is much more scalable.",
+    "Big money is made in the sitting. All my biggest winners took weeks to months, not days.",
+    "The stock was literally yelling in our faces: hey I want to go higher if the market weakness stops.",
+    "Sometimes holding a big winner is the hardest thing to do. It's just unbelievably hard sometimes."
+  ],
+  "video_date": "2020-07-30",
+  "video_title": "Success in trading is about shrugging off an occasional big loss quick and sticking to your process",
+  "recap_num": 165
+}

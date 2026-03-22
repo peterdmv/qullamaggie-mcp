@@ -1,0 +1,142 @@
+{
+  "video_id": 424,
+  "video_date": "2021-11-11",
+  "video_title": "10 and 20 SMA will outperform the Boomerberg terminal",
+  "recap_num": 407,
+  "source": "fewmoredays.io",
+  "youtube_url": null,
+  "topics": [
+    "moving_averages",
+    "pullback_psychology",
+    "episodic_pivots",
+    "ev_sector",
+    "position_holding",
+    "momo_trading",
+    "end_of_year_rally"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "AFRM",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Insane volatility: down 15% yesterday, gapped up 25% today, now down 9% from highs; should be holding low 150 area; may have a setup in a few weeks if it can tighten up"
+    },
+    {
+      "ticker": "RBLX",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Expected to find support on 10/20-day MAs like AFRM did, then go; waiting for MA to catch up"
+    },
+    {
+      "ticker": "ENPH",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "still_holding",
+      "notes": "5-star EP; breaking long range on big volume; leading stock in leading sector; showed relative strength on down day yesterday; no reason to sell"
+    },
+    {
+      "ticker": "PPSI",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "EV charging stations sector; huge volume; sector woke up out of nowhere"
+    },
+    {
+      "ticker": "EVGO",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "EV charging stock; traded 3x its float in 3 days; whole sector has something going on"
+    },
+    {
+      "ticker": "NEWR",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "Gapped up over a multi-year range with big volume — biggest volume day in many years; big guidance acceleration; too thin for his account size"
+    },
+    {
+      "ticker": "RIVN",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "IPO; watching intraday action; believes insane end-of-year buying pressure continues"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Do not sell just because there is a down day; pullbacks happen and there is no reason to sell unless you have a specific reason beyond 'it's a down day'",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You cannot get euphoric when things are going well and you cannot panic on red days; follow your process and rules and focus on the big picture",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The 10/20-day MAs are the primary stop reference; the 20/50-day are the main stops, not the 10-day on most positions",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On very extended names, the 10-day can be used as a stop; otherwise use the 20/50-day MA",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "A 5-star EP on a leading stock in a leading sector that shows relative strength on down days should not be sold; no reason to sell",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Surfing the 10/20-day MA will outperform 99% of market participants year in, year out",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "To trade a stock on the 60-minute timeframe instead of the daily, there must be something special: enormous volume versus normal, a hot sector, something exceptional — not a random or boomer stock",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "In a lockout rally environment, if you sell stuff a few days/weeks too early you will retire ten years later than if you had held",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a stock trades 3x its float in 3 days, pay attention — the whole sector has something going on",
+      "category": "screening",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "moving_average_support",
+      "description": "Stock that had a big EP and is now consolidating and finding support at the 10/20-day MA before the next leg up",
+      "entry_criteria": "Wait for 10/20-day MA to catch up to price after the initial EP move, then buy when stock finds support and holds at the MA",
+      "exit_criteria": "Sell if it loses the 20-day MA on a closing basis",
+      "keywords": ["10day", "20day", "pullback", "support", "higher_lows"]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "ENPH",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "5-star EP on a leading stock in a leading sector that showed RS on a down day — absolute no reason to sell even on a tough pullback day; holding through volatility is essential for big winners"
+    }
+  ],
+  "market_regime_notes": "November 11 2021; market had a tough down day on Nov 10 but leaders are bouncing back; enormous end-of-year buying pressure and FOMO expected; best period to be long momentum; lockout rally conditions",
+  "key_quotes": [
+    "You can't get euphoric when things are going well and you can't panic on red days, you gotta follow your process and your rules, it's about the big picture.",
+    "I really don't use the 10day as my stop on almost anything, unless it's a very extended name, I use the 20/50day.",
+    "ENPH just had a 5* ep, breaking this long range on big volume, it's a leading stock in a leading sector, and it showed rs yday, no reason to sell it, at all, absolutely no reason to sell it.",
+    "Everyone should repeat for yourselves when you wake up in the morning like 10/20day, 10/20day, 10/20day, and you're gonna outperform 99% of market participants, year in, year out.",
+    "In this type of market environment when you have a lockout rally, if you don't have imagination you're not gonna have explosive returns, if you sell stuff a few days/weeks too early in this type of market environment you're gonna retire ten years later."
+  ]
+}

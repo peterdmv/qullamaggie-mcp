@@ -1,0 +1,292 @@
+{
+  "video_id": 269,
+  "youtube_url": "https://www.youtube.com/watch?v=F0dIwbGxYtA",
+  "topics": [
+    "GME backside",
+    "post-mania retail behavior",
+    "episodic pivot criteria",
+    "post-earnings drift",
+    "momentum anomaly",
+    "China tech stocks",
+    "buy the bounce vs chase",
+    "swing trading vs day trading"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "GME",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Down ~50% from highs in just days; re-shorted when took out opening range lows; 10-day MA 70% below, 50-day 72% below; covered most of position"
+    },
+    {
+      "ticker": "AMC",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Covered in mid/low 9s after hours; went down another 25% after"
+    },
+    {
+      "ticker": "KOSS",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Already down 80% from highs; 50-day still 45% below"
+    },
+    {
+      "ticker": "NVAX",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "Gapping down from high; missed the EP buy at opening range highs around $200; could go much higher"
+    },
+    {
+      "ticker": "SNAP",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "stopped_out",
+      "notes": "Beautiful breakout; bought opening range highs; got stopped out; bought again"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Working; only thing that worked that day"
+    },
+    {
+      "ticker": "SQUARE",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "stopped_out",
+      "notes": "Bought breakout; got stopped out; building higher lows again"
+    },
+    {
+      "ticker": "BILLY",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "win",
+      "notes": "One of strongest large caps; bounced perfectly off 20-day; large position"
+    },
+    {
+      "ticker": "SILVER",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "win",
+      "notes": "Breakout on Jan 28; using 20-day as trailing stop since it's slower instrument"
+    },
+    {
+      "ticker": "TILRAY",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Got stopped out; came back higher; kicking myself"
+    },
+    {
+      "ticker": "FUTU",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "China brokerage; watching for setup; flagging nicely"
+    },
+    {
+      "ticker": "TIGER",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "China brokerage; going higher"
+    },
+    {
+      "ticker": "BAIDU",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Strong China name"
+    },
+    {
+      "ticker": "BILI",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Strong China name"
+    },
+    {
+      "ticker": "PDD",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Strong China name"
+    },
+    {
+      "ticker": "TME",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Tencent music; high tight flag on 60-min; one of the strongest China names"
+    },
+    {
+      "ticker": "FTCH",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Really good setup for next day"
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Super tight; could go to $100 or down to 50-day"
+    },
+    {
+      "ticker": "GRAVY",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Undercut 50-day, reclaimed, building higher lows; good setup"
+    },
+    {
+      "ticker": "LASER",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Ready for next move; really good setup"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Post-earnings announcement drift and momentum are the two market anomalies that have not disappeared. They are still very powerful.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Trading triple-digit earnings and revenue growth stocks gives a big edge.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Our edge is in the waiting. Waiting for those big setups and right market conditions.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When breakouts fail in large numbers, do not force more trades. Wait for the market to improve.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You don't need to buy a stock at the exact breakout; if you missed it and the setup is still valid, sometimes buying on a dip works.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For a stock like SILVER (slower instrument), use 20-day as trailing stop instead of 10-day.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "In a suckers rally, many breakouts will fail together. The underbelly is weak even if some names hold up.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't blame others for your losses. You are responsible for your own trades.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Epic bounce plays come after huge crash - something like GME going from 50 to 100-150 would be a 6-star bounce play.",
+      "category": "entry",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "On stocks like GME with ADR 2450, one tick can be a 5-10% move. Size accordingly.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The stocks making the biggest moves are not random - they have triple digit earnings and revenue growth.",
+      "category": "screening",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "episodic_pivot",
+      "description": "Stock coming out of a long sideways base or correction, gaps up on major news (earnings, contract, FDA approval) on enormous volume",
+      "entry_criteria": "Buy opening range highs when the gap is confirmed; best when stock is early in a trend not already up 1000%",
+      "exit_criteria": "Trail with 10 or 20-day MA",
+      "keywords": [
+        "episodic pivot",
+        "EP",
+        "gap up",
+        "opening range highs",
+        "early in trend",
+        "big volume"
+      ]
+    },
+    {
+      "setup_type": "parabolic_short",
+      "description": "Stock that has gone up in multiple legs now on backside with 10-day MA 50-70% below; wait for opening range lows to be taken out",
+      "entry_criteria": "Take out opening range lows; build lower highs; or specific VWAP fail pattern",
+      "exit_criteria": "Cover on each 10-15% decline; target is 10 or 20-day MA or prior base",
+      "keywords": [
+        "backside",
+        "opening range lows",
+        "10-day target",
+        "parabolic"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "general",
+      "metric": "adr_percent",
+      "threshold": "10+%",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "relative_volume",
+      "threshold": "significantly above average",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "NVAX",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "Perfect EP: came out of a long sideways base with higher lows for 6-7 months, gapped up to $200+ on enormous volume on vaccine trial results. Should have bought opening range highs at $200. Missed it."
+    },
+    {
+      "ticker": "GME",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Backside confirmed when it took out opening range lows. 10-day is 70% below, 50-day is another 72% below that. Enormous downside in these things once the squeeze ends."
+    },
+    {
+      "ticker": "SILVER",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "For slower instruments like silver, use 20-day trailing stop not 10-day. Adapt the exit to the volatility of the instrument."
+    }
+  ],
+  "market_regime_notes": "Post-GME squeeze day (February 2021). Wall Street Bets crowd experiencing the five stages of loss, blaming everyone else. Market had a pullback but is recovering. Many China stocks (FUTU, TIGER, BILI, PDD, TME) are the strongest names. Growth stocks mixed. Breakouts failing more frequently than recently. Still a bull market but need to be much more selective. The best setups are in China tech and selected growth names.",
+  "key_quotes": [
+    "Post-earnings announcement drift and momentum - these are the two anomalies that have not disappeared. You can exploit them in so many ways.",
+    "Our edge is in the waiting. Waiting for those big setups and right market conditions.",
+    "You don't need to follow some memer on the internet. You don't need to be in a cult on the internet that tells you when to buy but never when to sell.",
+    "Most people who lost money on GME - they don't even use it as a learning opportunity. They blame everyone else.",
+    "Trading triple-digit earnings and revenue growth stocks gives you a big edge.",
+    "The epic bounce play of the ages - if GME goes from 50 to 100-150 intraday, that would be a 6-star bounce play on a 5-star scale."
+  ],
+  "video_date": "2021-02-02",
+  "video_title": "GameSTOP. Reality setting in. (also did some deep fundamental analysis)",
+  "recap_num": 278
+}

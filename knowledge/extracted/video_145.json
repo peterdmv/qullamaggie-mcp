@@ -1,0 +1,275 @@
+{
+  "video_id": 145,
+  "youtube_url": "https://www.youtube.com/watch?v=GAUMqB_R1bE",
+  "topics": [
+    "live trading session",
+    "vaccine news impact",
+    "relative weakness/strength",
+    "sector rotation",
+    "60-minute chart analysis",
+    "momentum leaders",
+    "bear flags",
+    "market digestion after big run"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "ZM",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Gapping down on vaccine news showing relative weakness while market gaps up. Building lower highs on daily and 60-minute charts."
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Moderna gapping up on vaccine news but looks weak. Sold position when it started selling off."
+    },
+    {
+      "ticker": "BA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Affected by vaccine hopes, gapping up."
+    },
+    {
+      "ticker": "VXRT",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Long but gapping down due to Moderna news. Watching for stop out."
+    },
+    {
+      "ticker": "NVX",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Looks strong, triggered but he didn't buy due to choppy market."
+    },
+    {
+      "ticker": "WKHS",
+      "direction": "short",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Shorted 75k shares. Reminds him of Nikola when it broke lower from tight consolidation on 60-min chart. Could go to low teens."
+    },
+    {
+      "ticker": "FSLY",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Shorted 15k shares in high 77s. In downtrend on 60-min chart with declining 20 EMA. Bear flagging below 10 and 20 day MAs."
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "In big tight range for 6-7 sessions. Shorted 2600 shares. Expects 500 point move whichever way it breaks."
+    },
+    {
+      "ticker": "APT",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "US mask maker. Added at mid-19s on pullback from high volume pop. Thinks it can go to 40-50 based on mask news cycle."
+    },
+    {
+      "ticker": "BE",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Long for about a month. Only sold 15-20%. Thinks it could go to 25-30."
+    },
+    {
+      "ticker": "ARCT",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Re-broke out at 260 area. Thinks it goes to low 300s."
+    },
+    {
+      "ticker": "PTON",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Looks like a good short if it loses the 20-day MA. Next target would be rising 50-day."
+    },
+    {
+      "ticker": "W",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Super strong but no good setup right now. Worried it could be a bear flag."
+    },
+    {
+      "ticker": "TTD",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Surfing rising 20 day but worried about potential bear flags."
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Starting to set up potentially for next week. Building in a pretty nice range."
+    },
+    {
+      "ticker": "BLDP",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Starting to set up along with PLUG."
+    },
+    {
+      "ticker": "DVAX",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Breaking out. Had entry at 9.80-9.90 area when it broke out of range with higher lows."
+    },
+    {
+      "ticker": "HDPX",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Broke out 2-3 weeks ago, now 50-60% higher. Marked for breakout but didn't buy."
+    },
+    {
+      "ticker": "NFLX",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "On rising 20-day MA. Potential short if takes out lows, target rising 50-day."
+    },
+    {
+      "ticker": "CODX",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Bought some, gapping down."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Stop is always low of the day",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't chase entries - wait for proper setups even if you miss the move",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Focus on momentum leaders, not random small cap stocks",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Not a fan of holding expensive borrowers over the weekend",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On 60-minute charts, look for declining moving averages and rejections at those MAs for short setups",
+      "category": "entry",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "When market has had a huge run (Nasdaq 100 up 57%), expect digestion period",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Stocks showing relative weakness when market gaps up are short candidates",
+      "category": "screening",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "For short setups, want to see stock build more lower highs on 60-minute chart before adding",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Spend at least 5-10 hours per weekend studying charts and setups",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Look at potential risk/reward - if a stock can go to 40-50 from 19, a small chase is justified",
+      "category": "entry",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "bear_flag",
+      "description": "Momentum leader building lower highs on 60-minute chart, below declining 10 and 20 EMAs",
+      "entry_criteria": "Short when stock gets rejected at declining 20 EMA on 60-min chart and breaks key support levels",
+      "exit_criteria": "Cover if stock reclaims key moving averages",
+      "keywords": [
+        "bear flag",
+        "60-minute chart",
+        "declining 20 EMA",
+        "lower highs",
+        "momentum leader"
+      ]
+    },
+    {
+      "setup_type": "relative_weakness_short",
+      "description": "Stock gapping down or showing weakness while overall market gaps up on positive news",
+      "entry_criteria": "Short when stock shows persistent weakness relative to market direction",
+      "exit_criteria": "Cover if stock starts showing strength",
+      "keywords": [
+        "relative weakness",
+        "gap down",
+        "market divergence"
+      ]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "APT",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "When a stock is in the hottest sector (masks during COVID) and has massive potential upside (previous run to 40-50), a small chase on a pullback from high volume is justified by risk/reward."
+    },
+    {
+      "ticker": "FSLY",
+      "setup_type": "bear_flag",
+      "direction": "short",
+      "outcome": "unknown",
+      "lesson": "On 60-minute chart, declining 20 EMA acting as resistance with repeated rejections signals downtrend continuation."
+    },
+    {
+      "ticker": "WKHS",
+      "setup_type": "flag_pattern",
+      "direction": "short",
+      "outcome": "unknown",
+      "lesson": "Pattern reminds him of NKLA breakdown - momentum leader building lower highs on 60-min chart breaking below trendline support."
+    },
+    {
+      "ticker": "DVAX",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "Entry was when it broke out of range with higher lows at 9.80-9.90 area. Don't chase after it's already moved significantly."
+    }
+  ],
+  "market_regime_notes": "Market in digestion mode after Nasdaq 100 up 57% - third biggest run in 100 years. Not seeing relentless sector rotation anymore. Past 4-5 sessions alternating strength/weakness. Not as aggressive as previous 4 months. Need to be more cautious. Vaccine news causing rotation into beaten-down names (airlines, cruise lines) and away from stay-at-home winners (ZM).",
+  "key_quotes": [
+    "I'm not here to entertain you, I'm here to make you millionaires. I'm not here to teach you bad habits, I'm here to teach you good habits.",
+    "It's not only COVID, we've had COVID for a while now. It's just we've had a big run, we need to digest this move. Nasdaq 100 is up 57%, this is like the third biggest run in 100 years in such a short amount of time.",
+    "Look at the potential risk reward because these things can really go.",
+    "Stop is always low of the day baby."
+  ],
+  "video_date": "2020-07-15",
+  "video_title": "If you are easily triggered, don’t watch this",
+  "recap_num": 155
+}

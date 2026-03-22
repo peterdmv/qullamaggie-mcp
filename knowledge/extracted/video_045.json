@@ -1,0 +1,266 @@
+{
+  "video_id": 45,
+  "youtube_url": "https://www.youtube.com/watch?v=u84s3-ehrw4&t=4s",
+  "topics": [
+    "Tesla short position management",
+    "fuel cell bull flag thesis",
+    "Mallinckrodt beaten-down opioid play",
+    "market almost impossible to lose money",
+    "portfolio review and trailing stops",
+    "comparing historical parabolic moves",
+    "long-term investing vs trading"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "TSLA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Held 3700 shares short overnight, almost $2M position, covered bunch premarket and late day, potential $300K trade, thinks another 50 points downside"
+    },
+    {
+      "ticker": "MNK",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Mallinckrodt - beaten-down opioid name, up 25% already, sold some, thinks room to $7, biggest percentage gainer of TEVA/ENDP/MNK group, 60% move, break-even stop now"
+    },
+    {
+      "ticker": "FCEL",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "225K shares, classic bull flag setup, building higher lows, targets $3-5, compared to IGC 2800% move and PLUG 1500% move, hot sector beaten-down stock"
+    },
+    {
+      "ticker": "BYND",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Covered remaining shares, less than third of original size left, not holding over weekend due to borrow costs"
+    },
+    {
+      "ticker": "CTN",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Building higher lows, thinks retest of dollar area"
+    },
+    {
+      "ticker": "CPSD",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Tiny position, less than 1% of portfolio, pump and dump type that trades for a day or two"
+    },
+    {
+      "ticker": "FCEL_old",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "sold",
+      "notes": "Sold 200K shares yesterday, 25K at close, 175K shares remaining, building higher lows on 60-min"
+    },
+    {
+      "ticker": "BLOG",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Looks great, thinks if goes to $5 still looks great, straight up since bought"
+    },
+    {
+      "ticker": "RAD",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Building higher lows, decent looking"
+    },
+    {
+      "ticker": "PLAN",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "watching",
+      "notes": "Really nice weekly chart breakout a month ago, building higher lows"
+    },
+    {
+      "ticker": "INTAL",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "Biggest miss of last earnings season - up 40% from open range highs, sat there for two days deciding, perfect five-star opportunity on weekly chart with higher lows for over a year"
+    },
+    {
+      "ticker": "DIS",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "watching",
+      "notes": "Entry was couple months ago when broke out on Disney+ pricing news, very slow-moving investing stock not trading stock, built higher lows for multiple years"
+    },
+    {
+      "ticker": "YNDX",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "watching",
+      "notes": "About to hit all-time highs, Russian internet stock, mix of Amazon/Google/Uber/Grubhub/Twitter/Spotify/eBay, growing revenues 40%, expanding car sharing to Europe"
+    },
+    {
+      "ticker": "CTX",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "watching",
+      "notes": "Short candidate, gapped up and had big pool party pattern"
+    },
+    {
+      "ticker": "LK",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Near highs, was afraid of 20% pullback but looks good"
+    },
+    {
+      "ticker": "AXSM",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Covered more, building higher lows pattern concerning, still 70% of initial size"
+    },
+    {
+      "ticker": "ONTX",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "A few cents from breakout, 150K shares at one point"
+    },
+    {
+      "ticker": "TLRY",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "watching",
+      "notes": "Building flat flag, thinks 30-40% on next leg higher"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "In a bull market where it's almost impossible to lose money, all you have to do is not screw things up - that's pretty much it",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For bull flag setups on former high-flyers, compare to historical precedents like IGC (2800% in 2 months) and PLUG (1500% in 3-4 months) to set targets",
+      "category": "entry",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Don't hold expensive short borrows over weekends",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "After your first million, the second million will be easy - focus on price action and what the market is telling you",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Distinguish between trading stocks (volatile, can swing trade) and investing stocks (slow movers like DIS that move 6-14% on big moves)",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Risk 10 cents to potentially make $1-2 on low-priced momentum stocks in bull markets",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Review every single trade from the past year - going through 2019 and 2018 trade by trade",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Only trade pump and dump type stocks in smallest account with tiny positions - these are fun trades that last a day or two",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "flag_pattern",
+      "description": "Bull flag on fuel cell stock after massive prior run, building higher lows with lots of shorts trapped",
+      "entry_criteria": "Buy breakout of tight range after pullback, stock building higher lows, hot sector, lots of short interest providing fuel",
+      "exit_criteria": "Trail stops, first target 100% from current levels, second target 200%+",
+      "keywords": [
+        "bull flag",
+        "higher lows",
+        "short squeeze",
+        "hot sector",
+        "beaten down"
+      ]
+    },
+    {
+      "setup_type": "base_breakout",
+      "description": "Multi-year base breakout on weekly/monthly charts for larger cap stocks",
+      "entry_criteria": "Stock builds higher lows for multiple years, breaks out of pattern on news catalyst with volume",
+      "exit_criteria": "Long-term hold, trail stops on rising moving averages",
+      "keywords": [
+        "multi-year base",
+        "weekly chart",
+        "investing stock",
+        "higher lows"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "flag_pattern",
+      "metric": "daily_move_percent",
+      "threshold": "prior move of 700-1000% from lows before flag forms",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "parabolic_short",
+      "metric": "daily_move_percent",
+      "threshold": "potential $300K trade with another 50 points downside on TSLA",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "TSLA",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Patience pays - held 2800 shares short overnight, covered some into weakness, potential $300K trade over next few weeks. Added on opening range lows and late-day range breaks."
+    },
+    {
+      "ticker": "MNK",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Beaten-down opioid sector play - bought at $3.47 on pullback, now up 60%. Lucky the buy order got filled at $3.47 when it dipped to $3.47 exactly."
+    },
+    {
+      "ticker": "INTAL",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "Biggest miss of earnings season - sat there for two days deciding whether to buy, stock pulled back to entry then went straight up 40%. Five-star opportunity with higher lows for over a year on weekly chart. Must act on conviction."
+    },
+    {
+      "ticker": "FCEL",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "225K shares, risking 10 cents to make $1-2 dollars. Compared to historical precedents of IGC (2800%) and PLUG (1500%) - why can't fuel cell double from here?"
+    }
+  ],
+  "market_regime_notes": "Almost impossible to lose money in this market - only seen these types of markets 3-4 times since 2011. Everything pretty much looks great. Nothing to complain about. Not many good long setups left because everything has already broken out and is extended. Long watch list is empty. May start a parabolic phase like January 2018.",
+  "key_quotes": [
+    "This is a market you don't even have to work that hard - all you have to do is not screw things up, that's pretty much it",
+    "You'll get to your first million, you'll get there, trust me. After you get your first million the second million will be easy - trust me on that one, as long as you don't screw it up",
+    "I've only seen these types of markets maybe three or four times since I started trading in 2011",
+    "I thought about buying it - nah I didn't. Oh my god it's straight up. It looked really good on a weekly chart - higher lows for over a year and big range break. A five-star opportunity and I didn't buy it"
+  ],
+  "video_date": "2020-01-16",
+  "video_title": "$TSLA trades like a smallcap pump. UNLIMITED liquidity to trade around in it",
+  "recap_num": 50
+}

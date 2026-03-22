@@ -1,0 +1,409 @@
+{
+  "video_id": 180,
+  "youtube_url": "https://www.youtube.com/watch?v=xtr4BbYRfaY",
+  "topics": [
+    "bounce setups forming",
+    "high tight flag watchlist",
+    "base building period",
+    "ADR filtering",
+    "relative strength during correction",
+    "potential long setups",
+    "ETFs vs individual stocks",
+    "nightbot commands",
+    "brandy love mascot"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "TSLA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Re-added 5500 shares on VWAP rejection, showing relative weakness while QQQ tries to bounce. Red to green on monthly chart. Stop is highs of day."
+    },
+    {
+      "ticker": "TQQQ",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Sized down, small position remaining to let bounce play out"
+    },
+    {
+      "ticker": "DOKU",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Getting tighter and tighter, building higher lows, holding 50-day. Trigger is 218 breakout. Few more days of sideways would be five-star setup."
+    },
+    {
+      "ticker": "APPS",
+      "direction": "watching",
+      "setup_type": "high_tight_flag",
+      "outcome": "unknown",
+      "notes": "High tight flag, holding around 20-day, building range. Strongest stocks in market with PEN. Needs 2-3-4 more days sideways."
+    },
+    {
+      "ticker": "PEN",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Surfing 20-day, amazing relative strength, on its own planet"
+    },
+    {
+      "ticker": "SQ",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Bouncing off 50-day, building higher lows"
+    },
+    {
+      "ticker": "LVGO",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Bounced off 50-day, building higher lows"
+    },
+    {
+      "ticker": "PINS",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Flagging nicely, surfing 20-day, potential setup"
+    },
+    {
+      "ticker": "BIGC",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Found support on 20-day, building higher lows. Earnings today."
+    },
+    {
+      "ticker": "DKNG",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Trying to set up, showing strength"
+    },
+    {
+      "ticker": "SILO",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Starting to set up for next move, acting well"
+    },
+    {
+      "ticker": "JD",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Champion, green on the day during selloff"
+    },
+    {
+      "ticker": "LAC",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Unchanged on the day, position trade"
+    },
+    {
+      "ticker": "NUGT",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Going lower, may need to sell half"
+    },
+    {
+      "ticker": "SHDY",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Close weak, may sell half"
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "On long watchlist, bounced off 50-day, flagging tight range"
+    },
+    {
+      "ticker": "FVRR",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Looks really good, bouncing off 50-day building higher lows"
+    },
+    {
+      "ticker": "VIVA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Looks interesting"
+    },
+    {
+      "ticker": "SLV",
+      "direction": "watching",
+      "setup_type": "high_tight_flag",
+      "outcome": "unknown",
+      "notes": "High tight flagging"
+    },
+    {
+      "ticker": "GLD",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Flagging, could get big moves"
+    },
+    {
+      "ticker": "EXK",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Silver stock, better to do ETFs like SILJ instead"
+    },
+    {
+      "ticker": "GRP",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "4.5 star setup, doubled then flagging with relative strength"
+    },
+    {
+      "ticker": "TME",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Has a range, trying to break out, low ADR"
+    },
+    {
+      "ticker": "CELH",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Breaking out of range, bounce off 50-day, good looking setup"
+    },
+    {
+      "ticker": "WVEE",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Decent setup, could work if breaks out tomorrow"
+    },
+    {
+      "ticker": "NOX",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Short watch if keeps going, not liquid enough"
+    },
+    {
+      "ticker": "CS",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Reported earnings, found support on 50-day. Previously long from last earnings."
+    },
+    {
+      "ticker": "TUP",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Up 66%, ongoing joke as market leader"
+    },
+    {
+      "ticker": "AMD",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "ADR 3.8% - too slow, shouldn't be in scans for newer traders"
+    },
+    {
+      "ticker": "BMCH",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "ADR 3.7%, too slow"
+    },
+    {
+      "ticker": "DAL",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Airlines look interesting, long ranges on weekly with higher lows"
+    },
+    {
+      "ticker": "SAVE",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Coming up for air, good on weekly"
+    },
+    {
+      "ticker": "UAVS",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Flagging, surfing 50-day but needs news catalyst, retail stock"
+    },
+    {
+      "ticker": "NKLA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Only revenue was solar panels installed on Trevor's ranch. Fraud story."
+    },
+    {
+      "ticker": "DPST",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Random south american bank, too random to short"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "There's no reason to act like a genius or pretend you know things because you don't. Opinions are worthless, only setups matter.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Do the same thing over and over again - same setups, same process. The only thing that should change is your size as your account grows.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You only need one setup to make tens of millions: breakouts and variations of them.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't short anything unless you've made a few million first.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For sectors like silver and gold, better to trade ETFs (SILJ, NUGT, JNUG) than individual mining stocks for better liquidity.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Always use market order stops. Never use bracket orders. Put stop loss in after entering the position.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "I wouldn't recommend anyone going full-time trading if they need income from trading. Must be able to go months or quarters without making money.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Never attempt day trading first. Start with swing trading from the beginning.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "ADR of 5%+ recommended. Stocks with ADR below 3.7-3.8% are too slow and waste of time.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Chart numbers notation: first pair is EPS growth/revenue growth last quarter YoY. Second pair is analyst estimates for next year EPS/revenue growth.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Stocks with big growth make big moves. Revenue growth is a must. EPS growth not necessarily required but revenue growth is.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "How strong stocks should act: find support on 10, 20, and sometimes 50-day. If a stock undercuts these levels and closes above, that shows strength.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When stocks are short-covering and buying at all levels, attributing moves to 'short covering' is irrelevant. Just follow price action.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The best trades are the ones where you get your entry and just sit back and relax. You shouldn't have to work too hard. The big money is in sitting tight.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Jesse Livermore started as a scalper/day trader, became a swing trader, then a position trader as his account grew. Follow the same path.",
+      "category": "psychology",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "high_tight_flag",
+      "description": "Leading momentum stock that has doubled or more, pulls back only to 20-day (too strong to reach 50-day), builds tight range with higher lows over several days. Let the 50-day catch up.",
+      "entry_criteria": "Breakout of the tight range after 2-4 days of sideways, with 50-day starting to catch up",
+      "exit_criteria": "Close below 20-day moving average",
+      "keywords": [
+        "high tight flag",
+        "doubled",
+        "20-day support",
+        "tight range",
+        "higher lows",
+        "50-day catching up"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "general",
+      "metric": "adr_percent",
+      "threshold": "5",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "screening",
+      "metric": "adr_percent",
+      "threshold": "3.7",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "TSLA",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "still_holding",
+      "lesson": "Re-shorted on VWAP failure while QQQ trying to bounce. Relative weakness is the key signal. Multiple textbook range breaks to the downside on 60min chart."
+    },
+    {
+      "ticker": "APPS",
+      "setup_type": "high_tight_flag",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "Leading momentum stock that couldn't even pull back to 50-day during market correction. Building range at 20-day. If can go sideways 2-4 more days, five-star setup. This is what relative strength looks like."
+    },
+    {
+      "ticker": "SHDY",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "Bought on earnings breakout at opening range highs. Strong stock finds support on 10/20-day. Undercut 20-day during selloff but closed above lows - that's how strong stocks act."
+    }
+  ],
+  "market_regime_notes": "Market bounced off 50-day on Nasdaq 3 times this week. Hoping for a break lower to create better long-term setups. Not trusting the bounce. Many potential setups forming (APPS, PINS, DOKU, SQ, LVGO, FVRR) but need a few more days of sideways. Range-bound period. If closes strong might size down shorts, if closes weak keep short exposure. Multiple sectors showing signs of base building. Airlines and some growth stocks showing relative strength. Base building period expected to last at least a few more days to weeks.",
+  "key_quotes": [
+    "Opinions are worthless. Only setups matter.",
+    "You only need one setup to make tens of millions: breakouts and variations of them.",
+    "Do the same thing over and over again. Same setups, same process. The only thing that should change is your size as your account grows.",
+    "The best trades are the ones that you get your entry and it's just sit back and relax. That's the key to trading.",
+    "The big money is in sitting tight - Jesse Livermore said that. Brandy Love's great grandfather.",
+    "You really don't need to be that smart to get rich. But don't tell anyone.",
+    "Don't short anything unless you've made a few million.",
+    "I think it's better to start at swing trading from the beginning. Day trading is totally unnecessary.",
+    "Charts notation: 71/39 means EPS growth 71% and revenue growth 39% year-over-year."
+  ],
+  "video_date": "2020-09-11",
+  "video_title": "Are we going to hold the 50-day",
+  "recap_num": 190
+}

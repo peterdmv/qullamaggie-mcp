@@ -1,0 +1,180 @@
+{
+  "video_id": 421,
+  "video_date": "2021-11-09",
+  "video_title": "Eventually you need to be able to stand on your own 2 legs",
+  "recap_num": 404,
+  "source": "fewmoredays.io",
+  "youtube_url": null,
+  "topics": [
+    "earnings_plays",
+    "episodic_pivots",
+    "sentiment_indicators",
+    "market_cycle",
+    "momentum_stocks",
+    "technical_analysis",
+    "position_management",
+    "sector_rotation"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "TTD",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "win",
+      "notes": "Beat earnings and revenue guidance, breaking year-long range, building higher lows for a year; volume 2x avg in first 15-20 mins; textbook EP with technicals and fundamentals converging"
+    },
+    {
+      "ticker": "LCID",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Stopped out on gap below EMAs, then rebought 3 sessions prior, added more on breakout of 37.90s area; targeting 50; described as leading sector"
+    },
+    {
+      "ticker": "ROKU",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Super weak into earnings, every pop was sold, then earnings sent it lower; cited as example of weakness"
+    },
+    {
+      "ticker": "PTON",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Cited as weak stock acting poorly"
+    },
+    {
+      "ticker": "ZM",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Acts like sh*t, probably going lower"
+    },
+    {
+      "ticker": "BLNK",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "Sector EP; looks good on weekly and monthly, reclaiming 200-day MA; follow-through uncertain"
+    },
+    {
+      "ticker": "PLTR",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Big former runner with flag on weekly and monthly; reporting earnings next day; if it EPs on earnings could be insane"
+    },
+    {
+      "ticker": "ANY",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Big flag setup; sh*t stocks back in play so could break out"
+    },
+    {
+      "ticker": "LC",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "Was strong into earnings and kept going on next earnings; cited as example of strength"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Strong EPs need to gap up over resistance levels or moving averages; if a stock can't gap up over MAs and is in a sideways or downtrend, that is a sign of weakness not strength",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The best EP setups are stocks already in an existing uptrend with higher highs for many months that then break out of a big range on an earnings play",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When stocks gap up, look for ones that were strong and held up well or went up into earnings; avoid stocks that were weak into earnings",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Volume should be on the table before the breakout of opening range highs; 2x average volume in the first 15-20 minutes is confirmation",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Trail stops on extended winners; it is better to sell a partial a little too late than too early; better to sell 10% too late than 100% too early",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Do not randomly sell everything into strength on a big winner; sell partial positions into strength gradually",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Sentiment indicators and overbought/oversold indicators are useless during the best momentum periods when most money is made as a swing/position trader",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Pure momentum is enough reason to be in a stock, but to reach the 100M level you need some fundamental driver — a sector, a theme, or earnings — to understand where money is flowing",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Late in a momentum cycle every stock starts to move — first leaders, then secondary, then tertiary and crappier stocks; recognize this pattern",
+      "category": "market_regime",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "episodic_pivot",
+      "description": "Stock in an existing uptrend with higher lows for many months that breaks out of a big range on earnings with enormous volume; technicals and fundamentals converge",
+      "entry_criteria": "Buy opening range highs after gap-up earnings when volume 2x+ average is present before breakout; stock should gap over key MAs and resistance",
+      "exit_criteria": "Trail stop; sell partials into strength; avoid selling too early in strong momentum",
+      "keywords": ["ep", "earnings", "gap_up", "orhs", "volume", "higher_lows", "range_breakout"]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "volume_ratio",
+      "threshold": "2x average daily volume in first 15-20 minutes",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "TTD",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Textbook EP: stock in uptrend with HLs for a year, beat earnings and revenue, broke year-long range on 2x volume in first 15-20 mins; volume was on the table before the breakout confirming the move"
+    },
+    {
+      "ticker": "LCID",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Got stopped out on gap below EMAs then correctly re-entered 3 sessions later and added on breakout of the 37.90s range; trailing rather than selling all at once"
+    },
+    {
+      "ticker": "ROKU",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Super weak into earnings, every pop was sold — weak pre-earnings price action predicted poor post-earnings outcome"
+    }
+  ],
+  "market_regime_notes": "Late 2021 strong bull/momentum environment; every sh*t stock starting to move indicating late-cycle momentum; sentiment indicators showing excessive bullishness but useless in this environment; EV sector leading the market with insane volume and buying pressure",
+  "key_quotes": [
+    "These are the type of EPs you're looking for, many times stocks that are in an existing uptrend, and preferably have HLs for many months, then they break out of big ranges on an EP, those are my favourite ones where the technicals and fundamentals converge.",
+    "When you have these EPs you want them to gap up over these MAs generally, strong EPs need to gap up over resistance levels, or like these MAs preferably, sometimes they can still work but if they can't gap up over MAs and they're in a sideways or downtrend it's a sign of weakness not strength.",
+    "Don't get too excited, remember to trail, don't just randomly sell everything into strength, it's better to sell a partial a little bit too late than too early, it's better to sell 10% too late than 100% too early.",
+    "The problem with sentiment indicators is, during the best periods, the free money periods, the times where most of the money is made as a swing/position trader, sentiment indicators and overbought/oversold indicators are gonna show excessively bullish sentiment — so they're completely useless when there is the most amount of money to be made.",
+    "Every sh*t stock is starting to move now, that's how these momo cycles work, first you have the leaders going, then you have the secondary movers, then you have the tertiary, the longer the run goes on, the more and crappier stocks are moving.",
+    "You need to be able to read where the money is going, that's the number one job of a trader."
+  ]
+}

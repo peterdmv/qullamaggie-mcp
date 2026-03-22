@@ -1,0 +1,357 @@
+{
+  "video_id": 130,
+  "youtube_url": "https://www.youtube.com/watch?v=TfS-YmicyQ0",
+  "topics": [
+    "setup education",
+    "good vs bad entries",
+    "ADR percentage",
+    "institutional vs retail stocks",
+    "scanning methodology",
+    "biotech ETF trading",
+    "specific entry examples",
+    "buy close to moving averages",
+    "security selection",
+    "chasing vs proper entries"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "OKTA",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Bought 7K shares mid-late day when broke out of highs of the day"
+    },
+    {
+      "ticker": "OPTT",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Up 20-30% in one day, massive move"
+    },
+    {
+      "ticker": "FMCI",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Nice move yesterday, raising stop"
+    },
+    {
+      "ticker": "SHOP",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Gapping higher, keeps hitting new highs every day"
+    },
+    {
+      "ticker": "NET",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Big move yesterday"
+    },
+    {
+      "ticker": "NKLA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Both long and short watch, need it to break range for entry"
+    },
+    {
+      "ticker": "DKNG",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Few more days sideways would be 5-star long setup, upsized offering is bullish sign"
+    },
+    {
+      "ticker": "CES",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Breakout yesterday, today is chaser candle - don't buy today"
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Looks great on 60-min, building higher lows, setup intact"
+    },
+    {
+      "ticker": "INO",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Breaking higher, vaccine play"
+    },
+    {
+      "ticker": "APT",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Bought, COVID related, annoying stock like IMPX"
+    },
+    {
+      "ticker": "LAKE",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Bought late day, COVID related, lagging"
+    },
+    {
+      "ticker": "ROKU",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Looks like crap, been a laggard"
+    },
+    {
+      "ticker": "LABU",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "XBI looks great, if breaks out LABU could go to 60-70"
+    },
+    {
+      "ticker": "AMD",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Still setting up, building higher lows, laggard for 2 months"
+    },
+    {
+      "ticker": "SPOT",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Had secondary entry yesterday but too extended from base now - don't chase"
+    },
+    {
+      "ticker": "MSFT",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Not a trading stock, way too slow, ADR 2.4%"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "ADR 4.2%, may not get big volume breakout, just inches higher"
+    },
+    {
+      "ticker": "SC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Moving stop higher, potential epic short opportunity if goes to 130-150 in straight line"
+    },
+    {
+      "ticker": "IDEX",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Still holding, raised stop, putting sell orders"
+    },
+    {
+      "ticker": "CODX",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Vaccine play, maybe"
+    },
+    {
+      "ticker": "BILL",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Shakeout entry was 5-6 dollars lower - must buy at exactly right time and price"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "ADR (Average Daily Range) is critical for security selection. Stocks like MSFT (2.4% ADR) and Apple (2.2%) are too slow for swing trading. Focus on stocks with high ADR like NKLA (20.8%), SHOP (4.9%), TSLA (4.2%)",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You gotta buy stocks at exactly the right time and right price. Buy as soon as they start breaking out, not on the second day when already up a bunch from entry point",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When you play stops, set hard stop when price is close to stop level. When stock moves in your direction, usually don't use hard stop",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When entering, usually risk 10-15% of position intraday. Maximum around 20-25-30% for high conviction. Generally 10-20% position size relative to account",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Opening range highs entry with loss of day as stop",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The best 5 buy points came on Monday - if you missed them, don't chase now. Wait for new setups.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Stick to institutional quality stocks - they are more linear and smoother to trade. Retail-driven illiquid names move more randomly.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You can only short these liquid momentum stocks both ways since they are liquid enough and move enough",
+      "category": "screening",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "flag_pattern",
+      "description": "Big move up, then pulls back to rising 10 or 20 day MA, builds tight range with higher lows, then breaks out. Must buy close to the base, not chasing days later.",
+      "entry_criteria": "Buy on breakout from tight range near rising 10/20-day MAs. Opening range highs. Stock must be close to MAs, not extended above them.",
+      "exit_criteria": "Sell into strength, trail with 10 and 20-day MAs",
+      "keywords": [
+        "tight range",
+        "higher lows",
+        "rising moving averages",
+        "close to base",
+        "don't chase"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "screening",
+      "metric": "adr_percent",
+      "threshold": "3.5",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "screening",
+      "metric": "dollar_volume",
+      "threshold": "60000000",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "intraday_scan",
+      "metric": "daily_move_percent",
+      "threshold": "7.5",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "intraday_scan",
+      "metric": "dollar_volume",
+      "threshold": "15000000",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "etf_scan",
+      "metric": "dollar_volume",
+      "threshold": "30000000",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "etf_scan",
+      "metric": "adr_percent",
+      "threshold": "6",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "weekend_scan",
+      "metric": "dollar_volume",
+      "threshold": "60000000",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "weekend_scan",
+      "metric": "adr_percent",
+      "threshold": "3.5",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "biggest_gainers_scan",
+      "metric": "daily_move_percent",
+      "threshold": "25",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "biggest_gainers_scan",
+      "metric": "dollar_volume",
+      "threshold": "60000000",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "NVAX",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Perfect high tight flag: big move, pulled back to rising 20-day, built higher lows, got super tight, then broke out. 5-star setup, up 20% in few sessions."
+    },
+    {
+      "ticker": "SHOP",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Big move, pulled back to rising 20-day, went sideways, built higher lows, got tight, broke out on news. Bought opening range highs."
+    },
+    {
+      "ticker": "TSLA",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Big move, surfed 20-day, built nice range, got really tight with higher lows, then broke out. Setup was so good he anticipated and bought before breakout."
+    },
+    {
+      "ticker": "LVGO",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Big move, surfed around the 20-day, kept building higher lows, got really tight, then broke out."
+    },
+    {
+      "ticker": "SPOT",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "Don't buy here even though it looks good - way above the flag base. Must buy close to base as possible for edge. Chasing is not good."
+    },
+    {
+      "ticker": "CES",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Breakout was yesterday. Today is chaser candle. The entry was the breakout day, not the day after."
+    }
+  ],
+  "market_regime_notes": "Insane bull market continues. Up 700K in one day just by holding portfolio. Made like 500K Monday barely trading, another 500K Tuesday. Best market environment ever for swing trading. Starting to see some froth but no signs of pullback yet. Cycle of sector rotation - growth stocks leading now, beaten-down cyclicals could lead next.",
+  "key_quotes": [
+    "Security selection is very important in this game. You want the fast moving names, the fastest moving most liquid names. Cut all the random stocks out",
+    "ADR is at 20.8% on Nicola - that's like 8 times higher than Microsoft. That's a huge difference",
+    "Stick to the institutional quality stocks because they tend to be more linear. The illiquid names tend to be more retail driven and move differently",
+    "You gotta buy stocks at exactly the right time and right price. If you want an edge, buy as soon as they start breaking out, not on the second day",
+    "The best 5 buy points came on Monday. If you didn't go heavily long on Monday, right now is not the time to compensate",
+    "I made like 700k yesterday just by holding a portfolio. That's the magic of a great market"
+  ],
+  "video_date": "2020-06-18",
+  "video_title": "The market doesn’t care how smart you are or how much information you think you have",
+  "recap_num": 139
+}

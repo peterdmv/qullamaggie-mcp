@@ -1,0 +1,246 @@
+{
+  "video_id": 47,
+  "youtube_url": "https://www.youtube.com/watch?v=O333thFuU40&t=1168s",
+  "topics": [
+    "fuel cell earnings disaster and complacency lesson",
+    "giving back $200K in 15 minutes",
+    "shorting SPCE and GSX",
+    "coronavirus vaccine plays",
+    "complacency in strong markets",
+    "position management mistakes",
+    "stalking short setups"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "FCEL",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "loss",
+      "notes": "Gave back $200K in 15 minutes on earnings - was up $250K, ended up only $50K profit. Got sloppy and complacent, didn't watch premarket action, sold too late in low $2s instead of low $3s/high $2s. Most expensive trading mistake in career top 10."
+    },
+    {
+      "ticker": "SPCE",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Short 20K shares at $19.01, risking 70-80 cents to make $3+, no support until $16, stalking for adds around $18.65. First red candle entry."
+    },
+    {
+      "ticker": "GSX",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Short 50K shares at $35.50, China name with coronavirus weakness, willing to hold 6 months, first target $30, easy to borrow"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "loss",
+      "notes": "Stopped out of starter, took $9K loss. Support at 561 area held. Still has 2000 core shares from $585."
+    },
+    {
+      "ticker": "MNK",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Keeps going higher, closing in on 90% gain, said it would be biggest percentage winner of TEVA/ENDP/MNK group - was right. Meeting resistance in high 60s/low 70s."
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "Coronavirus vaccine play, most liquid of virus stocks, fading from highs, considered buying on opening range highs but passed"
+    },
+    {
+      "ticker": "APT",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Coronavirus protective gear play, bought some, was up but pulling back, stopped out twice on virus names"
+    },
+    {
+      "ticker": "LAKE",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Coronavirus play, stopped out for small $5.5K loss, lagging badly compared to APT"
+    },
+    {
+      "ticker": "ACMR",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "watching",
+      "notes": "Good volume, almost half million already, but too thin to trade more than 5-6K shares, needs to go higher and get more volume"
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Holding up well considering FCEL disaster, MVP also holding up"
+    },
+    {
+      "ticker": "SC",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Gapping up on upgrade, long for about a month from Dec 19, thinks easily goes to high double digits on rapid growth"
+    },
+    {
+      "ticker": "NIO",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "watching",
+      "notes": "Big reversal so far"
+    },
+    {
+      "ticker": "MAPI",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Bought some IQ/MAPI - China not as extended as US, Chinese names just starting to come out of big range"
+    },
+    {
+      "ticker": "TLRY",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Still building higher lows on 60-min, next leg could go to $28-29"
+    },
+    {
+      "ticker": "CODX",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "Coronavirus play gapping up 150% premarket, another virus pump"
+    },
+    {
+      "ticker": "STR",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Breaking out, building higher lows for a year, been one of crappiest stocks in history, probably gonna pull back and stop out"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "It's easy to get complacent in a strong market - whatever, fifty or hundred K, who cares - but $200K in 15 minutes is a wake-up call",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When holding a large position into earnings, watch the premarket action constantly - sell into first few red candles when it goes red premarket",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Speed of execution matters enormously - being slow getting out cost $100K (selling in low $2s instead of low $3s/high $2s)",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When stocks gap down on overextended names, they're shock-absorbed by buyers - dangerous to short gaps down on extended stocks",
+      "category": "entry",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "China is not as extended as US market - be less cautious with China names but more cautious with US names",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On short positions, cover slowly into weakness, put in sell orders at lower levels, don't try to get it all at once",
+      "category": "exit",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "For GSX-type shorts, willing to hold for 6 months if easy to borrow - patience on longer-term short thesis",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When you've had really good couple of months ($1.5M in 2 months), be very careful and very selective",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Defense first - sell most shares on first few candles when earnings disappoint, don't wait",
+      "category": "exit",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "parabolic_short",
+      "description": "Shorting SPCE on first red 5-min candle after extended run, using declining VWAP as resistance",
+      "entry_criteria": "Short first red candle, or on decline below VWAP when stock can't reclaim it. Risk 70-80 cents.",
+      "exit_criteria": "First target is major support level ($16 for SPCE), second target is $50 area, no support between",
+      "keywords": [
+        "first red candle",
+        "no support",
+        "VWAP rejection",
+        "extended run",
+        "nine days up in a row"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "parabolic_short",
+      "metric": "daily_move_percent",
+      "threshold": "up 9 days in a row on GSX before shorting",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "parabolic_short",
+      "metric": "daily_move_percent",
+      "threshold": "SPCE risking 70-80 cents to make $3+",
+      "operator": "range",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "FCEL",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Turned $250K trade into $50K trade by getting sloppy and complacent. Should have watched premarket constantly and sold on first few red candles. Being 15 minutes late cost $200K. Top 10 most expensive mistakes in career. Market complacency is real."
+    },
+    {
+      "ticker": "SPCE",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "still_holding",
+      "lesson": "Risking 70 cents to make $3-7 - good risk/reward. No support until $16 on daily chart. Stalking for adds at $18.65 area."
+    },
+    {
+      "ticker": "TSLA",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "Took $9K loss on starter - let it go to infinity and beyond. Still has core 2000 shares from $585, looking at big picture of potential $100 fade."
+    },
+    {
+      "ticker": "APT",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "No luck with virus plays - stopped out twice. These thematic plays are hard to trade."
+    }
+  ],
+  "market_regime_notes": "Market has spoiled traders over past couple months, leading to complacency. Made $1.5M in 2 months. Starting to reach end of good times potentially. China not as extended as US market. Getting more cautious on US names. Sheet stocks turning lower. Thinking about whether market is starting parabolic move that could create VIX spike opportunities later.",
+  "key_quotes": [
+    "I gave back $200,000 in like 15 minutes - I got sloppy, that's what happened. I should have watched this stock constantly",
+    "It's easy to get complacent in a market like this - whatever fifty or hundred K, who cares - but $200K kind of hurt a little bit",
+    "Defense first, absolutely - and the funny thing is if the earnings had come out today or tomorrow I think fuel cell would have gone like mid-$3s",
+    "I'm like throwing fifties and hundred thousands of dollars around - like three four years ago $200K would be like half of my account and now it's like okay whatever, I'm gonna forget about it tomorrow",
+    "Mistakes were made, steaks for me, but that's okay I'll survive - I'm just $200,000 poorer than I was a couple hours ago"
+  ],
+  "video_date": "2020-01-22",
+  "video_title": "I gave back $200K in profits on $FCEL in 15 minutes…",
+  "recap_num": 53
+}

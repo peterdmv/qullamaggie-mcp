@@ -1,0 +1,347 @@
+{
+  "video_id": 114,
+  "youtube_url": "https://www.youtube.com/watch?v=-4SriUVLDKo",
+  "topics": [
+    "offering disruptions",
+    "extended stock reversals",
+    "position management",
+    "fraud stocks",
+    "SPAC plays",
+    "thermal cameras",
+    "Nikola vehicles review",
+    "telehealth comparison",
+    "Spotify analysis",
+    "trailing stops methodology"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "NNDM",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Main watch ruined by pre-market offering, was long 50k shares, had hit $19 pre-market, sold before close, missed $500k opportunity. Shorted below VWAP, took $11k loss."
+    },
+    {
+      "ticker": "BMTX",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Was up over $100k, took $50k loss"
+    },
+    {
+      "ticker": "VIR",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Stopped out"
+    },
+    {
+      "ticker": "CODX",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "19.50 range break is big deal, has higher lows, good chart but scared due to 5 fraud reports"
+    },
+    {
+      "ticker": "IMPX/IAMPX",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Got stopped out 3 times yesterday losing $50k, bought 104k-200k shares pre-market, thermal camera pump, building higher lows for 2 weeks"
+    },
+    {
+      "ticker": "LK",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Bought 150k shares on opening range highs, took $26k loss on routing issues, rebought, made some back, still has 2/3 revenue legit"
+    },
+    {
+      "ticker": "NVAX",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Covered small yesterday, adding a bit more"
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Short 14k shares overnight, thinks it could fade to sub-60, covering into weakness"
+    },
+    {
+      "ticker": "ACB",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Going straight down, covering more, target $11"
+    },
+    {
+      "ticker": "VTIQ",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Sold some into strength"
+    },
+    {
+      "ticker": "PDD",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Big reversal yesterday, gave back $100k"
+    },
+    {
+      "ticker": "FMCI",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Down to 6k shares, pump attempt failure"
+    },
+    {
+      "ticker": "MARK",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Going sideways, building higher lows on 60-min, hopes for $16+ (sarcastic), has earnings Thursday"
+    },
+    {
+      "ticker": "BCRX",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Bought 75k shares, building high tight flag, vaccine data readout late June/early July"
+    },
+    {
+      "ticker": "LKE",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Bought opening range highs, took $26k loss on routing issues, rebought"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "5-star bull flag, relentless higher lows, volume dying off, range tightening, could go to $1000"
+    },
+    {
+      "ticker": "SPOT",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "Joe Rogan deal is game changer for podcast business, rebranding from music to audio"
+    },
+    {
+      "ticker": "TDOC",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "41% revenue growth at 60% gross margin vs 1M Health 25% growth at 35% margin - huge difference"
+    },
+    {
+      "ticker": "ETSY",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Sold some into strength, still has 90% of position, new highs"
+    },
+    {
+      "ticker": "NCLH",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Cruise lines super strong, stopped out of 80k share short"
+    },
+    {
+      "ticker": "ZM",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Setting up really well, building higher lows, could squeeze to 220-250"
+    },
+    {
+      "ticker": "CMPH",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Potential short, could pull back to low $60s"
+    },
+    {
+      "ticker": "PHUN",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "7-8 upside halts, 100% above offering price, sports gamblers buying these"
+    },
+    {
+      "ticker": "PCRX",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Setting up nice, wishes had bought at $4-15"
+    },
+    {
+      "ticker": "DPZ",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Used as example - up 9000% from 2008 lows due to superior revenue growth and margins vs PZZA"
+    },
+    {
+      "ticker": "PZZA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Only up 1200% vs DPZ's 9000% - lower growth and margins"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Extended stocks up 3-4 days in a row and then a reverse - this is the most profitable setup in the stock market. Memorize this whether you're a swing trader or day trader.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Revenue growth combined with gross margin determines long-term stock performance (DPZ vs PZZA example: DPZ up 9000% vs PZZA 1200% because DPZ had 2x revenue growth and higher margins)",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Trail stops on high-flyers: start with lows of earnings day, then trail with 20-day moving average. If closes below 20-day, get out.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For companies on halts with extreme momentum, always have stops on - you never know when it reverses",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Compare companies in same sector on revenue growth and gross margins to find the quality leader (TDOC 41% growth/60% margin vs 1M Health 25% growth/35% margin)",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Offerings in pre-market destroy setups - management should wait for after hours but they don't care about traders",
+      "category": "risk_management",
+      "confidence": "implicit"
+    },
+    {
+      "ticker": "TSLA",
+      "rule_text": "5-star bull flag characteristics: relentless higher lows, volume dying off, range dying off - when it breaks out it goes",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When routing/order issues cause unexpected losses, still re-enter if the setup is valid",
+      "category": "risk_management",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "flag_pattern",
+      "description": "5-star bull flag - Tesla example",
+      "entry_criteria": "Relentless higher lows, volume dying off, range contracting/dying off, breakout above range",
+      "exit_criteria": "Trail with moving averages",
+      "keywords": [
+        "5 star",
+        "bull flag",
+        "higher lows",
+        "volume dying",
+        "range contracting",
+        "relentless"
+      ]
+    },
+    {
+      "setup_type": "other",
+      "description": "Extended stock reversal - most profitable setup",
+      "entry_criteria": "Stock up 3-4 days in a row, then reverses. Play the reversal direction.",
+      "exit_criteria": "Quick trade based on momentum reversal",
+      "keywords": [
+        "extended",
+        "3-4 days",
+        "reversal",
+        "most profitable"
+      ]
+    },
+    {
+      "setup_type": "flag_pattern",
+      "description": "High tight flag on biotech with catalyst ahead",
+      "entry_criteria": "Building tight flag with higher lows, upcoming data readout or catalyst, break above range",
+      "exit_criteria": "Stop below flag support",
+      "keywords": [
+        "high tight flag",
+        "catalyst",
+        "data readout",
+        "biotech"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "screening",
+      "metric": "other",
+      "threshold": "Revenue growth 41% with 60% gross margin (TDOC) vs 25% growth with 35% margin (ONEM) - higher quality",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "screening",
+      "metric": "other",
+      "threshold": "Stock up 3-4 days in a row triggers reversal setup",
+      "operator": "range",
+      "direction": "maximum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "NNDM",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Was long 50k shares of main watch, sold before close because other names were dying, offering came pre-market destroying $500k opportunity. Then shorted it, also lost $11k. Management timing of offerings can destroy great setups."
+    },
+    {
+      "ticker": "LK",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Took $26k loss due to routing/order entry issues on opening range highs, then rebought 150k shares. Even fraudulent company still had $100M+ legit revenue. Routing problems can turn winning trades into losers."
+    },
+    {
+      "ticker": "IMPX",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "Got stopped out 3 times in one day for $50k loss, kept coming back because setup was valid with higher lows. Persistence on valid setups, but multiple stop-outs on same stock in one day is rare."
+    },
+    {
+      "ticker": "TSLA",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "5-star bull flag: risking $10 to make $200-400. One of the best setups currently. Relentless higher lows, volume/range dying off."
+    },
+    {
+      "ticker": "DPZ",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Teaching example: DPZ up 9000% from 2008 lows vs PZZA up 1200% because DPZ had 2x revenue growth and higher gross margins. Revenue growth + margins = long-term performance."
+    }
+  ],
+  "market_regime_notes": "Mixed market - software/cloud names incredibly strong and keep going higher. Airlines and cruise lines still weak with bear flags. Speculation in pump stocks continuing but more volatile. Sports gamblers (Davey Day Trader crowd) opening brokerage accounts and buying pump stocks. New highs in many growth names. Multiple themes active: COVID vaccine, thermal cameras, EVs, SPACs. Market feels like something crazy could happen - enormous strength with new retail participation. Extended stock reversals providing profitable setups on both sides.",
+  "key_quotes": [
+    "Extended stocks up 3-4 days in a row and then a reverse - this is the most profitable setup in the stock market. Memorize this. Doesn't matter if you're a swing trader or day trader.",
+    "Trading is super easy. It's not frustrating. Anyone can do it. You don't need any kind of mental fortitude. You need no emotional stability.",
+    "I think we're gonna see something crazy in the markets. Like something that dwarfs Tesla's move earlier this year.",
+    "Tesla is a 5-star bull flag. Relentless higher lows, volume dying off, range dying off. This thing breaks out, it's gonna go to a thousand bucks.",
+    "Domino's from 2008 lows up almost 9000%, Papa John's only up 1200%. Why? Because Domino's had about twice the revenue growth and higher gross margins."
+  ],
+  "video_date": "2020-05-20",
+  "video_title": "If Twitter says $MARK is worth $16 and I buy at $1.65… is that value investing",
+  "recap_num": 121
+}

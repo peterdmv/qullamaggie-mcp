@@ -1,0 +1,133 @@
+{
+  "video_id": 371,
+  "video_date": "2020-01-21",
+  "video_title": "Flu stocks waking up",
+  "recap_num": 52,
+  "source": "fewmoredays.io",
+  "youtube_url": null,
+  "topics": ["flu_stocks", "biotech", "small_cap_momentum", "cannabis_stocks", "parabolic_moves"],
+  "tickers_discussed": [
+    {
+      "ticker": "NVAX",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "watching",
+      "notes": "Flu-related biotech; had huge moves in Oct 2014, up 200-300% in a few weeks during a market correction; watching for volume"
+    },
+    {
+      "ticker": "APT",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "watching",
+      "notes": "Flu-related stock; had huge moves in Oct 2014; watching for volume"
+    },
+    {
+      "ticker": "LAKE",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "watching",
+      "notes": "Flu-related stock; had huge moves in Oct 2014, up 200-300% in a few weeks; watching for volume"
+    },
+    {
+      "ticker": "JAGX",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Beaten-down name building higher lows for over a month; had range break on volume on Friday"
+    },
+    {
+      "ticker": "TLRY",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "watching",
+      "notes": "MJ names very strong; TLRY is the leading one; missed the move"
+    },
+    {
+      "ticker": "INO",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "stopped_out",
+      "notes": "Bought orhs; 10c risk, potentially $1+ upside; stopped out"
+    },
+    {
+      "ticker": "TROV",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "Bought small; released data Saturday; multiple time former runner; risking less than 10c for potential move to $2s"
+    },
+    {
+      "ticker": "FCEL",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "watching",
+      "notes": "Buyable setup orhs 2.63; cautious due to upcoming earnings on a speculative name; targets $4 on next leg higher; put sell orders out"
+    },
+    {
+      "ticker": "GSX",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "China education stock; looked like reversing; missed the trade; watching for pops back to $33 to enter"
+    },
+    {
+      "ticker": "VISL",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Low-priced speculative stock; was at $8 in Jul 2019, now at 35c; taking a speculative shot for possible move to 50c or $1"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "For thematic/catalyst stocks (flu, biotech), monitor for volume before entering; historical precedent of 200-300% moves in a few weeks when volume arrives",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Buy orhs (opening range high breakout) with defined risk (e.g., 10c) relative to expected upside ($1+)",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Be cautious buying speculative (pos) stocks into earnings; they can gap down 30-40% on earnings",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For beaten-down names, look for higher lows building over at least a month before a range break on volume as an entry signal",
+      "category": "entry",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Take small speculative shots on low-priced former runners with defined risk below 10c; some won't work but a few will",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [],
+  "quantitative_criteria": [
+    {
+      "setup_type": "general",
+      "metric": "risk_per_trade",
+      "threshold": "10c",
+      "operator": "max",
+      "direction": "maximum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "INO",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Bought orhs with 10c risk vs $1+ upside; stopped out — not every orhs entry works"
+    }
+  ],
+  "market_regime_notes": "MJ/cannabis names very strong; flu-related biotech names waking up on China flu news; reference to Oct 2014 market correction when flu stocks went parabolic 200-300%",
+  "key_quotes": [
+    "If they get volume I'll be there.",
+    "Have to take these shots, some of them work out well, many of them don't but some of them do.",
+    "I wouldn't be surprised if it gapped down 40/30% on earnings."
+  ]
+}

@@ -1,0 +1,303 @@
+{
+  "video_id": 264,
+  "youtube_url": "https://www.youtube.com/watch?v=RvjgDl3lb2U",
+  "topics": [
+    "live trading session",
+    "nvidia flag breakout",
+    "CCIV high tight flag analysis",
+    "overstock crypto angle",
+    "palantir setup",
+    "TNA triple ETF short fail",
+    "airbnb undercut 20-day bounce",
+    "gap down digestion",
+    "bitcoin 50-day bounce"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "NVDA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Broke out of a long flag or at least tried to yesterday"
+    },
+    {
+      "ticker": "AIRBNB",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Stopped out a few days ago for a few dollars; reversed and went up 17 — one hell of a bounce after undercutting the 20-day (trampoline)"
+    },
+    {
+      "ticker": "GME",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Building higher lows, looks like wants to go to 60; incredible short squeeze dynamics"
+    },
+    {
+      "ticker": "TNA",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Did not hold overnight; covered late day; then took out lows of day the next morning — got faked in to a bad short"
+    },
+    {
+      "ticker": "CCIV",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Reminds him of EXPRT a few months ago; tight high tight flag on 60-minute; short on daily but high momentum names can have very short flags"
+    },
+    {
+      "ticker": "FUBO",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Potential short today — up 3 days in a row, cap down unfortunate"
+    },
+    {
+      "ticker": "MSTR",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Incredibly strong — barely got below 10-day while bitcoin dipped to 50-day; much stronger than bitcoin itself"
+    },
+    {
+      "ticker": "SI",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Incredible volume; bitcoin play — cloud protection company; possibly going to 200; earnings coming"
+    },
+    {
+      "ticker": "MARA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Covering before weekend — will not hold short over weekend; if closes strong will cover"
+    },
+    {
+      "ticker": "RIOT",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Same as MARA — covering if closes strong, not holding short over weekend"
+    },
+    {
+      "ticker": "CHEW_ME",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Nicely bounced off 20-day yesterday; touched it, reclaimed, now breaking higher; very clean price action"
+    },
+    {
+      "ticker": "PALANTIR",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "A little bit intriguing — basing for a couple of months; would love to see it go sideways more before buying"
+    },
+    {
+      "ticker": "NIKOLA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Good looking setup — zoom in looks decent; high momentum stock up 50% from lows; but better stocks out there"
+    },
+    {
+      "ticker": "OVERSTOCK",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "One of few crypto names that hasn't gone yet; bounced off 200-day, building higher lows, range break very intriguing; has T0 crypto exchange"
+    },
+    {
+      "ticker": "BLDP",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Flagging nicely with FCEL; building power"
+    },
+    {
+      "ticker": "FCEL",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Flagging nicely with BLDP"
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Right on 10-day; set alert in case it loses 10-day today; crypto names coming back"
+    },
+    {
+      "ticker": "PLTR",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "50-day bounce; a little bit interesting; still want more sideways"
+    },
+    {
+      "ticker": "ITV",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Had a breakout two days ago; sales/software related names setting up"
+    },
+    {
+      "ticker": "DOG",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Wow it looks good, pretty decent"
+    },
+    {
+      "ticker": "YOU",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Made a big move after IPO, more than doubled tripled, pulled back to 50-day, building higher lows, bouncing off 50-day, two tight days, now breaking out of range — very clean setup"
+    },
+    {
+      "ticker": "LEMONADE",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Maybe in a few days"
+    },
+    {
+      "ticker": "MACY",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Right on 20-day — using 20-day as trailing stop on dept store/oil names"
+    },
+    {
+      "ticker": "XOP",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Using 20-day as trailing stop on oil ETFs"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Never hold a short position over the weekend when you have a profit in it — cover if it closes strong on Friday, do not hold crypto or parabolic shorts over weekend.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Moving averages work like trampolines — AIRBNB undercut the 20-day and bounced 17 points up. These moving average bounces tend to work very well.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "High momentum names can have very short flags on the daily that still qualify as setups — CCIV high tight flag on 60-minute but short on daily is still valid.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Always check earnings dates before entering — need to know if SI has earnings coming before taking a position.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Use 20-day as trailing stop for oil ETFs and department stores — different stop level than growth stocks (which use 10-day).",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If a stock with crypto exposure is much stronger than bitcoin itself (like MSTR barely dipping when bitcoin dipped to 50-day), that is a sign of extreme relative strength.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For IPO stocks: look for big initial move, pullback to 50-day, building higher lows, tight consolidation, then breakout — this is a clean setup (YOU example).",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Do not use triple leveraged ETFs for overnight shorts — too much noise, risk of gap fills.",
+      "category": "risk_management",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Revenue growth matters much more than EPS in this market regime — modeling companies on 2035 revenue and 2050 cash flows.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Stick to your stops — this is the fundamental rule regardless of what the stock does afterward.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "flag_pattern",
+      "description": "YOU (IPO) perfect setup: made big move after IPO (tripled), pulled back to 50-day, started building higher lows, bounced off 50-day, had 2 tight days, then broke out of the range. Very clean, orderly setup.",
+      "entry_criteria": "Break above tight range after building higher lows and bouncing off 50-day",
+      "exit_criteria": "Close below the range breakout level or below 50-day",
+      "keywords": [
+        "IPO",
+        "50-day bounce",
+        "higher lows",
+        "tight consolidation",
+        "range breakout",
+        "clean",
+        "orderly"
+      ]
+    },
+    {
+      "setup_type": "flag_pattern",
+      "description": "CCIV reminds him of EXPRT — tight high tight flag on 60-minute, short on daily but high momentum name. These high momentum names can have really short flags that still work.",
+      "entry_criteria": "60-minute high tight flag in a high momentum name, break of flag level",
+      "exit_criteria": "Fails the flag, takes out flag lows",
+      "keywords": [
+        "high tight flag",
+        "60-minute",
+        "CCIV",
+        "momentum",
+        "short daily flag"
+      ]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "AIRBNB",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Stopped out for a few dollars then it reversed and went up 17 — one hell of a bounce off the 20-day. Moving averages work like trampolines. Sometimes you get stopped out at exactly the right support level and the stock bounces hard."
+    },
+    {
+      "ticker": "TNA",
+      "setup_type": "other",
+      "direction": "short",
+      "outcome": "stopped_out",
+      "lesson": "Did not hold overnight (covered late day) then it took out lows of day next morning. Got faked in on a triple ETF short. Lesson: triple leveraged ETFs are noisy and can fake you out — be careful with them as short instruments."
+    },
+    {
+      "ticker": "YOU",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Perfect IPO setup: tripled after IPO, pulled back to 50-day, built higher lows, bounced off 50-day, had 2 tight days, broke out. Very clean and orderly — this is the textbook IPO follow-on setup."
+    }
+  ],
+  "market_regime_notes": "Gap down morning but well digested — most things bouncing off major moving averages. Bitcoin bouncing off 50-day (sign of strength that it didn't touch 50-day during dip). MSTR incredibly strong relative to bitcoin. Gap down days test your rules and discipline. Revenue growth over EPS is the current paradigm (2035 revenue modeling). Small caps (TNA/Russell) showing some weakness. GME short squeeze continuing. Crypto names recovering. Market still in bull mode but with more volatility and caution.",
+  "key_quotes": [
+    "Airbnb was stopped out and then reversed and went up 17 — that's one hell of a bounce. Moving averages work like trampolines.",
+    "I will cover MARA and RIOT — there is no way I am holding them short over the weekend.",
+    "MSTR is incredibly strong — barely got below the 10-day while bitcoin dipped to the 50-day. That's extreme relative strength.",
+    "Revenue growth matters much more than EPS in this market — eps is irrelevant, it's a new paradigm.",
+    "YOU — look at how clean and orderly it is. Made a big move after IPO, pulled back to 50-day, building higher lows, bouncing off 50-day, two tight days, breaking out.",
+    "Stick to your stops — that's the fundamental rule."
+  ],
+  "video_date": "2021-01-22",
+  "video_title": "Setups starting to emerge again",
+  "recap_num": 272
+}

@@ -1,0 +1,357 @@
+{
+  "video_id": 307,
+  "youtube_url": "https://www.youtube.com/watch?v=8hudPhNk480",
+  "topics": [
+    "live trading stream",
+    "semiconductor sector deep dive",
+    "china names bounce",
+    "mean reversion setups",
+    "VIAC media names crash",
+    "market recovery signs",
+    "chip shortage thesis",
+    "crypto setup development",
+    "changing your mind quickly"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "AMAT",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Re-bought to full size after previous stop; incredible relative strength; chip shortage thesis; target double in next few months"
+    },
+    {
+      "ticker": "LRCX",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Full size alongside AMAT; taking out highs for the day"
+    },
+    {
+      "ticker": "KLAC",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Another semiconductor equipment name; wished he had bought it; very strong"
+    },
+    {
+      "ticker": "BAIDU",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Bought potential mean reversion; had big reverse from $300+ to lower; went from up 700k to down 300k on this"
+    },
+    {
+      "ticker": "TME",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "China streaming/music; big reversal; potential mean reversion long"
+    },
+    {
+      "ticker": "VIPS",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "China name; big reversal potential"
+    },
+    {
+      "ticker": "JD",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "China mega cap; undercut then reclaimed major MA; looks decent"
+    },
+    {
+      "ticker": "BILLY",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "China name, undercut then reclaimed 100-day; building higher lows"
+    },
+    {
+      "ticker": "SC",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "China name, undercut then reclaimed 150-day"
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Bouncing off 150-day; potential mean reversion"
+    },
+    {
+      "ticker": "MARA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Crypto miner; big bounce yesterday; no clean setup yet"
+    },
+    {
+      "ticker": "RIOT",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Crypto miner; needs more time"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Bitcoin trust, building higher lows bouncing off 50-day every time"
+    },
+    {
+      "ticker": "BITCOIN",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Bounced off 50-day twice; building higher lows"
+    },
+    {
+      "ticker": "VIAC",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Media name; massive sell-off (VIACOM/DISC — Archegos related); potential mean reversion long on Monday"
+    },
+    {
+      "ticker": "W",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Very strong; bought back"
+    },
+    {
+      "ticker": "FNKO",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "NFT-related (Funko Pop toys); small starter"
+    },
+    {
+      "ticker": "YVR",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "NFT micro cap; bought because held up well during market weakness"
+    },
+    {
+      "ticker": "HOFV",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "still_holding",
+      "notes": "NFT play; flagging on 60-min, building higher lows; will double position if sets up"
+    },
+    {
+      "ticker": "AESC",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Esports/NFT; small position"
+    },
+    {
+      "ticker": "GMBL",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Stopped out; incredible flag; will rebuy if sets up"
+    },
+    {
+      "ticker": "UPST",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "still_holding",
+      "notes": "Bouncing off 10-day; beautiful sign of strength"
+    },
+    {
+      "ticker": "CAR",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Very clean undercut and reclaim of 20-day; breaking out of range; linear trend — beautiful setup but too thin"
+    },
+    {
+      "ticker": "MELEE",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Gaming stock; undercut 200-day then reclaimed; potential mean reversion"
+    },
+    {
+      "ticker": "TSM",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Chip maker; short setup as bear flag potential OR long — unclear; benefits from chip shortage"
+    },
+    {
+      "ticker": "GSX",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "China education stock; down big; potential mean reversion coming"
+    },
+    {
+      "ticker": "SQUARE",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Bouncing off 150-day; building higher lows; possible future setup"
+    },
+    {
+      "ticker": "TDOC",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Below 200-day, below all MAs — no setup; lost its uptrend"
+    },
+    {
+      "ticker": "ROKU",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Holding rising 150, building higher lows; not a setup yet"
+    },
+    {
+      "ticker": "PINTEREST",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Building higher lows, getting tighter"
+    },
+    {
+      "ticker": "NVIDIA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Setting up on weekly; similar to Amazon in a flag"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "You have to be able to change your mind very quickly in trading — yesterday bearish, today buying semiconductors with both hands; you can't fight yesterday's battles",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For mean reversion longs, want: first leg lower, sideways bounce, second leg lower, third leg lower — third day on third leg is where odds are best (80-90% win rate)",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Never get too excited about mean reversion setups — wait for the ALMOST can't lose setup; they're tricky and easy to get chopped up",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Episodic pivots are the best trade for someone who doesn't want to spend a lot of time in front of the computer — can do it with a day job",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "In a good market, a 5-star setup on the fastest growing stock in the market would easily triple — but we're not in that market right now",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When stocks bounce off major moving averages (100, 150, 200-day) with undercut and reclaim — that's a sign of strength, even if there's no setup yet",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If a stock is below the 200-day with all MAs going sideways or down — it's range bound, nothing there to trade on the long side",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Not a good earnings season for EPs because stocks were already extended — EPs work best when stocks come out of multi-month bases",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Prefer the most liquid stocks when watching multiple names in same sector — they'll be easier to manage size in",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Semiconductor chip shortage creates months of sustained high demand for chip equipment makers like AMAT and LRCX — that's a fundamental thesis driving technicals",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Pay attention when many leading stocks are undercut-and-reclaim major moving averages simultaneously — sign market is ready to shape up",
+      "category": "market_regime",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "other",
+      "description": "Mean reversion long — stock has been selling off heavily for 3 legs down. Third day of third leg is the setup. For VIAC/DISC Archegos blowup: down 32% leg 1, bounce, down 25% leg 2, now into third leg lower. Entry: first green 60-minute candle after third leg; break of that candle's high.",
+      "entry_criteria": "First green 60-minute candle on day 3 of third leg down; break of that candle high is the entry",
+      "exit_criteria": "Exit into strength; these are short-term bounces, not holds for weeks",
+      "keywords": [
+        "third leg",
+        "three legs down",
+        "first green candle",
+        "60 minute",
+        "mean reversion"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "other",
+      "metric": "daily_move_percent",
+      "threshold": "stock down 30%+ in 3 sessions (e.g. VIAC) for parabolic long setup — the bigger the move the better",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "BAIDU",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Bought potential mean reversion; went from up 700k to down 300k when stopped out. Sold into bounce. Needed to be patient for true 3rd leg setup."
+    },
+    {
+      "ticker": "VIAC",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Archegos blowup caused massive 3-leg selloff in VIAC/DISC. Parabolic long setup on day 3 of third leg. Entry was first green 60-min candle — this is where EPS can be so powerful in reverse."
+    },
+    {
+      "ticker": "AMAT",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "Got stopped out Monday, re-bought Tuesday because the setup was too good to ignore. Changed mind quickly — that's what great traders do. Shows relative strength vs other semis."
+    },
+    {
+      "ticker": "TDOC",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "3 years ago had a 2-week base then EPs broke out — that was perfect setup timing coming out of a base. Different than buying an extended stock."
+    }
+  ],
+  "market_regime_notes": "Market showing first real positive signs after a month+ of chop. Many former leaders (PLUG, BILLY, SC, BAIDU) bouncing off major moving averages with undercut-and-reclaim patterns. Bitcoin bounced off 50-day. Semiconductors are the clear standout strongest sector — AMAT, LRCX, KLAC all showing massive relative strength. Media/communications space (VIAC/DISC) had Archegos-related blowup. Cautiously optimistic but still not seeing real breakouts — waiting for Nasdaq to clear its upper channel. '...yesterday I was really bearish, I didn't like anything, everything looked like it was gonna break down and go lower. And today I'm buying these semiconductors with both hands.'",
+  "key_quotes": [
+    "You have to be able to change your mind very quickly in trading — you can't fight yesterday's battles. You gotta listen to the market.",
+    "Episodic pivots are the best for someone who doesn't want to spend a lot of time in front of the computer — or if you have a day job.",
+    "For mean reversion setups I wait for the almost-can't-lose setups — 80-90% win rate on third leg, third day.",
+    "Pay attention to what these leading stocks are doing — when many of them undercut and reclaim major MAs simultaneously, that's a sign the market is finally maybe ready to shape up.",
+    "If a stock is below the 200-day with all MAs going sideways or down — it's range bound, there's nothing there.",
+    "Not a good earnings season for EPs — stocks were already very extended, not coming from long bases."
+  ],
+  "video_date": "2021-03-26",
+  "video_title": "If $AMAT and $LRCX don’t double from here I will be very sad",
+  "recap_num": 313
+}

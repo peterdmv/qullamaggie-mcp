@@ -1,0 +1,264 @@
+{
+  "video_id": 43,
+  "youtube_url": "https://www.youtube.com/watch?v=4UWLcS4-lbI&t=5s",
+  "topics": [
+    "portfolio management",
+    "position review",
+    "shorting extended stocks",
+    "bull market trading",
+    "episodic pivots",
+    "revenue guidance catalysts",
+    "market regime assessment"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "SC",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "win",
+      "notes": "One of favorite stocks fundamentally, play on Asia growth, accelerating sales growth from already high levels, building higher lows, bounced off rising 20-day"
+    },
+    {
+      "ticker": "APPS",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "win",
+      "notes": "Long for six months, building higher lows, doubled at one point, finding support on rising 20-period line"
+    },
+    {
+      "ticker": "CHK",
+      "direction": "long",
+      "setup_type": "gap_and_go",
+      "outcome": "loss",
+      "notes": "Bought the gap on financing news, ran up over 30%, raised stops, eventually stopped out for $4K loss"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "loss",
+      "notes": "Shorted starter position, broke higher lows on 60-min chart, risking $7 to make $50, stopped out for $13K"
+    },
+    {
+      "ticker": "LK",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "65% move from entry, got rejected at declining 50-day, building higher lows, thinks it goes to low-mid teens"
+    },
+    {
+      "ticker": "DHT",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Shipping stock holding offering price at 525, stock more liquid after offering"
+    },
+    {
+      "ticker": "AXNX",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "win",
+      "notes": "Bought 10K shares at $31.90 on more than doubled revenue guidance, highest volume day ever, insane revenue growth"
+    },
+    {
+      "ticker": "TDOC",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Nice breakout couple months ago, earnings trade, can hold for 3-6-9 months"
+    },
+    {
+      "ticker": "FB",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "New 52-week highs, sold a tiny bit"
+    },
+    {
+      "ticker": "BAVA",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Already at new highs premarket, hasn't touched 20-day in couple of months"
+    },
+    {
+      "ticker": "HHT",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "win",
+      "notes": "Broke out on weekly chart, retested breakout area"
+    },
+    {
+      "ticker": "DT",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Recent entry, looks good so far"
+    },
+    {
+      "ticker": "RAD",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Nice move from entry, sold about 10% of position, missed move over $14"
+    },
+    {
+      "ticker": "MKS",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Perfect bounce off rising 20-day, big volume, one of top favorite stocks with fastest growing revenue"
+    },
+    {
+      "ticker": "XMXM",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "watching",
+      "notes": "Medical device FDA approval, revenue going from 1.3M to 10M in one quarter, more than doubled revenue guidance"
+    },
+    {
+      "ticker": "AT",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "watching",
+      "notes": "New highs premarket, interesting scenario, needs more volume at $60 to trade"
+    },
+    {
+      "ticker": "SDN",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "stopped_out",
+      "notes": "Shook out partial size couple days ago"
+    },
+    {
+      "ticker": "VE",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Managed to close above 200-day moving average, big sign"
+    },
+    {
+      "ticker": "KOD",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Building higher lows, very thin stock, was long 2-3 weeks ago"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "When the market keeps running higher with very little volatility, be heavily long with lots of positions - these environments only happen 10-15% of the time but are the best trading periods",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When most stocks have broken out and many are extended, it's not the time to aggressively buy a portfolio",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Upgrades are very lasting but rarely of a startling nature - 99% of the time they are totally irrelevant for trading",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When shorting, risk small amounts relative to potential reward - risking $7 to make $50 on Tesla short",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Can hold momentum stocks for 3-6-9 months as long as they keep going higher and building higher lows",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a company more than doubles their revenue guidance, that is an extremely rare and powerful catalyst",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Look for highest volume day ever as confirmation on episodic pivot trades",
+      "category": "entry",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Scale out of positions that haven't gone anywhere - get rid of positions that aren't acting strong",
+      "category": "exit",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "episodic_pivot",
+      "description": "Stock with massive revenue guidance increase, FDA approval catalyst, and record volume",
+      "entry_criteria": "Buy when stock takes out highs on record volume after company more than doubles revenue guidance",
+      "exit_criteria": "Risk a small amount to potentially make large multiple - risking $1 to make $30",
+      "keywords": [
+        "revenue guidance",
+        "FDA approval",
+        "record volume",
+        "doubled guidance"
+      ]
+    },
+    {
+      "setup_type": "parabolic_short",
+      "description": "Shorting extended stocks that break higher lows pattern on 60-minute chart",
+      "entry_criteria": "Short when stock breaks higher lows pattern on 60-min chart, after extended move, use tight stop above highs",
+      "exit_criteria": "Target previous support levels, cover into weakness",
+      "keywords": [
+        "higher lows break",
+        "60-minute chart",
+        "extended",
+        "declining moving average"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "dollar_volume",
+      "threshold": "highest volume day ever for the stock",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "parabolic_short",
+      "metric": "daily_move_percent",
+      "threshold": "risk $7 to make $50-70",
+      "operator": "range",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "AXNX",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "When a company more than doubles revenue guidance that is extremely rare - sign up for that trade especially in a bull market"
+    },
+    {
+      "ticker": "CHK",
+      "setup_type": "gap_and_go",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Financing news gap didn't hold, stopped out for $4K - piece of crap stock"
+    },
+    {
+      "ticker": "TSLA",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "Starter short position, risking $7 to make $50, good risk/reward but stopped out for $13K - don't go crazy with size until setup matures"
+    }
+  ],
+  "market_regime_notes": "Strong bull market, low volatility, market going higher daily. Favorite type of environment - heavily long with many positions, lots of things moving. Not the time to aggressively start new long positions as many stocks are extended. Similar to first five months of prior year, May-Sep 2018, Nov 2016-Jan 2018. These environments happen only 10-20% of the time.",
+  "key_quotes": [
+    "These types of marking environments are my favorite - when the markets just keep running higher with very little volatility, it only happens maybe 10-15% of the time but when it happens it's pretty damn good because you're gonna be heavily heavily long",
+    "When a company doubles their revenue guidance that's pretty amazing - they more than doubled their revenue guidance, just that doesn't happen enough",
+    "I'm risking a little bit to potentially make I don't know 30 dollars - I'll take that trade any day, especially in a bull market"
+  ],
+  "video_date": "2020-01-09",
+  "video_title": "Resilient markets",
+  "recap_num": 45
+}

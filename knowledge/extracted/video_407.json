@@ -1,0 +1,164 @@
+{
+  "video_id": 407,
+  "video_date": "2021-10-18",
+  "video_title": "Market back to autopilot mode",
+  "recap_num": 390,
+  "source": "fewmoredays.io",
+  "youtube_url": null,
+  "topics": [
+    "swing_trading_patience",
+    "margin_management",
+    "holding_winners",
+    "earnings_risk_management",
+    "relative_weakness_selling",
+    "sector_leadership_selection",
+    "Soros_quote_trading_frequency"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "SNAP",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Holding; reporting in a few days; hoping it runs to mid 80s before earnings so there is profit padding; would hold into earnings if it runs up; would sell quickly if it looks weak into earnings close"
+    },
+    {
+      "ticker": "TNA",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Sold at breakeven; showed big relative weakness on Friday while QQQs and SPYs went higher; great decision not to hold over weekend"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Had it 31/8/2021; shaken out 13/9/2021"
+    },
+    {
+      "ticker": "HUT",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "watching",
+      "notes": "Broke out Friday; was thinking about buying around 11.30s"
+    },
+    {
+      "ticker": "BTBT",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "watching",
+      "notes": "Looks decent but is a laggard"
+    },
+    {
+      "ticker": "FANG",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "watching",
+      "notes": "Very short flag on large-cap stock; skeptical; up 50% in past 3 weeks which is enormous for a large-cap; better if 20-day caught up"
+    },
+    {
+      "ticker": "BROS",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "watching",
+      "notes": "Recent IPO; had a nice breakout last week 11/10/2021"
+    },
+    {
+      "ticker": "QCLN",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "watching",
+      "notes": "Clean energy ETF waking up; flag but would prefer a bit more sideways consolidation"
+    },
+    {
+      "ticker": "UPST",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "still_holding",
+      "notes": "Keeps going up; humorous about not knowing what the company actually does; jokes about telling CNBC it went from 150 to 400 - that is what it does"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Sell any position that shows significant relative weakness (stock sells off all day while QQQ/SPY go higher); do not hold weak things over the weekend",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When holding into earnings: if the stock has run up and you have profit padding, you can hold into the report; if it closes weak going into earnings, do not gamble - it could gap down 20% with no bids to sell into",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Money is in the sitting, not in the trading; get good entries then wait and do not do much",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When on margin: scale out a little (5-10%) into big moves, especially when holding many positions, to reduce stress and maintain a position of strength",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When not on margin: do not randomly sell into strength just because a stock is up a few days; follow the sell rules",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Margin is a double-edged sword; always play around the size to ensure you are in a position of mental strength; do not let margin put you on a leash",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Avoid laggards in a sector; if you must choose between two similar stocks, always pick the leader, not the laggard",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For large-cap flags: be skeptical of very short flags on stocks already up 50% in 3 weeks; better to wait for the 20-day to catch up",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When the market is good and many things have broken out, just ride your positions and trim some; do not create new trades just to trade",
+      "category": "market_regime",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [],
+  "quantitative_criteria": [
+    {
+      "setup_type": "general",
+      "metric": "margin_trim_percent",
+      "threshold": "5-10",
+      "operator": "equals",
+      "direction": "target"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "TNA",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Showed big relative weakness Friday (selling off all day while QQQs/SPYs went higher). Sold at breakeven rather than holding over weekend - great decision. Allergic to weak things; weak things are for losers"
+    },
+    {
+      "ticker": "SNAP",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "Holding into earnings with plan: if it runs to mid 80s before earnings there is profit padding to hold through; if it closes weak into earnings, sell quickly as it could gap down 20% with no bids"
+    }
+  ],
+  "market_regime_notes": "Market in autopilot mode. Many things broke out last week and the week before. Now a lot of things look extended with not many new setups. Best approach: ride existing positions, trim some, sit and wait. Lots of things on scans in different sectors. Good market when you feel like you are missing out on things.",
+  "key_quotes": [
+    "Just sold off the whole day while QQQs and SPYs went higher, I just don't want to hold weak stuff, I'm allergic to weak things, weak things are for losers",
+    "Money is not in the trading the money is in the sitting",
+    "This is what swing trading is all about, you get good entries and then you just wait",
+    "There's a Soros quote that in this business you shouldn't do something every day bc when that special day comes around you won't recognise the opportunity",
+    "If you are on margin it's a little bit of a different playbook, since it's a double edged sword you always have to make sure you're in a position of strength",
+    "Your job is to put margin on a leash so it doesn't put you on a leash"
+  ]
+}

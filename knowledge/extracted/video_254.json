@@ -1,0 +1,292 @@
+{
+  "video_id": 254,
+  "youtube_url": "https://www.youtube.com/watch?v=5dKPq4qscF8",
+  "topics": [
+    "live trading session",
+    "crypto stocks",
+    "bitcoin proxy plays",
+    "short setups",
+    "flag patterns",
+    "uranium stocks",
+    "ADR criteria for stock selection",
+    "position management"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "GBTC",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Over 3 million profit total; still has 2.5 million unrealized; biggest trade ever"
+    },
+    {
+      "ticker": "BINGO",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Had an offering, would have been better to short before offering"
+    },
+    {
+      "ticker": "MSTR",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Short as hedge to crypto longs; watching VWAP for add point; Bitcoin proxy"
+    },
+    {
+      "ticker": "MARA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "loss",
+      "notes": "Took a loss on MARA short when it took out opening range highs"
+    },
+    {
+      "ticker": "TTCF",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Tattooed Chef — nice linear setup surfing the 10-day, building a flag"
+    },
+    {
+      "ticker": "VIVE",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Looks great on weekly but ADR is only 3.2%, ignoring it"
+    },
+    {
+      "ticker": "DM",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "3D printing/battery stock, straight up, missed it"
+    },
+    {
+      "ticker": "SP",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Battery sector stock that hasn't moved yet, good setup"
+    },
+    {
+      "ticker": "EXCEL",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Starting to shape up on 60 minute, prefers more sideways"
+    },
+    {
+      "ticker": "IDEX",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "stopped_out",
+      "notes": "Got shaken out with 200-300k shares sold at ~2.15, stock continued higher"
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Fading on day; would prefer more consolidation before shorting"
+    },
+    {
+      "ticker": "TESLA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Building lower highs intraday but trailing with 10-day, not touching it"
+    },
+    {
+      "ticker": "LEU",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Uranium — good setup but too thin"
+    },
+    {
+      "ticker": "URA",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Uranium ETF — looks great"
+    },
+    {
+      "ticker": "RIOT",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Still holding, monitoring crypto"
+    },
+    {
+      "ticker": "SPOTIFY",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Good gap, but choppy, rated 3.5 stars, not ideal tightness before breakout"
+    },
+    {
+      "ticker": "CAN",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Crypto related, building a high tight flag on 60 minute, already long, willing to triple position"
+    },
+    {
+      "ticker": "MACY",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Department store, having red days"
+    },
+    {
+      "ticker": "BLDP",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Did not follow cell rules on earlier sale"
+    },
+    {
+      "ticker": "DRAFTKINGS",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Choppy, needs a few more days"
+    },
+    {
+      "ticker": "FUBO",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Needs more time, building higher lows above 50 day"
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Pulled back to 50 day, undercut it, reclaimed, building higher lows — really nice setup for tomorrow"
+    },
+    {
+      "ticker": "BNTX",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Gapping down with NIO"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Do not buy a stock with ADR below a meaningful threshold — VIVE at 3.2% ADR was ignored despite a good weekly setup.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a trade is taken out at opening range highs, take the small loss immediately.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If you get stopped out of a position it is easy to re-enter — a good setup is a good setup regardless of being stopped out before.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Use VWAP as a key level for adding or managing short positions.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Preferred setup for shorts: add when stock tests VWAP from below after failing it initially.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Never short a stock on day one of a new leg higher — reset the extended count when stocks go sideways for 1-2 days.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Trail winning long positions with the 10-day moving average and do not interfere.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For setup quality: look for tightness before the breakout spot — choppy flags rated 3-3.5 stars vs tight flags at 5 stars.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Bitcoin directional movement is the key guidance for crypto proxy stocks like MSTR, RIOT, MARA.",
+      "category": "screening",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "high_tight_flag",
+      "description": "CAN building a high tight flag on the 60 minute — relentlessly building higher lows. If bitcoin goes sideways more, could have an explosion move higher.",
+      "entry_criteria": "Break above the tight flag with bitcoin support",
+      "exit_criteria": "Bitcoin weakness or flag failure",
+      "keywords": [
+        "high tight flag",
+        "60 minute",
+        "higher lows",
+        "crypto"
+      ]
+    },
+    {
+      "setup_type": "flag_pattern",
+      "description": "MRNA pulled back to 50 day, undercut it, reclaimed, building higher lows — a really nice setup forming.",
+      "entry_criteria": "Break above the flag after reclaiming 50-day MA",
+      "exit_criteria": "Close below the 50-day moving average",
+      "keywords": [
+        "50 day",
+        "reclaim",
+        "higher lows",
+        "flag"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "other",
+      "metric": "adr_percent",
+      "threshold": "3.2",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "MARA",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "Took a loss when MARA short triggered opening range highs — took the loss immediately per rules."
+    },
+    {
+      "ticker": "IDEX",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Got shaken out of 200-300k share position at ~$2.15, stock continued significantly higher. Shakeouts happen; rules matter."
+    },
+    {
+      "ticker": "VIVE",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "Ignored a good weekly setup because ADR was only 3.2% — not enough daily movement to make the trade worthwhile."
+    }
+  ],
+  "market_regime_notes": "Still extremely strong bull market — described as possibly the most relentless bull market ever seen. Clean energy, crypto, biotech, department stores, airlines all moving. Everything is triggering alerts. Market going sideways in major indices but sector rotation keeping individual names hot.",
+  "key_quotes": [
+    "If you see a good setup you buy it — doesn't matter if you got stopped out earlier, it's irrelevant, a good setup is a good setup.",
+    "I realized it's a 3.2% ADR so I'm gonna ignore this one now.",
+    "Bitcoin is the key guidance — all depends on what bitcoin does.",
+    "This is the most relentless bull market I've ever seen."
+  ],
+  "video_date": "2021-01-08",
+  "video_title": "Many stocks are starting to speed up",
+  "recap_num": 263
+}

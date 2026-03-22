@@ -1,0 +1,348 @@
+{
+  "video_id": 72,
+  "youtube_url": "https://www.youtube.com/watch?v=qW_SWOqV0F8",
+  "topics": [
+    "TVIX long switch from short",
+    "coronavirus stocks bouncing again",
+    "choppy market whipsaws",
+    "CODX position management",
+    "LK trade management",
+    "WORK breakout in remote theme",
+    "BILLY Chinese stock breakout",
+    "risk per trade 0.2-0.7% typically",
+    "swing vs day trading advantages",
+    "scaling up position sizing",
+    "focus on strong stocks ignore weak ones"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "TVIX",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Was short going in, covered premarket and switched to LONG because it took out 124 range. Bought 4,000 shares. Could squeeze to 150. Got stopped out on market reversal."
+    },
+    {
+      "ticker": "TQQ",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Long-term position, nothing special. Very strong, running into resistance. Sold more shares."
+    },
+    {
+      "ticker": "CODX",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "stopped_out",
+      "notes": "Came in short, had another PR causing gap up. Got stopped out most/all shares. Needs to break 13.60 for short or 15.50 for long. Two unclear, SPCE 2.0 pattern. Covered at small profit."
+    },
+    {
+      "ticker": "LK",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Gapping down but barely. China markets strong/52-week highs. Stop at 31.90. Took out highs of day. Sized down on pullback back into range - prefers breakouts that go immediately. Faded back."
+    },
+    {
+      "ticker": "DXCM",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Surfing 20-day MA. Still looks great."
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Still short couple thousand shares. Near lows, below VWAP. Building lower highs and higher lows on 60-min. 718 area key breakdown level."
+    },
+    {
+      "ticker": "ZM",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Gapping down on earnings. 60x sales valuation. Strong candle off 10-day - they couldn't crack it. About to hit new highs."
+    },
+    {
+      "ticker": "WORK",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Breaking out strong, remote working theme. Bought 28,841 shares. Amazing erection candle with higher lows coming in. Up 4.5% quickly. Should sell some - big move for large cap."
+    },
+    {
+      "ticker": "BILLY",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Chinese stock breaking out. Shiner names not messing around. Really strong. Bought small position."
+    },
+    {
+      "ticker": "INO",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Came in short today, added premarket when went red. Covered a few. Got stopped out of last shares at small profit. Short side over for now."
+    },
+    {
+      "ticker": "APT",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Bought on building higher lows over 2 weeks. Got stopped out for $24k loss. Risking $1 with higher lows pattern."
+    },
+    {
+      "ticker": "AHPI",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Bought 8,000 shares at opening range highs. Very thin stock. $1.50 stop. Chunk names are the best longs because so many shorts in them."
+    },
+    {
+      "ticker": "KWEB",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Added back to 12,000 shares from quarter size. Can't resist - China strong. ETF provides diversification, less stressful than individual stock."
+    },
+    {
+      "ticker": "IBIO",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Stalking for potential long, broke down hard. Took off long watchlist."
+    },
+    {
+      "ticker": "VIR",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Bought super-thin starter. Building higher lows past week. Could risk $3 to make $20."
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Showing some weakness, one of few corona names weak. Could be short."
+    },
+    {
+      "ticker": "DDOG",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Really nice looking but too scared to buy more in choppy market."
+    },
+    {
+      "ticker": "TDOC",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Incredible strength, unbelievable. Barely below 10-day. Remote/telemedicine theme."
+    },
+    {
+      "ticker": "FCEL",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Building higher lows for over a month in big flag. If holds and breaks 2.10 area could be good long. Earnings next week."
+    },
+    {
+      "ticker": "GILD",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Having big update, taking out highs."
+    },
+    {
+      "ticker": "NET",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Breaking higher, incredible. Clearly strong."
+    },
+    {
+      "ticker": "SHOP",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Super liquid market leader, acting really well."
+    },
+    {
+      "ticker": "VTIQ",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Could go to 20+, reminds of SPCE. Hugely speculative."
+    },
+    {
+      "ticker": "JD",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "New highs, incredible."
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Perking up from mini base. Ethereum ETF looks slightly better."
+    },
+    {
+      "ticker": "ENPH",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Solar names super strong, best sector."
+    },
+    {
+      "ticker": "SCDG",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Solar super strong."
+    },
+    {
+      "ticker": "ROKU",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Weak stock in range. Ignore weak stocks, focus on strong ones like DDOG, WORK, TDOC."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "I usually risk around 0.5% on most trades, say 0.2 to 0.7%. I rarely risk more than 1%, sometimes a few times per week. 2.5% risk per trade is way too much - six or seven losses in a row puts you down 20%.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When your account goes up 50%, always try to scale up your size 50%. Do it step by step, from a position of strength (after good period). When things go bad, reduce size.",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Swing/position trading advantage over day trading: once stock starts going, you're not always near your entry. Day traders are always near their entry which sucks, and there's very little money to be made usually.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Focus on strong stocks, ignore weak ones. There's no reason to look at weak stocks when there are strong growth stocks wanting to go higher.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The chunkier (more heavily shorted) the name, the better the long - because there are so many shorts in those names creating squeeze potential.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Choppy markets hook you and then crap on you. That's what choppy markets do - strength and weakness at the same time in different sectors.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "ETFs like KWEB provide more diversification than individual stocks - less stressful to hold since unlikely to have a big move lower on single bad news.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For long-term shorts don't day trade, hold for weeks or months. Big winners are made holding for weeks to months, not day trading.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If a stock can't go down despite bad news and market weakness, it will go up when conditions improve. That's relative strength.",
+      "category": "screening",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "breakout",
+      "description": "WORK remote working theme breakout. In correct sector (work-from-home beneficiary), surfing rising 20-day, higher lows pattern, breaking out of consolidation on volume.",
+      "entry_criteria": "Breaking out of range in hot theme sector, above rising 20-day, higher lows pattern",
+      "exit_criteria": "Trail stops, sell some into quick 4-5% moves on large caps",
+      "keywords": [
+        "remote working",
+        "theme",
+        "WORK",
+        "higher lows",
+        "20-day"
+      ]
+    },
+    {
+      "setup_type": "flag_pattern",
+      "description": "Chinese stocks (BILLY, LK) showing extreme relative strength during global coronavirus panic. Flagging patterns with higher lows for months. Breaking out of consolidation.",
+      "entry_criteria": "Break above range high after months of higher lows, China market strength confirming",
+      "exit_criteria": "Stop below recent swing low, sell if falls back into range",
+      "keywords": [
+        "China",
+        "relative strength",
+        "flag",
+        "higher lows",
+        "breakout"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "other",
+      "metric": "daily_move_percent",
+      "threshold": "0.2-0.7%",
+      "operator": "range",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "other",
+      "metric": "daily_move_percent",
+      "threshold": "2.5%",
+      "operator": "max",
+      "direction": "maximum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "WORK",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "Bought 28,841 shares in remote working theme. Up 4.5% quickly. For large cap, should sell some after quick move. But holding for potential bigger move on theme."
+    },
+    {
+      "ticker": "APT",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "$24k loss. Building higher lows for 2 weeks looked good but couldn't hold. Choppy market makes these setups unreliable."
+    },
+    {
+      "ticker": "TVIX",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Switched from short to long when it broke 124 range. Got stopped out as market reversed. Shows how choppy market whipsaws both directions."
+    },
+    {
+      "ticker": "CODX",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "stopped_out",
+      "lesson": "SPCE 2.0 pattern - kept bouncing at range low. Eventually stopped out as it held VWAP. Sometimes the pattern takes longer than expected."
+    }
+  ],
+  "market_regime_notes": "Very choppy, dangerous market. Strength and weakness at the same time in different sectors. Coronavirus stocks bouncing back after fading. Remote working theme emerging strong (ZM, WORK, TEAM, TDOC). China surprisingly strong with 52-week highs. Solar strongest sector, then software, then biotech. Still very dangerous for breakouts - could gap down any day.",
+  "key_quotes": [
+    "I usually risk around 0.5% on most trades. 2.5% on every single trade - you're asking for trouble.",
+    "When your account goes up 50%, always try to scale up your size 50%. Do it step by step from a position of strength, not when things go bad.",
+    "As a swing trader, once the stock starts going you don't have to fight near your entry. As a day trader you're always near your entry and that sucks.",
+    "Focus on the strong ones. There's no reason to look at weak stocks when there are strong growth stocks wanting to go higher.",
+    "The chunkier the name the better the long - because there are so many shorts in those names.",
+    "Choppy markets hook you and then crap on you. That's what choppy markets do."
+  ],
+  "video_date": "2020-03-05",
+  "video_title": "China and US growth stocks VERY STRONG",
+  "recap_num": 79
+}

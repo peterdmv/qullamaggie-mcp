@@ -1,0 +1,322 @@
+{
+  "video_id": 302,
+  "youtube_url": "https://www.youtube.com/watch?v=kFOxR0mxJdM",
+  "topics": [
+    "live trading stream",
+    "NFT micro caps",
+    "episodic pivot criteria",
+    "earnings gaps",
+    "position management",
+    "US stock market superiority",
+    "liquidity constraints",
+    "china names"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "OCG",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "still_holding",
+      "notes": "NFT play, not a big position, didn't sell any shares"
+    },
+    {
+      "ticker": "TCAT",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Up 351% since yesterday, may short tomorrow if goes up more today"
+    },
+    {
+      "ticker": "TESLA",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Watching for short setup, boring stock"
+    },
+    {
+      "ticker": "ROKU",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Boring large cap stock"
+    },
+    {
+      "ticker": "BAIDU",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Boring large cap, watching"
+    },
+    {
+      "ticker": "AESC",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "still_holding",
+      "notes": "Esports stock, NFT adjacent"
+    },
+    {
+      "ticker": "FUTU",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Big growth stock, bought in anticipation; risky inside of range"
+    },
+    {
+      "ticker": "GMBL",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Been in position for a month, incredible flag developing"
+    },
+    {
+      "ticker": "SLG",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Gaming/esports, very explosive looking"
+    },
+    {
+      "ticker": "UPST",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "win",
+      "notes": "Recent IPO EP, huge guidance beat, up ~40% from entry; sold 20% of position; mid-cap stock"
+    },
+    {
+      "ticker": "TILRAY",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Cannabis, setting up"
+    },
+    {
+      "ticker": "CGC",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Cannabis name watching"
+    },
+    {
+      "ticker": "APHA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Cannabis name watching"
+    },
+    {
+      "ticker": "RCL",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Cruise, looking decent for next week"
+    },
+    {
+      "ticker": "NCLH",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Cruise, watching for next week"
+    },
+    {
+      "ticker": "MSTR",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Crypto company, looking really good"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Bitcoin trust, building flag again"
+    },
+    {
+      "ticker": "PINTEREST",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Good looking for next week"
+    },
+    {
+      "ticker": "SNAP",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Good looking setup developing"
+    },
+    {
+      "ticker": "SQUARE",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Needs more time"
+    },
+    {
+      "ticker": "GRWG",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Needs to tighten up, one of the best growth stocks"
+    },
+    {
+      "ticker": "SNAPCHAT",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "win",
+      "notes": "Used as EP example — big earnings beat with 10x+ volume started massive move"
+    },
+    {
+      "ticker": "W",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "stopped_out",
+      "notes": "Broke out, stopped out of half"
+    },
+    {
+      "ticker": "YVYR",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "NFT micro cap, sold it; fraudulent"
+    },
+    {
+      "ticker": "ZKIN",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Chinese steel/NFT play, wants on dip to lower 8s"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "For episodic pivots, volume is KEY — if big volume does not come in within first few minutes, not interested",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "EPs need to be early — coming out of a long base or weakness; EPs don't work well when market has already run 12 months",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Just because a stock gaps up on good earnings does not make it a buy — there has to be something driving it, a surprise to the market",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Focus on what the stocks in your tradable universe are doing; everything else (quad witching, bond yields, etc.) is noise",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Bond yields going up will kill tech IF reflected in the charts — you don't need to know why a stock goes down, just see it on the chart",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The US stock market is the best market by far; there is no reason to trade any other stock market",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For large accounts, you cannot do big size in thin stocks; maximum position before SEC filing is 5% of float",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "I don't have the luxury of a small account — I need to get out when I can, not when I want to",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Sell partials when up big (20%+) on a mid-cap EP — lock in profits",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "There is no such thing as a small account challenge; there is only a trading skill challenge",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Scan for things gapping up in pre-market and after hours; pass on 99.5% of them as they won't be worth your time",
+      "category": "screening",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "episodic_pivot",
+      "description": "A stock has a massive earnings beat with very high surprise, big volume (10x+ normal), and ideally comes from a long base or weakness — starts a multi-week/month move",
+      "entry_criteria": "Opening range highs on the EP day with massive volume in first few minutes",
+      "exit_criteria": "Hold for weeks/months; sell partials into strength; trail with 10 or 20-day MA",
+      "keywords": [
+        "big earnings beat",
+        "big volume",
+        "first few minutes",
+        "long base",
+        "multi-week move",
+        "ep volume is key"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "relative_volume",
+      "threshold": "trades average daily volume within first 10-15 minutes",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "daily_move_percent",
+      "threshold": "at least 7-8% gap up with fundamental catalyst",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "SNAP",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "First EP with massive volume started huge multi-month move; followed by follow-through EPs — example of how EPs work on leading stocks"
+    },
+    {
+      "ticker": "PINTEREST",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Same as SNAP — big EP volume on earnings started massive sustained move"
+    },
+    {
+      "ticker": "UPST",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Recent IPO from weakness, huge guidance beat, ~10x normal volume, up 40% from entry; sold 20% as it's a mid-cap not a micro-cap so 20% is a big move"
+    },
+    {
+      "ticker": "RKT",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Big numbers gapped up then crap next day then gapped again and ran — not straightforward good=up bad=down"
+    }
+  ],
+  "market_regime_notes": "Market is not great — mostly chop. NFT names (TCAT, OCG, ZKIN etc.) are the main thing working. EPs are not working well because stocks already extended after 12-month bull run. Need to be very selective. Many failed breakouts everywhere, 'almost as if we have to work for our money.' Solar names, cannabis names, crypto names all starting to base/set up. Optimistic looking forward but patience required now.",
+  "key_quotes": [
+    "Volume is KEY for episodic pivots — if big volume doesn't come in the first few minutes I'm not interested.",
+    "EPs work best when the market has gone down or sideways — not when the market has already gone up 12 months in a row.",
+    "The US stock market — there's no reason to be anywhere else.",
+    "I don't have the luxury of a small account; I need to get out when I can, not when I want to.",
+    "There is no such thing as a small account challenge — there is only a trading skill challenge.",
+    "Focus on setups; focus on price action; focus on what the stocks in your tradable universe are doing. Everything else will take care of itself."
+  ],
+  "video_date": "2021-03-18",
+  "video_title": "Setups developing but they need more work",
+  "recap_num": 308
+}

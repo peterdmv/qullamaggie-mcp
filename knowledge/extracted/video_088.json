@@ -1,0 +1,330 @@
+{
+  "video_id": 88,
+  "youtube_url": "https://www.youtube.com/watch?v=_t_OGlyfhiI",
+  "topics": [
+    "market_regime_change",
+    "bear_market_rally",
+    "building_long_portfolio",
+    "relative_strength",
+    "china_internet_stocks",
+    "average_true_range",
+    "breakout_methodology",
+    "ipo_scanning",
+    "60_minute_chart"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "SE",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Bought 10,000 shares starter. One of the fastest growing stocks, internet/streaming/gaming. Expects $100+ this year. Risking $1.50 to make $45. Stock up less than its ATR so not chasing."
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Average $31.05 from Thursday opening range highs. Working on vaccine. Sell orders higher, hoping for $40+ next week."
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Got stopped out again, took another $70k loss. Two $70k losses total = $140k lost on Tesla. Done with it."
+    },
+    {
+      "ticker": "SPXL",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Got stopped out, sized down. Covered with small profit / break even."
+    },
+    {
+      "ticker": "UBER",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Stopped self out before trade turned red, took small overall profit"
+    },
+    {
+      "ticker": "MGM",
+      "direction": "short",
+      "setup_type": "bear_flag",
+      "outcome": "stopped_out",
+      "notes": "Got stopped out of all shares"
+    },
+    {
+      "ticker": "CODX",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Bought starter, barely got filled, looked weak, took $25k loss"
+    },
+    {
+      "ticker": "TQQ",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Considered buying but passed due to $20k risk being too aggressive. Market reclaiming declining 20-day is powerful."
+    },
+    {
+      "ticker": "W",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Triple from lows, up 230% in a month. Hitting declining moving averages on daily and weekly. Would love to short at $85-90."
+    },
+    {
+      "ticker": "INO",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Has ATM offering filed Friday. Gapping up on news."
+    },
+    {
+      "ticker": "VIR",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Has large lockup expiration Wednesday. Filed ATM on Friday."
+    },
+    {
+      "ticker": "TCEHY",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "One of his favorite stocks. Setting up nicely on weekly and monthly. Expects it to double to $100+ this year. Dominant in gaming, digital payments, streaming."
+    },
+    {
+      "ticker": "JD",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "China name looking really good, riding 200-day for 6-7 months. Will be big winner in next uptrend."
+    },
+    {
+      "ticker": "IPHI",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Semi stock almost at all-time highs, very strong"
+    },
+    {
+      "ticker": "OCTA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Looking good"
+    },
+    {
+      "ticker": "VRTX",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Hitting new highs, has been holding up well"
+    },
+    {
+      "ticker": "NVDA",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Looks pretty decent, one of his favorite stocks, holding up well"
+    },
+    {
+      "ticker": "AMD",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Doesn't look as good as NVDA"
+    },
+    {
+      "ticker": "BILI",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Looks interesting, another China name showing strength"
+    },
+    {
+      "ticker": "GSX",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Dropped the ball - should have shorted opening range lows Friday. Still watching for fading."
+    },
+    {
+      "ticker": "CTO",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "China name building higher lows through market crash, expects $50"
+    },
+    {
+      "ticker": "PDD",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "China name showing strength"
+    },
+    {
+      "ticker": "MELI",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Holding nice higher lows, showing same pattern as many growth names"
+    },
+    {
+      "ticker": "PEN",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Entry in mid-14s, still holding"
+    },
+    {
+      "ticker": "CACC",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Entry at $266, gapping up near stop. Using highs of day as stop."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Don't buy stocks when they are up more than their average true range (ATR) - the 20-day average range the stock has traded",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Market leaders will start going up before the market bottoms - they start their up moves before the market looks good",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Slowly build long exposure over many weeks - it's not like flipping a switch from short to long",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When you start getting stopped out of shorts and building long portfolio, it signals a character change in the market",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The best breakouts don't pull back - so buying pullbacks means buying the shitty breakouts. Buy the initial breakout.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When major indices reclaim the declining 20-day moving average, that's a pretty powerful statement",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Trading is not an exact science - it's more about getting the big picture right",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't want to be too aggressive building long portfolio in uncertain conditions - fully prepared to get stopped out of everything",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For IPO scanning, use at least $30 million in dollar volume, then sort by 1-year price growth to find recent IPOs with no history",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Stop yourself out of shorts before the trade turns red - take small profits rather than let winners become losers",
+      "category": "exit",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "base_breakout",
+      "description": "Long entry on stock showing relative strength during bear market, building higher lows while market crashed, about to break out of range",
+      "entry_criteria": "Opening range highs or range breakout, stock not up more than ATR, showing relative strength, in right sector (internet/growth)",
+      "exit_criteria": "Hold for months/quarters/year. Stop $1.50 below entry.",
+      "keywords": [
+        "relative_strength",
+        "higher_lows",
+        "base_building",
+        "average_true_range",
+        "growth_stock"
+      ]
+    },
+    {
+      "setup_type": "parabolic_short",
+      "description": "Shorting stocks that have tripled or more from lows into declining moving averages",
+      "entry_criteria": "Stock up 200%+ in short period hitting declining MAs on daily/weekly, showing relative weakness, opening range lows or range break",
+      "exit_criteria": "Stop at highs of day",
+      "keywords": [
+        "parabolic",
+        "declining_moving_averages",
+        "triple_from_lows",
+        "bear_market_rally"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "base_breakout",
+      "metric": "adr_percent",
+      "threshold": "Stock should not be up more than its 20-day ATR when entering",
+      "operator": "max",
+      "direction": "maximum"
+    },
+    {
+      "setup_type": "ipo_scan",
+      "metric": "dollar_volume",
+      "threshold": "30000000",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "SE",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "Buy opening range highs on stock showing relative strength. Risking $1.50 to make $45 - asymmetric risk/reward. Not chasing because stock is up less than its ATR."
+    },
+    {
+      "ticker": "TSLA",
+      "setup_type": "other",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "Lost $140k total on two attempts shorting Tesla. Sometimes a stock just doesn't work - know when to walk away."
+    },
+    {
+      "ticker": "CODX",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Corona-related stocks can fade quickly. Took $25k loss when it looked weak."
+    },
+    {
+      "ticker": "UBER",
+      "setup_type": "bear_flag",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Stop yourself out before the trade turns red - took small profit rather than holding for bigger move that never came"
+    }
+  ],
+  "market_regime_notes": "First signs of character change emerging. Getting stopped out of shorts and starting to build long portfolio slowly. Market reclaimed declining 20-day which is powerful. Seeing first good long setups in 2-3 months, especially in China/Asia internet names. Still not out of woods - expects choppy market for months. Market leaders starting to show relative strength and perk higher. Building exposure slowly over weeks, not flipping a switch.",
+  "key_quotes": [
+    "Market leaders will start going up - they're going to start their up moves before the market bottoms or before the market starts looking good.",
+    "The best breakouts don't pull back. So if you're buying pullbacks you are pretty much buying the shitty breakouts.",
+    "As long as a stock is not up more than its average true range... I try not to buy stocks when they are up more than average true range.",
+    "Trading is not an exact science - it's more about getting the big picture right.",
+    "I'm starting to see some really really decent long setups - makes me very happy to see.",
+    "I'm not chasing. I'm risking a dollar fifty to make forty-five dollars.",
+    "For the first time in months I'm starting to see some really good long setups... maybe three months, two and a half months I haven't seen any good long setups."
+  ],
+  "video_date": "2020-04-06",
+  "video_title": "Starting to see breakouts among my favorite growth stocks",
+  "recap_num": 95
+}

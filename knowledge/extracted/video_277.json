@@ -1,0 +1,342 @@
+{
+  "video_id": 277,
+  "youtube_url": "https://www.youtube.com/watch?v=siYpCaiuPKg",
+  "topics": [
+    "watchlist review",
+    "market regime identification",
+    "liquidity considerations",
+    "position sizing",
+    "breakout setups",
+    "parabolic short setups",
+    "scan methodology",
+    "GME meme stock analysis"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "QS",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Breaking out of flag with big volume; former runner went up 1000% in Nov/Dec, pulled back, building higher lows; target 60+ intraday"
+    },
+    {
+      "ticker": "GP",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Breaking out of a flag"
+    },
+    {
+      "ticker": "HBR",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Laggard oil and gas stock, needs episodic pivot to get going; doesn't see setup"
+    },
+    {
+      "ticker": "CELH",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Celsius approaching 100; Qullamaggie made promise to drink exclusively if hits 100"
+    },
+    {
+      "ticker": "GME",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "stopped_out",
+      "notes": "Very tight 3-day consolidation surfing 50-day; expects big move either direction; 66 ADR; lost ~$400k on it due to slippage; dollar volume down 97% from peak; very illiquid"
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "short",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Shorted when it broke the flag/consolidation; used opening range lows as entry; been short two days"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Referenced as short; showing weakness vs market"
+    },
+    {
+      "ticker": "BINGO",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Up 2200% in two months but flagging with 66 ADR; watching both ways - long if breaks highs, short if breaks lows; very tight range"
+    },
+    {
+      "ticker": "CCM",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Getting rejected at 20 EMA on 60-minute"
+    },
+    {
+      "ticker": "LA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Parabolic short example - 4 days up, 4th day went parabolic; wait for first red 5-min candle; too thin to trade at his size"
+    },
+    {
+      "ticker": "PALANTIR",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Watching; if closes below 20-day will get out"
+    },
+    {
+      "ticker": "SLV",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Silver building tight range; ongoing pump campaign; made 65% in 4 weeks last summer"
+    },
+    {
+      "ticker": "HEQ",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Triple silver ETF; went up 155% vs SLV 65% - ADR advantage; 5 ADR vs 2.5 for SLV"
+    },
+    {
+      "ticker": "CCIV",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Only half size; Lucid Motors merger rumor; sold half due to danger of rumor trade"
+    },
+    {
+      "ticker": "LTHM",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Wide and loose, no setup seen"
+    },
+    {
+      "ticker": "BTU",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Good setup - had 400% move from lows, surfing 20-day, tight range; coal stock"
+    },
+    {
+      "ticker": "EBON",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Crypto play; big laggard; decent flag but back to 8-month range"
+    },
+    {
+      "ticker": "CLVS",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Had nice breakout previous week; building higher lows, finding support on 20-day"
+    },
+    {
+      "ticker": "JKS",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Flagging; surfing 20-day; 4.5-star setup; very clear breakout setup"
+    },
+    {
+      "ticker": "SHOEI",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Missed alert; thin"
+    },
+    {
+      "ticker": "CME",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Sees $5M opportunity but got rejected at 20 EMA; bought into rejection then sold - opposite of ideal; lost $400k on it"
+    },
+    {
+      "ticker": "LASER",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Long position; checking earnings date"
+    },
+    {
+      "ticker": "AMC",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Same setup as GME; possibly more liquid"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Stick to momentum stocks that are making explosive moves; avoid grinders",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Never go full position size on illiquid stocks - cap size at 1% of average daily volume",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Do not size down to trade illiquid stocks; this conditions your brain to trade smaller and you miss big liquid opportunities",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If there are many liquid 5-star setups available, do not waste focus on illiquid names",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Liquidity does not determine setup quality; they are separate considerations",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "As you double your account you should eventually also double your size while keeping risk parameters in check",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Always have separate platforms for charting and trading so if one goes down you can still operate",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Build a pattern database by logging breakout/EP triggers in daily watchlists, then reviewing them 1 month later to see outcomes",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The dollar volume is more important than share volume when assessing liquidity deterioration",
+      "category": "screening",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Murder old unnecessary habits ruthlessly; do not let them persist",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For parabolic shorts: wait for the 4th+ day when stock speeds up, then wait for first red 5-min candle and break of that candle",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When stock has ADR of X and another has 2X ADR, the higher ADR will produce roughly 2x the move - always prefer higher ADR when two equal setups",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Use three scans: 1-month gainer, 3-month gainer, 6-month gainer; with dollar volume min 150M and ADR min 3.5%",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Scan formula: price growth = C/MIN(LOW,22) for 1-month; change 22 to 65 for 3-month; 130 for 6-month",
+      "category": "screening",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "parabolic_short",
+      "description": "Stock goes up multiple days in a row, 4th day accelerates and goes parabolic. Wait for first red 5-minute candle then short the break of that candle. Also look for AD spots when failing VWAP and building lower highs.",
+      "entry_criteria": "First red 5-minute candle break after parabolic extension; or VWAP rejection with lower highs",
+      "exit_criteria": "Cover when stock stops showing weakness",
+      "keywords": [
+        "parabolic",
+        "multiple days up",
+        "first red candle",
+        "VWAP rejection",
+        "lower highs"
+      ]
+    },
+    {
+      "setup_type": "breakout",
+      "description": "Stock with momentum surfing moving averages, tight consolidation building higher lows, then breaks out on high volume",
+      "entry_criteria": "Opening range highs or intraday range break",
+      "exit_criteria": "Close below 10-day or 20-day moving average",
+      "keywords": [
+        "tight range",
+        "higher lows",
+        "high volume",
+        "surfing 20-day",
+        "momentum"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "breakout",
+      "metric": "dollar_volume",
+      "threshold": "150M",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "breakout",
+      "metric": "adr_percent",
+      "threshold": "3.5%",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "any",
+      "metric": "relative_volume",
+      "threshold": "1% of ADV",
+      "operator": "max",
+      "direction": "maximum"
+    },
+    {
+      "setup_type": "silver_etf_comparison",
+      "metric": "adr_percent",
+      "threshold": "SLV=2.5 vs HEQ=5.0",
+      "operator": "range",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "LA",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "unknown",
+      "lesson": "5-star parabolic short setup but too thin; ended up trading nearly 30M shares - illustrates how thin stocks can become liquid on parabolic days"
+    },
+    {
+      "ticker": "GME",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Enormous slippage (~$100k) both in and out on large position in illiquid stock; dollar volume down 97% from peak"
+    },
+    {
+      "ticker": "SLV vs HEQ",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "HEQ (5 ADR) made 155% vs SLV (2.5 ADR) made 65% from same breakout - always trade the higher ADR version"
+    }
+  ],
+  "market_regime_notes": "Bull market environment (Feb 2021); very active with many setups across sectors; silver/commodity names building tight ranges; crypto names very strong; some meme stocks (GME) losing momentum with rapidly deteriorating liquidity. Good market for both long breakouts and parabolic shorts on extended names.",
+  "key_quotes": [
+    "Stick to momentum stocks, stick to stocks that are making explosive moves, avoid the grinders",
+    "Low liquidity makes a good setup for you guys into bad - no it has nothing to do with the setup. Liquidity determines the liquidity, it's not the same thing.",
+    "If you want to level up you need to understand these concepts - you should always look to increase size, not decrease size",
+    "You condition your brain to trade with smaller positions and when you get a big opportunity on a more liquid stock you won't have the balls to take the correct size",
+    "Build your edge by putting all of these things in your favor - that's how you build an edge over everyone else",
+    "Murder your old habits - they won't fix themselves, the only way they die is if you kill them"
+  ],
+  "video_date": "2021-02-12",
+  "video_title": "Gamestop $GME ultra tight setup. And some HOI4 gameplay",
+  "recap_num": 286
+}

@@ -1,0 +1,283 @@
+{
+  "video_id": 268,
+  "youtube_url": "https://www.youtube.com/watch?v=z6PqNxocofw",
+  "topics": [
+    "meme stock aftermath",
+    "crypto stocks",
+    "market speculation warning signs",
+    "fundamental shorting dangers",
+    "parabolic short levels",
+    "silver breakout",
+    "market pullback signals",
+    "historical short squeezes"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "GME",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Covered after-hours when broke 267-268 area; re-shorted small when failed VWAP in early pre-market; watching for VWAP fails"
+    },
+    {
+      "ticker": "AMC",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "stopped_out",
+      "notes": "Small starter, got stopped out; higher they go the better for shorting later"
+    },
+    {
+      "ticker": "KOSS",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "stopped_out",
+      "notes": "Quarter size short; got stopped out multiple times; 10-day MA 70% below current price"
+    },
+    {
+      "ticker": "MSTR",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "win",
+      "notes": "Bought on big earnings/bitcoin news; showing relative strength vs bitcoin"
+    },
+    {
+      "ticker": "MARA",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "win",
+      "notes": "Crypto stock, got filled on some shares"
+    },
+    {
+      "ticker": "SILVER",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Re-bought at half size due to wider stop; 200K shares"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "short",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Small short when broke 60-min range; if loses series of higher lows..."
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Building higher lows for a few days"
+    },
+    {
+      "ticker": "UVXY",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Large position 720K-800K shares; range break two days ago"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Missed bounce off 50-day entry; want to re-buy on breakout"
+    },
+    {
+      "ticker": "ETHG",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Ethereum trust; watching"
+    },
+    {
+      "ticker": "BTBT",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "win",
+      "notes": "Crypto stock; good gap up"
+    },
+    {
+      "ticker": "SILICON",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "SI crypto stock"
+    },
+    {
+      "ticker": "NVIDIA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Incredibly tight range; massive move pending one way or another"
+    },
+    {
+      "ticker": "SNAP",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "One of the better looking large cap setups"
+    },
+    {
+      "ticker": "PDD",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Good setup; hoping for more sideways"
+    },
+    {
+      "ticker": "XSPA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Building flag"
+    },
+    {
+      "ticker": "DDOG",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Very tight; good setup"
+    },
+    {
+      "ticker": "SBE",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "EV charging SPAC; potential setup"
+    },
+    {
+      "ticker": "GUSH",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Oil ETF (3x); not liquid enough alone so bought XOPA too; bought on flag breakout"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "When the speculative money comes in near the end of a big cycle, usually signals top is near.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When many leaders are breaking down and speculation spikes in a few names, it's usually not great for the next few months in the market.",
+      "category": "market_regime",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Fundamental shorting is extremely risky; even a 1% position in a stock that squeezes 3500% can blow up a fund.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "A stock that is up 10,000% and then short squeezed 3500% more shows why pure fundamental shorting is always bad risk/reward.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "To manage emotions: stick to your setups, know entry, exit, profit targets, and position sizing.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Everything else falls into place if you have a specific setup. You don't need a trading psychologist if you have specific rules.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Always use linear (arithmetic) charts. Only use logarithmic when something has gone down a lot and you need higher resolution.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "It doesn't matter which moving averages you use (EMA vs SMA); just make it work for you. Focus on big concepts.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a stock like GME crashes 10-day MA is 70% lower and 50-day is 72% lower; the downside in these parabolics is massive.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Short squeeze is driven by supply/demand, not by WSB or manipulation. Same setups apply.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When there are few good setups, don't be aggressive. Only when there are many setups breaking out is it a good time to push.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "parabolic_short",
+      "description": "Short squeeze aftermath - stock was up 3000-10000%, now on backside; 10-day MA 50-70% below current price, 50-day 70%+ below",
+      "entry_criteria": "VWAP fail after bounce attempt; lower highs on 60-min; taking out opening range lows; building lower highs in range then breakdown",
+      "exit_criteria": "Cover when approaches 10-day MA; cover partial on every 10-15% downmove",
+      "keywords": [
+        "backside",
+        "VWAP fail",
+        "lower highs",
+        "10-day target"
+      ]
+    },
+    {
+      "setup_type": "flag_pattern",
+      "description": "High tight flag in oil sector (GUSH/XOP) - surfing moving averages",
+      "entry_criteria": "Range breakout on the flag; use logarithmic charts for triple ETFs to see the pattern",
+      "exit_criteria": "Trail with 10 or 20-day",
+      "keywords": [
+        "flag",
+        "oil ETF",
+        "triple ETF",
+        "logarithmic chart"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "parabolic_short",
+      "metric": "adr_percent",
+      "threshold": "KOSS 66%, GME 244%",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "KOSS",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "stopped_out",
+      "lesson": "Even though 10-day is 70% below and 50-day is another 50% below that, these things can still squeeze. Always trade with defined risk/stops."
+    },
+    {
+      "ticker": "GUSH",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "For triple ETFs use logarithmic chart to see the flag pattern, otherwise it looks like a flat line. Then trade the flag breakout normally."
+    },
+    {
+      "ticker": "GME",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Covered overnight when took out range. Always respect your stop levels. Can re-short when VWAP fails again."
+    }
+  ],
+  "market_regime_notes": "Late January 2021. Several warning signs of market frothiness: leaders (SHOP, ROKU, TSLA) showing weakness, speculation rotating into micro/meme stocks, retail mania. Historically this precedes a pullback. Crypto-related names (MSTR, MARA, BTBT, SI) showing strong relative strength. Market hasn't had a meaningful correction since March 2020 crash. Management of position sizing very important here.",
+  "key_quotes": [
+    "When you get this type of mania in a handful of stocks it's usually not going to be great for the next few months.",
+    "Fundamental shorting is really really hard. It only takes one GME to ruin many years of good performance.",
+    "To manage your emotions: stick to your setups, know your entry, exit, profit targets, and position sizing. Everything else falls into place.",
+    "You don't need a trading psychologist if you have a specific setup - all these things fall into place like magic.",
+    "The same thing with moving averages - it doesn't matter which ones you use. Just make it work for you.",
+    "It's like history repeating. The speculation comes after 10 years of bull market. Nothing new, just new players."
+  ],
+  "video_date": "2021-01-29",
+  "video_title": "Meme stonks",
+  "recap_num": 277
+}

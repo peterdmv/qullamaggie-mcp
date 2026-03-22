@@ -1,0 +1,286 @@
+{
+  "video_id": 212,
+  "youtube_url": "https://www.youtube.com/watch?v=s9dqGYWRmtc&t=3511s",
+  "topics": [
+    "election catalyst",
+    "gap up breakouts",
+    "china stocks",
+    "episodic pivots",
+    "market regime transition",
+    "leveraged ETFs",
+    "IPO breakouts"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "TQQQ",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "stopped_out",
+      "notes": "30k shares at opening range highs after election catalyst gap up; stopped out first time; re-entered 35k shares; looking for year-end rally to 200+"
+    },
+    {
+      "ticker": "JD",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "stopped_out",
+      "notes": "50k shares; China name strong; stopped out initially when everything faded"
+    },
+    {
+      "ticker": "BILI",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "win",
+      "notes": "Strong China stock; broke range; building higher lows"
+    },
+    {
+      "ticker": "SC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Southeast Asian stock; strong; broke out"
+    },
+    {
+      "ticker": "XPEV",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "win",
+      "notes": "50k shares at opening range highs; China EV IPO breakout; strong sector; watching for potential short later at 100%+ move"
+    },
+    {
+      "ticker": "CHUME",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Strong holding"
+    },
+    {
+      "ticker": "ZM",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Still short; fading from open"
+    },
+    {
+      "ticker": "PTON",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Still short; fading from open"
+    },
+    {
+      "ticker": "DOYU",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "China gaming/streaming stock; consistently strong"
+    },
+    {
+      "ticker": "HUYA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Chinese twitch/streaming; strong; possibly merging with DOYU"
+    },
+    {
+      "ticker": "TENCENT",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Very strong; owns large positions in DOYU and HUYA"
+    },
+    {
+      "ticker": "BABA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Nice flag until Ant Group IPO suspension ruined setup"
+    },
+    {
+      "ticker": "CELH",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Broke out yesterday; looking at it for potential"
+    },
+    {
+      "ticker": "SNAP",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Mentioned as one that got tight on 20-day; entry was on EP day"
+    },
+    {
+      "ticker": "TTD",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Reports tomorrow (5th Nov); strong setup; extremely strong stock"
+    },
+    {
+      "ticker": "SNOW",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Recent IPO; building higher lows; potential breakout"
+    },
+    {
+      "ticker": "PLTR",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Recent IPO; broke out; strong"
+    },
+    {
+      "ticker": "MBI",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "40B market cap trading like small cap; massive candle; flag breakout"
+    },
+    {
+      "ticker": "LVGO",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "win",
+      "notes": "Historical: bought early April-May; went up 200%+ in weeks"
+    },
+    {
+      "ticker": "FAST",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "win",
+      "notes": "Historical: big scary gap up; sold off first then took out HOD; went up hundreds of percent"
+    },
+    {
+      "ticker": "TUP",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "win",
+      "notes": "Historical: big gap up; undercut lows initially but then huge move; EP from beaten-down name"
+    },
+    {
+      "ticker": "NIO",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "win",
+      "notes": "Historical: bought high tight flag at 20; sold at 27 too early (up 60% more after); strong story"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "When a big catalyst occurs (elections, major macro event), sometimes gap ups are the start of major multi-month runs - don't be afraid of gap ups if technicals and psychology align",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "After a big catalyst gap up breakout, use lows of the day as initial stop; then transition to 10 and 20-day MAs",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You don't need to go from 0 to 100% invested immediately on a breakout - go to 20-30-40% initially",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't let political bias or media coverage scare you from taking trades based on price action",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Episodic pivot: from strength also works - NIO gapped over its high tight flag with volume and made a huge move",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Method works because it gets into the strongest stocks in good markets; based on reaction to what's happening, not predictions",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Chart patterns have worked for 100+ years and there's no reason for them to stop working now",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Never hold into major events without big profit cushion - covered AMZN before elections",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "IPO breakouts in hot sectors can be super powerful - XPEV in China EV sector",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "After taking on lots of positions in one day, acknowledge the increased risk exposure",
+      "category": "risk_management",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "earnings_gap",
+      "description": "Big catalyst gap up that could be start of multi-month sector or market move - similar to Trump election win in 2016",
+      "entry_criteria": "Opening range highs after the gap; tight stop below lows of day",
+      "exit_criteria": "Lows of day initially; transition to 10-day MA once position profitable",
+      "keywords": [
+        "catalyst",
+        "gap up",
+        "election",
+        "macro event",
+        "opening range highs",
+        "volume"
+      ]
+    },
+    {
+      "setup_type": "base_breakout",
+      "description": "IPO breaking out of its initial base (flag/triangle after IPO run-up)",
+      "entry_criteria": "Opening range highs as stock breaks above prior resistance range",
+      "exit_criteria": "10-day MA trailing stop",
+      "keywords": [
+        "IPO breakout",
+        "ipo base",
+        "first base",
+        "range break",
+        "hot sector"
+      ]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "XPEV",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "China EV IPO in hottest sector; bought opening range highs after election catalyst gap up. IPO breakouts in hot sectors can be super powerful - perfect combination."
+    },
+    {
+      "ticker": "TQQQ",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Leveraged NASDAQ ETF; first entry got stopped out when markets faded; re-entered with wider stop on second entry. Using TQQQ for more bang for the buck on index breakout."
+    },
+    {
+      "ticker": "NIO",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Historical example: bought high tight flag at ~20, sold at 27 (up 35%); too early - went up another 63%. Episodic pivot from strength when it gapped over the high tight flag with volume."
+    }
+  ],
+  "market_regime_notes": "Major bullish transition triggered by election catalyst. NASDAQ broke out of range. China stocks (JD, BILI, XPEV, SC) leading. Speculation money returning with recent IPOs (PLTR, SNOW) going up. Best entry was gap-up opening range highs. However, initial triggers then faded showing market still digesting. Year-end rally thesis: similar to 2016 Trump win where indices went on 40%+ multi-month run. Market took on maximum long exposure of 16M+ in one day.",
+  "key_quotes": [
+    "You don't need any stupid predictions. You just have to wait and let the market tell you",
+    "Don't let your political bias or the media scare you - follow the price action",
+    "When you get a big catalyst, sometimes these gap ups are the start of a very big new move",
+    "You miss every shot you don't take",
+    "My method works because it gets into the strongest stocks in good markets. It's based on reaction to what's happening, not predictions",
+    "Chart patterns have been working for 100 years - there's no reason for them to stop working now"
+  ],
+  "video_date": "2020-11-04",
+  "video_title": "ELECTIONS! New bull leg starting or suckers gap",
+  "recap_num": 222
+}

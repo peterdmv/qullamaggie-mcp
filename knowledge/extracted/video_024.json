@@ -1,0 +1,278 @@
+{
+  "video_id": 24,
+  "youtube_url": "https://www.youtube.com/watch?v=8uyENUhiW1c",
+  "topics": [
+    "busiest earnings day of season",
+    "DXCM earnings breakout",
+    "BINGO momentum trade",
+    "AHRX short trade review",
+    "gold and silver stock estimates",
+    "China tariff trade news",
+    "longer-term entry ideas",
+    "portfolio management in bull market",
+    "warrant dilution risk"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "DXCM",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "still_holding",
+      "notes": "One of fastest growing stocks in market. Growing revenues ~200%, EPS 100%+, estimated 73% EPS growth next year. PE of 33 - damn cheap. Breaking out of year+ range with higher lows. Already at 2x average volume. Got partial fill only"
+    },
+    {
+      "ticker": "BINGO",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Insane volume on 60-min chart, probably highest volume day ever. Bought on volume but not traditional setup. Got stopped out of full position. Warrants at 86 cents likely causing selling pressure - float probably doubled/tripled from offering"
+    },
+    {
+      "ticker": "XNET",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Had big spike to $7.20 after buying in $6.30s-$6.40s but too quick to sell. Still holding, building higher lows. Needs to re-break $6.85. Still thinks it goes to $10"
+    },
+    {
+      "ticker": "AHRX",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Covered way too early in $2.80s and $2.70s. Went all the way to $1.93 - 35% fade from highs. Could have been $50K trade but covered too much too early and wasn't in full size"
+    },
+    {
+      "ticker": "ROKU",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Gapping down on earnings. Went up exactly 40% from where he bought it before getting shaken out. Painful miss"
+    },
+    {
+      "ticker": "TDOC",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "still_holding",
+      "notes": "Nice continuation from earnings breakout. Weekly chart looks great. Thinks it goes to $100. Sold some shares at 10%+ gain"
+    },
+    {
+      "ticker": "MNK",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Sized down before close due to TEVA earnings. Half or less of position remains. Stop/sell trigger at 2.83 close"
+    },
+    {
+      "ticker": "BABA",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Gapping higher"
+    },
+    {
+      "ticker": "JD",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Fading a bit. China stocks higher on tariff news"
+    },
+    {
+      "ticker": "IPR",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "Great longer-term entry. Growing 100%+, PE of 33 - way too cheap. Could go to $150 in 6 months to a year with $10 stop"
+    },
+    {
+      "ticker": "GDDY",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Expected to grow 120% next year. Coming out of multi-year range with higher lows. Great longer-term entry but not for him personally"
+    },
+    {
+      "ticker": "BYDU",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Beaten-down China stock with big volume. Huge name more than cut in half. But estimates not good enough for longer-term move - this year earnings declined 55%, next year only growing 46% back"
+    },
+    {
+      "ticker": "ASHR",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Nice follow-through from breakout. Could be multi-quarter or even multi-year move. Target $35-40"
+    },
+    {
+      "ticker": "QCOM",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Breaking out with decent estimates for 2021 - 42% growth expected. Pretty good for mega-cap. Current earnings bad but forward estimates good"
+    },
+    {
+      "ticker": "OLED",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Building higher lows. Bought on earnings, thinks it goes to mid-high $200s. Flagging after entry"
+    },
+    {
+      "ticker": "BL",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Thin software stock with good earnings/estimates but had massive intraday reversal fade. Warning example"
+    },
+    {
+      "ticker": "RLGY",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Wants to go green after earnings gap down; strong uptrend up 100%+ from lows"
+    },
+    {
+      "ticker": "CHK",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Watching for bankruptcy bounce play. Beaten-down stocks that hire restructuring firms can bounce 100-300%. Similar pattern to MNK months ago"
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Reported earnings but no growth. Not interested"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "When a stock is one of the fastest growers in the market (100%+ EPS growth) and trades at PE of 33, it is cheap and can be a great longer-term entry with a wider stop",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On earnings breakouts, want to see the stock trading well above average volume - ideally 2x+ average volume by midday",
+      "category": "entry",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Stocks with recent offerings/warrants at lower prices create selling pressure and expanded float - be cautious of dilution",
+      "category": "risk_management",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "On parabolic shorts, common error is covering too much too early. Let some ride for the bigger fade",
+      "category": "exit",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Beaten-down stocks that hire restructuring firms can bounce 100-300% and that can mark the low - interesting phenomenon to watch for",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For longer-term entries: buy with a wider stop ($10) on stocks with great growth, low PE relative to growth, and good chart. Target 50-100%+ over 6 months to a year",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "It's easy to feel like a genius in a bull market - it's not you, it's the market",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a stock earnings decline this year but expected to grow next year, compare next year's earnings level to historical earnings to assess if valuation makes sense",
+      "category": "screening",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "episodic_pivot",
+      "description": "Stock breaks out of year+ range on earnings with massive volume. Must have strong growth (100%+) and reasonable valuation. Higher lows leading into the breakout. Volume should be 2x+ average",
+      "entry_criteria": "Buy on earnings gap/breakout day or on dip during the day. Can use tight intraday stop or wider stop for position trade",
+      "exit_criteria": "Trail stops. Sell into strength. Target based on growth rate and historical price levels",
+      "keywords": [
+        "earnings breakout",
+        "volume",
+        "growth",
+        "higher lows",
+        "range breakout"
+      ]
+    },
+    {
+      "setup_type": "other",
+      "description": "Bankruptcy bounce play: beaten-down stocks near zero that announce restructuring firm hiring can mark the bottom and bounce 100-300%",
+      "entry_criteria": "Buy near lows when restructuring news hits, with tight stop below lows",
+      "exit_criteria": "Take profits into strength over following weeks/months",
+      "keywords": [
+        "bankruptcy",
+        "restructuring",
+        "beaten down",
+        "bounce",
+        "turnaround"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "eps_growth_next_year",
+      "threshold": "73",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "relative_volume",
+      "threshold": "2",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "DXCM",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "One of fastest growers at PE 33 is cheap. Breaking out of year+ range on 2x volume. Only got partial fill - should have chased more aggressively"
+    },
+    {
+      "ticker": "AHRX",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Covered way too early in $2.80s when it went to $1.93. Could have been $50K trade. Also wasn't in full size. Two mistakes: covering too early and not having full position"
+    },
+    {
+      "ticker": "BINGO",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Bought on insane volume despite not being traditional setup. Got stopped out. Recent offering with warrants at $0.86 meant float was much bigger than it appeared. Dilution kills momentum"
+    },
+    {
+      "ticker": "CHK",
+      "setup_type": "other",
+      "direction": "watching",
+      "outcome": "unknown",
+      "lesson": "Beaten-down stocks hiring restructuring firms can mark the bottom. MNK bounced 170% in days from similar catalyst. Pattern to watch for"
+    }
+  ],
+  "market_regime_notes": "Busiest earnings day of the season. Bull market continues - easy to feel like a genius but it's the market doing the work. China stocks higher on tariff/trade news. Gold and silver names still holding bull flag ranges. Software names mixed. Many great earnings breakouts. Portfolio looks great - most things going up.",
+  "key_quotes": [
+    "It's easy to feel like a genius in a bull market but it's not me, it's the market",
+    "This is what a bull market looks like - most things you buy go up",
+    "PE of 33 for a stock growing over 100% - that is damn cheap",
+    "I bought it because I'm a junkie - I needed to be in the trade",
+    "Could have been a $50,000 trade but I covered too much too early and wasn't in full size",
+    "For longer-term entries: why can't this thing go to $150 over the next year with a $10 stop"
+  ],
+  "video_date": "2019-11-07",
+  "video_title": "Great earnings breakouts",
+  "recap_num": 24
+}

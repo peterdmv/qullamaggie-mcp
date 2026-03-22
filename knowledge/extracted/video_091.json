@@ -1,0 +1,208 @@
+{
+  "video_id": 91,
+  "youtube_url": "https://www.youtube.com/watch?v=IdhF1IIFl3I",
+  "topics": [
+    "market analysis",
+    "short selling",
+    "bear market rally",
+    "relative strength/weakness",
+    "position management",
+    "opening range trades",
+    "triple ETFs",
+    "patience in trading"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "SPXL",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Shorted 45,000 shares from opening range lows as market short via triple S&P ETF"
+    },
+    {
+      "ticker": "SOXL",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Got stopped out of swing short position"
+    },
+    {
+      "ticker": "W",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Watching for relative weakness, showed weakness compared to Nasdaq late day Thursday"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Gapping up, watching for potential short"
+    },
+    {
+      "ticker": "NLS",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Home gym equipment play, micro cap with declining revenue, possibly going bankrupt but short-term trade"
+    },
+    {
+      "ticker": "LVGO",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Still long, gapping up over guidance day highs"
+    },
+    {
+      "ticker": "NWAX",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Added late day, still holding long position"
+    },
+    {
+      "ticker": "CACC",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Watching for short if gets to 350"
+    },
+    {
+      "ticker": "NFLX",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Building higher lows for almost a year on weekly, big range break in 390s"
+    },
+    {
+      "ticker": "DXCM",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Incredibly strong stock"
+    },
+    {
+      "ticker": "DDOG",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Incredibly strong"
+    },
+    {
+      "ticker": "ZM",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Looks strong"
+    },
+    {
+      "ticker": "SQ",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Had picture-perfect entry Thursday but missed it"
+    },
+    {
+      "ticker": "TAL",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Watching to take off position"
+    },
+    {
+      "ticker": "PTON",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Strong but sloppy short setup possibility in few weeks"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Every day is not the opportunity to make money, every day is an opportunity to lose money",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Be really cautious and don't get too aggressive when you don't see clear setups",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't look for long setups if expecting market pullback; wait for pullback and tight setups to form",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When markets are choppy, wait for the big trades where you can make a few hundred thousand or more rather than taking minor opportunities",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "In corrective markets, use alternative strategies like mean reversion on both long and short side",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "V-shape recoveries are hard to buy - need pullback with sideways action and tight setups to gain confidence",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For swing and position trading on the long side, that's where main money comes from, but in bear markets you need to adapt",
+      "category": "market_regime",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "opening_range_breakdown",
+      "description": "Shorting opening range lows on bearish ETFs or weak stocks",
+      "entry_criteria": "Price breaks below the opening range established in first minutes of trading",
+      "exit_criteria": "Cover on move to target or use tight stop above opening range",
+      "keywords": [
+        "opening range lows",
+        "spxl",
+        "short",
+        "triple ETF"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "bear_market_rally",
+      "metric": "daily_move_percent",
+      "threshold": "30% in 3 weeks on SPY",
+      "operator": "max",
+      "direction": "maximum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "SPXL",
+      "setup_type": "opening_range_breakdown",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Triple ETFs allow you to short market direction without company-specific risk"
+    },
+    {
+      "ticker": "SQ",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "Missing picture-perfect entries happens; don't chase after the fact"
+    }
+  ],
+  "market_regime_notes": "Bear market rally environment. SPY up almost 30% in 3 weeks - historically large move. Expecting pullback. Very few clean setups anywhere. Most setups are on the short side. Markets need to get tight before good long opportunities emerge. Could take months before market shapes up for swing trading longs.",
+  "key_quotes": [
+    "Every day is not the opportunity to make money, every day is an opportunity to lose money.",
+    "When I see it I know it and right now I just don't see it.",
+    "What will give me confidence to actually start buying stocks is if we have some kind of pullback with sideways action and get some tight setups.",
+    "For those who with small accounts you probably need to make money in the meanwhile... I can just sit here and wait.",
+    "When the markets get good again, when we get into my type of market environment, I'm gonna make millions in a short amount of time."
+  ],
+  "video_date": "2020-04-13",
+  "video_title": "The patience to wait for the next MILLION dollar opportunity",
+  "recap_num": 98
+}

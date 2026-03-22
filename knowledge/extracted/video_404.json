@@ -1,0 +1,231 @@
+{
+  "video_id": 404,
+  "video_date": "2021-10-13",
+  "video_title": "Uranium names breaking out! (yesterdays stream)",
+  "recap_num": 387,
+  "source": "fewmoredays.io",
+  "youtube_url": null,
+  "topics": [
+    "uranium_breakout",
+    "sector_rotation",
+    "adr_and_account_size",
+    "portfolio_adr_optimization",
+    "china_education_bounce",
+    "small_account_strategy",
+    "episodic_pivot",
+    "IWM_range_resolution"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "URA",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Uranium ETF; bought breakout; aggressive due to energy sector strength analog"
+    },
+    {
+      "ticker": "URNM",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Uranium ETF; bought breakout alongside URA and CCJ"
+    },
+    {
+      "ticker": "CCJ",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Uranium name; bought breakout"
+    },
+    {
+      "ticker": "NXE",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "watching",
+      "notes": "Looks like other uranium names; similar setup"
+    },
+    {
+      "ticker": "UUUU",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "watching",
+      "notes": "Uranium name breaking out"
+    },
+    {
+      "ticker": "UROY",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "watching",
+      "notes": "ADR 12%; recommended for small accounts due to highest ADR in the uranium group"
+    },
+    {
+      "ticker": "GOTU",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "watching",
+      "notes": "Price leader in beaten-down China education names starting to run; could double if enters the gap"
+    },
+    {
+      "ticker": "EDU",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "watching",
+      "notes": "Second in China education recovery run behind GOTU"
+    },
+    {
+      "ticker": "TAL",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "watching",
+      "notes": "Third in China education names recovery"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Really strong, keeps grinding higher"
+    },
+    {
+      "ticker": "LAC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Bought yesterday; still holding; flag break; hot Lithium sector"
+    },
+    {
+      "ticker": "LTHM",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "watching",
+      "notes": "Another Lithium name; flag break"
+    },
+    {
+      "ticker": "PROG",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Beautiful flag: tight candle off rising 10-day, high-volume breakout; 5-star; small-account edge"
+    },
+    {
+      "ticker": "UPST",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "still_holding",
+      "notes": "EP entry 11/8/2021 coming out of 5-month base; up 600% this year; could go sideways to let 50-day catch up for one more push"
+    },
+    {
+      "ticker": "OCGN",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "Was watching at open; took out ORLs so removed from radar; then moved"
+    },
+    {
+      "ticker": "XENE",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "watching",
+      "notes": "Powerful recent EP; would track for small accounts; could have secondary leg higher"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "When a sector (energy, oil & gas, nat gas) does well, look for analogous sectors setting up the same way (uranium) and be aggressive when they break out",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For small accounts, focus on the highest ADR stocks within a sector to maximize potential move per position",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Aim to maximize portfolio ADR: if buying low-ADR stocks (~5% avg) hold ~5 positions; if buying high-ADR stocks (~10% avg) hold more positions, but total portfolio ADR should be as high as possible",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "With higher ADR stocks, use approximately half the position size compared to lower ADR stocks, but hold more simultaneous positions",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Let extended winners (UPST up 600%) go sideways temporarily to allow the 50-day to catch up; this can set up one more push higher",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If a stock takes out ORLs at the open, remove it from your radar immediately",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Small stocks with high ADR can make really explosive moves and represent a small-account edge",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Wait a few weeks to a month for hot sector names to set up properly after a big initial move before buying",
+      "category": "entry",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "base_breakout",
+      "description": "Sector names all setting up at the same time, analogous to another hot sector that already moved; strong fundamental narrative (energy transition, uranium supply)",
+      "entry_criteria": "Buy breakout when multiple names in the sector break simultaneously; be aggressive given sector momentum",
+      "exit_criteria": "Not specified in this video",
+      "keywords": ["uranium", "sector breakout", "energy analog", "multiple names"]
+    },
+    {
+      "setup_type": "flag_pattern",
+      "description": "Tight candle off rising 10-day moving average followed by high-volume range expansion",
+      "entry_criteria": "Buy breakout from tight consolidation above rising 10-day on high volume",
+      "exit_criteria": "Not specified in this video",
+      "keywords": ["tight candle", "10day", "high volume", "small cap", "5-star"]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "general",
+      "metric": "adr_percent",
+      "threshold": "12",
+      "operator": "equals",
+      "direction": "target"
+    },
+    {
+      "setup_type": "general",
+      "metric": "adr_percent",
+      "threshold": "higher is better for small accounts",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "UPST",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Entry on EP coming out of 5-month base (11/8/2021); now up 600% for the year. When a stock goes straight up from an EP base, it may need to go sideways to let 50-day catch up before one more push"
+    },
+    {
+      "ticker": "PROG",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "5-star setup: tight candle off rising 10-day, high-volume breakout. Small-cap stocks with this setup can make explosive moves - small-account edge"
+    }
+  ],
+  "market_regime_notes": "Market recovering and setting up well. Uranium names all breaking out simultaneously - a sign of sector momentum. China education names starting to wake up. IWM still in a range but a breakout above 225 could lead to high 200s by year end. Multiple sectors setting up (uranium, lithium, China education) - positive signal.",
+  "key_quotes": [
+    "It's like an energy type of a play, energy has done really well, that's why I'm aggressive on these Uranium names",
+    "If you have a small account you're gonna want to aim for a higher ADR",
+    "The whole point is to get your portfolio ADR as high as possible",
+    "I think every single chat room will be on these things [China education names]",
+    "PROG: 5 star, that's a small account edge guys, these small ones can make really explosive moves",
+    "Wait a few weeks/month and let them setup - yday we got the setup [uranium]"
+  ]
+}

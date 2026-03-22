@@ -1,0 +1,281 @@
+{
+  "video_id": 143,
+  "youtube_url": "https://www.youtube.com/watch?v=YwMoUTd4naQ",
+  "topics": [
+    "Tesla approaching million dollar trade",
+    "selling into strength rules",
+    "NIO sympathy play to Tesla breakout",
+    "WIMI lockout rally and short attempt",
+    "market breadth deteriorating - few stocks going higher",
+    "VXRT momentum leader vs GOPRO laggard comparison",
+    "equity curve and performance history shared",
+    "crypto mania 2017 Q3 account growth $400K to $2.5M",
+    "sector group movement explanation",
+    "momentum leader scan example on stream"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "TSLA",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Up $850K, closing in on million-dollar trade. Broke out on 60-min chart. Selling partials into strength. Using 10 EMA on 60-min as guide. Raised stop to $1500."
+    },
+    {
+      "ticker": "FSLY",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Sold half on Friday when broke below rising 20 EMA. Found support on rising 10-day. On short watch."
+    },
+    {
+      "ticker": "LVGO",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Sold everything Friday when broke below rising 10 EMA on 60-min. Reclaimed immediately, gapping higher. Sold too early."
+    },
+    {
+      "ticker": "NIO",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Bought 100K shares on 60-min chart breakout (like Tesla's). Tesla sympathy. Sold 10K shares."
+    },
+    {
+      "ticker": "BNTX",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Held 10 EMA on 60-min. Surfing the rising 10-day."
+    },
+    {
+      "ticker": "VXRT",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Momentum leader - tripled in few weeks, pulled back, broke out again. Bought 80K shares at 9.06 avg. High tight flag. Up 6-7%."
+    },
+    {
+      "ticker": "WIMI",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "loss",
+      "notes": "Perfect breakout then lockout rally (straight up with halts). Shorted, got halted against. Only 1300 shares initially, then 30K more. Took $65K loss."
+    },
+    {
+      "ticker": "UAVS",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Sold some pre-market from Friday. Up 50% from entry. Lowering stop to today's lows."
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Breaking out again. Perfect flag pattern. Hot sector momentum leader. Memorize this pattern."
+    },
+    {
+      "ticker": "GOPRO",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Not a momentum leader. Went up 170% over several months then sideways. Not where big money is made. Compared unfavorably to VXRT."
+    },
+    {
+      "ticker": "GAM",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Took $27-28K loss. Never really went. Thin piece of shit stock."
+    },
+    {
+      "ticker": "GIS",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Not a great breakout - loose and sloppy. Not a momentum leader."
+    },
+    {
+      "ticker": "SQ",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Straight up. Was a buy around $107 area. Watching for short eventually."
+    },
+    {
+      "ticker": "FAS",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Main watch on long side with TNA. Potential laggard run in financials and small caps."
+    },
+    {
+      "ticker": "TNA",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Main watch on long side. Small cap ETF."
+    },
+    {
+      "ticker": "SAVE",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Airline, watching for breakout."
+    },
+    {
+      "ticker": "RCL",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Cruise line. Weekly chart looks good. Above mid-high $16 could go to $20+."
+    },
+    {
+      "ticker": "NCLH",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Cruise line on watch for rotation play."
+    },
+    {
+      "ticker": "SHOP",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Starting to break out on 60-min chart like Tesla did."
+    },
+    {
+      "ticker": "PTON",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Looks like a good setup."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Selling into strength rules: if a stock goes up 3-5%, sell maybe 3-5-10% of your holding depending on how fast the stock is. No hard rules - all about gut feeling. Sell down to a point where you're fine with the stock pulling back.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Ride trading the 10-20 day moving averages because you never know how high a stock can go in a bull market. It's all about the tail end - getting home run trades.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If you are in stocks that don't go straight up, you're in shit stocks. Everything is going straight up in this market phase.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Once you let emotions take over you're done. You're not gonna last in this business. Need specific levels and a specific game plan for every single scenario. Have to be in full control.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Market breadth getting really bad - fewer and fewer stocks going higher. Mostly COVID names, fuel cell/electric names, and software/tech. Could have a hard pullback unless new sector pulls market higher.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Sectors tend to run as groups. One stock gets hot, then they chase all others in the sector. Always follow the leader. If Tesla tanks, all EV sympathy stocks tank too.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Momentum leader defined: top 1-2% of stocks in any given timeframe (month, 6 months, year). Small caps need to be fast movers - VXRT up 400% in days is a leader, GOPRO up 170% over months is not.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Only the minority of stocks drive all market returns. Only a few percent of all stocks have driven all returns over the past 1500 years. Our job is to be in those stocks.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "I have periods where I go sideways for 6-9 months. That's frustrating but normal for swing trading. Can't make money every day, week, or month.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "What changed in 2017 Q3 was crypto mania. Crypto stocks (OSTK, GBTC, XNET, MARA, DPW) - account went from $400K to $2.5M in 5-6 months.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "flag_pattern",
+      "description": "MRNA-style perfect flag: hot sector momentum leader, sharp move up, pulls back into flag, breaks out again",
+      "entry_criteria": "Hot sector + momentum leader + perfect flag pattern on weekly. Broke out of mini range with higher lows after reclaiming 50-day. Entry on range break.",
+      "exit_criteria": "Trail rising moving averages. Slow selling.",
+      "keywords": [
+        "perfect flag",
+        "weekly chart",
+        "hot sector",
+        "momentum leader",
+        "MRNA"
+      ]
+    },
+    {
+      "setup_type": "breakout",
+      "description": "Sympathy breakout - secondary stock breaking out on 60-min chart same pattern as sector leader",
+      "entry_criteria": "Stock in same sector as leader breaking out on 60-min chart. NIO breaking out similar to TSLA's 60-min pattern.",
+      "exit_criteria": "Tight stop, depends on leader holding",
+      "keywords": [
+        "sympathy",
+        "60-minute breakout",
+        "sector leader",
+        "NIO",
+        "Tesla"
+      ]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "TSLA",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Approaching million-dollar trade. Up $850K. Selling partials into strength. Key: don't get in front of it, let the chart tell you when to sell. Using 10 EMA on 60-min."
+    },
+    {
+      "ticker": "WIMI",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "$65K loss. Lockout rally - goes straight up and gets halted repeatedly. Don't be too early on these. Could go to $50 in a day. Being short into a halt is dangerous."
+    },
+    {
+      "ticker": "VXRT",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "Momentum leader vs GOPRO comparison. VXRT up 400% in days = leader. GOPRO up 170% over months = not a leader. Buy momentum leaders."
+    },
+    {
+      "ticker": "NIO",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "Sympathy to Tesla. Bought 100K shares when it broke out on 60-min chart similar to Tesla's pattern."
+    }
+  ],
+  "market_regime_notes": "Market breadth deteriorating badly. Only COVID names, EV/fuel cell, and software/tech going higher. Very thin market. Scared of giving back open profits on a sharp reversal. Have $3M unrealized in main account. Account closing in on $20M, started year at $4M. Past 3 months best trading market in 20+ years.",
+  "key_quotes": [
+    "If you are in stocks that don't go straight up, you're in shit stocks. Everything is going straight up right now.",
+    "Only the minority of stocks drive all market returns. Only a few percent of all stocks have driven all returns over the past 1500 years. Our job as traders is to be in those stocks.",
+    "Once you let emotions take over you're done. You need a specific game plan for every single scenario.",
+    "I'm scared out of my mind here. If the market pulls back hard I'm gonna give back a lot of open profit.",
+    "Memorize this pattern - MRNA: hot sector, momentum leader, perfect flag pattern. This is why you need to spend a thousand hours studying setups.",
+    "I started with like 3-4K back in 2011. Blew up three times. Now closing in on $20M."
+  ],
+  "video_date": "2020-07-13",
+  "video_title": "Tech and software stocks in melt-up mode! Will there be some reversals soon",
+  "recap_num": 153
+}

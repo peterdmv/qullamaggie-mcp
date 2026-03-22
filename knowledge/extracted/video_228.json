@@ -1,0 +1,264 @@
+{
+  "video_id": 228,
+  "youtube_url": "https://www.youtube.com/watch?v=ruBcVRISGV8",
+  "topics": [
+    "QS new high",
+    "MRNA parabolic short",
+    "PLTR short",
+    "market pullback day",
+    "borrow issues",
+    "relative strength on down day",
+    "year-end rally",
+    "AMD breakout"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "QS",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Almost double from entry (bought ~22); holding; solid state battery stock; using Friday lows as stop"
+    },
+    {
+      "ticker": "PLTR",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Continuing to fade; short from Friday; took out lows again; target 10-day (~22); covered some"
+    },
+    {
+      "ticker": "JUMIA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Short from vwap fade; still building lower highs; continuing to work"
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Short 50000 shares; went full size; parabolic setup; vwap fails; hoping for 130-140 area; could be next PLTR"
+    },
+    {
+      "ticker": "XPEV",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "stopped_out",
+      "notes": "Still short small remaining; EV sector going straight down"
+    },
+    {
+      "ticker": "NIO",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Can't stay below 10-day for more than a day; extraordinary price action; lost some support"
+    },
+    {
+      "ticker": "AMD",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Finally breaking out of weekly flag; up 50% last time broke out of flag; same setup; using lows of day as final stop"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Did tiny starter; in range; watching"
+    },
+    {
+      "ticker": "MARA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "MARA and RIOT beasts; incredible"
+    },
+    {
+      "ticker": "RIOT",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "MARA and RIOT beasts; incredible"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Bounced off 20-day Friday; holding; bullish even though down on day"
+    },
+    {
+      "ticker": "SNAP",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Up from breakout; why would this stop you out so far above entry?"
+    },
+    {
+      "ticker": "GME",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Going higher from perfect breakout a couple weeks ago"
+    },
+    {
+      "ticker": "JD",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Testing 20-day moving average; may need more time"
+    },
+    {
+      "ticker": "PLL",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Sold remaining half; lithium; still building higher lows though; will rebuy on setup"
+    },
+    {
+      "ticker": "APPIAN",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Building lower highs; vwap fails; continuing to work with PLTR"
+    },
+    {
+      "ticker": "FSR",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Fiskar; still holding"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "If you don't follow your sell rules you suck - sold Tesla 10% ago and now regretting it",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Down days give you important information about relative strength - watch which stocks hold up best vs those that crash",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "After an epic November (historic month for indices), expect some red days - that's just how markets work; don't freak out",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Follow sell rules: make sure stocks break out of bases and don't freak out on one red day",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The 10 and 20 day moving averages are very significant support/resistance levels on the daily chart",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "NIO: strongest stocks rarely violate 10 and 20 day moving averages; when they do it's a major warning sign",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Short targets: first target is 10-day moving average; second is 20-day moving average",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On broker issues: if stops not triggering, monitor manually and exit when target hit; restart platforms",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When market has big red day and shorts offset longs - net neutral; longs are long-term, shorts are short-term hedges",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "MRNA setup: same pattern as PLTR, APPIAN - parabolic, vwap fails, lower highs; same playbook",
+      "category": "entry",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "parabolic_short",
+      "description": "MRNA setup identical to PLTR: stock runs up massively, builds lower highs at vwap, confirms weakness with multiple vwap fails",
+      "entry_criteria": "Short at lower high below vwap; confirm with second vwap fail; go full size on confirmation",
+      "exit_criteria": "Cover into weakness; target 10 and 20 day daily EMA",
+      "keywords": [
+        "lower highs",
+        "vwap fail",
+        "full size on confirmation",
+        "target 10-20 day"
+      ]
+    },
+    {
+      "setup_type": "base_breakout",
+      "description": "AMD weekly high tight flag: tried to break 87-88 multiple times, finally breaking on heavy volume",
+      "entry_criteria": "Buy on confirmed breakout above 87-88; use lows of day as stop; prior false breaks make eventual break more powerful",
+      "exit_criteria": "Target 50% gain minimum based on prior flag breakout; use 10-day as trailing stop",
+      "keywords": [
+        "weekly flag",
+        "multiple failed attempts",
+        "finally breaking",
+        "AMD"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "parabolic_short",
+      "metric": "daily_move_percent",
+      "threshold": "stock up massive %% from lows; PLTR was up many hundreds of %; MRNA up 50% in 2 weeks before announcement",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "TSLA",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Sold 10% ago not following sell rules; now regretting it; stick to the sell rules always"
+    },
+    {
+      "ticker": "AMD",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Tried to break out multiple times; finally breaking; last time went up ~50%; use lows of day as stop; risk 1-2% to make 50%"
+    },
+    {
+      "ticker": "MRNA",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "still_holding",
+      "lesson": "Same setup as PLTR - wait for it to build lower highs and fail vwap multiple times; went full size on confirmation; target 130-140"
+    },
+    {
+      "ticker": "NIO",
+      "setup_type": "parabolic_short",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Surfed 10-day since September; barely been below 20-day since May; the strongest stocks rarely violate 10/20 day MAs"
+    }
+  ],
+  "market_regime_notes": "First significant pullback day after historic November bull run. Many longs selling off but shorts offsetting. AMD finally breaking out of weekly flag (big opportunity). MRNA emerging as next parabolic short candidate. MARA/RIOT/GBTC crypto still strong. QS near double from entry continuing momentum. Center Point borrow issues on unusual day - most liquid stocks suddenly hard to borrow. Market still bullish overall - just a normal pullback after historic run.",
+  "key_quotes": [
+    "If you don't follow your sell rules you suck",
+    "The 10 and 20 day moving averages are very significant - the strongest stocks rarely violate those",
+    "Down days give you a lot of important information about relative strength",
+    "After an epic November - one of the best months for many indices - it's not the end of the world to have a red day",
+    "Don't freak out just because market is having one red day - just follow your sell rules",
+    "MRNA is setting up exactly like PLTR did - same playbook, same setup"
+  ],
+  "video_date": "2020-11-30",
+  "video_title": "Pullback attempt after historic November in markets",
+  "recap_num": 238
+}

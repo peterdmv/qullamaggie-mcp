@@ -1,0 +1,211 @@
+{
+  "video_id": 44,
+  "youtube_url": "https://www.youtube.com/watch?v=FN20YOH_XRM&t=4s",
+  "topics": [
+    "shorting Beyond Meat and Tesla",
+    "fuel cell stock trading",
+    "dangerous extended market environment",
+    "portfolio trimming",
+    "Interactive Brokers restrictions",
+    "short selling mechanics and difficulties",
+    "intraday trade management"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "BYND",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Short 7000 shares, covered about half, up over $60K even after first $7K loss, huge flush candle, covered into lows"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Short 7000 shares, added on opening range lows and when it broke 5-min candle lows, first sign of weakness"
+    },
+    {
+      "ticker": "FCEL",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "loss",
+      "notes": "Was short 100K shares overnight, switched to long 100K shares on PR news, took $15K loss on short and $15K loss on long premarket, re-entered long 50K shares"
+    },
+    {
+      "ticker": "SPAH",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Nice swing short when it cracked, expensive borrow at $12K, made about $40K but net down a few thousand after locate costs"
+    },
+    {
+      "ticker": "DOW",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "watching",
+      "notes": "Positive guidance, building higher lows for 5-6 years on weekly chart, very slow stock"
+    },
+    {
+      "ticker": "HCSG",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "watching",
+      "notes": "Micro-cap China stock waking up, potential cycle of China stocks starting"
+    },
+    {
+      "ticker": "AXSM",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Covered about half yesterday, up 20-25% at one point, easy to borrow and cheap to hold, covered more as it built higher lows"
+    },
+    {
+      "ticker": "TRXC",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Huge volume, coming out of range, considered buying but too many things going on"
+    },
+    {
+      "ticker": "AAPL",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "watching",
+      "notes": "New highs, up over 123% since Jan 2019, 1.4 trillion market cap, amazing mega cap speeding up"
+    },
+    {
+      "ticker": "LK",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "10K shares, stock $11 above stop, would give back $110K if stopped - concerned about repeating summer giveback of $200-300K"
+    },
+    {
+      "ticker": "TDOC",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Acquired a company, new all-time highs with big volume, built higher lows before and after breakout"
+    },
+    {
+      "ticker": "VBIV",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Stuck in stock due to Interactive Brokers restriction, 20K shares, can't sell for 3 months because IB thinks he's affiliated"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "In a very dangerous extended environment, focus 90% of attention on main tier-one watches (BYND, TSLA) rather than second-tier stuff - missing main watches because of too many things is a common mistake",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When there are so many things going on, judgment gets clouded and you do non-optimal things",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Cover short positions before weekends to avoid expensive borrow costs",
+      "category": "risk_management",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "When shorts start building higher lows in a strong market, cover them - the market is too strong",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't want to give back $200-300K in profits like late summer last year by not selling aggressively enough during pullbacks",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Short selling advantages of liquid large-cap stocks: easy to borrow, high price, liquid, not going to get delisted overnight, real companies with stretched valuations",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Shorting is hard on so many levels - stopped out, losses before nailing it, borrow fees, short interest, overnight risk, crazy locates",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When shorting parabolic stocks, look for the first 5-minute candle taken out on the downside as the first sign of weakness",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Wait for really exceptional situations to short - like KRTX, CLES, RAD - even then it's hard",
+      "category": "entry",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "parabolic_short",
+      "description": "Shorting extended stocks at key levels when they show first signs of weakness",
+      "entry_criteria": "Look for first red candle breaking previous 5-min candle lows, or rejection at VWAP/declining moving average. Stock should be very extended.",
+      "exit_criteria": "Cover into flushes, take partial profits, lower stop to breakeven for free trade, cover before weekends on expensive borrows",
+      "keywords": [
+        "5-minute candle break",
+        "first sign of weakness",
+        "VWAP rejection",
+        "extended",
+        "flush candle"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "parabolic_short",
+      "metric": "daily_move_percent",
+      "threshold": "5-10% from highs on large caps like BYND/TSLA",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "BYND",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Even with first $7K loss, made over $60K - live for these flush candles. Only covered 10% initially, should have covered more. Lower stop to breakeven after big move for free trade."
+    },
+    {
+      "ticker": "FCEL",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Took $15K loss on short, then $15K loss switching to long - sometimes both sides of a trade lose. Re-entered smaller size and let the chart tell the story."
+    },
+    {
+      "ticker": "TSLA",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "First anticipation short lost $7K, then proper entry on break of 5-min candle lows worked. Don't anticipate, wait for setup to prove itself."
+    },
+    {
+      "ticker": "SPAH",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Expensive borrows ($12K) and accidental locate sources can eat into profits significantly - be aware of borrow costs"
+    }
+  ],
+  "market_regime_notes": "Very dangerous environment to buy. Everything extended. Short watch list much bigger than long watch list. Many portfolio holdings getting higher after already being up quite a bit. Not a time to initiate long positions - that's suicide. Starting to see micro-cap China stocks wake up.",
+  "key_quotes": [
+    "It's a very dangerous environment to buy stuff - when markets are like this it's just suicide to start initiating long positions",
+    "90% of my attention is gonna be on Beyond Meat and Tesla even though I had a bunch of things on watch - you just need to focus, really need to focus",
+    "Shorting is so hard on so many levels - such a tough game. That's why I love sorting stuff like Tesla - easy to borrow, high price, liquid, not gonna get delisted overnight, real companies just with stretched valuations",
+    "I live for these kinds of candles",
+    "There are so many times stocks break down, come back higher, reclaim VWAP and then just kind of keep going"
+  ],
+  "video_date": "2020-01-14",
+  "video_title": "Almost $150K in profits out of the gate! CRAZY open today",
+  "recap_num": 48
+}

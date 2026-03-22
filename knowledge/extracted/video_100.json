@@ -1,0 +1,278 @@
+{
+  "video_id": 100,
+  "youtube_url": "https://www.youtube.com/watch?v=MZETs09mFxM",
+  "topics": [
+    "busy_trading_day",
+    "multiple_positions",
+    "bankrupt_stocks",
+    "bear_flags",
+    "airline_shorts",
+    "portfolio_management",
+    "breakout_entries",
+    "60_minute_chart",
+    "volatility_halt"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "CHPT",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Still long from a few days ago. Looking for support in 140s-130s."
+    },
+    {
+      "ticker": "SHOP",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Covered most yesterday when it couldn't break rising support line. Will add back if goes red and takes out yesterday's lows. Added some more during the day."
+    },
+    {
+      "ticker": "SPXL",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Shorted some mid-late day yesterday. Small starter."
+    },
+    {
+      "ticker": "INO",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Covered most yesterday. Added midday. Big reversal candle. Covered into weakness. Shorted more on the day. Big trade past two days."
+    },
+    {
+      "ticker": "ZM",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Going straight up. Monster. Sold some in premarket and during day."
+    },
+    {
+      "ticker": "CHK",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Going straight up. Nearing a double. 140% gain. Then halted. Over 250K profit. Moved stop to today's lows."
+    },
+    {
+      "ticker": "APT",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Bought yesterday anticipating range break. Breaking out now. First target $20. Sold into strength. But acted like a turd initially, slammed back into range before going again."
+    },
+    {
+      "ticker": "BA",
+      "direction": "short",
+      "setup_type": "bear_flag",
+      "outcome": "still_holding",
+      "notes": "Starting to break down. Super weak. Shorted during busy first 15 minutes. Mother of all bear flags on 60-minute chart."
+    },
+    {
+      "ticker": "FAS",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Triple financial ETF. Watching if it breaks below 20-day moving average. Has starter."
+    },
+    {
+      "ticker": "SPR",
+      "direction": "short",
+      "setup_type": "bear_flag",
+      "outcome": "still_holding",
+      "notes": "Mother of all bear flags on 60-minute chart. Airline parts business. Shorted it."
+    },
+    {
+      "ticker": "DAL",
+      "direction": "short",
+      "setup_type": "bear_flag",
+      "outcome": "stopped_out",
+      "notes": "Shorted airline. Looked like it was going to stop him out."
+    },
+    {
+      "ticker": "TLRY",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Looks amazingly good. Super tight. Favorite chart right now."
+    },
+    {
+      "ticker": "LVGO",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Sold some. Big move from entry, up 30%."
+    },
+    {
+      "ticker": "SEDG",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Solar name. Looks great. Few more days of sideways would be ideal."
+    },
+    {
+      "ticker": "DKNG",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Listed today. Thinks it could fade - buy the rumor sell the news. Lots of people bought in anticipation, now selling."
+    },
+    {
+      "ticker": "CCL",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Bought yesterday. Looked like it was going to go but no follow-through. Markets weak today, not working."
+    },
+    {
+      "ticker": "OAS",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Bankrupt oil name up huge. Follow-through from yesterday."
+    },
+    {
+      "ticker": "CPE",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Another bankrupt oil name running."
+    },
+    {
+      "ticker": "RCL",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Near highs of day. Cruise line holding up."
+    },
+    {
+      "ticker": "NCLH",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Getting tighter and tighter triangle over past month. Thinks it will be a big trade next week - 30-50% either way once it breaks."
+    },
+    {
+      "ticker": "W",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Up 400% from lows. Incredible. High short interest stock. Just watching for short setup eventually."
+    },
+    {
+      "ticker": "MFA",
+      "direction": "watching",
+      "setup_type": "bear_flag",
+      "outcome": "unknown",
+      "notes": "Low-priced financial REIT breaking down from big bear flag. Passed on it - too low priced."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Bankrupt companies make the biggest moves - they really do. It's just pure momentum between shorts and longs.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a stock reclaims the declining 20 EMA after being straight down, buy it - risk $1 to potentially make $10-15",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On the busiest days with many things moving, focus on your best setups and don't try to do everything",
+      "category": "psychology",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Move stop to today's lows after a big move to lock in profit - don't give back gains on a homerun trade",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If a stock gets halted on a move, you may get slippage - accept it as part of trading volatile names",
+      "category": "risk_management",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "NCLH-style tight triangle forming over a month signals a big 30-50% move coming in either direction once it breaks",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Buying the rumor and selling the news applies to listings like DKNG - people who bought in anticipation sell when the event happens",
+      "category": "entry",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "bear_flag",
+      "description": "Mother of all bear flags on the 60-minute chart. Stock building lower highs for weeks in a declining pattern after a major selloff. SPR and BA as examples.",
+      "entry_criteria": "Short when it breaks the flag to the downside on 60-minute chart, ideally combined with market weakness",
+      "exit_criteria": "Cover into weakness. Use declining 50-day as target.",
+      "keywords": [
+        "bear_flag",
+        "60_minute",
+        "lower_highs",
+        "airlines",
+        "mother_of_all"
+      ]
+    },
+    {
+      "setup_type": "other",
+      "description": "Pre-bankruptcy bounce trade. Extremely beaten-down stock (down 50%+ in a week) that reclaims declining 20 EMA. Battle of shorts and momentum longs.",
+      "entry_criteria": "Buy the reclaim of declining 20 EMA on 60-minute chart. Use the pre-split or post-split declining 20 EMA. Risk $1 to make $10-15.",
+      "exit_criteria": "Sell incrementally at targets. Move stop to day's lows after big moves. Accept volatility halts.",
+      "keywords": [
+        "pre_bankruptcy",
+        "reverse_split",
+        "declining_20ema",
+        "momentum",
+        "shorts_vs_longs"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "other",
+      "metric": "daily_move_percent",
+      "threshold": "30-50",
+      "operator": "range",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "CHK",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Pre-bankruptcy bounce thesis proved correct. Down from 42 to 12 in a week, then had reverse split, dropped another 50%, reclaimed declining 20 EMA. Bought in mid-teens, went to 30+. Over 250K profit. Same pattern as TLRY (21 to 2, reclaimed 20 EMA, went up 200%). Risk $1 to make $10-15."
+    },
+    {
+      "ticker": "APT",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Anticipated the range break, got in before breakout. First target $20. Stock initially slammed back into range (acted like a turd) then went through. Patience rewarded."
+    },
+    {
+      "ticker": "BA",
+      "setup_type": "bear_flag",
+      "direction": "short",
+      "outcome": "still_holding",
+      "lesson": "Mother of all bear flags on 60-minute chart. Super weak. Building lower highs. Wouldn't be surprised if it goes back to $100."
+    }
+  ],
+  "market_regime_notes": "One of the most stressful days in a while. So many things moving simultaneously. Bankrupt names having massive follow-through. Bear flags in airlines (SPR, BA, DAL) while cruise lines (NCLH, RCL, CCL) in tight ranges. Market still going up, which prevents bear flags from breaking down fully. QQQ weaker than SPY today. Mix of longs and shorts - letting market dictate which to hold, add, or cut.",
+  "key_quotes": [
+    "Bankrupt companies are the ones that make the biggest moves, they really do.",
+    "It's just a momentum trade right now - it's a battle of shorts and longs, momentum longs and fundamental shorts.",
+    "If you buy this stock hoping for long term value you're gonna get nothing - the equity is worthless. It's just a technical momentum bounce trade.",
+    "I just couldn't even think - there were so many things going on."
+  ],
+  "video_date": "2020-04-24",
+  "video_title": "30-50% moves coming in select names",
+  "recap_num": 107
+}

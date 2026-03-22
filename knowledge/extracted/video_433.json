@@ -1,0 +1,111 @@
+{
+  "video_id": 433,
+  "video_date": "2021-11-29",
+  "video_title": "Markets resilient so far against new covid variant",
+  "recap_num": 416,
+  "source": "fewmoredays.io",
+  "youtube_url": null,
+  "topics": [
+    "market_resilience",
+    "covid_variant",
+    "episodic_pivots",
+    "relative_strength",
+    "moving_average_support",
+    "gap_fills"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "TWTR",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "watching",
+      "notes": "Dorsey stepping down as CEO - potential catalyst. However still in bad downtrend so not an EP play despite the news."
+    },
+    {
+      "ticker": "UVXY",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Was up significantly before Friday close but didn't sell. Gave back big profits holding into the weekend hoping for 30% gap-up. Reinforces need to take profits on volatility instruments."
+    },
+    {
+      "ticker": "BFRI",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Was looking to short but had a dilutive offering - setup got ruined by the offering."
+    },
+    {
+      "ticker": "LI",
+      "direction": "long",
+      "setup_type": "earnings_gap",
+      "outcome": "still_holding",
+      "notes": "Added on earnings breakout."
+    },
+    {
+      "ticker": "ZS",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "watching",
+      "notes": "Showing great relative strength - went straight up off open. Described as a pretty good setup. In uptrend but not in a young trend, prefers bigger base. Expects move to 400 if markets hold up."
+    },
+    {
+      "ticker": "SI",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "stopped_out",
+      "notes": "Regrets not buying initially on the break of high teens/low 20s. Has been buying secondary setups and getting stopped out repeatedly."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Do not treat a CEO change as an episodic pivot if the stock is still in a bad downtrend - wait for the trend to turn before buying news catalysts.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The best long setups are stocks that hold up well during market shakeouts - stocks in an uptrend that get shaken out but then bounce back with force and reclaim key levels quickly.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Stocks that undercut the 20-day MA and reclaim it quickly in a relentless fashion are strong setups for continuation.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When repeatedly getting stopped out of secondary setups in the same stock, reassess - the initial breakout was the right entry and subsequent entries carry higher risk.",
+      "category": "entry",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "On volatility instruments (UVXY/VXX), sell near the close rather than holding overnight hoping for big gap-ups - the gap-up rarely materializes.",
+      "category": "exit",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "UVXY",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Held UVXY over the weekend hoping for 30% gap-up after being up big before Friday close. Did not gap up. Volatility instruments should be sold into strength, not held overnight."
+    },
+    {
+      "ticker": "SI",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Missed the initial breakout in the high teens/low 20s and has been repeatedly buying secondary setups and getting stopped out. Initial breakout entry is better than chasing secondary entries."
+    }
+  ],
+  "market_regime_notes": "Markets showing resilience after Omicron variant selloff on Friday. SPY gapping above Friday highs premarket on Monday. Uncertain whether markets will churn sideways or sell off all day after the gap up open. ZS described as not in a market that favors breakout trading, but individual relative strength names can still work.",
+  "key_quotes": [
+    "The best ones are the ones that hold up, they're in an uptrend, then we get these shakeouts in the markets and the ones that just bounce back with force those are the really good ones.",
+    "Undercut the 20day reclaimed really quickly and just relentless - but it's not really a young trend, has been going up for a long long time, I would prefer if it was in a bigger base, but if the markets hold up will go to 400.",
+    "TWTR Dorsey stepping down as ceo, amazing I think it's gonna go much higher but nah not an ep is still in a bad downtrend."
+  ]
+}

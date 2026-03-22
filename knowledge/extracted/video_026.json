@@ -1,0 +1,240 @@
+{
+  "video_id": 26,
+  "youtube_url": "https://www.youtube.com/watch?v=MSVE_HaH0qo",
+  "topics": [
+    "portfolio management and trailing stops",
+    "emerging markets thesis",
+    "biotech sector setup",
+    "day trading vs swing trading vs position trading",
+    "chat rooms and trading education services",
+    "earnings season calendar planning",
+    "gold and silver analysis",
+    "fuel cell stocks"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "BGNE",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "stopped_out",
+      "notes": "Gapping down below stop. Using pre-market lows as final stop."
+    },
+    {
+      "ticker": "MU",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Very close to stop, bouncing off 60-minute support. Lagging the semiconductor index badly, tired of holding laggards."
+    },
+    {
+      "ticker": "PRCU",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "stopped_out",
+      "notes": "Brazil ETF. Failed breakout, no follow-through. Lost $15-20K more than planned because didn't have a hard stop and price slipped fast below stop level."
+    },
+    {
+      "ticker": "BABA",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Gapping down with China names. Still holding."
+    },
+    {
+      "ticker": "JD",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Held rising moving average, about to go green. Holding the 10-day MA on daily and 60-minute support levels."
+    },
+    {
+      "ticker": "OLED",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Holding up, in a range."
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Building higher lows for most of the year, good volume. Over half of average daily volume in first 26 minutes. Previously owned, got stopped out."
+    },
+    {
+      "ticker": "EEM",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Monthly chart: emerging markets going sideways for 12 years. Called it 'the mother of all bull flags.' Breaking 45 area could go to 100. Very bullish long-term thesis on emerging markets."
+    },
+    {
+      "ticker": "IBB",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Monthly chart flagging for 4 years with higher lows, starting to come out of triangle. Biotechs strong = risk on signal."
+    },
+    {
+      "ticker": "XBI",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Similar to IBB, building higher lows for 4 years, starting to break out of channel."
+    },
+    {
+      "ticker": "TDOC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Holding up really well, barely down. Breaking out of flag on 60-minute chart."
+    },
+    {
+      "ticker": "IPHI",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Nice follow-through, building higher lows on 60-minute. PE of 27 with strong growth, thinks it goes to 50-60 easily."
+    },
+    {
+      "ticker": "INMD",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Building higher lows on 60-minute, thinks it goes to 50-60. Super strong, cheap at PE 27."
+    },
+    {
+      "ticker": "TMF",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Nice follow-through from earnings. Multi-year higher lows, broke out on earnings. Liked for longer-term entry. Thinks it goes well into the hundreds."
+    },
+    {
+      "ticker": "HUYA",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Expected 88-92% earnings growth next year. Going sideways for over a year, building higher lows. One of the more exciting upcoming earnings names."
+    },
+    {
+      "ticker": "SEDG",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Great looking chart, reports next week. Hopes it goes sideways until earnings then breaks out."
+    },
+    {
+      "ticker": "FB",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Building higher lows for past year. Expected 52% earnings growth next year. Insane for a mega cap. Potential longer-term entry."
+    },
+    {
+      "ticker": "APPS",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Approaching new highs. Institutional buying pattern - higher lows all year. Very fast growing small cap software stock."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Should have put a hard stop on positions that can gap or fade quickly through stop levels. Mental stops don't work when price moves fast.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't hold laggards. If a stock is lagging its sector index significantly, it's not worth swinging.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a stock pulls back to support and immediately goes higher without staying down, that's a sign of strength.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Once you get over a million dollars, there's no reason to day trade. Position yourself well a couple of times per year and that's all you need.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "With a small account ($20K to $1M), day trading and short-term swing trading works well. It's all about making a lot of trades, getting singles and occasional doubles.",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Expose yourself to as many successful traders as possible. Take a little bit from everyone and implement those things in your own trading strategy.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Plan your schedule around earnings season. Get to the computer an hour to hour and half earlier than usual during peak earnings.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Use Estimize to see when earnings season starts and plan calendar around it.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If you're going to short with a smaller account, just short large cap and mega cap stocks. Focus on going long.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "flag_pattern",
+      "description": "Multi-year bull flag with higher lows on monthly/weekly charts, typically after a big prior run. When combined with improving fundamentals or sector rotation, these can produce massive moves.",
+      "entry_criteria": "Buy on breakout above the flag/range resistance with volume confirmation.",
+      "exit_criteria": "Wide stop below recent higher low. For the EEM example: buy over 45, stop at 40, hold for quarters to years.",
+      "keywords": [
+        "bull flag",
+        "higher lows",
+        "multi-year",
+        "monthly chart",
+        "breakout"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "base_breakout",
+      "metric": "dollar_volume",
+      "threshold": "10000000",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "PRCU",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Should have used a hard stop instead of mental stop. Price failed through stop level quickly and lost $15-20K more than planned. Always use hard stops on positions that can gap or fade fast."
+    },
+    {
+      "ticker": "MU",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "Don't hold laggards. MU was lagging the semiconductor index badly while the sector was holding up well. Should have exited sooner."
+    }
+  ],
+  "market_regime_notes": "Bullish on markets for next 6-12 months. Expects short-term pullback to 300 level in SPY and 8200 in Nasdaq, which would be fully normal. Small caps just flagging. Biotechs starting to break out of multi-year ranges which signals risk-on. Emerging markets in a massive 12-year flag that could break higher. First earnings season of the year (Jan-March) is the longest at 7-8 weeks.",
+  "key_quotes": [
+    "This is the mother of all bull flags. This thing breaks this 45 area it's gonna go to 100 easily.",
+    "I would rather hang myself than day trade again. There's no reason to day trade once you get over a million.",
+    "If you have 20K and want to get to 1 million, sure day trading can work really well and also shorter term swing trading absolutely.",
+    "It's all about exposing yourself to as many successful traders as possible. You take a little bit from everyone and implement those things in your own trading strategy.",
+    "I did more of things that worked and I did less of things that didn't work. That's the reason I didn't blow up another three to four times."
+  ],
+  "video_date": "2019-11-11",
+  "video_title": "Earnings season almost over",
+  "recap_num": 26
+}

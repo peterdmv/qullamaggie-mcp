@@ -1,0 +1,366 @@
+{
+  "video_id": 110,
+  "youtube_url": "https://www.youtube.com/watch?v=S3n57pIXboE",
+  "topics": [
+    "portfolio review",
+    "position management",
+    "gold stocks",
+    "earnings season",
+    "trailing stops",
+    "theme stocks",
+    "scanning",
+    "pump stocks",
+    "bear flags",
+    "electric vehicle theme",
+    "thermal cameras theme"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "CODX",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Long since Thursday, may add, weekly chart could go to low-mid 20s"
+    },
+    {
+      "ticker": "ETHE",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Ethereum ETF, tiny position, risking $10 to make $100-200"
+    },
+    {
+      "ticker": "NUGT",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Gold below 20-day building bullish flag, holding unless breaks down"
+    },
+    {
+      "ticker": "TDOC",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Biggest position, relentless higher lows, added 3000 more shares, avg 183.12"
+    },
+    {
+      "ticker": "LVGO",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "still_holding",
+      "notes": "Preventive medicine company, thinks it could be 100-200+ in years, sold about half walking it up"
+    },
+    {
+      "ticker": "SQ",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Holding, trailing stop"
+    },
+    {
+      "ticker": "FSLY",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "still_holding",
+      "notes": "Trailing stop, took out IPO base on big earnings volume, bought 2/3 position at 29.15, up 33%"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Bought Friday, gapping down on China factory numbers, got stopped out"
+    },
+    {
+      "ticker": "SHAK",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Took out long base, similar to TDOC and DXCM patterns"
+    },
+    {
+      "ticker": "CHGG",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Nat gas play, looks good"
+    },
+    {
+      "ticker": "MARK",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Added 100k shares at 1.17-1.18, stop at 1.11, 440k total shares, wants to see big candles"
+    },
+    {
+      "ticker": "VTIQ",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Sold at 19.07, looks like wants to go to 30"
+    },
+    {
+      "ticker": "AMD",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Bought 20k shares on breakout, alert didn't trigger, entered late"
+    },
+    {
+      "ticker": "BA",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Big bear flag on 60-min chart, building lower highs, can't rally"
+    },
+    {
+      "ticker": "AAL",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Airlines weak, building lower highs"
+    },
+    {
+      "ticker": "RCL",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Cruise line short, getting rejected at declining 50-day"
+    },
+    {
+      "ticker": "NCLH",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Cruise line bear flag"
+    },
+    {
+      "ticker": "INO",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Went straight up, building higher lows on 60-min"
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Passed on Friday entry, missed the setup, flagging and could have another leg higher"
+    },
+    {
+      "ticker": "NVAX",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Flagging, could have another leg higher"
+    },
+    {
+      "ticker": "EMBR",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Bought 10k shares, risking 60-70 cents to make $10, building relentless higher lows since reverse split"
+    },
+    {
+      "ticker": "CREX",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Thermal camera play, right theme, no volume unfortunately"
+    },
+    {
+      "ticker": "FRSX",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Thermal camera sector, bought 50k shares at 1.09"
+    },
+    {
+      "ticker": "FCEL",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Building bullish flag, higher lows for 2 weeks, too thin to add"
+    },
+    {
+      "ticker": "CAPR",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Broke out, good for smaller accounts, could go to 10-12"
+    },
+    {
+      "ticker": "ZM",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Building higher lows on daily and 60-min, could squeeze to 220-250"
+    },
+    {
+      "ticker": "DKNG",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Looks like wants to go to 30+"
+    },
+    {
+      "ticker": "SLG",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Commercial REIT, bearish with work-from-home theme"
+    },
+    {
+      "ticker": "ARCT",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "COVID-19 vaccine stock building tight flag, could go to 60"
+    },
+    {
+      "ticker": "XCEL",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "still_holding",
+      "notes": "Bought at 23.16 opening range highs on earnings gap, risk was 75 cents"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Use the 20-day moving average as trailing stop for high-flyers - if closes below 20-day, get out",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "In a momentum market, bull flag breakout setups work really well",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "95% of the time use lows of the day as initial stop for swing trades",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Prefer late day breakouts because late day buyers are there to hold, not trade - better follow-through especially on pump stocks",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't chase stocks that are already straight up - wait for them to base and set up",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When buying opening range highs, put stop near lows of the day",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Finding themes early is key - you don't have to be the first but being early in the cycle matters",
+      "category": "screening",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Revenue growth plus gross margin is what drives long-term stock performance (Domino's vs Papa John's example)",
+      "category": "screening",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "flag_pattern",
+      "description": "Bull flag on 60-minute chart with relentless higher lows leading to range break",
+      "entry_criteria": "Higher lows building over days, range tightening, volume dying off, then breakout with volume",
+      "exit_criteria": "Trail with 20-day moving average",
+      "keywords": [
+        "higher lows",
+        "60 minute",
+        "range break",
+        "bull flag",
+        "volume"
+      ]
+    },
+    {
+      "setup_type": "episodic_pivot",
+      "description": "Earnings gap taking out long base",
+      "entry_criteria": "Big earnings gap up through long consolidation area with heavy volume",
+      "exit_criteria": "Trail with 10-day or 20-day moving average",
+      "keywords": [
+        "earnings gap",
+        "long base",
+        "big volume",
+        "opening range highs"
+      ]
+    },
+    {
+      "setup_type": "base_breakout",
+      "description": "Stock like SHAK breaking out of long base pattern",
+      "entry_criteria": "Extended consolidation, then gap up or breakout through resistance",
+      "exit_criteria": "Trail with moving averages",
+      "keywords": [
+        "long base",
+        "breakout",
+        "consolidation"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "other",
+      "threshold": "Opening range highs entry with stop near lows of day",
+      "operator": "range",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "TSLA",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Bought on Friday flag setup, gapped down on China factory news, stopped out"
+    },
+    {
+      "ticker": "AMD",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "Alert didn't trigger, entered 20-30 cents late - always verify alerts are working"
+    },
+    {
+      "ticker": "FSLY",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Bought 2/3 position at 29.15 on IPO base breakout with earnings volume, up 33% - regrets not buying full position"
+    },
+    {
+      "ticker": "DXCM",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Bought opening range highs around 187-188 after earnings gap, sold at 220s, now at 405 - sold too early, learning not to sell too heavily into strength"
+    },
+    {
+      "ticker": "MARK",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "Pump stock with relentless volume, added shares on higher low setup on 60-min chart"
+    }
+  ],
+  "market_regime_notes": "Bullish market with speculation money flowing into micro caps. Multiple strong sectors - software/cloud going straight up, biotech/vaccine plays strong, thermal cameras theme. Airlines, cruise lines, financials showing weakness with bear flags. Worst of bad news likely already out. Bullish sentiment at historic lows for this type of move. Much cash on sidelines. Believes not a bear market bounce but real recovery. 18 positions in portfolio.",
+  "key_quotes": [
+    "Late day buyers are there to hold and not to trade - they tend to have better follow-through especially on these types of pump stocks.",
+    "Revenue growth versus gross margin - why it's so important. Domino's from 2008 lows up 9000%, Papa John's only 1200%. Because Domino's had about twice the revenue growth and higher gross margins.",
+    "95% of the time when I buy a stock I put - since I'm a swing position trader - I use lows of the day as my stop.",
+    "I haven't been this excited since the markets broke out from a big range back in October.",
+    "The best returns came from housing like rental properties because not only do you get appreciation you also get the cash flows."
+  ],
+  "video_date": "2020-05-11",
+  "video_title": "$MARK potential MILLION dollar trade on the hook",
+  "recap_num": 117
+}

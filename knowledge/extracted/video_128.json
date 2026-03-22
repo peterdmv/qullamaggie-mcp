@@ -1,0 +1,295 @@
+{
+  "video_id": 128,
+  "youtube_url": "https://www.youtube.com/watch?v=fw3E0Zu7IwI",
+  "topics": [
+    "opening range breakouts",
+    "portfolio management",
+    "relative strength",
+    "position management",
+    "trailing stops",
+    "scaling out into strength",
+    "market conditions",
+    "COVID-19 stocks",
+    "Robin Hood traders"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "ANTE",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Bought 35K shares, reverse merger with EV manufacturer, building higher lows for 6-7 months, sold partial at 30.50"
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "loss",
+      "notes": "Bought 25K shares on opening range highs, got stopped out for 33K loss on opening range lows"
+    },
+    {
+      "ticker": "SHOP",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Bought 2500 shares after Walmart PR, stopped out first time then rebought more shares on second trigger, target 1000"
+    },
+    {
+      "ticker": "NVAX",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Bought opening range highs on 5-min, added when took out highs again, 20K shares total. Got shaken out on news but survived"
+    },
+    {
+      "ticker": "TWLO",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Bought, set hard stop"
+    },
+    {
+      "ticker": "NKLA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "stopped_out",
+      "notes": "Short 13K shares, got stopped out when it went green on the day"
+    },
+    {
+      "ticker": "DKNG",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Still short, may cover if bounces off 20-day, could reverse long in few days"
+    },
+    {
+      "ticker": "BILL",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Bought Friday on relative strength, rebought after shakeout, hitting new highs"
+    },
+    {
+      "ticker": "EDSC",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "New COVID-19 related stock"
+    },
+    {
+      "ticker": "SC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Long and strong, autopilot"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Bouncing, raised stop"
+    },
+    {
+      "ticker": "FSLY",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Super strong, near all-time highs"
+    },
+    {
+      "ticker": "PDD",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Super strong, near all-time highs"
+    },
+    {
+      "ticker": "DDOG",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Super strong"
+    },
+    {
+      "ticker": "MELI",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Super strong, all-time highs"
+    },
+    {
+      "ticker": "FMCI",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Looks very good, thinks another buyable setup in a week"
+    },
+    {
+      "ticker": "ZM",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Super strong, gapping up on market down days"
+    },
+    {
+      "ticker": "NET",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Bought on studies"
+    },
+    {
+      "ticker": "WKHS",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Building a base, June 22 truck launch could be catalyst"
+    },
+    {
+      "ticker": "BYND",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Pullback but still holding rising 20-day"
+    },
+    {
+      "ticker": "TQQ",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Small hedge against long portfolio"
+    },
+    {
+      "ticker": "IDEX",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Shine EV stock, bought 200K shares"
+    },
+    {
+      "ticker": "UONE",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Black-owned bank theme, Robin Hooders chasing, too expensive to borrow for short"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "1-minute opening range highs and lows have a higher fail rate than 5 or 60-minute ones, but allow much earlier entry - a price willing to pay",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For shorts, be more aggressive taking profits into weakness because shorting works differently than going long",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When going long, always look for 30-50-100% moves over months or quarters, selling 5-10% of position every 3-5-7% gain",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Pay attention to relative strength during mild bull market corrections - strongest stocks that hold up are the ones that will go when selling eases",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Set hard stops on positions near entry, use loss of the day as stop for new positions bought that day",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "There is no market maker shakeout conspiracy - no one cares about your stops. It's all supply and demand, algos reacting to news",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If you want to make it in trading, get used to getting stopped out a lot. It's all about small losses and big winners. You'll be wrong more than you're right",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "End of day scans: minimum 60 million in dollar volume",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "After first buy, add once price action confirms (takes out highs again)",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Stops are for protecting yourself from catastrophic loss - sometimes you get shaken out but you must follow process",
+      "category": "risk_management",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "breakout",
+      "description": "Opening range breakout on 1-minute or 5-minute chart for initial entries, then adding on 60-minute breakouts",
+      "entry_criteria": "Buy opening range highs on 1 or 5-minute chart, add when stock takes out highs again with confirming price action",
+      "exit_criteria": "Stop at opening range lows or loss of day; sell into strength every 3-5%; trail with 10 and 20-day MAs",
+      "keywords": [
+        "opening range highs",
+        "opening range lows",
+        "relative strength",
+        "adding on confirmation"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "screening",
+      "metric": "dollar_volume",
+      "threshold": "60000000",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "SHOP",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Got stopped out on first entry at opening range lows, rebought with more shares on second trigger. Willing to re-enter good setups after being stopped out."
+    },
+    {
+      "ticker": "MRNA",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Bought 25K shares on opening range highs, took 33K loss when it took out opening range lows. One-minute entries have higher fail rate but allow earlier positioning."
+    },
+    {
+      "ticker": "NVAX",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "Got scary news-driven drop but had hard stop that wasn't triggered. This is why you set stops - to protect from catastrophic loss. Could have easily gone to 35 instead of recovering."
+    },
+    {
+      "ticker": "BILL",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Bought on relative strength signal - stock held up when market sold off Thursday/Friday. This is why you pay attention to relative strength."
+    }
+  ],
+  "market_regime_notes": "Bull market intact, garden-variety pullback. COVID-19 sector waking up with increased infections. Robin Hooders not driving the market higher (30B total across all Robin Hood accounts cannot move trillion-dollar market caps). Financial media narrative about Robin Hood pushing markets is nonsensical. Strong momentum market with many stocks at all-time highs.",
+  "key_quotes": [
+    "This is why you pay attention to relative strength during mild bull market corrections - sometimes it's like picking up free money",
+    "I lose money on 70% of my trades. If you wanna make it in trading you better get used to getting stopped out a lot. It's all about small losses and big winners",
+    "There is no such thing as a market maker shakeout. No one cares about your stops. No one cares about your shares. The market doesn't give a [ __ ]. It's all supply and demand",
+    "Love your stops not your stocks - Dan Sanger. That's a pretty good mantra",
+    "The money is not in the trading it's in the waiting",
+    "Stick to the liquid momentum stocks. You're gonna be so much better off than trading these random random stocks"
+  ],
+  "video_date": "2020-06-15",
+  "video_title": "Is this the start of a larger correction or just a mild bull market pullback",
+  "recap_num": 136
+}

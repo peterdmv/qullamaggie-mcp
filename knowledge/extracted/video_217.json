@@ -1,0 +1,263 @@
+{
+  "video_id": 217,
+  "youtube_url": "https://www.youtube.com/watch?v=sgTXnAr2UXs",
+  "topics": [
+    "stock screening",
+    "base breakouts",
+    "earnings plays",
+    "solar sector",
+    "cannabis sector",
+    "momentum stocks",
+    "position sizing",
+    "tight stops"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "PDD",
+      "direction": "long",
+      "setup_type": "earnings_gap",
+      "outcome": "unknown",
+      "notes": "Great earnings, extended run up into earnings, cautious on chasing"
+    },
+    {
+      "ticker": "CELH",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Building higher lows, bought tiny starter, very small position; bull thesis on consumer product"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Bought 12000 shares near 420; building higher lows tight range; target 600"
+    },
+    {
+      "ticker": "SC",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "25000 shares, avg 174.90, stop low 172s; tight stop less than one quarter of ADR"
+    },
+    {
+      "ticker": "RH",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "win",
+      "notes": "Classic flat base breakout reminiscent of July breakout; went on 45% move"
+    },
+    {
+      "ticker": "SNAP",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Building higher lows on 20-day, strong price action, potential high tight flag"
+    },
+    {
+      "ticker": "JD",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Asian stock holding well, earnings Thursday premarket, considering long"
+    },
+    {
+      "ticker": "FASTLY",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Tight, beaten down, potentially good earnings going forward"
+    },
+    {
+      "ticker": "APVO",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Reshorted 14000 shares; up 800% thin stock; trying to break down on 60-min"
+    },
+    {
+      "ticker": "NIO",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Watching for potential long run to earnings or short setup"
+    },
+    {
+      "ticker": "NVDA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Building higher lows, reports next week, flagging nicely"
+    },
+    {
+      "ticker": "MARA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Bitcoin related, trying to move"
+    },
+    {
+      "ticker": "RIOT",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Bitcoin related, XS has better setup"
+    },
+    {
+      "ticker": "CGC",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Potential high tight flag, good revenue growth"
+    },
+    {
+      "ticker": "INSP",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "win",
+      "notes": "Had episodic pivot and been going straight up - example of what EP should do"
+    },
+    {
+      "ticker": "EXPI",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Holding well, good earnings"
+    },
+    {
+      "ticker": "PEN",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Setting up, starting to watch"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Stop loss should be less than one quarter of the stock's average daily range (ADR) to achieve 20-30-50x risk to reward",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Tight stops are how you get 20-30-50 risk to reward on trades",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Episodic pivots should go straight up - if sluggish that is a warning sign",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Exit episodic pivots the same way as breakouts: trail with 10 and 20 day moving averages and sell some into strength",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Stick to your stops, don't hesitate - there will be a day when dips won't hold and they keep going straight down",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Risk management is what saves you when markets crash; it only needs to happen once to end your trading career if you don't manage losses",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "In a good market there are a lot of setups and you must pass on things left and right; in selective market be more picky",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Look for earnings growth, revenue growth, and next year's estimates as key fundamental criteria",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When stocks that are extended into earnings sometimes keep going higher and sometimes fade - it becomes gambling to buy extended",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Set alerts on trend lines to monitor key levels without constant watching",
+      "category": "screening",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "base_breakout",
+      "description": "Stock building higher lows for multiple months, tight range, breaking out on volume",
+      "entry_criteria": "Opening range highs on breakout day, above average volume",
+      "exit_criteria": "Trail with 10 and 20 day moving averages, sell into strength",
+      "keywords": [
+        "higher lows",
+        "tight range",
+        "multi-month base",
+        "breakout",
+        "volume"
+      ]
+    },
+    {
+      "setup_type": "episodic_pivot",
+      "description": "Stock breaks out on earnings or major catalyst from multi-month base",
+      "entry_criteria": "Opening range highs on catalyst day",
+      "exit_criteria": "Trail with 10 and 20 day moving averages, sell into strength",
+      "keywords": [
+        "earnings",
+        "catalyst",
+        "episodic pivot",
+        "base breakout"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "base_breakout",
+      "metric": "daily_move_percent",
+      "threshold": "less than average daily range for stop",
+      "operator": "max",
+      "direction": "maximum"
+    },
+    {
+      "setup_type": "screening",
+      "metric": "dollar_volume",
+      "threshold": "first minute volume should be ~10% of average daily volume for strong signal",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "SC",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "Tight stop less than 1/4 ADR allows great risk-reward; avg 174.90, stop low 172s on $11 ADR stock"
+    },
+    {
+      "ticker": "RH",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Classic flat base breakout with higher lows except quick undercut from market conditions; went up 45% over next months"
+    },
+    {
+      "ticker": "APVO",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Gave back 300k in profits due to thin stock issues; need tighter stops on very thin parabolic shorts"
+    }
+  ],
+  "market_regime_notes": "Market had been in buyer's market for 8 months. Indices look good, Nasdaq near all-time highs but few clean setups. Many growth stocks going sideways 6 months building higher lows. Significant momentum crash occurred on Pfizer vaccine news (worst momentum crash in 20 years per statistics). Stocks like PDD, SNAP, and EV names setting up for potential breakouts.",
+  "key_quotes": [
+    "Tight stops - this is how you get 20-30-50 risk to reward on trades",
+    "You stick to your stops, you don't hesitate, you gotta get out because there will be a day when the dips won't hold and they're gonna keep going straight down, and if you didn't manage your losses your trading career will be over",
+    "It only needs to happen once",
+    "If you believe in the CV theme this could be a good one"
+  ],
+  "video_date": "2020-11-12",
+  "video_title": "China stocks hot",
+  "recap_num": 227
+}

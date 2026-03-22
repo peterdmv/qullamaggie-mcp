@@ -1,0 +1,170 @@
+{
+  "video_id": 350,
+  "youtube_url": "https://www.youtube.com/watch?v=MaHeNMNWWew&t=916s",
+  "topics": [
+    "live trading session",
+    "AMC/BB dynamics",
+    "snap breakout",
+    "shopify setup",
+    "silver consolidation"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "SNAP",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "May take out excess highs today and go to 100"
+    },
+    {
+      "ticker": "AMC",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Around 10-day, 10-day not great for BB"
+    },
+    {
+      "ticker": "BB",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Below 10-day which is not great"
+    },
+    {
+      "ticker": "SHOPIFY",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Potential big run but ADR too low; break of flag could go to high thousands"
+    },
+    {
+      "ticker": "TESLA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Working, but a laggard nowadays"
+    },
+    {
+      "ticker": "SILVER",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Needs to break out 2650 area - just in base building mode for now"
+    },
+    {
+      "ticker": "CORSAIR",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Beautiful breakout on weekly"
+    },
+    {
+      "ticker": "NVAX",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Had some news"
+    },
+    {
+      "ticker": "SC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Did exact same thing as SNAP: broke out, took out lows, found support on rising MAs, rebuilt, now straight up"
+    },
+    {
+      "ticker": "PBIG",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Building higher low, could be epic flag later this week"
+    },
+    {
+      "ticker": "WORKHORSE",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Potentially building great looking flag"
+    },
+    {
+      "ticker": "ROKU",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Trying to come out of range"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "When AMC covers below the 10-day: it's showing weakness - possible distribution",
+      "category": "exit",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Snap pattern: broke out, took out lows of day (stopped us out), found support on rising MAs, built higher lows in 60-min, then reclaimed - this is the re-entry pattern",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When stock did the same thing as SC and SNAP (breakout -> shakeout -> rebuild -> move), must get back in on the rebuild",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Shopify: too low ADR but if breaks flag could go to high thousands over months - know your timeframe",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Switching from short to long: missed the switch on AMC but covered perfectly - need to train this skill",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Silver: anticipating silver before it actually confirms is not great - wait for actual breakout above 2650",
+      "category": "entry",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "flag_pattern",
+      "description": "Classic shakeout and re-entry: stock breaks out, takes out lows shaking out longs, finds support on rising MAs, builds higher lows in 60-min, then rips",
+      "entry_criteria": "After shakeout and re-test of breakout area, re-enter when stock reclaims and builds higher lows",
+      "exit_criteria": "Loses new support",
+      "keywords": [
+        "shakeout",
+        "re-entry",
+        "60-minute",
+        "higher lows",
+        "reclaim"
+      ]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "SNAP",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Broke out, took out lows, stopped out, found support, rebuilt higher lows, then straight up - classic shakeout re-entry pattern"
+    },
+    {
+      "ticker": "SC",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Exact same pattern as SNAP - broke out, shakeout, rebuilt, then straight up - you can't make this up"
+    }
+  ],
+  "market_regime_notes": "Market broad-based strength. SNAP and tech breaking out. AMC/BB showing some weakness. Silver still consolidating needing clear breakout signal. Many flags setting up across different sectors.",
+  "key_quotes": [
+    "SNAP did exactly what SC did to me - broke out, took out the lows, found support on rising moving averages, built higher lows, then straight up",
+    "Day traders man - they got us. The important thing is to recognize the pattern and get back in",
+    "Anticipation is not great - better to wait for silver to actually confirm above 2650"
+  ],
+  "video_date": "2021-06-14",
+  "video_title": "High rotation in meme stonks",
+  "recap_num": 362
+}

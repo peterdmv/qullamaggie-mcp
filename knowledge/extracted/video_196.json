@@ -1,0 +1,292 @@
+{
+  "video_id": 196,
+  "youtube_url": "https://www.youtube.com/watch?v=oeVZ17lp2aY",
+  "topics": [
+    "watchlist review",
+    "sell rules",
+    "position management",
+    "market analysis",
+    "strongest market in 20 years",
+    "solar sector",
+    "relative strength identification",
+    "portfolio building",
+    "scan methodology",
+    "logarithmic vs arithmetic charts"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "PEN",
+      "direction": "watching",
+      "setup_type": "high_tight_flag",
+      "outcome": "unknown",
+      "notes": "Building another higher low on 60-min. Looks good for next week. Five-star setup. Could go to 100."
+    },
+    {
+      "ticker": "ZM",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Pretty strong, breaking out even on a big gap down day."
+    },
+    {
+      "ticker": "CZAR",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Bouncing nicely after 20-day. Tight candle could be good for next week."
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Potential setup for next week."
+    },
+    {
+      "ticker": "OTRK",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Breaks out could be good next week."
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Got stopped out at 419 for 15k loss. Had automatic stop in IB account. Perfectly bounced off rising 100-day (200 weekly)."
+    },
+    {
+      "ticker": "DKNG",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Showing relative strength. Still long."
+    },
+    {
+      "ticker": "PTON",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Relentless. Green on down day. Strongest stocks are just the strongest."
+    },
+    {
+      "ticker": "FSLY",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Green on a big down day. Superstar."
+    },
+    {
+      "ticker": "LVNG",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Near yesterday's highs. Showing relative strength."
+    },
+    {
+      "ticker": "CRWD",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Almost took out yesterday's highs on a big down day."
+    },
+    {
+      "ticker": "NIO",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "At/above yesterday's highs. Very strong."
+    },
+    {
+      "ticker": "BYND",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Close to yesterday's highs."
+    },
+    {
+      "ticker": "ZS",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Almost at history highs."
+    },
+    {
+      "ticker": "SC",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Strong, showing relative strength."
+    },
+    {
+      "ticker": "FVRR",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Green on big down day. Leaders leading."
+    },
+    {
+      "ticker": "LAC",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Was down 6-7% pre-market, now up the most. Up 20% from open. Holy cow. 20k shares from ~$6. Waiting for 20-30-40 to start selling."
+    },
+    {
+      "ticker": "TWLO",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "Guided higher. Looks exactly like CVNA did weeks ago. Entry was opening range highs. Already at average daily volume 18 min into trading."
+    },
+    {
+      "ticker": "OSTK",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Not as strong but building higher lows. Next leg higher to 90."
+    },
+    {
+      "ticker": "NVDA",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "More like nasdaq overall movement."
+    },
+    {
+      "ticker": "NNOX",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Going up. Opening range highs was the entry."
+    },
+    {
+      "ticker": "ESTC",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Close to series highs."
+    },
+    {
+      "ticker": "TWTR",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Holding well."
+    },
+    {
+      "ticker": "BBBY",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "win",
+      "notes": "Also taking out yesterday's highs on a down day."
+    },
+    {
+      "ticker": "PINS",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Missed this one. Bought TWTR instead. Pinterest and Roku two big misses."
+    },
+    {
+      "ticker": "ROKU",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Straight up. Big miss."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "On down days, most of your stocks should be at or above yesterday's highs while the index is below yesterday's lows. That's relative strength - confirms you're in the right stocks.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If your stocks are not building higher lows or going up in this environment, you should probably consider getting rid of them.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Never need to be full margin in 3-4-5 stocks. 19 positions with margin is fine. Any stock could gap down 50% overnight - don't want to be 50% long in that stock.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "I follow the cell rules: after 3-5 days sell a third to half. If you bought earlier and are up almost 20%, selling partial is appropriate. Then trail with 10-day MA.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Sell rules are your friend, not your enemy. Having different sell rules all the time makes you your own enemy. Need consistency.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Solar and wind are replacing coal, oil and gas over next decades. That's why solar ETF trending up and oil/gas ETF trending down.",
+      "category": "market_regime",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "This is the strongest market move in the NASDAQ in at least 20 years. Last comparable was late 98 to early 99.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You don't need to have a good memory to make it in trading. Only a good setup memory.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When comparing gains mathematically, logarithmic vs arithmetic charts make no difference - the percentage calculations are the same.",
+      "category": "screening",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [],
+  "quantitative_criteria": [
+    {
+      "setup_type": "general",
+      "metric": "dollar_volume",
+      "threshold": "10000000",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "TSLA",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Got stopped out at 419 on the gap down. Small position, 15k loss. But everything else showed massive relative strength. Don't panic on down days."
+    },
+    {
+      "ticker": "LAC",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Position trade. 20k shares from $6. Down 6-7% pre-market then up 20% from open. Smallest position is strongest. Shows importance of patience with position trades."
+    },
+    {
+      "ticker": "SNOW",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Bought on breakout, took 50k loss when market tanked. Mentioned in context of passing on things - sometimes you take losses."
+    }
+  ],
+  "market_regime_notes": "Big gap down day (Trump COVID news). Nasdaq below 50-day but above rising 50-day on QQQ. SPY below 50-day. Despite the gap down, nearly all portfolio stocks recovered to near or above yesterday's highs - massive relative strength. This is the strongest NASDAQ market in 20+ years: 82% move from March lows, 230% annualized. Last comparable was late 1998.",
+  "key_quotes": [
+    "Down days are a gift. You need to get out of the mentality that down days are bad.",
+    "You don't need a good memory to make it in trading. Only a good setup memory.",
+    "You are your own worst enemy. It doesn't matter what any politician tweets. You are your worst enemy.",
+    "Sell rules are your friend, not your enemy. You are your own enemy. Having different sell rules all the time - you're gonna be your own enemy.",
+    "You don't need to be full margin in a few stocks. I'm in 19 positions. Any of these stocks could gap down 50% overnight.",
+    "The only good stocks are the ones that are going up. Our job is to own the stocks that have the most interest."
+  ],
+  "video_date": "2020-10-07",
+  "video_title": "Solar stocks are energized",
+  "recap_num": 206
+}

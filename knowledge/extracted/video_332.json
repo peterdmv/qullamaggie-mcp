@@ -1,0 +1,170 @@
+{
+  "video_id": 332,
+  "youtube_url": "https://www.youtube.com/watch?v=uFJDGcCzR3A",
+  "topics": [
+    "live trading session",
+    "bitcoin trading",
+    "episodic pivot criteria",
+    "OTC parabolic shorts",
+    "TNA setup"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "SQUARE",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "One of very few tech stocks still holding uptrend, not broken"
+    },
+    {
+      "ticker": "SHOPIFY",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Still bravely holding uptrend"
+    },
+    {
+      "ticker": "NET",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Also holding uptrend"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Bitcoin flag looks insane - amazing setup"
+    },
+    {
+      "ticker": "ROKU",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Explicitly NOT an EP - broken stock gapping up into resistance with declining MAs"
+    },
+    {
+      "ticker": "BNTX",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Thinking about shorting day 2 bounce setup"
+    },
+    {
+      "ticker": "FNKO",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "Had earnings, looks good - good EP candidate"
+    },
+    {
+      "ticker": "RVLV",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Going higher breaking out of flag, surfing 50-day beautifully"
+    },
+    {
+      "ticker": "TNA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Amazing flag structure, thinking about taking starter position third size"
+    },
+    {
+      "ticker": "BTX",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Covered last shares - anticipated first red 5-minute candle, average around 890, risked about $1, made almost $4 on last shares"
+    },
+    {
+      "ticker": "PRPO",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Also covered - decent trade"
+    },
+    {
+      "ticker": "FCX",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Copper name had messy day"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "An EP requires stock breaking out to NEW HIGHS - not gapping up into resistance with declining moving averages",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When trading triple ETFs, always look at the unleveraged instrument first for guidance (GBTC -> Bitcoin, HEQ -> Silver, TNA -> Russell)",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For parabolic shorts: anticipate first red 5-minute candle after extended move for entry timing",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For parabolic short: average entry around open, risk about $1, target $3-4 on smaller position",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For new position in ETF, start with third size and add as the base forms",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't hold parabolic shorts over the weekend - cover before close",
+      "category": "risk_management",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "episodic_pivot",
+      "description": "Stock must break out to NEW HIGHS on earnings/news gap - not gap up into declining moving averages",
+      "entry_criteria": "Stock gaps up AND breaks to new highs or takes out key resistance from above",
+      "exit_criteria": "Loses the gap level or key moving average",
+      "keywords": [
+        "new highs",
+        "gap up",
+        "institutional buying",
+        "breakout",
+        "not into resistance"
+      ]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "ROKU",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "Explicitly NOT an EP - broken stock gapping up into resistance where all moving averages are declining - avoid calling these EPs"
+    },
+    {
+      "ticker": "BTX",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Anticipated first red 5-minute candle, entered around 890, risked ~$1, made ~$4 on remaining shares"
+    }
+  ],
+  "market_regime_notes": "Range-bound market. Queues back to declining 10-day, getting rejected. Most tech broken. Very few names holding uptrend: SQUARE, SHOPIFY, NET. Bitcoin flag looking amazing. Small caps still sluggish.",
+  "key_quotes": [
+    "An EP absolutely is NOT - it needs to be something that breaks out to new highs, not something that gaps up into resistance",
+    "When I try triple ETFs I always look at the unleveraged instrument first - that's what guides me",
+    "The flag structure in TNA is amazing"
+  ],
+  "video_date": "2021-05-07",
+  "video_title": "Seeing some big opportunities setting up",
+  "recap_num": 340
+}

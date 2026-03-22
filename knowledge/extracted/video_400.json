@@ -1,0 +1,236 @@
+{
+  "video_id": 400,
+  "video_date": "2021-09-28",
+  "video_title": "Can we get a real correction",
+  "recap_num": 383,
+  "source": "fewmoredays.io",
+  "youtube_url": null,
+  "topics": [
+    "flag_patterns",
+    "commodity_stocks",
+    "sector_rotation",
+    "parabolic_short",
+    "small_cap_edge",
+    "market_regime_analysis",
+    "mean_reversion",
+    "short_selling",
+    "recent_ipo_setups"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "CEI",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "watching",
+      "notes": "Was watching the 60-min breakout in the 1.60s but did not buy. Wishes it goes to $4-5 then has a 50% haircut in one day. Scam stocks make the biggest moves."
+    },
+    {
+      "ticker": "ARKK",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "Looks super vulnerable on the weekly. Looks like a big bear flag about to break down. Should have shorted it. Sold QS position because ARKK was breaking down and didn't trust the market."
+    },
+    {
+      "ticker": "BOIL",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Nat gas has been leading sector for many months. Pulled back to 20-day, found support, built a higher low, then had a 60-min breakout. Bought with about a dollar of risk and now up 30 from entry. This is what swing trading is all about - can have 25% win rate and still make money with this R/R."
+    },
+    {
+      "ticker": "XOP",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "win",
+      "notes": "Oil and gas names really strong. Leading sector. Undercut and reclaimed 200-day, in previous uptrend, pulled back to the 20-day found support, then bought the 60-min breakout after finding support on the rising 20-day."
+    },
+    {
+      "ticker": "QS",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "stopped_out",
+      "notes": "Sold position because ARKK was breaking down and didn't trust the market. Might regret it - might go to 50 - but that's fine."
+    },
+    {
+      "ticker": "BNTX",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Picture perfect breakdown from a big flag. Had great entries but only got filled on 1/4 of shares. Covered locking in profits in case it wants to bounce. Doesn't like having many tiny positions."
+    },
+    {
+      "ticker": "URA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "watching",
+      "notes": "Uranium names the only setups really getting excited about. Could make big follow-up moves."
+    },
+    {
+      "ticker": "MMAT",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "watching",
+      "notes": "Yesterday was a really really good setup - 5+ star setup. Absolutely fantastic setup. Market not great but the individual setup was excellent."
+    },
+    {
+      "ticker": "UNFI",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "win",
+      "notes": "Potential EP. If you got it at ORHs in 39-40s, already up 10-15%."
+    },
+    {
+      "ticker": "LXRX",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "Had a good setup on 23/9/2021. In a good market these micro and small cap HTF stocks can double very quickly. In a choppy market, not a lot of follow through."
+    },
+    {
+      "ticker": "AA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "Commodity stock. Better to buy near the MAs, not when already up a lot - they are more mean reverting."
+    },
+    {
+      "ticker": "RKLB",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "watching",
+      "notes": "Kinda holding up, building a potential flag. See if it can tighten up a little bit."
+    },
+    {
+      "ticker": "HUT",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Really really good setup on 26/8/2021. Holy sh*t. Small/microcap flag setup - made initial move and 2-3x then went sideways a few weeks and started surfing the 10/20-day then had a range expansion."
+    },
+    {
+      "ticker": "HOOD",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "watching",
+      "notes": "Had a range expansion. Recent IPO, little bit of a rounded bottom base, volume breakout. It's a trade."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Scam stocks make the biggest moves - do not ignore them because they look sketchy",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For the flag setup: initial move makes 2-3x, stock goes sideways a few weeks, starts surfing the 10/20-day, then has a range expansion - this is the one setup you should trade",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If you can have a 25% win rate and still make money, you only need good risk/reward - buy near a moving average with about 1 dollar of risk for 30+ dollar potential gain",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For commodity stocks, buy near the moving averages not when they are already up a lot - they are more mean reverting than momentum stocks",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For the 60-min breakout entry: look for stock in a leading sector that has pulled back to the rising 20-day, found support, built a higher low, then buy the 60-min breakout",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When only getting filled on a fraction of desired shares and the setup is not as clean, cover/lock in profits rather than holding a tiny position",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Look at what sectors are holding up during a market pullback - those are the ones with the best setups when the market stabilizes",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "In a choppy market, micro/small cap HTF stocks can still set up but they will not have as much follow through as in a good market",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When you have a good individual stock setup even in a bad market, take it - the 5-star setup quality matters more than market conditions for short-term trades",
+      "category": "entry",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "flag_pattern",
+      "description": "The primary setup to trade. Stock makes initial move of 2-3x, then goes sideways for a few weeks surfing the 10/20-day moving average, tightening up, then has a range expansion breakout. Especially powerful in small/micro cap stocks.",
+      "entry_criteria": "Buy the range expansion after the stock has consolidated and built higher lows while surfing the 10/20-day. Can also buy the 60-min breakout when the stock has pulled back to the 20-day and found support.",
+      "exit_criteria": "Trail with the 10/20-day moving average. If only getting partial fills, lock in gains rather than holding a tiny position.",
+      "keywords": ["flag", "consolidation", "10day", "20day", "range_expansion", "higher_lows", "surf", "small_cap", "micro_cap"]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "flag_pattern",
+      "metric": "initial_move_before_flag",
+      "threshold": "2-3x",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "flag_pattern",
+      "metric": "consolidation_duration",
+      "threshold": "a few weeks to a month",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "BOIL",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Bought 60-min breakout with ~1 dollar risk after stock pulled back to rising 20-day, found support, and built a higher low. Now up 30 from entry. With 25% win rate you can still make a lot of money with this risk/reward."
+    },
+    {
+      "ticker": "XOP",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Leading sector (oil/gas), undercut and reclaimed 200-day, pulled back to rising 20-day. Bought the 60-min breakout after support confirmation. Same pattern as BOIL."
+    },
+    {
+      "ticker": "HUT",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Small/microcap flag: made initial 2-3x move, went sideways a few weeks surfing 10/20-day, then range expansion. This is the one setup you should trade if you only trade one setup."
+    },
+    {
+      "ticker": "BNTX",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Picture perfect flag breakdown. Even with only 1/4 of desired shares filled, covered and locked in profits. Better to take smaller win than risk giving back gains."
+    },
+    {
+      "ticker": "QS",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Sold because of broader market weakness (ARKK breaking down). May regret it but protecting capital in uncertain market conditions is acceptable - that's fine."
+    }
+  ],
+  "market_regime_notes": "ARKK looking super vulnerable on the weekly - big bear flag about to break down. Market in a correction - question is whether it's a small correction or big correction. Looking at which sectors are holding up (uranium, oil/gas). If the 200-day gets undercut, not a lot of things will hold up. Uranium names (URA) the only setups generating excitement.",
+  "key_quotes": [
+    "I've said it many times before, scam stocks make the biggest moves.",
+    "This is what swing trading is all about - that's how you can have a 25% win rate and still make money.",
+    "If you have to trade one setup it has to be the flag, especially these small/microcap stocks - such a simple setup.",
+    "I just don't like having a bunch of tiny positions on.",
+    "Now is a good time to see what sectors are holding up."
+  ]
+}

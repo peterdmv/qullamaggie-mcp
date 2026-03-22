@@ -1,0 +1,249 @@
+{
+  "video_id": 415,
+  "video_date": "2021-10-28",
+  "video_title": "Going to be a crypto expert soon",
+  "recap_num": 398,
+  "source": "fewmoredays.io",
+  "youtube_url": null,
+  "topics": [
+    "episodic_pivot",
+    "earnings_gap",
+    "ep_quality_rating",
+    "biotech_ep",
+    "crypto",
+    "flag_pattern",
+    "moving_average_analysis",
+    "setup_quality_rating"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "FUTU",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "Not a breakdown, just continuing a long downtrend. Below declining MAs — that's how it works: above rising MAs you go up, below them you go down."
+    },
+    {
+      "ticker": "SOXL",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "stopped_out",
+      "notes": "Bought breakout. Stopped. Rebought."
+    },
+    {
+      "ticker": "MSTR",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Bought breakout. Crypto-related, big previous momo, big base HLs."
+    },
+    {
+      "ticker": "BKKT",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "watching",
+      "notes": "Want a solid range on the 60-min. Building HLs. Want the ranges to build more before next entry."
+    },
+    {
+      "ticker": "DWAC",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "watching",
+      "notes": "Kinda been building HLs after rangebound period. Now starting to break that range."
+    },
+    {
+      "ticker": "LC",
+      "direction": "watching",
+      "setup_type": "earnings_gap",
+      "outcome": "watching",
+      "notes": "Today's EP may work but just not a 5-star — chart already had a run up, volume not as explosive, not acting as well. Compare to prior Q EP on 29/7/2021: came out of 4/5-month consolidation on high volume while surfing 10-weekly — that was a 5-star."
+    },
+    {
+      "ticker": "WOLF",
+      "direction": "watching",
+      "setup_type": "earnings_gap",
+      "outcome": "watching",
+      "notes": "Coming off long consolidation (~10/11 months sideways). Already traded avg daily volume. An okay one, maybe 3/4-star."
+    },
+    {
+      "ticker": "CCJ",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Sized down 1/3 on CCJ and 1/2 on the uranium ETFs because they closed so weak and below the 10-day yday. Risk management — size down when key MAs violated."
+    },
+    {
+      "ticker": "INMD",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "watching",
+      "notes": "Setting up really well — ideally a mean reversion day (fmd) then it's gonna be a 5-star setup."
+    },
+    {
+      "ticker": "SLAB",
+      "direction": "watching",
+      "setup_type": "earnings_gap",
+      "outcome": "watching",
+      "notes": "Big big breakout, many months of HLs then clean breakout. Reminds of BILI in Nov 2020 — those are the best EPs: ones that break a multi-month/quarter range. Focus on those."
+    },
+    {
+      "ticker": "LCID",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Someone had biggest trade ever yday. Target 50. Weekly breakout with huge volume — should have added on the breakout today, wasn't paying attention."
+    },
+    {
+      "ticker": "AMBA",
+      "direction": "watching",
+      "setup_type": "earnings_gap",
+      "outcome": "win",
+      "notes": "Also perfect last quarter — went sideways ~6 months then high volume EP on 1/9/2021, up 55% since ORHs."
+    },
+    {
+      "ticker": "IFRX",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Perfect intraday flag — HLs then breakout."
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "If stays above 10/20-ema on 60-min it's in lockout rally mode."
+    },
+    {
+      "ticker": "SHOP",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "Couldn't get below the 200-day — bounced perfectly off the 200-day. Sign of strength."
+    },
+    {
+      "ticker": "BLDP",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "Big laggard. PLUG and BE are the leaders for the sector."
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "Leader in the clean energy/hydrogen sector."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "A 5-star EP must come off a 3-6+ month consolidation — an EP on an already-extended stock is at most a 3-star.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The best EPs are ones that break a multi-month or multi-quarter range — focus on those.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Size down positions when they close below the 10-day MA — it's a key signal to reduce exposure.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Above the rising MAs you go up, below them you go down — that's how it works.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Start with earnings EPs — those are the easiest, the braindead ones. Biotech EPs are very hard, especially micro/nanocaps — waste of time 99% of the time.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Biotech EPs only work consistently when the biotech sector overall is hot — last time they were hot was 2013-2015.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For EPs: confirm with big beat, big guidance, big numbers — those are the criteria for an earnings EP.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For EPs with wider-than-normal stops (1.5x ATR), you can still take the trade if the setup is exceptional — the potential 20/30/50x r/r justifies a slightly wider stop.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a sector leader keeps getting bought (CCJ reclaiming 10-day repeatedly), that is an extreme sign of strength — they can't keep it down.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If stock is in lockout rally mode (staying above 10/20-ema on 60-min), stay long — do not sell.",
+      "category": "exit",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "earnings_gap",
+      "description": "5-star EP criteria: must come from multi-month (3-6+) consolidation, not from an already-extended price. Higher star rating = longer consolidation, more volume, better technicals.",
+      "entry_criteria": "Buy ORHs. Confirm: big beat/guidance, high volume, clean range with no overhead resistance. Ideally 10/11+ months sideways.",
+      "exit_criteria": "Sell adds into extreme strength. Trail core position.",
+      "keywords": ["5_star", "consolidation", "big_beat", "guidance", "volume", "clean_range", "orhs"]
+    },
+    {
+      "setup_type": "flag_pattern",
+      "description": "Intraday flag: higher lows forming on 60-min chart, then breakout. Perfect intraday setup.",
+      "entry_criteria": "Buy the break of the intraday flag after HLs are established.",
+      "exit_criteria": "Use previous pivot as stop.",
+      "keywords": ["intraday", "flag", "higher_lows", "60min", "breakout"]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "earnings_gap",
+      "metric": "consolidation_length_months",
+      "threshold": "3",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "LC",
+      "setup_type": "earnings_gap",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "The prior quarter's LC EP (29/7/2021) was 5-star: 4/5-month consolidation, high volume, surfing 10-weekly. Today's continuation EP is at most 3-star because the stock already had a run-up. Star rating degrades significantly when the base is not fresh."
+    },
+    {
+      "ticker": "SLAB",
+      "setup_type": "earnings_gap",
+      "direction": "long",
+      "outcome": "watching",
+      "lesson": "Reminds of BILI Nov 2020 EP — breaking a multi-month range. These are the best EPs. Despite being a 5-star technically, SLAB historically always mean-reverts to 10/20-day — knowing a stock's behavioral history is critical."
+    },
+    {
+      "ticker": "AMBA",
+      "setup_type": "earnings_gap",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "6 months sideways, then high volume EP on 1/9/2021 — up 55% from ORHs. This is the textbook execution of the earnings EP setup."
+    }
+  ],
+  "market_regime_notes": "Late October 2021. Crypto related names (MSTR, BKKT, DWAC) building ranges. LCID showing enormous volume on weekly breakout. Multiple earning EPs available. Uranium names reduced exposure due to weakness. A very active EP earnings season.",
+  "key_quotes": [
+    "Above the rising MAs is when you go up, below them you go down — that's how it works.",
+    "Start with earnings EPs — those are the easiest, the braindead ones.",
+    "Biotech EPs — especially micro and nanocaps forget about them, it's a waste of time, 99% of the time they're just pumps.",
+    "The best EPs are ones that break a multi-month/quarter range — focus on those.",
+    "For EPs: did they have big numbers, big beat, big guidance?",
+    "LCID this LCID wants blood, I see people on Twitter shorting this thing for scalps — what's the point, it's just breaking out of a big range on enormous volume, it's day 1.",
+    "Even with a wider stop (1.5x ATR), the best EPs can still give you 20/30/50x your r/r."
+  ]
+}

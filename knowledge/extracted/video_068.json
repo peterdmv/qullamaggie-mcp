@@ -1,0 +1,208 @@
+{
+  "video_id": 68,
+  "youtube_url": "https://www.youtube.com/watch?v=22NgCX0FFv4",
+  "topics": [
+    "coronavirus stocks fading",
+    "CODX short management",
+    "pullback caution after big run",
+    "biggest pullbacks come after biggest runs",
+    "SPCE comparison to CODX",
+    "hot sector monitoring",
+    "D-DOG and LK as watchlist favorites"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "CODX",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Short 42,000 shares, kept failing at VWAP. Had PR but still fading. Built up position to 45,000 shares. Covering into flushes. SSR making it hard to add."
+    },
+    {
+      "ticker": "APT",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Down 60% from Friday highs. Building lower highs on 5-min chart. Shorted 10,000 share starter, got stopped out. Room to $12-13."
+    },
+    {
+      "ticker": "AHPI",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Down 40% on day, halted. Got halted on first 1-min candle again, very frustrating. Could go to $10."
+    },
+    {
+      "ticker": "TVIX",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Shorted small starter. Looking for first red 5-min candle for swing short entry. Building lower highs. Positioning for market stabilization."
+    },
+    {
+      "ticker": "TQQ",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Had pullback but still holding most shares. Sizing down, being cautious after big week."
+    },
+    {
+      "ticker": "LK",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Looks amazing, failed 40.50 area again. One of two favorite setups."
+    },
+    {
+      "ticker": "DDOG",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Setting up nicely but not for today."
+    },
+    {
+      "ticker": "NIO",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Holding up really well inside flag pattern, surfing rising 50-day."
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Not traded actively today. Still holding some shares."
+    },
+    {
+      "ticker": "CPHI",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Bought 100,000 shares starter. Hand sanitizer company actually making money. Intriguing but building lower highs."
+    },
+    {
+      "ticker": "IBIO",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Failed at VWAP, going red. Coronavirus pump stock."
+    },
+    {
+      "ticker": "TRIL",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Very thin, passed on it. Had nice fade."
+    },
+    {
+      "ticker": "OMI",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Took small position, just coming out of a base, not getting pumped yet. Trying to buy ones not pumped yet but may get pumped."
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Taking out highs today, maybe short in couple days for mean reversion."
+    },
+    {
+      "ticker": "SCDG",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Incredibly strong, Citron pumped it weeks ago and still holding up."
+    },
+    {
+      "ticker": "ENPH",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Strongest stocks in the market along with SCDG."
+    },
+    {
+      "ticker": "TDOC",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Super strong, interesting. Recent IPO, building higher lows for 4 months."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Usually my biggest pullbacks always come after my biggest runs, so don't get super aggressive after a huge winning streak. Do maybe a third or half of the size.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't buy stocks that are going down - unless you're a long-term investor. As a trader, don't do it.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a stock does exactly what SPCE did (shopped around in a range then broke down), recognize the same pattern in other stocks like CODX.",
+      "category": "entry",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "For 60-minute chart, use 65 EMA. It doesn't matter if it's exponential or simple - it's just a visual guide.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Wait for stocks to build ranges before entering shorts - don't short in the middle of the range.",
+      "category": "entry",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "SSR (short sale restriction) is the dumbest thing ever invented, literally doesn't help anyone. Makes it harder to add into weakness on shorts.",
+      "category": "entry",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "parabolic_short",
+      "description": "CODX doing exactly what SPCE did - shopping around in a range for several days before finally cracking lower. Building lower highs consistently.",
+      "entry_criteria": "Range break to downside after series of lower highs, break below key support ($15 area for CODX)",
+      "exit_criteria": "Cover into flushes, re-enter on bounces back to VWAP",
+      "keywords": [
+        "SPCE pattern",
+        "range break",
+        "lower highs",
+        "SSR",
+        "VWAP rejection"
+      ]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "CODX",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "CODX doing exact same pattern as SPCE - range-bound for days then breaks down. Patience needed. SSR makes it harder to add but doesn't change the thesis."
+    },
+    {
+      "ticker": "APT",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Got stopped out on starter but the thesis was right - building lower highs on 5-min chart. Need patience for the flush."
+    }
+  ],
+  "market_regime_notes": "Coronavirus stocks starting to fade after massive runs. Air coming out of the primary corona names (APT, AHPI down 60-75% from highs). Market still in correction mode - not trusting market for longs yet. A lot of things fading from the open. Like watching paint dry compared to last week's action.",
+  "key_quotes": [
+    "Usually my biggest pullbacks always come after my biggest runs so I don't want to get super aggressive on anything.",
+    "Don't buy stocks that are going down. Unless you're a long-term investor, as a trader, don't do it.",
+    "It's kind of addictive when a lot of things move a lot. It always gets difficult when things calm down.",
+    "CODX is doing exactly what SPCE did. Exactly. Exactly the same thing."
+  ],
+  "video_date": "2020-02-28",
+  "video_title": "EPIC 7-figure profit week",
+  "recap_num": 75
+}

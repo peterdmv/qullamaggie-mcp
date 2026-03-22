@@ -1,0 +1,323 @@
+{
+  "video_id": 247,
+  "youtube_url": "https://www.youtube.com/watch?v=KfqejiJAEbE",
+  "topics": [
+    "mixed market action",
+    "sector rotation",
+    "short side bias",
+    "extended growth stocks",
+    "value sector leadership",
+    "when to hold vs sell shorts",
+    "60-minute chart analysis",
+    "broker selection"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "QS",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "watching for long or short; 22,700 shares got filled (less than half wanted); eventually goes to 80; borrow 0.26 cents/share expensive"
+    },
+    {
+      "ticker": "TTD",
+      "direction": "short",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "losing 20-day; building lower highs; next stop 50-day or 100-day; trailing with 10-day"
+    },
+    {
+      "ticker": "CRWD",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "CrowdStrike; stalking for short; building lower highs on 60-min"
+    },
+    {
+      "ticker": "TNA",
+      "direction": "short",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "3x Russell ETF; still working; Russell showing relative weakness"
+    },
+    {
+      "ticker": "CCL",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Carnival Cruise; sold one third into close as didn't close as strong as liked"
+    },
+    {
+      "ticker": "NCLH",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Norwegian Cruise; same as CCL"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "bitcoin trust; all bitcoin names surging"
+    },
+    {
+      "ticker": "SOXS",
+      "direction": "short",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "triple inverse semiconductor; trading for short on SOXL"
+    },
+    {
+      "ticker": "PLTR",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "stopped_out",
+      "notes": "lost 26; good risk/reward short entry there; didn't trade it on short side"
+    },
+    {
+      "ticker": "SNAP",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "stopped_out",
+      "notes": "capping up but then sold off; shook out"
+    },
+    {
+      "ticker": "FUSE",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "crypto SPAC; starting to set up"
+    },
+    {
+      "ticker": "HVBTF",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "bitcoin related OTC; tiny position bought"
+    },
+    {
+      "ticker": "DQ",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "China EV; new highs; strong"
+    },
+    {
+      "ticker": "ARKK",
+      "direction": "short",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "ARK Innovation ETF; stalking for short if rejected at moving averages"
+    },
+    {
+      "ticker": "ARKG",
+      "direction": "short",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "ARK Genomics ETF; stalking for short; speculation indicator"
+    },
+    {
+      "ticker": "BMTX",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "win",
+      "notes": "broke out yesterday; nice follow-through"
+    },
+    {
+      "ticker": "BAIDU",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "beautiful undercut of 50-day; gonna keep going higher; beautiful setup"
+    },
+    {
+      "ticker": "SPR",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "thin oil/gas name; good but too thin"
+    },
+    {
+      "ticker": "AMRK",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "A-Mark; precious metals; strong follow through from breakout"
+    },
+    {
+      "ticker": "NIO",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "building flag; China EV; waiting for setup"
+    },
+    {
+      "ticker": "ROKU",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "if loses 20-day, next stop 50-day; potential short"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "still holding; market barometer; if goes down bad things happen"
+    },
+    {
+      "ticker": "FUNV",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "SOXEL alternative; watching"
+    },
+    {
+      "ticker": "DAL",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Delta Airlines; looking decent; value rotation"
+    },
+    {
+      "ticker": "SAVE",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Spirit Airlines; potential setup"
+    },
+    {
+      "ticker": "PDD",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Pinduoduo; China; surging; strong"
+    },
+    {
+      "ticker": "JBLU",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "JetBlue; thin but working; value rotation"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "When you have more short setups than long setups, that signals market weakness; clean up long exposure",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "After two months of melt-up, the easy money is over; buying every random breakout will get you chopped up",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't short small cap low-price stocks - ever; short ETFs, mid and large caps for better risk/reward",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't short breakdowns after stock already down 5+ days in a row - that's terrible risk/reward",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Short when stock has broken range, not when it's already been falling 5 days",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On expensive borrows, consider sizing down or closing position over the weekend",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Use longer time frames as you mature - moved from 1/5-minute to 30-minute to now weekly charts",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Be cautious when you're seeing relative weakness in indices alongside individual stock weakness",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "I'd rather be 50% long 50% short than aggressively long in an extended market",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Being proactive means raising cash and adding shorts before problems arrive, not being a victim of the market",
+      "category": "risk_management",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "parabolic_short",
+      "description": "Extended growth stock breaking down from months of parabolic move; target 50-day or 100-day; QS going from 120 to 80; TTD targeting 50-day and 100-day",
+      "entry_criteria": "Stock loses 20-day with volume; building lower highs on 60-minute chart; short opening range lows",
+      "exit_criteria": "Cover at 50-day first target; trail with declining 20-day on shorter timeframe",
+      "keywords": [
+        "parabolic",
+        "losing 20-day",
+        "lower highs",
+        "50-day target",
+        "breakdown"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "parabolic_short",
+      "metric": "daily_move_percent",
+      "threshold": "50+ in 2 months",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "QS",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "stopped_out",
+      "lesson": "Borrow was 0.26 cents per share; got less than half the shares wanted; tough to fill in illiquid names; keep shorting though"
+    },
+    {
+      "ticker": "CCL",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "Cruise lines and airlines setting up as value rotation plays; sold one third into close as didn't close as strong"
+    },
+    {
+      "ticker": "BAIDU",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Beautiful undercut of 50-day and now recovering; great risk/reward; skipped it but should have taken it"
+    },
+    {
+      "ticker": "BMTX",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Nice follow-through from breakout; crypto-adjacent SPAC name in hot sector"
+    }
+  ],
+  "market_regime_notes": "Late December 2020. Market clearly in rotation. Tech/growth names (TTD, CRWD, SNAP, PLTR) losing their moving averages or building lower highs. Bitcoin/crypto names still strong. Value plays (cruise lines, airlines, department stores, commodities) setting up. ARK ETFs at key support levels - if they fail, speculative money is leaving. Portfolio now approximately 50/50 long/short. Cautious.",
+  "key_quotes": [
+    "Right now I have more short setups than long setups - that's why I've been cleaning up my portfolio",
+    "Don't short these low price small cap stocks - there's no reason to do it ever; risk/reward is so bad",
+    "Don't short breakdowns when a stock is already down 5 days in a row - you have no edge there",
+    "I'd rather be cautious and miss profits than get killed giving back a month of gains",
+    "As you mature you use longer and longer time frames - 1/5 minute is too much noise",
+    "When ARK ETFs start losing support, that's when I get really worried about overall market"
+  ],
+  "video_date": "2020-12-29",
+  "video_title": "No long setups in growth land…",
+  "recap_num": 256
+}

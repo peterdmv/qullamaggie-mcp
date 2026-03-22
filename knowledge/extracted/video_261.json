@@ -1,0 +1,238 @@
+{
+  "video_id": 261,
+  "youtube_url": "https://www.youtube.com/watch?v=wGJfJ-WIR7M",
+  "topics": [
+    "live trading session",
+    "plug power short management",
+    "tesla bull flag",
+    "short squeeze dynamics",
+    "GME short squeeze",
+    "mara high tight flag",
+    "bitcoin outlook",
+    "market getting sluggish"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "PLUG",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Main short position — biggest position; gapping up but watching for fail; covered most when it started strengthening; hate the stock because it's so strong"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "stopped_out",
+      "notes": "Got stopped out when 60-minute put in another higher low; actually a bull flag; thinking about going long if it continues up"
+    },
+    {
+      "ticker": "MARA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Potentially high tight flagging; 10-day just catching up"
+    },
+    {
+      "ticker": "RIOT",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Not high tight flagging as much as MARA"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Hope bitcoin goes sideways to let 50-day catch up then breaks out to 60-70k; really want to load up"
+    },
+    {
+      "ticker": "LAC",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Relentless — hasn't touched 10-day since move started"
+    },
+    {
+      "ticker": "ROKU",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Just keeps steaming higher — amazing stock; did someone buy the breakout?"
+    },
+    {
+      "ticker": "GME",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Real short squeeze — 98% of float short; would have loaded up 5 months ago when he was thinking about it but didn't"
+    },
+    {
+      "ticker": "BBBY",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "News-based breakout"
+    },
+    {
+      "ticker": "SPE",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Got stopped out — wicked through the stop"
+    },
+    {
+      "ticker": "FCEL",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Bouncing off 10-day perfectly"
+    },
+    {
+      "ticker": "BLDP",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Very strong; holding above 10-day"
+    },
+    {
+      "ticker": "LASER",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "EV related; would not short — one good PR and it's up 50% pre-market; still too speculative"
+    },
+    {
+      "ticker": "CHEW_ME",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Re-entered when it broke out — nice setup; had been thinking about it for months"
+    },
+    {
+      "ticker": "ETHG",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Ethereum breaking out contributing to ETHG strength"
+    },
+    {
+      "ticker": "AIRBNB",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Building a nice flag on daily chart"
+    },
+    {
+      "ticker": "BLDR",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Alert set, building a nice flag"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "When a stock keeps putting in higher lows on the 60-minute chart and is a bull flag, switch thesis from short to long.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Cover short and potentially reverse when a stock you are short keeps proving you wrong by putting in higher lows.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The strongest stocks stop above moving averages — they cannot go below them; this is what makes them hard to short.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For a real short squeeze: look for stocks with very high short float percentage (98%) — those are the ones that can make epic moves.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When the market has not had many good setups for over a week and everything is very extended, do not go on extreme long margin.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If you are both long and short you can carry more total margin — hedge your longs with shorts.",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For bitcoin: ideal scenario is goes sideways to let the 50-day catch up, then load up on the breakout — the 50-day catching up tightens the setup.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Do not short microcap EV-related stocks with speculative news catalysts — one good PR and they gap up 50%.",
+      "category": "entry",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "flag_pattern",
+      "description": "MARA building a high tight flag with the 10-day just catching up. This is the ideal condition for the next leg higher in a high tight flag — the 10-day catching up to price creates a tight consolidation.",
+      "entry_criteria": "10-day catches up to price creating tightness, then price breaks above the flag",
+      "exit_criteria": "Close below the 10-day",
+      "keywords": [
+        "high tight flag",
+        "10-day catching up",
+        "MARA",
+        "consolidation"
+      ]
+    },
+    {
+      "setup_type": "other",
+      "description": "Short squeeze setup: stocks with very high short float percentage (98% in GME case) create explosive short squeezes. These are different from normal setups — driven by mechanics of shorts covering.",
+      "entry_criteria": "High short float %, stock starting to move against shorts, building higher lows",
+      "exit_criteria": "Short float significantly reduced or stock shows distribution",
+      "keywords": [
+        "short squeeze",
+        "float short",
+        "GME",
+        "shorts covering"
+      ]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "TSLA",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "stopped_out",
+      "lesson": "Got stopped out when TSLA 60-minute kept putting in higher lows — actually a bull flag. The stop was right. When a stock keeps proving you wrong with higher lows, it is a bull flag not a short."
+    },
+    {
+      "ticker": "GME",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "98% of float was short — noticed this 5 months ago and considered buying but didn't. Since then up over 1000%. Short squeeze potential in stocks with extremely high short float can be enormous — pay attention to this metric."
+    },
+    {
+      "ticker": "SPE",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Wickered through the stop — slippage was only about 40-45 cents which was manageable. Stops are stops even if they look ugly."
+    }
+  ],
+  "market_regime_notes": "Market getting a bit sluggish — not many good setups for over a week, many things very extended. Small caps had a big run since early November. Some pullback would be healthy. Still long and short simultaneously. Bitcoin looking amazing (flagging for potential move to 60-70k). ETH breaking out. GME short squeeze dynamics emerging. Market leaders: ROKU, LAC, GBTC.",
+  "key_quotes": [
+    "The strongest stocks stop above the moving averages — that's what makes them hard to short and that's why the strongest stocks are the ones you want to own.",
+    "GME — 98% of the float short. The day I was thinking about buying it I read that 98% of the float was short. Did I do it? No. Since then it's up over 1000%.",
+    "I don't think right now is necessarily the market to be heavily leveraged long — we've already had a big run and the market is getting a bit sluggish.",
+    "TSLA put in another higher low on the 60-minute so it's actually flagging — it's a bull flag there's no doubt about it.",
+    "For bitcoin: I really hope it goes sideways a few more days, let the 50-day catch up, tighten up, then break out and go to 60-70k."
+  ],
+  "video_date": "2021-01-19",
+  "video_title": "Crypto strengthening, everything else is meh",
+  "recap_num": 269
+}

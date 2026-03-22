@@ -1,0 +1,276 @@
+{
+  "video_id": 36,
+  "youtube_url": "https://www.youtube.com/watch?v=SZ0QELUoCJ4",
+  "topics": [
+    "position management and stop placement",
+    "beaten-down stock thesis continuation",
+    "China macro thesis",
+    "sector rotation - biotech and semiconductors strongest",
+    "toxic financing warning",
+    "historical trading losses and psychology",
+    "Peloton as investing vs swing trade",
+    "MU earnings watch"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "ACSD",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Had big move after entry, up 15-16% after stream ended. Great weekly chart. Catalyst Dec 28. Could go to 3 or 3.50. Still holding."
+    },
+    {
+      "ticker": "MOMO",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Starting to come out of range. Building higher lows for a year. PE of 15. Base on base setup on weekly chart."
+    },
+    {
+      "ticker": "FB",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Raised stop. Held rising support, higher lows. Uses higher low as stop. Thinks it goes to 300 eventually with these earnings estimates."
+    },
+    {
+      "ticker": "AMD",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Building higher lows on 60-min and daily charts."
+    },
+    {
+      "ticker": "PTON",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Pulling back but held hourly support and MAs perfectly. Raised stop to today's lows. Sign of strength when stock tries to break down but gets caught by MAs. Coming out of huge bull flag on monthly chart. Thinks it goes to 200 next year. Slow mover - more investing stock than swing trade."
+    },
+    {
+      "ticker": "MNK",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Approaching breakout levels. 65K shares. Powerful flag on daily and weekly. If breaks 3.94 area, could go up 50-100%. No resistance until low 5s, then 8-8.15."
+    },
+    {
+      "ticker": "SPLK",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Coming out of multi-year range. Good earnings and estimates. Best entry was 139. Has potential."
+    },
+    {
+      "ticker": "LTX",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Potential short coming up over next few days. Getting volume. Added to short watchlist."
+    },
+    {
+      "ticker": "INTX",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Up 300%. Example of toxic financing - stock was at $325K and now at 16 cents. Should have been delisted years ago."
+    },
+    {
+      "ticker": "AQXP",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Historical biggest loss. Lost about 80K (quarter to third of entire account) in couple hours shorting it. Was up 3000% in days. Won't short it again. KBIO was also a huge loss. Every stock that went up 500-1000%, he lost money shorting."
+    },
+    {
+      "ticker": "BLDP",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "loss",
+      "notes": "Sold. Sector weak with PLUG breaking down. Won't go anywhere without PLUG participating."
+    },
+    {
+      "ticker": "MTMB",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "May get stopped out but will be for profit. Was up almost 60% at one point. Sold 20-25% of shares."
+    },
+    {
+      "ticker": "TEVA",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Had it from mid-7s, caught 40-45% move. Sold because it could reject at declining 200-day. But it's holding up and may be ready for another leg higher."
+    },
+    {
+      "ticker": "MELI",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Mercado Libre - Amazon of South America. Good forward estimates. Next leg could go to 700-750."
+    },
+    {
+      "ticker": "MU",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Reporting after hours. Not sizing down because chart looks good and stock is very liquid for easy after-hours exit if needed."
+    },
+    {
+      "ticker": "TTD",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Looks great. Amazing chart."
+    },
+    {
+      "ticker": "DCPH",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Missed entry. Was hoping for low mid-70s. Going without him."
+    },
+    {
+      "ticker": "CHK",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "New highs. First resistance at 99. Building higher lows all year on weekly. Exciting forward estimates."
+    },
+    {
+      "ticker": "ENDP",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Going sideways. If MNK goes, all beaten-down pharma names go together."
+    },
+    {
+      "ticker": "MIRM",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Putting back on short watchlist. Not today or tomorrow but if it goes to 30-40 could be interesting."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Use the higher low as your stop - when a stock holds a higher low after pullback, that level becomes your new stop",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a stock tries to break down or pull back and gets caught up in moving averages, that's a sign of strength",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't swing trade slow-moving stocks if you have a small account. These are investing stocks, not trading stocks",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If a sector leader (e.g., PLUG) breaks down, laggards in the same sector won't go anywhere. Sell the laggards",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Toxic financing means the stock will eventually go to zero - recognize reverse splits as a sign (stock went from $325K to 16 cents)",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For very liquid stocks like MU, don't need to size down before earnings because after-hours/pre-market volume is sufficient to exit",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "In beaten-down sectors, if one stock goes they all go - MNK, ENDP, TEVA are correlated",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Having experienced devastating losses from shorting parabolic stocks is why focusing mostly on long side now. Historical losses (AQXP, KBIO) lost 25-33% of entire account in hours",
+      "category": "psychology",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "base_breakout",
+      "description": "Base on base setup - stock consolidates for a year+, builds higher lows, then breaks out of range. PE reasonable (e.g., 15x). Strong weekly chart pattern",
+      "entry_criteria": "Higher lows for a year, base on base on weekly chart, improving estimates, reasonable valuation",
+      "exit_criteria": "Hold for major move. Use higher lows as trailing stop",
+      "keywords": [
+        "base on base",
+        "higher lows",
+        "weekly chart",
+        "PE",
+        "estimates"
+      ]
+    },
+    {
+      "setup_type": "flag_pattern",
+      "description": "Powerful bull flag building after large move. Daily chart shows flag with no resistance for large distance above",
+      "entry_criteria": "Breakout of flag range on weekly/daily chart. Volume confirmation",
+      "exit_criteria": "Target based on distance to next resistance level (e.g., from 3.94 to 5-8 area = 50-100%)",
+      "keywords": [
+        "bull flag",
+        "no resistance",
+        "weekly chart",
+        "powerful"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "flag_pattern",
+      "metric": "daily_move_percent",
+      "threshold": "200",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "AQXP",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "Biggest loss for several years. Lost 80K (quarter to third of entire account) in a couple hours. Stock was up 3000% in days. Every stock that went up 500-1000%, he lost money shorting. This is why he now focuses mostly on longs."
+    },
+    {
+      "ticker": "BLDP",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "When the sector leader (PLUG) breaks down, sell the laggards immediately. Don't wait for them to recover - they won't go anywhere without the leader."
+    },
+    {
+      "ticker": "TEVA",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Sold because stock could reject at declining 200-day MA. Caught 40-45% move. But stock held up after selling - sometimes being disciplined means missing further upside."
+    },
+    {
+      "ticker": "PTON",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "When a stock pulls back and holds moving averages perfectly, that's a sign of strength. Raised stop to today's lows. You want to see the stock try to break down and fail."
+    }
+  ],
+  "market_regime_notes": "Biotechs and semiconductors have been the strongest sectors past few months. No good setups on large cap stocks - only micro/small cap speculative names in buy watchlist. Expects big moves in emerging markets and China next year. Multiple beaten-down sectors (oil, pharma) showing bottoming patterns. Gas sector breaking out of bull flags. Pullback still expected short-term but long-term bullish.",
+  "key_quotes": [
+    "Every stock that went up 500 to 1000 percent, I lost money on the short. Every single one of them. It's amazing I'm still here trading.",
+    "I've had so many close calls in my trading career especially earlier. I just don't want to repeat any of that. So unnecessary. This is why I'm mostly focusing on the long side now.",
+    "When you have a small account and you grew a small account to a big account, slow-moving stocks are problematic.",
+    "If a sector leader breaks down, the laggards won't go anywhere without it participating.",
+    "That's exactly what you want to see - you want to see a stock try to break down or pull back and it gets caught up in moving averages. That's a sign of strength.",
+    "The stupid stocks are the best stocks because those are the ones that can make the biggest moves."
+  ],
+  "video_date": "2019-12-18",
+  "video_title": "Biotech MANIA",
+  "recap_num": 36
+}

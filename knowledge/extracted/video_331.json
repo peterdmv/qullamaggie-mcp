@@ -1,0 +1,119 @@
+{
+  "video_id": 331,
+  "youtube_url": "https://www.youtube.com/watch?v=JHhcwyYCPhU&t=277s",
+  "topics": [
+    "live trading session",
+    "earnings reactions",
+    "silver trading",
+    "micro cap opportunities",
+    "slow market"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "HEQ",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Triple silver ETF, hoping to go to 55, still finding support on rising 10 and 20"
+    },
+    {
+      "ticker": "IIVI",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "Had great EP two earnings seasons ago where it doubled, now almost round trip"
+    },
+    {
+      "ticker": "TWILIO",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Still holding uptrend, but high multiple software not the place to be"
+    },
+    {
+      "ticker": "SQUARE",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "One of the few tech stocks still holding uptrend"
+    },
+    {
+      "ticker": "SHOPIFY",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Bravely holding uptrend"
+    },
+    {
+      "ticker": "NET",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Cloudflare still holding uptrend, 1000%+ EPS and revenue growth for 3 quarters"
+    },
+    {
+      "ticker": "LQDT",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "Good looking setup, had earnings - second quarter great earnings, but thin micro cap"
+    },
+    {
+      "ticker": "WAYFAIR",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Actually holding its uptrend"
+    },
+    {
+      "ticker": "WOLF",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Could be a pretty good setup in a few more days if 10 and 20 tighten"
+    },
+    {
+      "ticker": "ROCKET",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Giving back games"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "In micro cap space there are always big movers every earnings season regardless of overall market conditions",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "High multiple software/internet names - not the place to be in current market environment",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Stocks with 3 quarters of 1000%+ EPS/revenue growth like NET are the type with fundamental backing",
+      "category": "screening",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "IIVI",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Great EP doubled after earnings two seasons ago - but now almost round trip - EPs need to be in strong market environment to sustain"
+    }
+  ],
+  "market_regime_notes": "Slow market - watching paint dry. Indexes back below moving averages. Silver one bright spot. Micro caps always offer opportunities in small cap space regardless of broader market. High multiple tech names suffering.",
+  "key_quotes": [
+    "In the micro and small cap space there's always opportunity no matter what the market is doing",
+    "High multiple software internet names - that's not really the place to be, hasn't been for a few months"
+  ],
+  "video_date": "2021-05-06",
+  "video_title": "My portfolio looks like I am preparing for the end of the world",
+  "recap_num": 339
+}

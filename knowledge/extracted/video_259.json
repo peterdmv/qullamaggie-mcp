@@ -1,0 +1,204 @@
+{
+  "video_id": 259,
+  "youtube_url": "https://www.youtube.com/watch?v=n0DsBVg8Spk",
+  "topics": [
+    "live trading session",
+    "plug power short",
+    "CCIV loss lesson",
+    "cruise lines and airlines",
+    "position overloading",
+    "broker access issues",
+    "sector rotation",
+    "QS setup developing"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "PLUG",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Main watch; had partial loss intraday, re-shorted late day; watching for bounce then fail at VWAP; still holding original short from low 70s"
+    },
+    {
+      "ticker": "CCIV",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "loss",
+      "notes": "Had 200k shares, stopped out for $160k loss, then it went to $19 pre-market; took it off watch list after stop; lesson on taking losses"
+    },
+    {
+      "ticker": "RIOT",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Wishes he was still long; bitcoin bounced off 20, retested, straight up"
+    },
+    {
+      "ticker": "MARA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Bouncing with RIOT on bitcoin strength"
+    },
+    {
+      "ticker": "QS",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Getting really tight on 60-minute; if holds up there may be a setup tomorrow"
+    },
+    {
+      "ticker": "FUBO",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Up over 20% from entry, building flag; department stores had pullback"
+    },
+    {
+      "ticker": "MACY",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Trailing with 10-day MA; department store sector"
+    },
+    {
+      "ticker": "FTCH",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Looks okay; would be better if tightens up a few more days"
+    },
+    {
+      "ticker": "BINGO",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "Would love to be all over this cruise line as well as airlines but too loaded on margin"
+    },
+    {
+      "ticker": "ASIA",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "Holy — new buyout from Cisco, doubled buyout offer; would be watching but already at max positions"
+    },
+    {
+      "ticker": "TILLY",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Weed name — trailing with 10-day"
+    },
+    {
+      "ticker": "HEXO",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Small weed name; couldn't sell because IB account locked; stuck in position"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "You must take your losses — gotta take those losses; stopping out of CCIV for $160k was correct even though the stock went higher afterward.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When stopped out, take it off the watch list only if you cannot find another valid setup — having it on the watch list after a stop is fine if the setup reformed.",
+      "category": "psychology",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "30 positions is the maximum; once you hit 30 positions the clock is ticking to reduce.",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When already at maximum margin and position count, you must pass on good setups — there will always be more setups.",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Trail department store longs with the 10-day moving average; close below 10-day means out.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For the PLUG short: ideal is a rally out of the gate, then wait for first red 5-minute candle or VWAP fail or lower highs combination.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Even if a trade is a loss, you have to take it — do not hold hoping for recovery.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When you can't get into your broker account, you cannot trade that account — always have backup access plans.",
+      "category": "psychology",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "parabolic_short",
+      "description": "PLUG parabolic short management: ideal scenario is a rally out of the gate, then watch for first red 5-minute candle, VWAP fail, lower highs combination, then add to double size. Next support is 10-day then 20-day.",
+      "entry_criteria": "Rally back to VWAP, fail with lower highs, first red candle",
+      "exit_criteria": "Cover half at 10-day target; if reclaims VWAP convincingly, stop out",
+      "keywords": [
+        "VWAP",
+        "lower highs",
+        "5-minute",
+        "rally fail",
+        "parabolic short"
+      ]
+    },
+    {
+      "setup_type": "flag_pattern",
+      "description": "QS getting really tight on 60-minute — if holds up there may be a setup tomorrow. This is how tight setups develop before breakout.",
+      "entry_criteria": "Breakout of tight 60-minute range on volume",
+      "exit_criteria": "Below the tight range low",
+      "keywords": [
+        "60-minute",
+        "tight",
+        "QS",
+        "setup developing"
+      ]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "CCIV",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Had 200k shares, got stopped out for $160k loss. After stopping out, took it off watch list. Then it went to $19. The lesson: you must take the losses — but also shows that stops can be shakeouts. Key is to have the discipline to take the stop AND be open to re-entering if new setup forms."
+    },
+    {
+      "ticker": "PLUG",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "unknown",
+      "lesson": "Original short from low $70s still intact. Intraday tried a couple times and covered some. Re-shorted late day on close. Gap downs are annoying — making it hard to get a smooth trade. Patience is key."
+    },
+    {
+      "ticker": "ASIA",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "Cisco doubled buyout offer on ASIA — holy — but already at 30 positions and max margin. Had to pass. Lesson: position limits protect you from overextending even on great setups."
+    }
+  ],
+  "market_regime_notes": "Market so strong that 4-5 star setups are appearing every day but cannot take them all due to margin/position limits. Cruise lines, airlines, shippers all triggering simultaneously. Crypto bouncing strongly with bitcoin. 60 million dollars worth of stock overnight. Market feels like crazy bull run — certain sectors (EVs, crypto, clean energy, department stores, weed) all in play simultaneously.",
+  "key_quotes": [
+    "Gotta take those losses — that's what happens but you gotta take those losses.",
+    "I reached 30 positions guys — the clock is ticking now.",
+    "I just don't have the buying power anymore — it's insane, you have to pass on 4-5 star setups every day.",
+    "For PLUG: ideal is rally out of the gate, then I'm waiting for that first red five minute candle, or VWAP fail, lower highs, for a well-defined add.",
+    "You can't sell it because I can't get into my IB account — always have backup broker access."
+  ],
+  "video_date": "2021-01-14",
+  "video_title": "Heavily long on margin and everything going up up up",
+  "recap_num": 267
+}

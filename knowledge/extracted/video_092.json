@@ -1,0 +1,225 @@
+{
+  "video_id": 92,
+  "youtube_url": "https://www.youtube.com/watch?v=Lt68eBBvMv0",
+  "topics": [
+    "FOMO market",
+    "market euphoria",
+    "chasing stocks",
+    "Fed front-running",
+    "micro cap pumps",
+    "short selling Tesla",
+    "sector rotation"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "TSLA",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Shorted first red 5-minute candle break, got stopped out twice. Tesla more than doubled from lows in a month"
+    },
+    {
+      "ticker": "SOXL",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Got stopped out of swing short"
+    },
+    {
+      "ticker": "SPXL",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Got stopped out yesterday late day and premarket"
+    },
+    {
+      "ticker": "SHDY",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Bought because coming out of solid base"
+    },
+    {
+      "ticker": "TCENT",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Bought because coming out of solid base, very slow mover"
+    },
+    {
+      "ticker": "MDB",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Broke out of range to upside"
+    },
+    {
+      "ticker": "NFLX",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Mega breakout from multi-year range"
+    },
+    {
+      "ticker": "AMZN",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Mega caps doing well, beneficiaries of Corona lockdowns"
+    },
+    {
+      "ticker": "ICD",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Shorted half size, low float pump showing weakness near VWAP"
+    },
+    {
+      "ticker": "BLDP",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Fuel cell name, found support on rising 150 day twice"
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Fuel cell name, got under 200 day"
+    },
+    {
+      "ticker": "FCEL",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Fuel cell name, was long before corona hit"
+    },
+    {
+      "ticker": "JD",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Had good entry last week, got shaken out before stop, sold too early"
+    },
+    {
+      "ticker": "CHIA6",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Had good entry weeks ago, dropped the ball on it"
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Had good entry weeks ago, got stopped out for small loss, now going higher"
+    },
+    {
+      "ticker": "GLD",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Going straight up, gold and silver stocks having big run"
+    },
+    {
+      "ticker": "BA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Bounced in late March but going sideways since - interesting weak name"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Don't fight the Fed - they are the biggest and baddest market player and all you have to do is front-run them",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Being too cautious can cost money just like being too aggressive",
+      "category": "psychology",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Some markets everything you touch turns to gold, some are super frustrating - that's normal",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "First red 5-minute candle break is an entry technique for shorting extended stocks",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Look at what late day action tells you about stocks - strong close vs weak close is informative",
+      "category": "screening",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "first_red_candle_short",
+      "description": "Shorting below the first red 5-minute candle on an extended stock",
+      "entry_criteria": "Stock is extremely extended, first red 5-minute candle forms, short below that candle",
+      "exit_criteria": "Stop above the candle high, target based on support levels",
+      "keywords": [
+        "first red candle",
+        "5-minute",
+        "Tesla",
+        "extended",
+        "FOMO"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "bear_market_rally",
+      "metric": "daily_move_percent",
+      "threshold": "30%",
+      "operator": "range",
+      "direction": "maximum"
+    },
+    {
+      "setup_type": "bear_market_rally",
+      "metric": "days_in_base",
+      "threshold": "3 weeks for 30% SPY rally",
+      "operator": "max",
+      "direction": "maximum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "TSLA",
+      "setup_type": "first_red_candle_short",
+      "direction": "short",
+      "outcome": "stopped_out",
+      "lesson": "In maximum FOMO markets, even good short setups on extended names get stopped out repeatedly"
+    },
+    {
+      "ticker": "JD",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Getting shaken out before stop hits is costly - selling before stop is a discipline issue"
+    },
+    {
+      "ticker": "ICD",
+      "setup_type": "other",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Low float pumps can work on half size with tight VWAP-based risk"
+    }
+  ],
+  "market_regime_notes": "Maximum FOMO market. Everything gapping and going straight up. SPY up 30% in 3 weeks. Went from 'end of the world' to FOMO very quickly. Nasdaq 100 up 27% in a month. Feels like rug pull imminent but keeps going. Not an easy environment to find entries unless willing to chase.",
+  "key_quotes": [
+    "Don't fight the Fed. You have the biggest baddest player in the world telling you they're gonna push this thing higher, all you have to do is front-run them and make money.",
+    "Some markets everything you touch turns to gold and some markets are just super frustrating.",
+    "Nasdaq 100 is up 27% in a month. 27% in a year that's pretty good. 27% in a month that's just something else.",
+    "A big part of trading is imagining big moves but it's kind of hard to imagine a move like this."
+  ],
+  "video_date": "2020-04-14",
+  "video_title": "Major FOMO going on right now",
+  "recap_num": 99
+}

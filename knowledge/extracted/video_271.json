@@ -1,0 +1,257 @@
+{
+  "video_id": 271,
+  "youtube_url": "https://www.youtube.com/watch?v=a3Z7Y6E-M2M",
+  "topics": [
+    "GME bear flag",
+    "weed stocks TILRAY",
+    "China solar stocks JKS",
+    "episodic pivot criteria",
+    "trading while small account vs large",
+    "parabolic short discipline",
+    "margin calls",
+    "fat finger mistake"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "GME",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Bear flag on 60-min: 90-88 area key; if breaks down could go to 50-day (45% lower); shorted remaining shares"
+    },
+    {
+      "ticker": "TILRAY",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Weed stock; up big; sized down a little with Tesla due to big position; watching with 10-day"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Biggest position; lost 20-day; added short starter; then stopped out of short; re-longed small"
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "200K shares; biggest dollar position; hoping for move to $100"
+    },
+    {
+      "ticker": "MSTR",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Going to $1000; relative strength vs bitcoin"
+    },
+    {
+      "ticker": "JKS",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Solar stock; very tight flag like DQ was 2 months ago before it tripled; weekly shows big flag"
+    },
+    {
+      "ticker": "DQ",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Sold around $75; continued up another 50%+; should have held with 10-day trailing stop"
+    },
+    {
+      "ticker": "SAVA",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "From $1 stock to $140 in ~1 year; biotech with positive trial results; similar to what CHESS did 10 years ago"
+    },
+    {
+      "ticker": "GROW_GENERATION",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Sold too early around $35-40; going straight up"
+    },
+    {
+      "ticker": "CELSIUS",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Going to $100"
+    },
+    {
+      "ticker": "BILLY",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Up 20% in a few days after reentry"
+    },
+    {
+      "ticker": "DRAFTKINGS",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Gapping up"
+    },
+    {
+      "ticker": "SNDL",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Dollar stock; huge float; weed name; potential breakout to $2-3"
+    },
+    {
+      "ticker": "SPY",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Looks great; surfing after bounce off 50-day; could go to 420"
+    },
+    {
+      "ticker": "BB",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Could fade to 50-day; too liquid to trade now"
+    },
+    {
+      "ticker": "TME",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "FAT FINGER: accidentally shorted TME thinking it was GME; lost $3K; covered quickly"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Fat fingers happen. Have the discipline to immediately recognize and exit the wrong trade.",
+      "category": "risk_management",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Trading with a small account is more stressful because you need the money to live. With a large account it's just a video game.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The more you get spoiled by easy markets, the more dangerous it becomes - that's when bad things happen.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "An episodic pivot for a stock already up 2500% is not an EP. EP is for stocks early in a trend, not late.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The best EP setups are first or second base on a stock after a long sideways period or correction.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Hold the winner names with 20-day MA trailing stop in a bull market - trading less is often better than trading more.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Stocks up 2500% in a year like SAVA that gap up further - pass on the EP because the fail rate is much higher on stock this extended.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You can sell everything too early and still make a lot of money. That's trading.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "A margin call from winning too much is a good problem. Never had a 'bad' margin call from losing.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Once you understand game mechanics in trading, it becomes second nature like driving a car.",
+      "category": "psychology",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "episodic_pivot",
+      "description": "Must come out of a long sideways base or correction. First or second base preferred. Third base significantly higher fail rate.",
+      "entry_criteria": "Opening range highs on day of gap up on big volume. Stock should NOT already be up 1000-2500% in a year.",
+      "exit_criteria": "Trail with 10 or 20-day MA",
+      "keywords": [
+        "first base",
+        "second base",
+        "long sideways",
+        "gap up",
+        "earnings",
+        "big volume"
+      ]
+    },
+    {
+      "setup_type": "flag_pattern",
+      "description": "JKS-style: big flag on weekly chart, very tight, similar to how DQ looked before it tripled",
+      "entry_criteria": "Break out of the range with volume",
+      "exit_criteria": "Trail with 10 or 20-day",
+      "keywords": [
+        "weekly flag",
+        "tight",
+        "solar stocks"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "adr_percent",
+      "threshold": "10+%",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "general",
+      "metric": "adr_percent",
+      "threshold": "ADR for GME 66.5%, KOSS 27%, SAVA 27%",
+      "operator": "range",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "DQ",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win_but_sold_early",
+      "lesson": "Should have trailed with 10 or 20-day instead of selling into strength. Up another 50%+ after sell. Now JKS looks exactly like DQ did two months ago."
+    },
+    {
+      "ticker": "SAVA",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "Stock was $1 a year ago; now $140. Biotech with clinical trial success. Similar to CHESS 10 years ago which went from 50c to $500. But this is already so extended it's hard to call it an EP."
+    },
+    {
+      "ticker": "TME",
+      "setup_type": "other",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "FAT FINGER: accidentally shorted TME instead of adding to GME. Immediately recognized and covered for $3K loss. Happens in real-time trading."
+    }
+  ],
+  "market_regime_notes": "Early February 2021. SPY looking great, surfing after 50-day bounce, could go to 420. Market is in excellent shape. Weed stocks (TILRAY, SNDL, CRON) becoming a major theme. Solar stocks (JKS) setting up for big moves. Crypto (MSTR, BITCOIN) in strong uptrend. After the meme mania cleared, quality setups are abundant again. Easy money market - one of the best bull markets in 20 years.",
+  "key_quotes": [
+    "You can sell everything too early and still make a lot of money.",
+    "EP is for stocks early in a trend, not late. Don't buy an EP on a stock already up 2500% in a year.",
+    "The more you get spoiled by easy markets, the more dangerous it becomes.",
+    "Trading with a small account is more stressful. With a large account it becomes just a video game.",
+    "It's all about game mechanics. Once you understand them it becomes second nature."
+  ],
+  "video_date": "2021-02-04",
+  "video_title": "Where is the line? #holdtheline $GME $AMC $GSX $KOSS",
+  "recap_num": 280
+}

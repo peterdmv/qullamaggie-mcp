@@ -1,0 +1,182 @@
+{
+  "video_id": 1,
+  "youtube_url": "https://www.youtube.com/watch?v=pNWdgezy2VA&t=235s",
+  "topics": [
+    "micro_cap_short_squeezes",
+    "low_float_shorting_dangers",
+    "parabolic_short_setups",
+    "portfolio_management",
+    "market_regime_analysis",
+    "swing_trading_results"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "PPTH",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Shorted on first red candle after parabolic move. Lost $52K initially then made $267K on the crash. Waited for exhaustion candle and first red candle for entry. Had 15K shares located."
+    },
+    {
+      "ticker": "LFIN",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "loss",
+      "notes": "Late 2017 crypto mania stock, went up 2600% in two sessions. Did not trade this one but used as example of micro cap squeeze pattern."
+    },
+    {
+      "ticker": "AXDX",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "loss",
+      "notes": "Lost 25% of capital ($86K) shorting this. Added to loser repeatedly as it doubled. Covered at huge loss."
+    },
+    {
+      "ticker": "KBIO",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "loss",
+      "notes": "Martin Shkreli related pump. Shorted on Friday, forgot about time, only covered half before close. Stock went up 500% after hours. Lost 20-25% of account. Covered eventually but stock went much higher."
+    },
+    {
+      "ticker": "DGLY",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Body cam stock late 2014. Went up 720%. Could not get short borrows. Example of micro cap squeeze pattern."
+    },
+    {
+      "ticker": "VLTC",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "loss",
+      "notes": "Squeeze lasted three weeks, up 2500%. Lost money shorting it early every day. Took many small/medium losses that added up. Should have waited for exhaustion move."
+    },
+    {
+      "ticker": "TNA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Russell triple ETF, mentioned in context of market regime analysis."
+    },
+    {
+      "ticker": "TQQ",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Shorted to hedge long portfolio as market started stalling."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Never short low float micro cap stocks unless they have already gone up thousands of percent - that's when you can short them, and only on the back side",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Never short anything that's up only a hundred percent even if it's a total bankruptcy",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On parabolic shorts, wait for the exhaustion move and first red candle - never short randomly into strength or add to losers",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Have a set risk/reward on short trades - use the highs as a stop rather than randomly shorting and hoping",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The best long opportunities happen after 10-15-20% declines in indices",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Always respect price action - you can't get into a mindset that a stock is up too much based on fundamentals",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "History repeats - study past parabolic moves and know what to look for (these scenarios repeat every year)",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When market starts stalling and breakouts start failing, reduce long exposure and add short hedges",
+      "category": "market_regime",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Build long portfolio as breakout stocks develop good consolidations after market corrections",
+      "category": "market_regime",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "In bull runs, sectors rotate - one breaks out, pulls back, then another breaks out",
+      "category": "market_regime",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "parabolic_short",
+      "description": "Micro cap stocks that go up thousands of percent in days. Wait for the exhaustion candle (first big red candle after insane vertical move), then short with defined risk at the highs.",
+      "entry_criteria": "Wait for first red candle that takes out the previous candle on the 1-minute chart. Short as soon as the range breaks to the downside. Can add on continuation.",
+      "exit_criteria": "Cover on the way down as stock gets halted on downside. Use the highs of the exhaustion candle as stop loss.",
+      "keywords": [
+        "parabolic",
+        "short_squeeze",
+        "micro_cap",
+        "low_float",
+        "exhaustion_candle",
+        "first_red_candle",
+        "halt"
+      ]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "PPTH",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Patience pays off - waited for exact setup despite taking initial $52K loss, then made $267K on the crash. Had pre-located 15K shares and knew what pattern to look for from studying history."
+    },
+    {
+      "ticker": "AXDX",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "Don't add to a loser on momentum stocks. Lost 25% of capital by adding, adding, adding as it doubled."
+    },
+    {
+      "ticker": "KBIO",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "Never hold micro cap shorts over the weekend. Sloppy trade from forgetting the clock and not covering before close."
+    },
+    {
+      "ticker": "VLTC",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "Don't anticipate the breakdown - wait for a real breakdown. Taking many small losses daily that add up is still costly."
+    }
+  ],
+  "market_regime_notes": "Russell 2000 was at 2015 levels in late December, representing a 27-28% decline. He tweeted this was setting up for great long side opportunities. Built long portfolio from late Dec through Feb for a two-month bull run. By late Feb, things started stalling and breaking down, so he reduced long exposure by 50% and added short hedges.",
+  "key_quotes": [
+    "Never short low float micro cap stocks unless they have already gone up thousands of percent",
+    "They can go further than anyone anticipates - that's why these big squeezes happen",
+    "The best advice I can give you - if you like to short these small stocks, don't be early. Just don't be early. It's better to miss it.",
+    "You always have to follow price and respect price - you have to know history, you have to know what stocks are capable of",
+    "20% declines are statistical events occurring every three to four years on average",
+    "I was pretty much broke just five six years ago - I traded with borrowed money but I learned what works"
+  ],
+  "video_date": null,
+  "video_title": "How to trade (and not to trade) insanity stocks. $BPTH $LFIN $DRYS $AQXP $KBIO $DGLY $VLTC",
+  "recap_num": null
+}

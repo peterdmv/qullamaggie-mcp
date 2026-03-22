@@ -1,0 +1,285 @@
+{
+  "video_id": 84,
+  "youtube_url": "https://www.youtube.com/watch?v=3ewTEp3lU38",
+  "topics": [
+    "patience in bear markets",
+    "waiting for setups",
+    "mean reversion short continuation",
+    "tilray swing trade exit",
+    "breakout failures in bear markets",
+    "oversold bounces vs continuation breakouts",
+    "market cycle awareness",
+    "being a trader advantages"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "TLRY",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Sold more pre-market, now almost double from 3.32 entry. Approaching second target at $7, third target at $8. Sold two-thirds. Stopped tightened to today's lows. On 60-min chart: beaten down, broke above down-sloping moving averages with big volume, bought 50K shares on breakout of highs of day"
+    },
+    {
+      "ticker": "BA",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Hoping it goes to 190+. Got stopped out yesterday (loss). Today still watching, feels like it wants to go to 190 any second. Opening range lows was a trap. Building range - wants to short range break to downside"
+    },
+    {
+      "ticker": "CVNA",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Short starter, only got 2500 shares of desired 10000. Staying weak while others bounce. The one with least size is the one working - classic"
+    },
+    {
+      "ticker": "PLNT",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Shorted through yesterday's highs, got stopped out"
+    },
+    {
+      "ticker": "PEN",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Starter position, likely getting stopped out. 14.50 area was key range on 60-min chart"
+    },
+    {
+      "ticker": "TVIX",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "stopped_out",
+      "notes": "Had starter from low 430s pre-market, got shaken out when it bounced back. Would have been up 200K if held. Still not super excited. Broke to downside later"
+    },
+    {
+      "ticker": "WIN",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Opening range lows starter, got stopped out"
+    },
+    {
+      "ticker": "UBER",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Under $25, watching"
+    },
+    {
+      "ticker": "GSX",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "China education stock, strongest stock in market, not going away"
+    },
+    {
+      "ticker": "ZM",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Passed on breakout last week because you don't buy breakouts in bear markets. It went up 40% but generally bear market breakouts fail"
+    },
+    {
+      "ticker": "SABR",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "From yesterday's range break. Not pulling back, good sign"
+    },
+    {
+      "ticker": "MFA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Up 500-600% since yesterday"
+    },
+    {
+      "ticker": "DRI",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Had nice entry yesterday, rejected off declining 20-day, but passed on it"
+    },
+    {
+      "ticker": "MATCH",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Big candle today"
+    },
+    {
+      "ticker": "SPY",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Slight gap up. Will touch declining 20-day. Bear market rally continuing. Ideal scenario: bounce today, gap up tomorrow, then fade late day Friday as people don't want to be long over weekend"
+    },
+    {
+      "ticker": "MU",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Had earnings, initially thought guided higher but actually Q3 guidance was plus/minus 15 - not great"
+    },
+    {
+      "ticker": "SQ",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Hopes this goes to 65 tomorrow"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "In bear markets, don't buy breakouts - most of them fail. Instead look for mean reversion setups (oversold bounces on long side, overextended bounces to short)",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Continuation breakouts work best in bull markets; mean reversion setups work best in bear markets - must be aware of where you are in the market cycle",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Wait for 60-minute ranges to build before shorting - need defined ranges to trade against rather than chasing",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If short positions close strong, cover them. If they close weak, hold overnight even if they didn't move much during the day",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The best time to buy oversold setups is every few years during bear markets - beaten down stocks that break above declining moving averages with big volume",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't chase stocks that have already bounced 50-150% from lows - the long entries were earlier in the week. Wait for short setups on the other side",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When the market picture is unclear, it's fine to just wait and not trade - better setups will come tomorrow or next week",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When you only get partial fills (1/3 or 1/8 of desired size), the position with least size is always the one that works - classic trader experience",
+      "category": "psychology",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Being a trader is the best job - if unsure, go all cash with no worry about bankruptcy, customers, or anything. Always opportunity to make money",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "It took two years of full-time trading before making any money",
+      "category": "psychology",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "other",
+      "description": "Oversold bounce long in bear market - buying extremely beaten down stocks that break above declining moving averages with volume",
+      "entry_criteria": "Stock down 80-90% in a month. Starts breaking above down-sloping moving averages on 60-min chart with big volume. Buy on breakout of highs of day when building higher lows",
+      "exit_criteria": "Scale out at targets (first target, second target, third target), tighten stop to today's lows as it runs",
+      "keywords": [
+        "oversold",
+        "beaten down",
+        "declining moving averages",
+        "big volume",
+        "higher lows",
+        "bear market"
+      ]
+    },
+    {
+      "setup_type": "other",
+      "description": "Mean reversion short on bear market rally stocks - shorting overextended bounces when they start to fail",
+      "entry_criteria": "Stocks up 50-200% in 3-5 sessions during bear market rally. Wait for 60-minute ranges to form, short range breaks to downside or opening range lows/first red candle. Look for relative weakness vs market",
+      "exit_criteria": "Cover into flushes, swing if closes weak, cover if closes strong. Don't hold heavily short over weekend if market might gap up",
+      "keywords": [
+        "mean reversion",
+        "bear market rally",
+        "overextended",
+        "range break",
+        "relative weakness"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "other",
+      "metric": "daily_move_percent",
+      "threshold": "80-90%",
+      "operator": "range",
+      "direction": "minimum",
+      "notes": "TLRY was down almost 90% in a month before buying - extreme oversold conditions create bounce opportunities"
+    },
+    {
+      "setup_type": "other",
+      "metric": "daily_move_percent",
+      "threshold": "50-200%",
+      "operator": "range",
+      "direction": "minimum",
+      "notes": "Stocks bouncing 50-200% in 3-5 sessions are the short candidates when rally ends"
+    },
+    {
+      "setup_type": "other",
+      "metric": "daily_move_percent",
+      "threshold": "500-600%",
+      "operator": "range",
+      "direction": "minimum",
+      "notes": "MFA up 500-600% since yesterday - extreme moves in beaten down names during bear market bounces"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "TLRY",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Bought 50K shares at 3.32 when it broke above declining moving averages on 60-min chart with big volume. Stock was down 90% in a month. More than doubled. Scaled out at targets - sold pre-market, sold two-thirds total. Demonstrates oversold bounce setup: extreme decline + breaking declining MAs + big volume = entry. These setups only come every few years."
+    },
+    {
+      "ticker": "CVNA",
+      "setup_type": "other",
+      "direction": "short",
+      "outcome": "still_holding",
+      "lesson": "Only got 2500 of desired 10000 shares - the position with least size is always the one that works. Classic partial fill frustration."
+    },
+    {
+      "ticker": "ZM",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "Passed on breakout because you don't buy breakouts in bear markets. It went up 40% anyway, but generally in corrective markets breakouts fail. Must adapt setup selection to market regime."
+    },
+    {
+      "ticker": "TVIX",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "stopped_out",
+      "lesson": "Had starter from 430s pre-market, got shaken out on bounce, would have been up $200K. Frustrating but correct risk management - can't let losers run on volatile products."
+    }
+  ],
+  "market_regime_notes": "Bear market rally continuing but uncertain. SPY having slight gap ups but running into resistance at declining 20-day. Everything still on the short watchlist - nothing on long watchlist anymore since bounce opportunities were earlier in the week. Ideal scenario: bounce today and gap up tomorrow, then fade late Friday as traders avoid weekend risk. Market in limbo - could go 5-10% either direction. Not a clear picture for great setups on either side right now. Better to wait for next week. It took 2 years of full-time trading before making money.",
+  "key_quotes": [
+    "I would never buy a breakout in this type of market environment",
+    "Continuation breakouts are best in bull markets - in bear markets you have to look at other types of setups like mean reversion",
+    "I have to be very aware of where we are in the market cycle",
+    "It's nice to be a trader - if you're unsure you can just go all cash, you don't have to worry about bankruptcy or customers",
+    "It took me two years of full-time trading before I made any money",
+    "Don't do the trade - there's not a clear picture right now. I think we will get better setups tomorrow or next week",
+    "The one I had the least size on is the one that's working - of course, classic, happens every time"
+  ],
+  "video_date": "2020-03-26",
+  "video_title": "Market in limbo. Potential monster setups building though",
+  "recap_num": 91
+}

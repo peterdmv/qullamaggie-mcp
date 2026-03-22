@@ -1,0 +1,109 @@
+{
+  "video_id": 354,
+  "youtube_url": "https://www.youtube.com/watch?v=noEYKK74e5k&t=1178s",
+  "topics": [
+    "live trading session",
+    "AMC mega squeeze expectations",
+    "APOP reverse merger analysis",
+    "Citadel/market dynamics",
+    "long position management"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "AMC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "If takes out 57.50 then 60.50, next target 120; billions of shares short; still very active"
+    },
+    {
+      "ticker": "APOP",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Reverse merger - history of gap ups then fails; 5 times same pattern; 6th time might be different"
+    },
+    {
+      "ticker": "BNTX",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Gapping down"
+    },
+    {
+      "ticker": "BB",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Short the lower quality ones"
+    },
+    {
+      "ticker": "TESLA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Ongoing short"
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Watching"
+    },
+    {
+      "ticker": "SEAL",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Bouncing off 10-day"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Stock that has done the same failed pattern 5 times - the 6th time might run everyone over because they all expect same result",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "This is the beauty of the stock market: reverse psychology - something does same thing 5 times in a row and 6th time runs everyone over",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On AMC: if it loses 57.50 then 60.50 those are key resistance areas; if breaks above then 120 is conservative target",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Nothing personal in ridicule - ridicule concepts not persons",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Multi-billion dollar institutions can run over all retail traders - manage size accordingly",
+      "category": "risk_management",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "APOP",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "Stock that repeatedly did same pattern (gap up, fail) 5 times - if 6th time different, could run over all the shorts who expect the pattern to repeat"
+    }
+  ],
+  "market_regime_notes": "AMC getting close to big breakout level. Short interest enormous. Meme stock mania ongoing. Some technical analysis of AMC showing clear levels: 57.50, 60.50, then 120.",
+  "key_quotes": [
+    "The beauty of the stock market: something does the same thing five times in a row and the sixth time it runs everyone over because everyone thinks it's going to do the same thing",
+    "AMC: if it can take out 57.50 then 60.50, next target is 120 - conservative",
+    "Ridicule concepts not persons"
+  ],
+  "video_date": "2021-06-17",
+  "video_title": "$AMC infinity squeeze starting",
+  "recap_num": 365
+}

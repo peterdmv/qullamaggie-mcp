@@ -1,0 +1,341 @@
+{
+  "video_id": 245,
+  "youtube_url": "https://www.youtube.com/watch?v=BGkpQm5DZ5M",
+  "topics": [
+    "sell rules",
+    "year-end caution",
+    "trailing stops",
+    "sector rotation identification",
+    "laggard elimination",
+    "value vs growth rotation",
+    "position sizing discipline"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "SQ",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Square; sold before close; up 30% in less than a month from mid-November breakout; large cap"
+    },
+    {
+      "ticker": "FNGU",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "3x tech ETF; gapping lower; trailing with 20-day; also shorted some TAN yesterday"
+    },
+    {
+      "ticker": "TTD",
+      "direction": "short",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "The Trade Desk; if loses 20-day next stop is 50; low-risk high-reward trade"
+    },
+    {
+      "ticker": "NVDA",
+      "direction": "short",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "stalking for short; very tight but can't get above 50 day; good risk/reward either way"
+    },
+    {
+      "ticker": "PLTR",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "still long; building higher lows"
+    },
+    {
+      "ticker": "APHA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Aphria cannabis; big volume selloff, pulled back to rising 20-day, now at flag; risking 50 cents to make 5-10"
+    },
+    {
+      "ticker": "TNA",
+      "direction": "short",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "3x Russell ETF; shorted small over weekend, covered at small loss; Russell extended"
+    },
+    {
+      "ticker": "QS",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "stopped_out",
+      "notes": "shorted mid-day when failing VWAP; this thing wants to go to 200"
+    },
+    {
+      "ticker": "CRWD",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "stopped_out",
+      "notes": "shorted opening range lows; stopped out; went to break even"
+    },
+    {
+      "ticker": "DQ",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "do or die at 10-day"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "starter position; best risk/reward; relentlessly building higher lows; tight flag; could go to 1000"
+    },
+    {
+      "ticker": "BLINK",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "waiting for it to go to 70-100 for perfect short setup like laser"
+    },
+    {
+      "ticker": "MGNI",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "stopped out but perfect re-entry setup identified: 10-day support + higher lows"
+    },
+    {
+      "ticker": "NIO",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "setting up nicely; building flag"
+    },
+    {
+      "ticker": "TAN",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "solar ETF; trailing with 20-day; shorted some; target is 20-day or 50-day pullback"
+    },
+    {
+      "ticker": "VERU",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "big pop on volume, pulled back to 10-day, surfing it, getting tight on 60min"
+    },
+    {
+      "ticker": "SOXL",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "triple semiconductor ETF; getting very tight; watching both for long and short"
+    },
+    {
+      "ticker": "FSLY",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Fastly; options doing well"
+    },
+    {
+      "ticker": "HIMX",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "flagging nicely; 4.5-star setup for next week if closes well"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "bitcoin trust; barely sold any; hope it becomes biggest trade ever"
+    },
+    {
+      "ticker": "NXTD",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "stopped_out",
+      "notes": "bitcoin play; bought 300K shares as starter; stopped out; will rebuy if sets up again"
+    },
+    {
+      "ticker": "DPWS",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "DPW Holdings; crypto related; opening range highs was entry; average at opening range high"
+    },
+    {
+      "ticker": "MSTR",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "regrets not buying when bounced off 20-day"
+    },
+    {
+      "ticker": "TXT",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Textron; surfing 50-day; looks amazing on weekly; could go to high hundreds if breaks out"
+    },
+    {
+      "ticker": "RIOT",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "still very strong; bitcoin related"
+    },
+    {
+      "ticker": "PGNX",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Progenics Pharma; decent setup"
+    },
+    {
+      "ticker": "JKS",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "solar; breaking out of this range on weekly; 365% move then pulled back, building big base"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Get rid of positions that are up only 5-7% while market is up significantly - those are laggards you don't want",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If stocks close weak, size down long exposure and keep shorts; if close strong, get rid of shorts and keep longs",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't be on margin into year end unless you see really nice fresh setups",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You can't outsmart the 10-day or 20-day moving average - stop trying; stick to the rules",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For stocks losing the 20-day, next target is the 50-day; that's your profit target on the short side",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Large cap stocks that are extended by 50-60% in a month are excellent short opportunities with risk 1-2% to make 15-20%",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Good setups break out strongly from day one; if a breakout doesn't show immediate strength it may not work",
+      "category": "entry",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Be more patient with good setups - don't sell early due to boredom or impatience",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't buy breakouts if the index looks extended and there are very few setups",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Risking 50 cents to make 5-10 dollars is an ideal risk/reward ratio for swing trades",
+      "category": "risk_management",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "base_breakout",
+      "description": "Crypto-related names like DPW, NXTD building opening range highs setups; hot sector means lower quality chart setups still work",
+      "entry_criteria": "Opening range high breakout on high volume; must be in hot sector (crypto, EV, etc.)",
+      "exit_criteria": "Trail with 10 EMA on 60-minute for fast movers",
+      "keywords": [
+        "opening range high",
+        "hot sector",
+        "crypto",
+        "bitcoin related",
+        "volume"
+      ]
+    },
+    {
+      "setup_type": "flag_pattern",
+      "description": "Parabolic large cap short: stock up 50-60% in less than a month, then loses 20-day; risk 1-2% to make 15-20%; target 50-day or 100-day",
+      "entry_criteria": "Stock loses 20-day MA with volume; building lower highs on 60-minute",
+      "exit_criteria": "Cover at 50-day first target, potentially 100-day second target",
+      "keywords": [
+        "loses 20-day",
+        "lower highs",
+        "50 day target",
+        "large cap short"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "parabolic_short",
+      "metric": "daily_move_percent",
+      "threshold": "50-60 in a month",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "general",
+      "metric": "adr_percent",
+      "threshold": "3+",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "SQ",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Caught 30% in less than a month from mid-November breakout; sold before close to reduce year-end exposure"
+    },
+    {
+      "ticker": "APHA",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "Cannabis stock; big volume selloff, pulled back to rising 20-day, building flag - risking 50 cents to make 5-10 dollars"
+    },
+    {
+      "ticker": "TSLA",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "Best risk/reward: risk 11 dollars to make potentially 150-200 dollars; relentlessly building higher lows; market barometer"
+    },
+    {
+      "ticker": "TNA",
+      "setup_type": "flag_pattern",
+      "direction": "short",
+      "outcome": "stopped_out",
+      "lesson": "Small position over weekend for protection; Russell got extended but just small starter; took tiny loss"
+    }
+  ],
+  "market_regime_notes": "December 26, 2020 (post-Christmas) - Russell still leading but getting extended. Nasdaq grinding higher. Very few new long setups in growth space - most are already extended. Only sectors with fresh setups: some value rotation names (department stores, cruise lines, steel, oil), bitcoin/crypto names, gold. Growth stocks (tech, software, EV) mostly extended. Caution mode continues.",
+  "key_quotes": [
+    "You can't outsmart the 10-day moving average or the 20-day moving average - I've tried so many times",
+    "I'd rather miss profits than give back existing ones - protecting profits like a mother protecting a newborn",
+    "The best time to buy breakouts is when many stocks are setting up simultaneously - that's when the market is healthy",
+    "Nasdaq looks great but there are just no setups - that's always the toughest part",
+    "Bitcoin is the forward-looking indicator; Tesla is the barometer for speculative money",
+    "If Tesla starts going down, that's when I think bad things happen for a lot of stocks"
+  ],
+  "video_date": "2020-12-24",
+  "video_title": "Merry Christmas",
+  "recap_num": 254
+}

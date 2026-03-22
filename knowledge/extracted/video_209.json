@@ -1,0 +1,257 @@
+{
+  "video_id": 209,
+  "youtube_url": "https://www.youtube.com/watch?v=EOp-P0wTFs4",
+  "topics": [
+    "china stocks",
+    "high tight flag",
+    "earnings plays",
+    "market regime",
+    "position management",
+    "corrections as opportunity"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "PINS",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "win",
+      "notes": "Incredible earnings report; incredible numbers; biggest miss - didn't buy it; bought Twitter instead"
+    },
+    {
+      "ticker": "TWTR",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Bought instead of PINS; underperformed"
+    },
+    {
+      "ticker": "JD",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "win",
+      "notes": "Bought full size after stopping out twice; bounced perfectly off rising 20-day; China names consistently strong"
+    },
+    {
+      "ticker": "BILI",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "win",
+      "notes": "32k shares; China names strong; going straight up"
+    },
+    {
+      "ticker": "ZM",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Short still active; nice follow-through; target 50-day ~440s"
+    },
+    {
+      "ticker": "PTON",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "About to lose 20-day; next stop 50-day 20% lower"
+    },
+    {
+      "ticker": "SRRK",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "stopped_out",
+      "notes": "Biotech; too thin; $70k loss on 40k shares; massive slippage"
+    },
+    {
+      "ticker": "TTD",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Looking like potential long setup; breaking range; reports in ~1 week"
+    },
+    {
+      "ticker": "SC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Southeast Asian stock; strong; building higher lows again; very bullish action"
+    },
+    {
+      "ticker": "NIO",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Very strong; showing relative strength; losing vwap one day then reclaiming"
+    },
+    {
+      "ticker": "SHOP",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Bouncing off 100-day on earnings disappoint; bullish action at support"
+    },
+    {
+      "ticker": "CDNA",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "Reported; opened near breakeven and took out 53 range - perfect scenario"
+    },
+    {
+      "ticker": "AMZN",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Insane earnings numbers but watching price action"
+    },
+    {
+      "ticker": "ETSY",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Incredible earnings; could set up in a couple weeks"
+    },
+    {
+      "ticker": "LAC",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Closed below 50-day; sold"
+    },
+    {
+      "ticker": "YALA",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Recent IPO software; getting tighter in a nice triangle"
+    },
+    {
+      "ticker": "ASSUME",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Still weak but potential setup"
+    },
+    {
+      "ticker": "PDD",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "China stock consistently strong"
+    },
+    {
+      "ticker": "IQ",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "China stock broke out of flag; straight up"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "A bullish candle is when stock is down on the day but closing at high of day after building a higher low - still bullish action",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a stock closes below its 50-day MA firmly, sell it",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Weak markets are gifts - they show you clearly which stocks are the strongest by staying up while everything else falls",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Pay attention to stocks that don't sell off in a correction - those are the ones that will go up first when market turns",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You only need 3 patterns and good risk management/patience to make tens or hundreds of millions",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a stock tests an area multiple times, the more times it tests it, the higher the probability it eventually breaks through",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Episodic pivot preferred scenario: stock doesn't gap up 10-20% but opens near flat then takes out prior resistance - cleaner entry",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Stocks that obey the 10/20-day MAs are the ones you want to bet on",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If the biggest leaders start breaking down, that is a bad sign even if other things look ok",
+      "category": "market_regime",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "high_tight_flag",
+      "description": "Stock makes a huge explosive move then consolidates tightly; exemplified by Pinterest; multi-hundred percent gainers",
+      "entry_criteria": "Breakout from tight consolidation after huge move; higher lows pattern",
+      "exit_criteria": "10 or 20-day MA trailing stop",
+      "keywords": [
+        "high tight flag",
+        "explosive move",
+        "consolidation",
+        "higher lows",
+        "tight"
+      ]
+    },
+    {
+      "setup_type": "episodic_pivot",
+      "description": "Preferred scenario is stock opens flat then takes out prior resistance range rather than gapping up huge",
+      "entry_criteria": "Opening range highs after stock proves direction; volume confirmation",
+      "exit_criteria": "10-day MA trailing stop",
+      "keywords": [
+        "earnings gap",
+        "opens flat",
+        "takes out range",
+        "opening range highs",
+        "volume"
+      ]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "PINS",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "One of biggest misses of the year - bought TWTR instead. PINS had incredible earnings and went straight up. Focus on highest quality opportunities."
+    },
+    {
+      "ticker": "JD",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Stopped out twice before finally entering on third bounce off rising 20-day. Same pattern over and over - higher lows. Third attempt was the charm."
+    },
+    {
+      "ticker": "CDNA",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "Perfect scenario: didn't gap up huge but opened near flat and took out the 53 range - that was the entry. The stop was yesterday's entry day lows."
+    }
+  ],
+  "market_regime_notes": "Transitioning to more bullish. S&P undercut 100-day and made a higher low compared to prior test. NASDAQ also showing higher lows. China names (JD, BILI, NIO, IQ, PDD) showing consistent relative strength. Many growth leaders beginning to set up after correction. Approaching end of correction phase. Significant earnings upcoming (AMZN, GOOG, FB) which could be catalysts. Good signs: extended stocks like ZM and PTON breaking down while leading names hold up.",
+  "key_quotes": [
+    "Weak markets are a gift to us - you can clearly see the strongest names",
+    "You only need to know like 3 patterns and you're probably going to make tens or maybe even hundreds of millions in your lifetime",
+    "Pay attention to the stocks that don't sell off in a correction - those are the ones going up when correction ends",
+    "The stocks that obey the 10 and 20-day MAs - those are the winners, those are the ones you want to bet on",
+    "When you have extended stocks that keep going higher, you know the correction is probably not going to be a big deal"
+  ],
+  "video_date": "2020-10-29",
+  "video_title": "So many good earnings repots! But most stocks need better bases",
+  "recap_num": 219
+}

@@ -1,0 +1,346 @@
+{
+  "video_id": 250,
+  "youtube_url": "https://www.youtube.com/watch?v=qR39bUmxHdE",
+  "topics": [
+    "bitcoin mining stocks",
+    "sector momentum",
+    "mean reversion entries",
+    "oil gas exploration setups",
+    "growth stock weakness",
+    "NIO EV strength",
+    "position patience",
+    "parabolic trade management"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "CAN",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "win",
+      "notes": "bitcoin mining; bought yesterday late day at highs; had big run, pulled back a month and half building higher lows, above-normal volume; gapping up now; stop moved to yesterday's close"
+    },
+    {
+      "ticker": "NIO",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "second biggest position; one of very few stocks with good setup; China EV leader"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "biggest position; market barometer"
+    },
+    {
+      "ticker": "NXTD",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "bitcoin play; bought when took out highs mid-late day"
+    },
+    {
+      "ticker": "MARA",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "stopped_out",
+      "notes": "sold when ugly high-volume candle + closed below 10-day; straight up since; should have used 20-day stop; regrets"
+    },
+    {
+      "ticker": "RIOT",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "still in; holding up best of bitcoin names"
+    },
+    {
+      "ticker": "TTD",
+      "direction": "short",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "still short for weeks; building higher lows above 50-day; could have another leg lower"
+    },
+    {
+      "ticker": "CRWD",
+      "direction": "short",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "still working; another leg lower potential"
+    },
+    {
+      "ticker": "TAN",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "covered short; close very strong, bounced off 10-day; still front-side"
+    },
+    {
+      "ticker": "SOXL",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "entered 4 days ago from breakout; semiconductor very strong"
+    },
+    {
+      "ticker": "FUBO",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "potential bounce play from 50-day; ideal: fades today, gaps down, then opens range high Monday"
+    },
+    {
+      "ticker": "QS",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "mean reversion long candidate for Monday; gaps down then opening range highs"
+    },
+    {
+      "ticker": "LASER",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "looks great; could be big opportunity if tightens up"
+    },
+    {
+      "ticker": "RIG",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "oil related; building higher lows"
+    },
+    {
+      "ticker": "NOG",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Northern Oil and Gas; beautiful setup"
+    },
+    {
+      "ticker": "MRO",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Marathon Oil; beautiful setup"
+    },
+    {
+      "ticker": "XOP",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "stopped_out",
+      "notes": "oil gas ETF; failed breakout yesterday; even better setup now"
+    },
+    {
+      "ticker": "GUSH",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "triple oil ETF; really good setup"
+    },
+    {
+      "ticker": "DQ",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "looking good; still holding"
+    },
+    {
+      "ticker": "PLTR",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "no setup right now; middle of nowhere"
+    },
+    {
+      "ticker": "ROKU",
+      "direction": "short",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "adding if takes out lows of day; target 50 or 100-day"
+    },
+    {
+      "ticker": "BAIDU",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "beautiful breakout; congrats to those who took it"
+    },
+    {
+      "ticker": "ARCG",
+      "direction": "short",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "ARK ETF short; still working; straight down"
+    },
+    {
+      "ticker": "UAL",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "United Airlines; very tight; setup for next week"
+    },
+    {
+      "ticker": "AAL",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "American Airlines; tight; airlines sector"
+    },
+    {
+      "ticker": "CCL",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "cruise; sold to clean up before 3-day weekend"
+    },
+    {
+      "ticker": "RCL",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Royal Caribbean; laggard in cruise sector now leading"
+    },
+    {
+      "ticker": "CANN",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "cannabis; taking out highs"
+    },
+    {
+      "ticker": "OIH",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "oil services ETF; may trade instead of individual names"
+    },
+    {
+      "ticker": "QEP",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "oil gas; high tight flag"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "When a stock has big run, pulls back, builds higher lows for a month and a half, then shows above-normal volume = buy signal",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "After buying on breakout, immediately move stop to yesterday's close if it gaps up next day",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For mean reversion longs: ideal setup is fades today, gaps down tomorrow, then opening range highs as entry",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For hot sectors (bitcoin, oil), trade sector ETFs (XOP, GUSH, OIH) if individual names are too thin",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When cruise lines undercut support and reclaim intraday, that is very bullish - better than original setup",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Big mistake: sold MARA when closed below 10-day; should have waited for 20-day on this type of momentum stock",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "I'm bad at selling - my entries are perfect but exits are never perfect; too early or too late - just accept it",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If stock fails breakout (XOP) but setup is even better now - the failed breakout creates better risk/reward",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Only one or two sectors with good setups is not a great sign - ideally you want many sectors setting up",
+      "category": "market_regime",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "flag_pattern",
+      "description": "Oil and gas names: NOG, MRO, XOP, GUSH all building tight flags; sector breakout pattern; energy replacing growth as leading sector",
+      "entry_criteria": "Breaking out of flag range on volume; or failed breakout creating better setup after pullback",
+      "exit_criteria": "Trail with 20-day for slower names; 10 EMA on 60-min for faster ones",
+      "keywords": [
+        "oil gas",
+        "flag",
+        "sector breakout",
+        "XOP",
+        "energy sector",
+        "value rotation"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "base_breakout",
+      "metric": "relative_volume",
+      "threshold": "above normal",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "flag_pattern",
+      "metric": "adr_percent",
+      "threshold": "5+",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "CAN",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Bitcoin mining; had big run, pulled back month and half building higher lows, above-normal volume = buy; gapped up next day moved stop to yesterday's close"
+    },
+    {
+      "ticker": "MARA",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Sold when closed below 10-day but should have used 20-day; bitcoin names go up way more than expected; need more patience"
+    },
+    {
+      "ticker": "XOP",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Failed breakout but created even better setup; if oil sector continues, re-buy at even better risk/reward"
+    },
+    {
+      "ticker": "RCL",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Laggard cruise line becoming leader; undercut and reclaim = very bullish; sector rotation trade"
+    }
+  ],
+  "market_regime_notes": "January 5-6, 2021 (pre New Year's long weekend). Bitcoin mining names (CAN, RIOT) still very strong. Oil and gas exploration names (NOG, MRO, XOP, GUSH) showing best setups. Growth/tech (TTD, CRWD) still breaking down. ARK ETFs heading lower. Airlines, cruise lines setting up as value plays. Only one or two real sectors with good setups (oil, crypto) - not a great sign for broad market health.",
+  "key_quotes": [
+    "Only one or two sectors with good setups is not a great sign - ideally you want many sectors",
+    "I'm so good at finding stocks and I'm so bad at holding them - that's my biggest weakness",
+    "The ideal mean reversion setup: fades today, gaps down tomorrow, then opening range highs",
+    "The failed breakout in XOP creates an even better setup - now at even better risk/reward",
+    "For hot sector ETFs, just eat the ETF instead of individual names - XOP, OIH, GUSH"
+  ],
+  "video_date": "2021-01-05",
+  "video_title": "Late upload: Dec 31 stream",
+  "recap_num": 259
+}

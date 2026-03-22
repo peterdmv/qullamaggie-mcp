@@ -1,0 +1,249 @@
+{
+  "video_id": 58,
+  "youtube_url": "https://www.youtube.com/watch?v=eTanNJy7c38",
+  "topics": [
+    "Shopify earnings buy",
+    "Tesla stock offering news",
+    "SEC large trader registration",
+    "Mercado Libre long-term thesis",
+    "beyond meat earnings uncertainty",
+    "position management earnings day",
+    "gap up earnings trading"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "SHOP",
+      "direction": "long",
+      "setup_type": "earnings_gap",
+      "outcome": "still_holding",
+      "notes": "Bought 1000 shares at $543 market open. Gap up 15%. Thinks stock goes to $1000 this year maybe before summer. Risking $13. Previous earnings pattern: was extended 40-45%, kept running 75% over 4 months. Fading from gap but keeping initial stop at $527."
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Stock offering $2B (conservative), 15k Model X recall, 2 SEC investigations. Short 4000 shares, added pre-market at 740s. Triangle formation on 60-min. Bounced off white line again at open. Considering switching to long bias if closes strong. 150% above 200-day, 48% above 50-day."
+    },
+    {
+      "ticker": "BYND",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Unconfirmed earnings date. Two sources say today, two say end of month. Probably not reporting today if unconfirmed."
+    },
+    {
+      "ticker": "MELI",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Thinks it goes to $100B market cap in 5 years from current $33B. Play on South America. Would buy on dip to $675."
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Wishes he'd bought on weekly break at $10."
+    },
+    {
+      "ticker": "BLDP",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Shakeout - sold half into washout at $10.80, rebounded back."
+    },
+    {
+      "ticker": "AXN",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Bought previously on pre-announcement, very thin."
+    },
+    {
+      "ticker": "WKHS",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Having a nice day."
+    },
+    {
+      "ticker": "FCEL",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Sold piece pre-market. Still has 95k shares. Thinks $3+."
+    },
+    {
+      "ticker": "DXCM",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Sold ~15% on opening rush."
+    },
+    {
+      "ticker": "AVLR",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "New highs, new all-time highs. Up 43% from $191 average."
+    },
+    {
+      "ticker": "AXSM",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Great earnings, now up 43% from entry."
+    },
+    {
+      "ticker": "CODX",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "loss",
+      "notes": "Bought some, got stopped out quickly. Building higher lows intraday on 5-min but couldn't take out highs."
+    },
+    {
+      "ticker": "BABA",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Looks great."
+    },
+    {
+      "ticker": "SC",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Keeps grinding higher."
+    },
+    {
+      "ticker": "INO",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Incredible follow-through from yesterday. Went green while other coronavirus names faded."
+    },
+    {
+      "ticker": "PINS",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Trying to bottom on moving averages, not ready yet."
+    },
+    {
+      "ticker": "STNG",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Setting up nicely, thinks has data this quarter."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "News doesn't matter - it's the price action that matters. Stock offering, recalls, SEC investigations on Tesla but only price action determines trade",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For earnings gap ups: would have been better if stock opened slightly red then went green - big gap reduces risk/reward for new entries",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Mega cap stock 150% above 200-day and 48% above 50-day is very overextended - mean reversion likely even if timing uncertain",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When stock breaks below rising trendline, fails to break out upside, builds lower highs, and fades late day - these are signs of weakness for short setup",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Unconfirmed earnings dates mean company probably not reporting that day",
+      "category": "screening",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Keep initial stop on earnings gap plays even when stock fades - let the thesis play out rather than tightening too quickly",
+      "category": "exit",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "earnings_gap_continuation",
+      "description": "Buying strong growth stock on earnings gap up when historical pattern shows similar setups led to months of further gains",
+      "entry_criteria": "Best growth story, prior precedent of running after extended earnings gap, market open buy, $13 risk on $543 stock",
+      "exit_criteria": "Initial stop below gap low, trail with rising 20-day if it works",
+      "keywords": [
+        "earnings_gap",
+        "continuation",
+        "growth_stock",
+        "historical_precedent"
+      ]
+    },
+    {
+      "setup_type": "tesla_triangle_breakout",
+      "description": "Triangle formation on 60-minute chart with converging trendlines, expecting $100 move on resolution either direction",
+      "entry_criteria": "Break above upper trendline (786-789) for long, break below lower support for short continuation",
+      "exit_criteria": "Stop opposite side of triangle, target $100 move",
+      "keywords": [
+        "triangle",
+        "60_minute",
+        "converging_trendlines",
+        "breakout"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "overextended_mega_cap",
+      "metric": "daily_move_percent",
+      "threshold": "150",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "earnings_gap_continuation",
+      "metric": "daily_move_percent",
+      "threshold": "15",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "SHOP",
+      "setup_type": "earnings_gap",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "Bought 1000 shares at $543 on earnings gap up. Wished bought 2000. Historical precedent: last time similarly extended before earnings, ran 75% over 4 months. Big gap reduces ideal entry but growth story justifies risk. Fading below VWAP not great sign."
+    },
+    {
+      "ticker": "TSLA",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "still_holding",
+      "lesson": "White line (65 EMA on 60-min) has been support for entire run. Every time it bounces off this line. Triangle formation building - $100 move expected on resolution. News (offering, recalls, SEC) irrelevant vs price action."
+    },
+    {
+      "ticker": "CODX",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Quick buy and stop out. These coronavirus stocks are the choppiest sector ever - random, impossible to figure out which one will go. INO went while others faded."
+    }
+  ],
+  "market_regime_notes": "Markets incredibly strong, absorbing all gap downs. Tesla bounced off white line support again despite negative news. Growth stocks acting extremely well. Coronavirus plays are the choppiest sector ever - random and unpredictable which names move. Fuel cell stocks holding well. Extended market but no signs of reversal in price action.",
+  "key_quotes": [
+    "The news don't matter - it's the price action that matters",
+    "I think this thing goes to a thousand this year maybe even before summer - it's just an amazing growth company",
+    "This is a mega cap stock that is 150 percent above its 200-day moving average - I think there will be mean reversion",
+    "Either way it breaks there's gonna be at least a hundred dollar move coming",
+    "Technical analysis really works on these momentum stocks - all you had to do is buy at the white line"
+  ],
+  "video_date": "2020-02-12",
+  "video_title": "Filing for a Large Trader with the SEC",
+  "recap_num": 65
+}

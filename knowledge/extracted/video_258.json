@@ -1,0 +1,220 @@
+{
+  "video_id": 258,
+  "youtube_url": "https://www.youtube.com/watch?v=0udk9grGeqE&t=25s",
+  "topics": [
+    "live trading session",
+    "Interactive Brokers login issues",
+    "plug power short",
+    "VWAP short setups",
+    "palantir setup",
+    "position sizing conviction",
+    "dot-com comparison",
+    "NDM high tight flag"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "PLUG",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Main watch — high priced, easy to borrow, perfect for parabolic short; 150k shares, half size; VWAP test level key; potential 40-45% downside to 20-day MA"
+    },
+    {
+      "ticker": "NDM",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Potentially high tight flagging; says it went to $20 and he missed it — had 5-star intraday breakout"
+    },
+    {
+      "ticker": "FUBO",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Perfect intraday setup — building higher lows midday, tight tight range, broke out midday; up over 20% from entry; wished he had another 100k shares"
+    },
+    {
+      "ticker": "SKILLS",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Almost up 30%; not squeezing, just going higher"
+    },
+    {
+      "ticker": "PLTR",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Needs a few more days sideways to be 5-star; okay setup but if goes sideways 2 more days will be much better"
+    },
+    {
+      "ticker": "MARA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Finalized offering — set down in response"
+    },
+    {
+      "ticker": "BLDP",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Fading with PLUG and FCEL"
+    },
+    {
+      "ticker": "FCEL",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Fading together with PLUG — not as extended as PLUG, 3-star setup"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Building lower highs on 60-minute; if holds 20 EMA may go long again; still in uptrend"
+    },
+    {
+      "ticker": "PALANTIR",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "win",
+      "notes": "Broke out of range — so many things going, can throw a dart and make money"
+    },
+    {
+      "ticker": "CCIV",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Will either work out really well or really badly — speculative"
+    },
+    {
+      "ticker": "LASER",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Decent one"
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Reminded of the mrna short trade where he had enormous size"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "For a 5-star short setup: stock must be high priced and easy to borrow.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "VWAP is a critical level for managing short positions — watch for stock to test VWAP and fail to add size.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When you have conviction on a setup, go big — aim to double size if another good add spot appears.",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If you miss a 5-star intraday breakout because you are not watching, you lose the opportunity — focus during market hours.",
+      "category": "psychology",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "The leader of the sector is the best trade: PLUG is the leader of hydrogen/fuel cell names; BLDP and FCEL are 3-star setups in comparison.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If a stock needs 2 more days to be a 5-star setup, wait those 2 days — do not force an entry into a 3-star setup.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Focus only on the first 30 minutes for active trading — no random chat, no distractions.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For parabolic short: potential downside to 10-day is X%, to 20-day is Y% — always calculate the target downside before entering.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "parabolic_short",
+      "description": "PLUG is the ideal parabolic short: high priced, easy to borrow, very extended. Watch for VWAP test and failure, building lower highs on 60-minute, then short with size. Next stop could be 10-day then 20-day (40-45% lower).",
+      "entry_criteria": "Stock fails at VWAP, builds lower highs, takes out a key level on 60 minute",
+      "exit_criteria": "Stock reclaims VWAP convincingly; cover half at 10-day target, trail rest",
+      "keywords": [
+        "VWAP",
+        "high priced",
+        "easy to borrow",
+        "lower highs",
+        "parabolic",
+        "extended"
+      ]
+    },
+    {
+      "setup_type": "flag_pattern",
+      "description": "FUBO intraday setup: building higher lows midday, tight tight range, broke out midday — perfect 5-star intraday flag breakout.",
+      "entry_criteria": "Midday tight range break on volume after building higher lows",
+      "exit_criteria": "Take out opening range lows",
+      "keywords": [
+        "intraday",
+        "higher lows",
+        "tight range",
+        "midday breakout"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "parabolic_short",
+      "metric": "daily_move_percent",
+      "threshold": "40-45",
+      "operator": "range",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "FUBO",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Perfect intraday setup — building higher lows midday, tight tight range, broke out midday. Up over 20% from entry. Regret: should have had another 100k shares (shoulda-coulda-woulda mentality)."
+    },
+    {
+      "ticker": "PLUG",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "unknown",
+      "lesson": "150k shares (half size) on PLUG parabolic short. Key: high priced, easy to borrow. If gets another VWAP test and fails, will double size. Potential downside 40-45% to the 20-day MA. Reminds him of MRNA short."
+    },
+    {
+      "ticker": "NDM",
+      "setup_type": "flag_pattern",
+      "direction": "watching",
+      "outcome": "unknown",
+      "lesson": "Missed the 5-star intraday breakout on NDM because account was locked and couldn't trade. It went to $20. Always have broker access ready."
+    }
+  ],
+  "market_regime_notes": "Insane bull market where you can throw a dart and make money — PLTR broke out of range with everything going up. Comparison to dot-com era: EV stocks and SPACs are like dot-com stocks of the 90s. Market has been non-stop for 12 months. Crypto names (MARA, RIOT) strong. Clean energy names (PLUG, BLDP, FCEL) extended and potential short setups.",
+  "key_quotes": [
+    "PLUG is my main watch — it's high priced, it's easy to borrow, it's perfect.",
+    "PLUG is the leader — where PLUG goes the others go. BLDP and FCEL are like three stars in comparison.",
+    "If I see a really good add spot I'm gonna double my size — I have conviction on this thing.",
+    "Never seen a market like this — it's been like this for 12 months, non-stop. Every time you think it's gonna calm down, it doesn't.",
+    "Wait for those good setups — PLTR needs a few more days sideways and will be a five-star setup."
+  ],
+  "video_date": "2021-01-13",
+  "video_title": "Throw a dart and you will make money in this market",
+  "recap_num": 266
+}

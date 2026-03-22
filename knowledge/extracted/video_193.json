@@ -1,0 +1,314 @@
+{
+  "video_id": 193,
+  "youtube_url": "https://www.youtube.com/watch?v=-SpiSkkY8c0",
+  "topics": [
+    "market analysis",
+    "relative strength",
+    "momentum leaders",
+    "position management",
+    "trump covid market reaction",
+    "algorithmic trading",
+    "swing trading vs day trading",
+    "sector analysis",
+    "only fans joke"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "TSLA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Got stopped out at ~419 for 15k loss in IB account. High tight flag forming, bounced off 50-day twice, getting tighter. Could go to 600."
+    },
+    {
+      "ticker": "PEN",
+      "direction": "watching",
+      "setup_type": "high_tight_flag",
+      "outcome": "unknown",
+      "notes": "Building higher lows on 60-min chart. Five-star setup forming for next week. Could go to 100."
+    },
+    {
+      "ticker": "ZM",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Very strong, breaking out. Showing massive relative strength on market down day."
+    },
+    {
+      "ticker": "PTON",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Very strong, showing relative strength. Breaking out on a down day."
+    },
+    {
+      "ticker": "DDOG",
+      "direction": "long",
+      "setup_type": "high_tight_flag",
+      "outcome": "win",
+      "notes": "Bought on June 8 breakout. Five-star setup - big run, went sideways, built higher lows, 20-day caught up, then broke out."
+    },
+    {
+      "ticker": "FSLY",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Already long. Green on a big down day - shows relative strength."
+    },
+    {
+      "ticker": "CRWD",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Broke out recently. Near yesterday's highs on a down day."
+    },
+    {
+      "ticker": "TWTR",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Holding up well. Near yesterday's highs on a down day."
+    },
+    {
+      "ticker": "OSTK",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Not as strong as other holdings but still building higher lows."
+    },
+    {
+      "ticker": "LAC",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Position trade, 20k shares from ~$6. Up 20% from open. Smallest position now strongest. Trailing with break-even stop."
+    },
+    {
+      "ticker": "NIO",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Very strong. Showing relative strength."
+    },
+    {
+      "ticker": "LVNG",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Starting to break out. Tempted to add."
+    },
+    {
+      "ticker": "GSX",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Battleground stock. Had multiple perfect breakouts but passed due to citron/muddy waters concerns and China risk."
+    },
+    {
+      "ticker": "TWLO",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "Guided higher, gapping up. Looks like CVNA did weeks ago. Entry was opening range highs."
+    },
+    {
+      "ticker": "CELH",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Surfing the 50-day. Needs to tighten up 3-4 more days."
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Potential setup for next week."
+    },
+    {
+      "ticker": "OTRK",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Breaking out. Mentioned by chat, looks good."
+    },
+    {
+      "ticker": "DKNG",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Long position. Monitoring."
+    },
+    {
+      "ticker": "FVRR",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Green on a down day - leaders leading."
+    },
+    {
+      "ticker": "SC",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Straight up from entry. Showing relative strength."
+    },
+    {
+      "ticker": "NVDA",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Not showing as much relative strength as others."
+    },
+    {
+      "ticker": "VVPR",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Not close to a good setup yet. Needs to tighten up."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "On down days, your stocks should be stronger than the market. If they're not, you're probably in the wrong stocks.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Ignore all news, politicians, media. Focus only on price action and setups. Trump tweets, China news, Fed - all irrelevant noise.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Bull markets run on uncertainty. The more things to worry about, the better.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If the nasdaq loses the 50-day, size down significantly. Don't play with fire.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You need to buy stocks when they break out, not a few days or weeks later when it's obviously strong.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Put a volume criteria in your scan - at least 10-15 million in dollar volume. No reason to trade very thin micro caps.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Sitting power is a superpower. When market conditions are not favorable and there are no good setups, just sit and do nothing.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If fully invested and a better setup appears, size down on something that hasn't performed or is a slower mover to free buying power.",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Battleground stocks (where people are very positive or very negative) can be very profitable.",
+      "category": "screening",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "You need to spend thousands of hours studying winning stocks from the past decades. The patterns repeat.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "I would never go more than maybe a little bit more than 100 percent in any direction. 200 percent is way too much margin.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "high_tight_flag",
+      "description": "Stock makes a big move, pulls back, builds higher lows, gets tight. When the 20-day moving average catches up to the consolidation, the stock breaks out.",
+      "entry_criteria": "Buy when the stock breaks the range as the 20-day catches up. Opening range highs on the breakout day.",
+      "exit_criteria": "After 3-5 days sell a third to half. Move stop to break even. Trail rest with 10-day moving average.",
+      "keywords": [
+        "higher lows",
+        "tightening",
+        "20-day catch up",
+        "range break"
+      ]
+    },
+    {
+      "setup_type": "breakout",
+      "description": "Five-star breakout: trending stock goes sideways, pulls back, builds range with higher lows, gets tighter, then breaks out on volume when 20-day catches up.",
+      "entry_criteria": "Identify before breakout. Buy as soon as stock starts breaking the range. Opening range highs.",
+      "exit_criteria": "3-5 day partial sell rule, then trail with 10-day MA.",
+      "keywords": [
+        "range break",
+        "higher lows",
+        "tight",
+        "volume",
+        "momentum leader"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "general",
+      "metric": "dollar_volume",
+      "threshold": "10000000",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "general",
+      "metric": "margin_exposure",
+      "threshold": "100",
+      "operator": "max",
+      "direction": "maximum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "TSLA",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Got stopped out at 419 for 15k loss. Sometimes the strongest stocks shake you out - it was the smallest position. Just a down day, not the end of the world."
+    },
+    {
+      "ticker": "DDOG",
+      "setup_type": "high_tight_flag",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Five-star setup: doubled then went 150% up, pulled back, built higher lows, 20-day caught up, then broke out. Same pattern repeats in leaders."
+    },
+    {
+      "ticker": "GSX",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "Passed on multiple perfect breakouts due to citron/muddy waters and China risk. Battleground stocks can be very profitable if you trade the setups."
+    },
+    {
+      "ticker": "LAC",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Position trade with small size (<1% of portfolio). Used break-even stop for a long time. Smallest position became strongest - up 100% from entry."
+    }
+  ],
+  "market_regime_notes": "Market gapped down (Trump COVID news). Nasdaq below 50-day briefly but bounced. Key observation: all leading stocks showed massive relative strength, most returning to or above yesterday's highs while indices stayed well below. This is how you confirm you're in the right stocks. Down days are gifts - they reveal which stocks are truly strong.",
+  "key_quotes": [
+    "Bull markets run on uncertainty. The more things to worry about, the better.",
+    "This was absolutely not a free fall. The average daily range on QQQ is 2.7% and we gapped down 2.3%. That's not even one ADR.",
+    "Down days are a gift. You need to get out of the mentality that down days are bad.",
+    "You need to buy stocks when they break out, not a few days or weeks later when it's obviously strong.",
+    "If you learn the patterns you're gonna make hundreds of millions over your lifetime. But most people just not willing to put in the work.",
+    "Even Warren Buffett says he has no idea what's gonna happen from one day to another. So why would anyone in the news know anything?",
+    "Sitting power is a superpower. Just sitting there and not doing anything - it's hard but you have to do it."
+  ],
+  "video_date": "2020-10-02",
+  "video_title": "Leaders still leading? Does YOUR portfolio consist of leaders",
+  "recap_num": 203
+}

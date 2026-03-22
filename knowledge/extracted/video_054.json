@@ -1,0 +1,270 @@
+{
+  "video_id": 54,
+  "youtube_url": "https://www.youtube.com/watch?v=-aU0q7YElys",
+  "topics": [
+    "Tesla short mega trade",
+    "missed LK short entry",
+    "order execution speed importance",
+    "emotional trading psychology",
+    "oil trade setup",
+    "earnings season",
+    "position sizing with round numbers",
+    "front side vs back side trading"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "TSLA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Short ~4000 shares, up $500k at lows, biggest trade ever. Average ~$900. Real average distorted by fat-finger. 20%+ decline from highs. Need tight range setup for million dollar trade."
+    },
+    {
+      "ticker": "LK",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Missed perfect 5-star short setup at 39.05, had 25k shares ready. Would have been $50-100k quick trade. Up 50% in 3-4 days with overhead resistance."
+    },
+    {
+      "ticker": "SNAP",
+      "direction": "watching",
+      "setup_type": "earnings_gap",
+      "outcome": "unknown",
+      "notes": "Had profitable quarter, interesting"
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Breaking out nicely"
+    },
+    {
+      "ticker": "BABA",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Almost back to all-time highs, totally engulfing yesterday's candle after dip - very strong stock"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Looking strong on weekly, Bitcoin could easily double"
+    },
+    {
+      "ticker": "CODX",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Bought 50k shares, not going away, building higher lows"
+    },
+    {
+      "ticker": "APT",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Bounced off rising 20-day, legit company manufacturing product, put back on watchlist"
+    },
+    {
+      "ticker": "ERX",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Bought 25k shares, risking 35 cents, oil trade"
+    },
+    {
+      "ticker": "SDC",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Nice follow through from yesterday but then crapped out"
+    },
+    {
+      "ticker": "IPHI",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Nice follow through from yesterday"
+    },
+    {
+      "ticker": "CHK",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Probably weeks or months from bankruptcy"
+    },
+    {
+      "ticker": "VSTM",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Swinging for over a month"
+    },
+    {
+      "ticker": "AMZN",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Longer-term stock, thinks it goes to $2500+ over next year or two, strong chart"
+    },
+    {
+      "ticker": "VIR",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Strong, almost doubled past few weeks"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "The first 5-10-15 minutes of trading are incredibly important - if you mess up it costs thousands to hundreds of thousands depending on trade size",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Use round number position sizes (1000, 1200 shares) for easy mental math on risk calculations",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For million dollar trade need tight tight range with big size and 1:10 risk reward",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Perfect short setup on bounced stock: big multi-day bounce (50%), lots of overhead resistance, short-term downtrend, opening range lows entry",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Wait for tight range formation on 60-minute chart then breakdown - don't short in the middle of the range",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On backside of parabolic moves, look for lower highs pattern all the way down - price action doesn't lie",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Ideal intraday short setup: tight 4-hour sideways range then late-day breakdown",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Should hire an assistant for order entry to avoid missing trades while managing multiple positions",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Not aggressive enough on backside shorts - always trying to nail the top. Promise to be aggressive on Tesla backside.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Lock in profits incrementally - cover 100-200 shares at a time to secure gains while keeping core position",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Coronavirus plays: prepare for them to come back even when they appear done - especially in speculative bull market",
+      "category": "screening",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "parabolic_short_bear_flag",
+      "description": "After initial parabolic move peaks, stock builds bear flag with lower highs and tight range, then breaks down for continuation",
+      "entry_criteria": "Tight range for several hours after initial decline, lower highs, below VWAP, then break below range",
+      "exit_criteria": "Cover into flushes, use stop above range highs",
+      "keywords": [
+        "bear_flag",
+        "lower_highs",
+        "tight_range",
+        "breakdown",
+        "parabolic",
+        "backside"
+      ]
+    },
+    {
+      "setup_type": "bounce_short",
+      "description": "Short a stock that has bounced 50% in 3-4 days into overhead resistance",
+      "entry_criteria": "Multi-day 50% bounce, overhead resistance from prior distribution, short-term downtrend, entry on opening range lows",
+      "exit_criteria": "Cover on 3-5 dollar intraday fade",
+      "keywords": [
+        "bounce",
+        "overhead_resistance",
+        "opening_range_lows",
+        "short"
+      ]
+    },
+    {
+      "setup_type": "ideal_million_dollar_setup",
+      "description": "The setup Qullamaggie wants for his first million dollar trade - tight range with big size potential",
+      "entry_criteria": "Very tight 5-dollar range lasting several hours, clear support/resistance, ability to put on maximum size with tight stop, 1:10 risk/reward",
+      "exit_criteria": "Ride breakdown for 40-100+ points",
+      "keywords": [
+        "tight_range",
+        "million_dollar",
+        "maximum_size",
+        "risk_reward"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "parabolic_short",
+      "metric": "daily_move_percent",
+      "threshold": "200",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "bounce_short",
+      "metric": "daily_move_percent",
+      "threshold": "50",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "TSLA",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Biggest trade ever at $500k+ unrealized. Was too aggressive on front side (lost $80k), but backside paid off. Frustration that tight range didn't form 100 points higher where he could have had much more size. Perfect VWAP bounces and lower highs pattern."
+    },
+    {
+      "ticker": "LK",
+      "setup_type": "bounce_short",
+      "direction": "short",
+      "outcome": "unknown",
+      "lesson": "Perfect 5-star short setup missed due to distraction with other stocks. Had 25k shares ready at 39.05 for 40-45 cent risk. Would have been $50k+ trade in 5 minutes. Lesson: first 5-10 minutes are everything, shut off distractions."
+    },
+    {
+      "ticker": "TSLA",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Reference to Jan 15 perfect setup: gap down, push back higher, sideways 4 hours in tight range, then late-day breakdown of 40 points. This is the template for the ideal short entry."
+    }
+  ],
+  "market_regime_notes": "Tesla down 20%+ from highs but still far above support levels. Most stocks gapping higher except Tesla. Strong bull market - Baba almost at all-time highs. Earning season started but not super excited about any movers. Oil showing potential trade setups. Coronavirus plays could come back if virus keeps spreading.",
+  "key_quotes": [
+    "It's incredible how important those first 5-10-15 minutes are in trading - if you stuff up it's gonna cost thousands tens of thousands hundreds of thousands depending on the size of trade",
+    "This is my biggest trade so far - I've been up like 300-350k on stuff but I've never been up half a million on anything",
+    "I just keep it simple - 1000 or 1200 shares at a time because it's very easy to do the math",
+    "I really need a tight tight setup to get that million dollar trade and that's what's pissing me off",
+    "You get really frustrated you get angry you feel fear you have all these feelings like fear of missing out fear of taking a big loss fear of missing a big trade and everything is happening at once and you have to make rational trading decisions",
+    "Fortunes are made and lost in these kinds of stocks - mega cap moves like Tesla are incredibly rare, last time was Volkswagen 2008, before that 1999-2000",
+    "Why couldn't this tight range formation happen 100 points higher - I would have so much more size with a much better average"
+  ],
+  "video_date": "2020-02-05",
+  "video_title": "Tesla half a MILLION trade so far, can I get to 1 MILLION",
+  "recap_num": 61
+}

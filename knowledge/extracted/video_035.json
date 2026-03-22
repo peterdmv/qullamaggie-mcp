@@ -1,0 +1,257 @@
+{
+  "video_id": 35,
+  "youtube_url": "https://www.youtube.com/watch?v=UmAdr1cM3RY",
+  "topics": [
+    "global macro thesis - emerging markets and China",
+    "beaten-down oil and gas names",
+    "biotech sector review",
+    "micro-cap bounce plays",
+    "earnings momentum growth stocks",
+    "position management",
+    "scanning for setups"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "OCG",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Bought 50K shares at entry $5. Very low price stock, risking 3 cents to potentially make 50+ cents. Likely has toxic financing so will go to zero eventually, but short-term could double/triple in hot biotech market."
+    },
+    {
+      "ticker": "LK",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Intriguing, thinks could have nice second leg higher. Needs a couple more days sideways in 31-32 area for explosive breakout."
+    },
+    {
+      "ticker": "AMRN",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "In sympathy with biotech sector. Tight flag, really explosive setup. Risk $3-4 to make $150."
+    },
+    {
+      "ticker": "ACSD",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Bought 55K shares. Data catalyst coming Dec 28. Could be very explosive into that catalyst. Biotech market strongest sector right now."
+    },
+    {
+      "ticker": "MOMO",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "One of the stronger China names. Had good earnings. Not adding today, needs to set up more."
+    },
+    {
+      "ticker": "CHK",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Got stopped out half position. Rode the 20-period MA (yellow line) for a long time even after big gap up. Sign of strength that it keeps holding."
+    },
+    {
+      "ticker": "HDHP",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "China name with good estimates - 43% EPS growth, 22% revenue growth. Going sideways 2-3 years, building higher lows for over a year. Could go up 50-100% next year."
+    },
+    {
+      "ticker": "AR",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Super beaten-down oil/gas name, down 95% in 4 years. Showing bottoming attempts over 3-4 months. Parent company bought 100M shares as catalyst."
+    },
+    {
+      "ticker": "RRC",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Another super beaten-down oil/gas name, down 95% in 4 years."
+    },
+    {
+      "ticker": "GBT",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Had approval couple weeks ago. Huge sales estimates for next two years. Flagging, could be big winner next year."
+    },
+    {
+      "ticker": "SOHU",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Had big breakout last week. Leading China name. Up only 13% from base break. Thinks it goes to 50+."
+    },
+    {
+      "ticker": "TCEHY",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Tencent breakout from long base. One of the world's leading tech stocks. If China has big run next year, could go to 100."
+    },
+    {
+      "ticker": "SHADY",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Had position but got stopped out. Sluggish action."
+    },
+    {
+      "ticker": "WLL",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Beaten-down oil name. Needs to set up better but potential for oil names next year."
+    },
+    {
+      "ticker": "LMPX",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Had huge run. Shorted late day and next day, covered before close both times. Made about $45K overall. Happy he avoided the upside and didn't get caught short early."
+    },
+    {
+      "ticker": "CLVS",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "loss",
+      "notes": "Was stalking for short. Lost $150K then made $150K back - net profit very small. Frustrated. Had 40% down day eventually but management was messy."
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "50K shares. Holding."
+    },
+    {
+      "ticker": "FCEL",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Breaking down its flag. Weak."
+    },
+    {
+      "ticker": "DCPH",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Missed entry. Was hoping for low mid-70s but didn't get there."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "When a stock rides the 20-period moving average after a gap up, it's a sign of strength - don't sell prematurely",
+      "category": "exit",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "On micro-cap bounce plays, risk pennies to potentially make 50+ cents. Even with toxic financing, short-term bounces can be traded",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a stock has a data catalyst approaching, it can have a run-up into that catalyst date",
+      "category": "entry",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Follow the charts and price action rather than trying to predict macro. But use macro themes to identify where big moves might come from",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Be careful buying new positions when markets are a bit overboard short-term, unless they are China, emerging markets, or really beaten-down things",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On parabolic shorts, avoid getting short early. Cover before close rather than holding overnight. Even on winning shorts, minimize the downside risk",
+      "category": "exit",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Use ETFs (ERX, OIH, XOP) instead of individual oil names for safer exposure without stock-specific risk, except for extreme beaten-down names that can have explosive individual moves",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "base_breakout",
+      "description": "Stocks building higher lows for a year+ within a multi-year range, with improving earnings estimates. Breakout of the range can lead to 50-100% moves",
+      "entry_criteria": "Higher lows for 1+ year, improving forward estimates, breakout of defined range with volume",
+      "exit_criteria": "Hold for major move (50-100%+). Use higher lows as trailing stop",
+      "keywords": [
+        "higher lows",
+        "multi-year range",
+        "estimates",
+        "breakout",
+        "patient"
+      ]
+    },
+    {
+      "setup_type": "other",
+      "description": "Beaten-down names (down 90-95%) showing bottoming attempts with catalysts (debt restructuring, insider buying). Can double/triple fast",
+      "entry_criteria": "Down 90%+ over years, bottoming pattern over 3-4 months, identifiable catalyst, liquid enough to trade",
+      "exit_criteria": "Quick moves - looking for doubles or triples in short time",
+      "keywords": [
+        "beaten-down",
+        "bottoming",
+        "catalyst",
+        "double",
+        "triple"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "base_breakout",
+      "metric": "days_in_base",
+      "threshold": "365",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "LMPX",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Made $45K by shorting late day and covering before close. Didn't hold overnight. Avoided the upside entirely and eliminated potential for losses. Minimizing downside is key."
+    },
+    {
+      "ticker": "CLVS",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Lost $150K then made $150K+ back for tiny net profit. Messy trade management. The stock eventually had a 40% down day - patience in waiting for the right setup would have been cleaner."
+    },
+    {
+      "ticker": "OCG",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "Micro-cap with likely toxic financing but in hot biotech market. Risk 3 cents to potentially make 50+ cents. Very small dollar position due to stock-specific risk."
+    }
+  ],
+  "market_regime_notes": "Very bullish macro thesis for next year. China and emerging markets breaking out of long-term ranges (20-year range for Europe). Expects emerging markets and China to outperform US next decade after US outperformance this decade. Short-term overboard but hard to be bearish with so many breakouts. Biotechs and semiconductors strongest sectors past few months. No real stock setups on large caps - only micro/small cap and speculative names in buy watchlist. Pullback day in portfolio.",
+  "key_quotes": [
+    "Europe broke out of a 20-year range just a couple of days ago. I think there will be big moves coming next year.",
+    "I think next decade it would be the other way around - the US lags and the other markets will outperform.",
+    "I just follow the charts, I follow the price action. It's hard to predict.",
+    "Be careful buying new positions here unless they're like China or really beaten-down things.",
+    "On LMPX: I'm just very happy I didn't get short early. I could've easily lost 50-100K tried to short it early. So even though I minimized the downside I also totally eliminated any losses.",
+    "On CLVS: I lost 150K on it and then I nailed it, I made 150K or maybe a bit more. So my net profit on this thing was really small. I'm a little bit frustrated."
+  ],
+  "video_date": "2019-12-18",
+  "video_title": "Back at streaming",
+  "recap_num": 35
+}

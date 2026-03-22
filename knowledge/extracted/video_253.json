@@ -1,0 +1,333 @@
+{
+  "video_id": 253,
+  "youtube_url": "https://www.youtube.com/watch?v=bgLDLpmUMuY&t=3s",
+  "topics": [
+    "live trading session",
+    "crypto-related stocks",
+    "margin management",
+    "clean energy ETFs",
+    "position sizing",
+    "trailing stops",
+    "parabolic moves",
+    "following trading rules"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "GBTC",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Massive position, called biggest trade ever, up over 3 million profit"
+    },
+    {
+      "ticker": "RIOT",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Up 400%+ since original entry, warned viewers it is too late to buy after being up hundreds of percent"
+    },
+    {
+      "ticker": "MARA",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Up 650-700% since run started, too extended to buy"
+    },
+    {
+      "ticker": "MSTR",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Watching, up big; also noting potential short if it pulls back to 20 day"
+    },
+    {
+      "ticker": "BLDP",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Sold two days ago, did not follow cell rules, now up further"
+    },
+    {
+      "ticker": "ARKK",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Held, part of a diversified long portfolio"
+    },
+    {
+      "ticker": "ICLN",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "loss",
+      "notes": "Impulsive short on clean energy ETF, covered for a loss of ~87k, admitted it was a mistake"
+    },
+    {
+      "ticker": "TAN",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "loss",
+      "notes": "Short on solar ETF, got stopped out, admitted it was a mistake, only day two after high tight flag breakout"
+    },
+    {
+      "ticker": "TTD",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Less than 10% of portfolio short position"
+    },
+    {
+      "ticker": "NCTY",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "China crypto name going parabolic"
+    },
+    {
+      "ticker": "SNAP",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Best-looking tech/internet name, stopped out two weeks ago when closed below 20-day"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Surfing 10-day, thinks could go to $1000, trailing with 10-day stop"
+    },
+    {
+      "ticker": "NIO",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Sold a few days ago, now going up without him"
+    },
+    {
+      "ticker": "NIU",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Watching for potential setup"
+    },
+    {
+      "ticker": "LAC",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Up 45% from breakout, insane move"
+    },
+    {
+      "ticker": "FUBO",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Surfing 50-day, waiting for good setup"
+    },
+    {
+      "ticker": "TTCF",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Tattooed Chef, nice linear setup surfing 10-day"
+    },
+    {
+      "ticker": "UBER",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Nice looking setup noted"
+    },
+    {
+      "ticker": "REDFIN",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Pulled back and built base"
+    },
+    {
+      "ticker": "DOCO",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Relentlessly building higher lows"
+    },
+    {
+      "ticker": "RCKT",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Good setup two days ago, found support on 20 then broke out"
+    },
+    {
+      "ticker": "BLINK",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Watching for tightness"
+    },
+    {
+      "ticker": "ENVIS",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Building a setup"
+    },
+    {
+      "ticker": "BMTX",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Same sector as MRNA, bought yesterday"
+    },
+    {
+      "ticker": "AMD",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Breaking out of range"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "When on margin, if things don't act perfectly you must size down, otherwise you will blow up sooner or later.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On margin: always think defense first.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Never buy stocks that are straight up for weeks and weeks after being up hundreds of percent — you need very specific setups when they come out of ranges.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Wait for stocks to base and form a proper setup even after a big run; there will always be another setup.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When you realize you made a mistake in a trade, correct it immediately — the best time to fix a mistake is right away.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If you broke your own sell rules, recognize it and fix it — not following cell rules is the main recurring issue.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Use the 10-day moving average as a trailing stop for trending stocks.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Never short a stock on day one coming off a consolidation — the reset count matters.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Do not short parabolic stocks like clean energy ETFs after only 2 days post-breakout — wait for a proper parabolic setup.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The news is entertainment — ignore it for trading decisions.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You need a big edge to trade — trading without a big edge leads to mediocre results.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When everything is going straight up in a bull market, party while the music is on but stay disciplined.",
+      "category": "market_regime",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Move stop to breakeven only after price has confirmed move, not prematurely.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Maximum margin usage should not exceed 130-140% for swing trading; never be 200% long.",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "high_tight_flag",
+      "description": "Stock gaps up strongly on volume, goes sideways for a brief period (high tight flag), then breaks out again for an explosive move. TAN was compared to NIO which had this pattern.",
+      "entry_criteria": "Break above the flag after tight consolidation following a parabolic move",
+      "exit_criteria": "Use trailing 10-day moving average",
+      "keywords": [
+        "high tight flag",
+        "breakout",
+        "volume",
+        "parabolic"
+      ]
+    },
+    {
+      "setup_type": "flag_pattern",
+      "description": "Stock in uptrend consolidates for a few days surfing the 10 or 20 day moving average building higher lows, then breaks out.",
+      "entry_criteria": "Break above the flag on volume after tight consolidation",
+      "exit_criteria": "Close below the 10 or 20 day moving average",
+      "keywords": [
+        "flag",
+        "higher lows",
+        "10-day",
+        "20-day",
+        "breakout"
+      ]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "ICLN",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "Shorting a stock only on day two after breaking out of a high tight flag is not a parabolic setup — wait for it to be properly extended and failing before shorting. Cost about $87k loss."
+    },
+    {
+      "ticker": "TAN",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "Same mistake as ICLN — impulsive short after only day two, not a proper parabolic setup. Admitted it was impulsive and covered immediately."
+    },
+    {
+      "ticker": "RIOT",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Original entry at the range breakout netted over 400%. Late buyers who chase up 400% are taking a huge risk and need specific setups — do not randomly chase extended stocks."
+    },
+    {
+      "ticker": "LAC",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "45% from breakout is possible when you buy at the correct setup point; insane moves happen in strong bull markets."
+    }
+  ],
+  "market_regime_notes": "Extremely strong bull market, roaring 20s feel, virtually every sector rallying. Clean energy, crypto, EVs, department stores, biotech all participating. Described as one of the most epic trading weeks personally. Concern that it cannot last forever but continuing to ride the bull. Lots of margin buying but with risk controls.",
+  "key_quotes": [
+    "If you're gonna buy stocks that are straight up for weeks and weeks you're gonna blow up very quickly — you need very specific setups.",
+    "When you realize you made a mistake the best time to correct it is right away.",
+    "On margin, if things don't act perfectly you gotta slice down otherwise you will blow up sooner or later.",
+    "The news is entertainment — the news are not here to help you, the news are here to mess you up.",
+    "You gotta party while the music is on because it's not gonna last forever.",
+    "If I had just used the 10 and 20 day for everything as a trailing stop I would have made so much more money."
+  ],
+  "video_date": "2021-01-07",
+  "video_title": "I may have a $10M week going on here",
+  "recap_num": 262
+}

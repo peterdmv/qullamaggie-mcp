@@ -1,0 +1,313 @@
+{
+  "video_id": 321,
+  "youtube_url": "https://www.youtube.com/watch?v=4fWhUJKewBA",
+  "topics": [
+    "live trading",
+    "struggling trader review session 4",
+    "narrow market analysis",
+    "setup quality emphasis",
+    "community standards",
+    "position management",
+    "adr requirements",
+    "low adr stock discussion",
+    "futu missed trade"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "CME",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "gapping up over range; not super excited about it"
+    },
+    {
+      "ticker": "DVAX",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "not really tight; well ep... no just a regular breakout"
+    },
+    {
+      "ticker": "UPST",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "probably getting stopped out; small position"
+    },
+    {
+      "ticker": "DQ",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "strong; channel breakout type; found support on rising 200-day; building higher lows"
+    },
+    {
+      "ticker": "NIO",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "undercut and reclaimed 200-day; building higher lows"
+    },
+    {
+      "ticker": "X",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "pulled back; building higher lows; going higher"
+    },
+    {
+      "ticker": "CLF",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "building higher lows; above 20-day"
+    },
+    {
+      "ticker": "ELB",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "had pocket pivot 3 sessions ago; today is continuation breakout"
+    },
+    {
+      "ticker": "FUTU",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "started triggering alerts 155-156; hesitated; was watching henry cavill video; it exploded; missed it; five-star setup"
+    },
+    {
+      "ticker": "SC",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "range break but feels like it'll round trip to 50-day; has declining moving averages above"
+    },
+    {
+      "ticker": "CLF_2",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "building higher lows; above 20-day"
+    },
+    {
+      "ticker": "BTC",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "pulled back under 50-day; reclaimed; building higher lows on 50-day"
+    },
+    {
+      "ticker": "TIGR",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "don't like it here; did like it when bounced off 100-day"
+    },
+    {
+      "ticker": "DPSD",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "fastest banking ETF; watching; thin though"
+    },
+    {
+      "ticker": "RBLX",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "building higher lows; still looks great; could go to 100+"
+    },
+    {
+      "ticker": "TESLA_TRADE",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "struggling trader review - 5 star entry; building higher lows; very tight; breaking out of weekly range"
+    },
+    {
+      "ticker": "TWITTER_REVIEW",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "struggling trader review - 6th April decent setup; surfing 50-day undercut reclaimed; range expansion; bought it same day"
+    },
+    {
+      "ticker": "GME_TRADE",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "struggling trader review - lot of trades on random setups in the review"
+    },
+    {
+      "ticker": "SABRE",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "struggling trader review - surfing 50-day; if it has breakout here would be decent setup"
+    },
+    {
+      "ticker": "ZIM",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "1 April; decent setup; momentum stock pulled back to rising 20-day; bounce of 20 was good setup"
+    },
+    {
+      "ticker": "AMTX",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "struggling trader review - 9 April; no setup there; random"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Don't buy stocks with ADR below 5-6% - disqualify anyone who sends low ADR stocks for review; complete waste of time for most accounts",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "One trade per day maximum for struggling traders who are making 4-6 trades daily with mostly losses",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Stop trading altogether if setups are consistently bad quality - spend time studying instead",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When you want to buy a one-stock breakout in a sluggish market, wait - you want many breakouts happening simultaneously to validate conditions",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "FUTU lesson: five-star setup in bad market will fail (it was failing). Same five-star setup three months ago would have been 200%+ move",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You don't want declining moving averages above when buying a breakout - stocks at new highs with clear air above are far superior",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Micro cap stocks: focus on ones surfing 10 and 20-day, not the 50-day; when they fall to 50-day they're usually in trouble",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The difference between a 3-star and 5-star setup: tightness, linearity, no declining MAs above, strong prior momentum, breaking out of clean range",
+      "category": "entry",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "For struggling traders: if you can't afford TC2000 (25-30/month), find another way to filter out low ADR stocks; getting low ADR stocks in scans kills your results",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Bitcoin support on 50-day and building higher lows = still in uptrend; as long as holds this structure can still go higher",
+      "category": "entry",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Don't hold through every shakeout; if you have enough profit padding hold through earnings, otherwise use trailing stops",
+      "category": "exit",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "flag_pattern",
+      "description": "FUTU five-star setup that failed due to bad market: pulled back sharply, surfing moving averages, very tight, breaking out of range - but market environment was bad so it failed. Perfect setup wrong market.",
+      "entry_criteria": "Buy at high 150s when started breaking the range; volume confirmation needed",
+      "exit_criteria": "Find support on rising 20-day for re-entry possibility",
+      "keywords": [
+        "five-star",
+        "wrong market",
+        "good setup bad timing",
+        "find support 20-day"
+      ]
+    },
+    {
+      "setup_type": "flag_pattern",
+      "description": "TWITTER 6 April example (good): surfing 50-day, undercut then reclaimed, small range expansion - this was a real setup bought by Kristjan that day",
+      "entry_criteria": "Buy on range expansion day after building tight range above key moving average",
+      "exit_criteria": "Trail with moving averages",
+      "keywords": [
+        "surfing 50-day",
+        "undercut reclaim",
+        "range expansion",
+        "tight base"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "general",
+      "metric": "adr_percent",
+      "threshold": "5-6%",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "general",
+      "metric": "dollar_volume",
+      "threshold": "20M+ daily",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "FUTU",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Was five-star setup but missed it while watching Henry Cavill video. One stock breaking out in bad market = fool's game. Was proving the point - single breakout in sluggish market almost always fails or gets 'whack-a-moled' back down"
+    },
+    {
+      "ticker": "TWITTER",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Bought 6 April surfing 50-day with undercut/reclaim and range expansion - this was a real good setup that Kristjan traded himself; surfing 50-day with tight structure works"
+    },
+    {
+      "ticker": "ZIM",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "1 April: momentum stock pulled back to rising 20-day; was a good setup - surfing 20-day bounce is an edge on good momentum stocks"
+    },
+    {
+      "ticker": "TESLA_REVIEW",
+      "setup_type": "flag_pattern",
+      "direction": "watching",
+      "outcome": "unknown",
+      "lesson": "Five-star setup example shown: building higher lows, very tight, breaking out of weekly range. The struggling trader didn't take it but it was the only real 5-star in the entire review"
+    },
+    {
+      "ticker": "LOW_ADR_STOCKS",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Struggling trader had dozens of 2.2 ADR stocks in trades - complete waste. You should never get these in your scans. ADR filter is critical"
+    }
+  ],
+  "market_regime_notes": "Narrow market where mostly mega caps and few stocks making moves. Russell lagging but building higher lows. FUTU being the 'only game in town' and failing illustrates that one isolated breakout in sluggish market = bad odds. Need multiple things breaking out simultaneously. Bitcoin back to 50-day building higher lows. Semiconductors slightly weak. Waiting for earnings season for wave of EP opportunities. Under-the-surface market looks poor with many stocks selling off despite stable indices.",
+  "key_quotes": [
+    "You can still swing trade in a market like this if you take profits very quickly - but this is not the time for aggressive positioning",
+    "I disqualify anyone who sends me low ADR stocks - it's a complete waste of time",
+    "The only game in town in a bad market is still a fool's game",
+    "Our job is not to trade - our job is to wait",
+    "FUTU is a five-star setup but it's failing because this is the market we're in",
+    "One trade per day maximum if you're a struggling trader doing 4-6 trades daily",
+    "Stop trading and study if your setups are consistently bad quality"
+  ],
+  "video_date": "2021-04-19",
+  "video_title": "Henry Cavill home workout video",
+  "recap_num": 327
+}

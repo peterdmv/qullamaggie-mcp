@@ -1,0 +1,260 @@
+{
+  "video_id": 232,
+  "youtube_url": "https://www.youtube.com/watch?v=_LsGJlz5oIg",
+  "topics": [
+    "parabolic shorts",
+    "LASER short trade",
+    "SPE mean reversion short",
+    "QS long",
+    "Interactive Brokers outage",
+    "options learning",
+    "SNOW short setup"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "LASE",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Up 352% in 4-5 days, similar pattern to CIIC (230% in 5 sessions then 50% pullback); 100k locates secured; adding another 50k; goal to make $1M on the trade"
+    },
+    {
+      "ticker": "QS",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "win",
+      "notes": "Quantum scape presentation at 11am; long from ~mid-41s; up 55% on bounce; risking to give back to potentially make more if goes to 100; stopped out of intraday adds"
+    },
+    {
+      "ticker": "SPE",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Up 55% in 4-5 days, parabolic; bought small long for bounce then shifted; mean reversion short setup"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "8,500 shares, added pre-market at 604-605; going parabolic into S&P inclusion Dec 21"
+    },
+    {
+      "ticker": "SNOW",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Ultra liquid, will be multi-million dollar short trade; 200 times sales valuation - most ridiculously valued mega cap"
+    },
+    {
+      "ticker": "PLTR",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Variant of parabolic short, on VWAP again; missed it"
+    },
+    {
+      "ticker": "TQQQ",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "38,500 shares, sized down; biggest position"
+    },
+    {
+      "ticker": "KOOPA",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "stopped_out",
+      "notes": "Selling off on earnings, testing 20-day; lost 50-day, got rid of it"
+    },
+    {
+      "ticker": "SNAP",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Sizing down, still holding"
+    },
+    {
+      "ticker": "MARA",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Showing relative weakness to RIOT; put stop on it; showing weakness"
+    },
+    {
+      "ticker": "RIOT",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Stronger than MARA"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Building high-tight flag"
+    },
+    {
+      "ticker": "FASTLY",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Options going up with the stock; March 120 calls and Jan 95 calls up"
+    },
+    {
+      "ticker": "BNTX",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "May set up starting tomorrow"
+    },
+    {
+      "ticker": "BILI",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "win",
+      "notes": "Huge move from entry; sold most of it"
+    },
+    {
+      "ticker": "DQ",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Straight up from entry; solar name"
+    },
+    {
+      "ticker": "SC",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "win",
+      "notes": "Going straight up on Singapore banking license news"
+    },
+    {
+      "ticker": "CIIC",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Reference: went up 230% in 5 sessions then 50% pullback - template for LASER short"
+    },
+    {
+      "ticker": "MRTX",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Pretty decent setup, slower mover"
+    },
+    {
+      "ticker": "AVLR",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Good earnings, slow stock"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "When a stock has gone parabolic (like CIIC - 230% in 5 days), on the first pullback day you can expect a 30-50% pullback as reference target",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For parabolic shorts: get locates early to get cheaper rates; 100k+ shares for conviction trades",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Trim and trail in a bull market - sell one-third to half after 3-5 days, trail with 10-day",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a stock shows relative weakness compared to a peer for multiple weeks, be cautious or sell (MARA vs RIOT)",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When you have too many positions, clean them up - sell anything not acting perfectly",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If a stock loses the 50-day, sell it (KOOPA)",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Have multiple broker accounts and platforms as backup in case one goes down (IB was down)",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Risk 50k-200k per trade typically, with potential to risk 500k on high conviction trades",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Do not trade stocks that are too thin or have very low dollar volume - need to be able to size meaningfully",
+      "category": "screening",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "parabolic_short",
+      "description": "LASER: up 352% in 4-5 days, following same template as CIIC (230% in 5 sessions then 50% pullback). Short on VWAP fails and opening range lows. Don't need to find the top - can add on each breakdown.",
+      "entry_criteria": "VWAP failures, opening range lows. Stock up 200-400%+ in 4-5 days. First stop is 10-day, second stop is 20-day.",
+      "exit_criteria": "Cover in tranches as it moves lower; target 10-day as first stop, 20-day as second stop",
+      "keywords": [
+        "parabolic",
+        "VWAP failure",
+        "opening range lows",
+        "4-5 day run",
+        "backside"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "parabolic_short",
+      "metric": "daily_move_percent",
+      "threshold": "200-400%+ in 4-5 days",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "long_filter",
+      "metric": "dollar_volume",
+      "threshold": "sufficient to take meaningful size",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "LASE",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Up 352% in 4-5 days - reminds of CIIC which went up 230% in 5 sessions then had 50% pullback. Secured 100k+ locates early. VWAP failures confirmed backside. Target: first stop 10-day, second stop 20-day. Expected $1M+ trade."
+    },
+    {
+      "ticker": "QS",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Quantum scape presentation event created hype. Long from mid-41s. Risking giving back profits to potentially make more if it goes to 100. Company has solid backing (VW, Bill Gates). Stopped out of intraday adds but held main position."
+    }
+  ],
+  "market_regime_notes": "Late 2020 bull market. IB went down unexpectedly - first time in 5+ years (vs Ameritrade/Robinhood down multiple times monthly). Speculation mania active with EV, battery, SPAC names. Some pullback occurring in individual names. Keep multiple broker accounts.",
+  "key_quotes": [
+    "LASER is up 352% and it's up 4-5 days in a row - it reminds me of CIIC which went up 230% in 5 sessions and had a 50% pullback",
+    "SNOW - once this market stops going up and speculation money starts leaving, I think SNOW could be a long-term short; this is one of the most ridiculously valued stocks at 200 times sales",
+    "I think it's gonna be a multi-million dollar trade once it sets up",
+    "Risk 50k to 200k per trade typically - high conviction maybe 500k",
+    "Have multiple broker accounts - IB was down for first time in 5+ years; never have 100% of account in one place"
+  ],
+  "video_date": "2020-12-07",
+  "video_title": "Should I retire from options trading? (a LOT of wisdom in todays stream!)",
+  "recap_num": 242
+}

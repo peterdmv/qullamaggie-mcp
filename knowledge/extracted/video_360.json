@@ -1,0 +1,167 @@
+{
+  "video_id": 360,
+  "youtube_url": "https://www.youtube.com/watch?v=v5KMw4lT85g&t=4797s",
+  "topics": [
+    "live trading session",
+    "XPEV vs NIO stock selection",
+    "AMC final phases",
+    "BNTX flag",
+    "extended market digestion"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "XPEV",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Chose over NIO because higher ADR (90% vs 50% previous move) but now lagging; NIO near yesterday's highs"
+    },
+    {
+      "ticker": "NIO",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Near yesterday's highs pre-market, better relative strength than XPEV"
+    },
+    {
+      "ticker": "AMC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Needs to hold 55-54.50 area or it's toast; if loses today's lows game over, dream is dead"
+    },
+    {
+      "ticker": "BNTX",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Beautiful flag, only thing watching for today"
+    },
+    {
+      "ticker": "BEYOND MEAT",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Holding up really well"
+    },
+    {
+      "ticker": "SO LOW",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Looking great"
+    },
+    {
+      "ticker": "GO UP",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Looking decent"
+    },
+    {
+      "ticker": "SPACE",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "stopped_out",
+      "notes": "Stopped out - bouncing off 10-day now"
+    },
+    {
+      "ticker": "TESLA",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Broke out on the 23rd"
+    },
+    {
+      "ticker": "RKT",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Potential setup, below all moving averages though"
+    },
+    {
+      "ticker": "ASTS",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "Some type of EP"
+    },
+    {
+      "ticker": "WISH",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Lost 10-day"
+    },
+    {
+      "ticker": "SFIX",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Strong"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "When choosing between two similar stocks: chose higher ADR (XPEV 90% vs NIO 50%) but now lagging - ADR filter alone doesn't determine winner",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Everything already broken out, everything extended - market needs to digest and build small flags",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "AMC: if loses today's lows it's game over - the dream is dead (the 20-day is the final line)",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Dropping the ball on leaders (SHOPIFY, NVDA, SC, NET) is a major lesson - usually good at catching leaders but not this time",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Nasdaq extended, needs pullback to 10-20 day; having that wouldn't be a bad thing",
+      "category": "market_regime",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [],
+  "quantitative_criteria": [
+    {
+      "setup_type": "flag_pattern",
+      "metric": "adr_percent",
+      "threshold": "choose higher ADR between similar stocks, but relative strength is also key",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "XPEV",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Chose XPEV over NIO because higher ADR (90% vs 50% previous move) - but NIO near highs while XPEV near stop. Higher ADR alone doesn't determine the winner; relative strength also critical"
+    },
+    {
+      "ticker": "AMC",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "AMC on 20-day - if loses today's lows it's game over, dream dead. The final support is the 20-day moving average"
+    }
+  ],
+  "market_regime_notes": "Post-mania digestion phase. Everything extended after incredible month. Market needs to consolidate. Leaders like SHOPIFY, NVDA, SC, NET were missed - major lesson. AMC potentially topping. BNTX flag remains the cleanest setup.",
+  "key_quotes": [
+    "I dropped the ball this time around - I really did. I'm usually very good at catching the leaders",
+    "XPEV: chose it over NIO because higher ADR but now it's lagging - relative strength also matters",
+    "AMC: if it loses today's lows it's game over - the dream is dead",
+    "Everything has already broken out and broken out - now things need to digest and build little flags"
+  ],
+  "video_date": "2021-06-30",
+  "video_title": "$AMC 5-star flag",
+  "recap_num": 371
+}

@@ -1,0 +1,137 @@
+{
+  "video_id": 7,
+  "youtube_url": "https://www.youtube.com/watch?v=NDCSRLjr1-g&t=1s",
+  "topics": [
+    "gold stocks",
+    "short setups",
+    "slow market conditions",
+    "day trading opening range",
+    "market range analysis"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "NUGT",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "stopped_out",
+      "notes": "Gold ETF, bought 50 shares as starter position with tight stop near today's lows. Got stopped out twice. Bullish on gold technicals, thinks gold could go to 155."
+    },
+    {
+      "ticker": "NDP",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Tiny position of 25,000 shares bought out of boredom. Soft/weak setup, got stopped out of starter twice."
+    },
+    {
+      "ticker": "CRWD",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "CrowdStrike - was watching for short but gapped down ruining setup. Not ideal - in middle of range. Great day trading setup below opening range lows later."
+    },
+    {
+      "ticker": "CHWY",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Shoei/Chewy - watching for short, up 3-4 days straight. Opening range low break setup for day traders. Not as much follow-through as CRWD."
+    },
+    {
+      "ticker": "BYND",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Beyond Meat - fading on positive PRs. Good news no longer driving stock higher, sign of weakness. Expensive to borrow at $0.77/share (was 20x more expensive earlier in summer). Potential longer-term swing short but doesn't want to pay borrow fees."
+    },
+    {
+      "ticker": "JCP",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "JCPenney had a move yesterday, now using break-even stop at 91 cents average. Free trade - either grinds to 150 or stops out breakeven. Tiny position."
+    },
+    {
+      "ticker": "ROKU",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Still holding up. Previously a big winner."
+    },
+    {
+      "ticker": "SHOP",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Shopify kind of holding up."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "I'm gonna put it near lows of the day - it's almost always lows of the day for me otherwise it's easy to just make up some imaginary number",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When highly valued stocks stop going up on good news (PRs getting faded), that's a sign of weakness",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Gold/commodities are uncorrelated to overall market - you don't have to pay attention to overall market, just look at the individual setup",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Use small/starter size when the setup is not ideal or market conditions are poor",
+      "category": "position_sizing",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Don't trade short setups when market gaps down - the setups are ruined",
+      "category": "entry",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "parabolic_short",
+      "description": "Stocks up 3-5 days in a row, extended, then look for opening range low break on the extended day",
+      "entry_criteria": "Break below opening range lows on the 3rd/4th/5th day of consecutive up days",
+      "exit_criteria": "Not specified in detail",
+      "keywords": [
+        "opening range",
+        "extended",
+        "consecutive up days",
+        "short"
+      ]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "NUGT",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Starter size on weak setups limits damage when stopped out multiple times"
+    },
+    {
+      "ticker": "CRWD",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "unknown",
+      "lesson": "Gap down ruins short setups - need the stock to be elevated for opening range low shorts to work"
+    }
+  ],
+  "market_regime_notes": "Very slow market, dead scans, dead Twitter feed. Slowest period of the whole year. Market in a range - could break either way. 200-day on indices is the key level. Not a great place for swing trading on the long side. Considering playing World of Warcraft early due to boredom.",
+  "key_quotes": [
+    "It's almost always lows of the day for me, otherwise it's easy to just make up some imaginary number.",
+    "If a very highly valued stock doesn't go up on good news anymore, that's a sign of weakness.",
+    "You could tell it's dead when my Twitter stream is not moving, then you know it's a bad market.",
+    "At least if you're day trading there is almost always something to do."
+  ],
+  "video_date": "2019-10-08",
+  "video_title": "Dead cat bounce or bottoming process",
+  "recap_num": 6
+}

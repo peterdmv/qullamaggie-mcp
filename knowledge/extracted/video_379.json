@@ -1,0 +1,256 @@
+{
+  "video_id": 379,
+  "video_date": "2021-01-28",
+  "video_title": "Cool $10M+ day today. Started with $5K ten years ago…",
+  "recap_num": 276,
+  "source": "fewmoredays.io",
+  "youtube_url": null,
+  "topics": ["parabolic_short", "meme_stocks", "mean_reversion_long", "silver", "crypto", "vwap", "halts", "stop_orders", "pattern_database", "trading_psychology", "intraday_setups"],
+  "tickers_discussed": [
+    {
+      "ticker": "GME",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Short multiple times throughout day; missed the initial breakdown (tried to get in at 429 but stock never went higher); stock down 35% from pm highs, still 57% from the 10-day; shorted multiple times using first red 5-min candle setup at vwap; had stop orders fail once ($500K more loss than intended); lost 4M on it the day before; covered 1/3 on the way down; noted should not have shorted on 'day 1' of a leg — broke own rules; eventually covered all near lows (8-figure day total)"
+    },
+    {
+      "ticker": "KOSS",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Tiny size premarket due to illiquidity; stock down 45% from HODs, down 65% from pm highs; 10-day still 75% lower; filled half size premarket when building lower highs and broke vwap; up 2M; covered ~1/3 then covered more; accidentally halted the stock with a market order (it was so thin)"
+    },
+    {
+      "ticker": "XRT",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "watching",
+      "notes": "Alternative to GME short; not halted so easier to trade; first green candle setup; $1.50 risk, up $5 already with more potential upside; missed the initial entry"
+    },
+    {
+      "ticker": "AMC",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Gapped down, opened, ran up into declining vwap and declining EMAs on 5-min, failed; first red 5-min candle and straight down since"
+    },
+    {
+      "ticker": "BB",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Same setup as AMC: gapped down, pushed out of gate, failed; first break of prior 5-min candle; first green 5-min candle break when running into declining resistance areas"
+    },
+    {
+      "ticker": "GSX",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Stopped out premarket yesterday; re-entered: gapped down, popped right into vwap, built lower highs and failing vwap; locking in ~5% at a time; expects easy 120% rip-back risk"
+    },
+    {
+      "ticker": "SLV",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Breaking out of a big flag; 4-5 months of higher lows; breaking 6-7 month range; bought 400K shares (very low ADR so large size with tight stop 0.5% risk); stopped out on shakeout; rebought 400K shares as it set up intraday with higher lows; needed to close above 25.50 strong to hold overnight"
+    },
+    {
+      "ticker": "AGQ",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Silver ETF; thin but actually traded thick; bought alongside SLV exposure; stopped out"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "stopped_out",
+      "notes": "Watching if it cannot reclaim 20-day; shorted some; stopped out; reclaiming nicely — hard to get bearish on speculation money when TSLA looks strong"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "watching",
+      "notes": "Very bullish candle yesterday; good long-term position entry; BTC bouncing off 50-day again with higher lows"
+    },
+    {
+      "ticker": "MARA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Flagging with higher lows and lower highs (hard to tell bull or bear flag); bought on breakout but only filled 1/10 size; BTC still rangebound"
+    },
+    {
+      "ticker": "BTBT",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Very good setup with higher lows and tight range; BTC looking bullish; bought on breakout"
+    },
+    {
+      "ticker": "MSTR",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "watching",
+      "notes": "BTC had decent dip, tested 50-day several times; MSTR only pulled back to 20-day, touched it and built wick, back in range; incredible relative strength; thinks it goes to 1000"
+    },
+    {
+      "ticker": "SNAP",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "watching",
+      "notes": "Incredible strength; held 50-day and back in range; needs to tighten up a little preferably; had an incredible episodic pivot on 10/21/2021 with huge volume"
+    },
+    {
+      "ticker": "APHA",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Bought on 1/6/2021; sold on 1/15/2021; now needs to tighten up more before re-entry"
+    },
+    {
+      "ticker": "NOK",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "Up almost 80% in 3 minutes — meme stock insanity"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "For parabolic shorts, do not short on 'day 1' of a new leg up; wait until at least day 2 before shorting",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On parabolic shorts, always cover some shares on the way down; do not wait for the full target (10-day); if stock is down 10% and target is 40% lower, you are already 1/4 of the way — cover 1/5th to 1/4",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For parabolic shorts on meme/halted stocks, do not trust stop orders; manage manually because stops may not trigger in halts",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The parabolic short setup: stock runs up, fades, tests vwap, builds lower highs, fails vwap; wait for first red 5-min candle at vwap for entry",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The mean reversion long setup (reverse of parabolic short): stock drops parabolically; wait for first green candle after a big big move to enter long",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For meme stocks that ran up and are now down 70%+ intraday, do not keep them in a short — cover, clear head, then look for the next setup",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For very low ADR stocks with tight stops (0.5% risk), you can take much larger share size",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For a stock breaking out of a 6-7 month flag range with 4-5 months of higher lows, even if retail is pumping it, the technical setup is valid",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a stock that gapped down opens, runs up into declining vwap and declining EMAs and fails — that is a first red 5-min candle short setup",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Build a pattern database and constantly reference it; the same patterns repeat over and over",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "It is all about percentages; account losses feel the same at 5K as at tens of millions — 10% drawdown is painful at any level",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When you are in rapid-fire mode on halted stocks, watch level 2 not just the chart — the chart lags by half a second and you can miss your exit",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For stocks that are down big and bouncing, you can switch from short to long on the first green candle; the same principles apply in both directions",
+      "category": "entry",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "parabolic_short",
+      "description": "Stock runs up parabolically, then starts fading; gapped down or opened and ran into declining vwap/EMAs; builds lower highs; first red 5-min candle at vwap or declining resistance is the entry signal",
+      "entry_criteria": "First red 5-min candle (or first break of prior 5-min candle) when stock runs into declining vwap or declining EMAs; use prior high of the candle as stop",
+      "exit_criteria": "First target is 10-day MA (can be 40-80% lower on meme stocks); cover 1/5th to 1/4 for every ~10% move toward target; lock in 5% at a time on very volatile stocks",
+      "keywords": ["first_red_candle", "declining_vwap", "lower_highs", "parabolic", "5min_candle", "halts"]
+    },
+    {
+      "setup_type": "mean_reversion_long",
+      "description": "Stock has made a parabolic drop (down 40-80%+); wait for the first green candle after the big move to enter long; this is the reverse of the parabolic short setup",
+      "entry_criteria": "First green candle after a very large parabolic drop; stock needs to bounce 100%+ just to reach vwap in extreme cases; risk is the low of the first green candle",
+      "exit_criteria": "Target is vwap; sell portions on the way up; trail the rest",
+      "keywords": ["mean_reversion", "first_green_candle", "bounce", "parabolic_drop", "vwap_target"]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "parabolic_short",
+      "metric": "days_up_before_short",
+      "threshold": "2",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "general",
+      "metric": "max_position_risk_percent",
+      "threshold": "1",
+      "operator": "max",
+      "direction": "maximum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "GME",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Multiple entries throughout the day; had full size when stock showed first red 5-min candle at vwap; covered portions on the way down; overall contributed to 8-figure day. Key lesson: don't short on day 1 of a leg; trust manual covers over stop orders in halted stocks."
+    },
+    {
+      "ticker": "KOSS",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Half-filled premarket due to illiquidity; up 2M; stock down 45% from HODs with 75% still to go to reach 10-day. Key lesson: on very thin stocks, market orders can halt the stock."
+    },
+    {
+      "ticker": "SLV",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Large position (400K shares) due to very low ADR and tight 0.5% risk; shakeout stopped it out; rebuilt intraday setup and re-entered. Lesson: even with very good technical setup, shakeouts happen; re-enter if the setup reestablishes."
+    }
+  ],
+  "market_regime_notes": "Extraordinary meme stock activity: GME, KOSS, AMC, BB, NOK in extreme parabolic moves. WSB (WallStreetBets) driving retail buying frenzy. Some retail brokers halting buying of meme stocks. Silver (SLV) being targeted for a WSB short squeeze. BTC/crypto rangebound but crypto-adjacent stocks (MARA, MSTR, GBTC) showing strength. Markets at potential inflection point with speculation money very active.",
+  "key_quotes": [
+    "Don't short on day 1, I broke my own rules.",
+    "If you short a parabolic you should always cover some on the way down, don't wait for your profit target which is usually the 10day.",
+    "What I should have done, I should have switched long, it's the same principal, when you get these enormous moves, you wait for the first green candle.",
+    "It's the same thing, you gotta build these pattern databases, it's the same patterns over and over again.",
+    "I just realised I can take a screenshot, I reached the magical number. Aaaand it's gone, I just jinxed myself, instantly gave back 1M.",
+    "It's all about percentages, the numbers don't matter.",
+    "This is where the educated trader, meets the uneducated speculator, it creates opportunity. If you have a setup, if you have a process, if you have risk management.",
+    "I rarely daytrade, but this reminds me of FNMA in 2014, I once made 50% on that thing."
+  ]
+}

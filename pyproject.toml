@@ -1,0 +1,13 @@
+[project]
+name = "qullamaggie-mcp"
+version = "0.1.0"
+description = "MCP server for Qullamaggie trading knowledge base"
+requires-python = ">=3.11"
+dependencies = [
+    "mcp[cli]>=1.7.1",
+    "anthropic>=0.86.0",
+    "requests>=2.31.0",
+]
+
+[project.scripts]
+qullamaggie-mcp = "server:main"

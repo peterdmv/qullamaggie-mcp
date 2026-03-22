@@ -1,0 +1,150 @@
+{
+  "video_id": 334,
+  "youtube_url": "https://www.youtube.com/watch?v=WT6u5_FkWr0&t=3411s",
+  "topics": [
+    "live trading session",
+    "short selling",
+    "market top signals",
+    "growth stocks dying",
+    "index shorts"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "TESLA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Home run trade so far, added more short pre-market when broke pre-market range"
+    },
+    {
+      "ticker": "SQM",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Three for zero on this stock, gapping below stop, insignificant position"
+    },
+    {
+      "ticker": "FAS",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Shorted late day on reversal candle, big reversal after year-long uptrend"
+    },
+    {
+      "ticker": "HEQ",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Triple silver ETF, pretty big position but showing weakness"
+    },
+    {
+      "ticker": "BTNT",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Closed strong, gapping down now - would have held overnight short if closed weaker"
+    },
+    {
+      "ticker": "TNA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Russell finally kind of breaking down, worried about higher lows breaking"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Bitcoin flag showing relative weakness vs Bitcoin itself"
+    },
+    {
+      "ticker": "GME",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Slowly bleeding back to double digits eventually"
+    },
+    {
+      "ticker": "CCIV",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Totally broken, hitting new lows, getting washed out"
+    },
+    {
+      "ticker": "XPEV",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Getting washed out as reality sets in on valuations"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "All of the excesses from last year and early this year are getting washed out - valuations do matter eventually",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For FAS style reversal: year-long trend with reversal candle is valid short entry - similar to January 2018 pattern",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Not a market to buy breakouts - not a market to chase anything",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When an overnight short candidate closes too strong, consider not holding - if it gaps down anyway you missed, but you protected downside",
+      "category": "risk_management",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "When fundamental company has minus 1% revenue growth and is promoted heavily - that's a red flag for possible pump",
+      "category": "screening",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "parabolic_short",
+      "description": "Stock with year-long trend that prints reversal candle - pattern similar to Jan 2018 FAS",
+      "entry_criteria": "Enter short on reversal candle late day or when pre-market range breaks down",
+      "exit_criteria": "Cover when stock finds support, shows reversal, or becomes too extended on downside",
+      "keywords": [
+        "reversal candle",
+        "year-long trend",
+        "extended",
+        "late day short"
+      ]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "FAS",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Shorted late day on reversal candle after year-long trend - reminds of January 2018 similar pattern"
+    },
+    {
+      "ticker": "TESLA",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Added short pre-market when broke pre-market range - home run trade on the short side"
+    }
+  ],
+  "market_regime_notes": "Growth stocks have been dying for months. All excesses getting washed out. CCIV, XPEV, EV names all getting washed out. Not a market to buy breakouts or chase. Russell building higher lows but starting to break. Real washout would be healthy.",
+  "key_quotes": [
+    "All of the excesses we had last year and early this year - they're getting washed out - valuations do matter eventually",
+    "This is not a market to buy breakouts, this is not a market to chase stuff",
+    "CCIV is totally ridiculous, just keeps hitting new lows"
+  ],
+  "video_date": "2021-05-11",
+  "video_title": "S&P500 index looks super vulnerable",
+  "recap_num": 342
+}

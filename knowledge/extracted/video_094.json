@@ -1,0 +1,260 @@
+{
+  "video_id": 94,
+  "youtube_url": "https://www.youtube.com/watch?v=FAttgBCppdI",
+  "topics": [
+    "tale of two markets",
+    "sector rotation",
+    "bear flags in value stocks",
+    "growth stock strength",
+    "opening range trades",
+    "60-minute chart patterns",
+    "triple ETF shorting",
+    "getting shaken out",
+    "chasing markets"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "TSLA",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Gapping down showing relative weakness, shorted opening range lows on 60-min, got stopped out multiple times. Built higher lows on 60-min"
+    },
+    {
+      "ticker": "SPXL",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "SPY much weaker than Nasdaq, shorted. Important area where 20-period EMA on 60-min changing from support to resistance"
+    },
+    {
+      "ticker": "TQQQ",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Watching, QQQs still holding rising trendlines"
+    },
+    {
+      "ticker": "DAL",
+      "direction": "short",
+      "setup_type": "bear_flag",
+      "outcome": "win",
+      "notes": "Weakest airline, rejected at declining 20-day, covered quarter too early at 40k shares due to risk concern. Bear flag setup"
+    },
+    {
+      "ticker": "W",
+      "direction": "short",
+      "setup_type": "bear_flag",
+      "outcome": "win",
+      "notes": "Shorted late day yesterday, showed relative weakness, built lower highs, perfect 60-min breakdown. Covered some"
+    },
+    {
+      "ticker": "MGM",
+      "direction": "short",
+      "setup_type": "bear_flag",
+      "outcome": "unknown",
+      "notes": "Casino name breaking down on 60-min, nice tight setup with good risk/reward"
+    },
+    {
+      "ticker": "WYN",
+      "direction": "short",
+      "setup_type": "bear_flag",
+      "outcome": "unknown",
+      "notes": "Trying to break below trendline surfed for weeks, nice setup"
+    },
+    {
+      "ticker": "RCL",
+      "direction": "watching",
+      "setup_type": "bear_flag",
+      "outcome": "unknown",
+      "notes": "Cruise line in bear flag pattern"
+    },
+    {
+      "ticker": "HTZ",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Breaking down on big volume, bankruptcy talk"
+    },
+    {
+      "ticker": "LVGO",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Good FDA authorization news, grinding higher"
+    },
+    {
+      "ticker": "DDOG",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "At new highs"
+    },
+    {
+      "ticker": "OKTA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Growth stock going straight up"
+    },
+    {
+      "ticker": "KU",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Going straight up"
+    },
+    {
+      "ticker": "TEAM",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Going straight up"
+    },
+    {
+      "ticker": "TDOC",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Guided higher, acting well"
+    },
+    {
+      "ticker": "ZM",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Taking out all-time highs, zoom keeps zooming"
+    },
+    {
+      "ticker": "INO",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Recode excite valve, missed the buy"
+    },
+    {
+      "ticker": "SHOP",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Had entries, got shaken out at 45, now at 53. Showing relative strength"
+    },
+    {
+      "ticker": "ADUS",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Potential short day trade but rarely shorts day one"
+    },
+    {
+      "ticker": "SMH",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Got rejected at 150-day, looking like another leg lower"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "A chaser's market - people chasing will learn a hard lesson sooner or later",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When all growth stocks are going higher and all value stocks are breaking down, something has to give",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On 60-minute chart, a moving average that acted as support can flip to resistance - watch for these transitions",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For bear flag shorts on beaten-down names, risk a buck fifty to potentially make fifteen to twenty dollars on things like casino/airline stocks",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't build position in a short until it starts showing relative weakness",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If a multi-week pullback comes, there will be a lot of money on the short side - don't need to rush",
+      "category": "psychology",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "bear_flag",
+      "description": "Beaten-down stocks (airlines, casinos, cruise lines) that bounced weakly off lows and formed bear flags",
+      "entry_criteria": "Stock rejected at declining 20-day or key resistance, building lower highs on 60-min chart, breaks below flag support",
+      "exit_criteria": "Stop above recent swing high, target based on prior lows",
+      "keywords": [
+        "bear flag",
+        "declining 20-day",
+        "lower highs",
+        "airlines",
+        "cruise lines",
+        "casinos",
+        "60-minute"
+      ]
+    },
+    {
+      "setup_type": "ema_flip",
+      "description": "60-minute EMA that supported price during uptrend now flipping to resistance",
+      "entry_criteria": "Price breaks below 20-period EMA on 60-min after it acted as support, EMA starts acting as resistance",
+      "exit_criteria": "Reclaim of EMA",
+      "keywords": [
+        "60-minute",
+        "EMA",
+        "support to resistance",
+        "trend change"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "bear_flag",
+      "metric": "daily_move_percent",
+      "threshold": "Risk $1.50 to make $15-20",
+      "operator": "range",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "DAL",
+      "setup_type": "bear_flag",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Covered quarter size because risking 60 cents on 40k shares was 25k risk - not bread-and-butter setup so managed risk tighter"
+    },
+    {
+      "ticker": "SHOP",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Getting shaken out of growth stocks that then go straight up is extremely frustrating but part of volatile market trading"
+    },
+    {
+      "ticker": "TSLA",
+      "setup_type": "opening_range_breakdown",
+      "direction": "short",
+      "outcome": "stopped_out",
+      "lesson": "Even when showing relative weakness early, Tesla found support and built another higher low on 60-min - don't fight higher lows"
+    }
+  ],
+  "market_regime_notes": "Classic tale of two markets. Growth stocks (DDOG, ZM, OKTA, SHOP, TEAM) going higher while value stocks (airlines, cruise lines, casinos) breaking down in bear flags. SPY weaker than Nasdaq because many beaten-down stocks are in S&P 500. Character change in underlying market. Disconnect between sectors - something has to give.",
+  "key_quotes": [
+    "It's a tale of two markets right now. You have these weak names - cruise lines, hotels, airlines, car rentals - trying to break down and all the growth stocks are up.",
+    "I think a lot of people are gonna learn a hard lesson about chasing sooner or later.",
+    "Win - you can risk like a buck fifty but then should make like fifteen twenty bucks, why not.",
+    "I don't want to build a position in Tesla until it starts showing some relative weakness."
+  ],
+  "video_date": "2020-04-16",
+  "video_title": "Big time divergence in the markets right now. Something has to give",
+  "recap_num": 101
+}

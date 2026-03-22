@@ -1,0 +1,151 @@
+{
+  "video_id": 351,
+  "youtube_url": "https://www.youtube.com/watch?v=VNSIUMW-czI&t=5128s",
+  "topics": [
+    "live trading session",
+    "IPO setups",
+    "small account edge",
+    "OTC pump stocks",
+    "COIN IPO"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "SNAP",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Bought, got stopped out, rebought"
+    },
+    {
+      "ticker": "CLSD",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Gapping up OTC - looks like possible pump by Zach Morris"
+    },
+    {
+      "ticker": "UXIN",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "Small account edge - breakout then orderly pullback to 20-day, higher lows, tight area, range expansion - more than tripled"
+    },
+    {
+      "ticker": "CLNE",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Building higher lows ruthlessly, something there later this week"
+    },
+    {
+      "ticker": "COIN",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "Recent IPO, cryptos heating up again, reclaimed 20-day - these IPO setups can work really well"
+    },
+    {
+      "ticker": "MSTR",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Gapping up as bitcoin heating up"
+    },
+    {
+      "ticker": "TILRAY",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "IPO scarcity value example - only liquid weed stock at IPO, went from 22 to 300"
+    },
+    {
+      "ticker": "BEYOND MEAT",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "IPO scarcity value example - went from 50 to 240"
+    },
+    {
+      "ticker": "BB",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Fading in pre-market"
+    },
+    {
+      "ticker": "CLOV",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Also fading"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Small account edge: focus on IPO setups - institutions haven't had time to buy yet, they're new and exciting",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "IPO scarcity value: if only one stock in hot sector (cannabis, plant-based meat) the move can be enormous as money concentrates",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "OTC breakout pattern: big move, orderly pullback to 20-day, higher lows, tight area, range expansion = doubled or tripled",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For beaten-down IPOs: trend break setup can also work - not just traditional breakouts",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You can trade pretty much the whole world from US markets - 60% of world market cap is US listed",
+      "category": "screening",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "base_breakout",
+      "description": "Small cap/IPO base breakout: big initial move, orderly pullback to 20-day support, builds higher lows, tight area forms, then range expansion",
+      "entry_criteria": "Buy when stock breaks out of tight area after higher low pattern forms",
+      "exit_criteria": "Loses 20-day moving average",
+      "keywords": [
+        "IPO",
+        "higher lows",
+        "tight area",
+        "range expansion",
+        "20-day support"
+      ]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "TILRAY",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "IPO scarcity value - only liquid weed stock at IPO, went from 22 to 300 - scarcity drives concentration of money"
+    },
+    {
+      "ticker": "UXIN",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Small account edge: big move, pullback to 20-day, higher lows, tight area, range expansion - more than tripled"
+    }
+  ],
+  "market_regime_notes": "Meme stocks fading. Crypto heating up again. Recent IPOs providing good setups. Small/micro cap universe always has opportunities.",
+  "key_quotes": [
+    "There's an edge just focusing on IPOs - they're new stocks, institutions haven't had time to buy them yet",
+    "If you're in hot sector with scarcity value - like Tilray, only liquid weed stock - money concentrates and the move is enormous",
+    "Small account edge: these things double and triple in days - this is how you build to first million"
+  ],
+  "video_date": "2021-06-15",
+  "video_title": "Struggling trader reviews are back!! Also fried a brain cell today",
+  "recap_num": 363
+}

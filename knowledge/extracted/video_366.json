@@ -1,0 +1,126 @@
+{
+  "video_id": 366,
+  "video_date": "2019-12-19",
+  "video_title": "Biotech moonshots can't pull back",
+  "recap_num": 37,
+  "source": "fewmoredays.io",
+  "youtube_url": null,
+  "topics": ["biotech", "hot_sector", "swing_trading", "offerings", "short_selling"],
+  "tickers_discussed": [
+    {
+      "ticker": "LK",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Bought some late previous day and willing to add more if it holds up and builds the flag"
+    },
+    {
+      "ticker": "AXSM",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "watching",
+      "notes": "Up 600% in past couple of months; priced offering at 87 which is 10% lower from where it was trading; holding below vwap; extremely overbought; thinks there is a short opportunity; the higher it goes the better the short setup becomes"
+    },
+    {
+      "ticker": "CHK",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Selling some more at $1; closing in on 100k trade; had 400k shares; got stopped out of 100k shares day after gap up on a pullback, then it reversed and went straight up; raising stops"
+    },
+    {
+      "ticker": "KOD",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "watching",
+      "notes": "Flagging on 60-min; better entry would have been mid 60s a couple days ago; looks explosive"
+    },
+    {
+      "ticker": "FTSV",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "watching",
+      "notes": "Super tight on 60-min; if it breaks the 36 range could go to 50"
+    },
+    {
+      "ticker": "IQ",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "Chart poor, earnings poor, losing money with only 3% rev growth; but 560M monthly active users (10% of world population, 3x Netflix); recently taking steps to monetize; potential 5-10 bagger story to watch; let the numbers show the way though"
+    },
+    {
+      "ticker": "CBIO",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "still_holding",
+      "notes": "Collaboration announcement with BIIB; big volume; 10M float has traded almost its whole float; biotech very hot; managed to get some on the dip after initially missing it"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "The higher an already-extended stock goes, the better the eventual short setup becomes; an overbought stock like AXSM up 600% with an offering below market price is setting up a short opportunity",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a stock gaps up and then has a pullback with a stop-out before reversing straight up, that is a shakeout; recognize it and re-enter",
+      "category": "entry",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Raise stops as a position moves in your favor; lock in profits incrementally (e.g., selling some at round numbers like $1)",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Do not anticipate a fundamental story until the numbers confirm it; a stock with 560M users but losing money with 3% revenue growth needs to show improving fundamentals before entering",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When biotech sector is hot, small float biotechs with any kind of news catalyst (even minor collaboration announcements) can trade their entire float in one day and make massive moves",
+      "category": "market_regime",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [],
+  "quantitative_criteria": [
+    {
+      "setup_type": "parabolic_short",
+      "metric": "prior_run_percent",
+      "threshold": "600%",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "float",
+      "threshold": "10000000",
+      "operator": "max",
+      "direction": "maximum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "CHK",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Got stopped out of a portion on a pullback after a gap up; stock then reversed straight up; classic shakeout; kept majority of position and is now approaching $100k profit"
+    },
+    {
+      "ticker": "CBIO",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "Small float biotech in hot sector with collaboration news; traded almost its entire float in one day; bought on the dip after initially missing the initial breakout"
+    }
+  ],
+  "market_regime_notes": "December 2019: biotech sector in a moonshot phase where stocks up 600% cannot pull back. Small float biotechs with any positive catalyst are moving massively. Very hot market environment.",
+  "key_quotes": [
+    "The higher it goes the better.",
+    "Biotechs are really hot rn — why can't this thing go to 10?",
+    "Let the numbers show the way — can't anticipate."
+  ]
+}

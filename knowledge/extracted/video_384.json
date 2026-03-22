@@ -1,0 +1,172 @@
+{
+  "video_id": 384,
+  "video_date": "2021-05-03",
+  "video_title": "Lots of fading going on",
+  "recap_num": 336,
+  "source": "fewmoredays.io",
+  "youtube_url": null,
+  "topics": [
+    "sell_rules",
+    "moving_average_support_resistance",
+    "parabolic_short",
+    "position_sizing",
+    "market_regime",
+    "stop_loss",
+    "patience"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "BNTX",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Still going, now a double; only large-cap stock making a big move in the past two months; unfortunately missed it"
+    },
+    {
+      "ticker": "LRCX",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Sold — closed below the 20-day and the 20-day started sloping down"
+    },
+    {
+      "ticker": "AMAT",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Sold — closed below the 20-day and the 20-day started sloping down"
+    },
+    {
+      "ticker": "BTX",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "watching",
+      "notes": "Potential parabolic short setup; was watching for a bounce to 70 for half-size entry — had an order in but missed it"
+    },
+    {
+      "ticker": "AGQ",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Pretty decent position, almost full size, bought in 3-4 equal lots; waiting for AGQ to reach 60"
+    },
+    {
+      "ticker": "OCGN",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "watching",
+      "notes": "Kinda broke out of a HTF on the 60min; never put in a tight range day on the daily — tricky entry around high 11/12 area"
+    },
+    {
+      "ticker": "TNA",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Planning to buy back if it breaks the high 96 range; 20-day started sloping higher, still building higher lows — potential big move"
+    },
+    {
+      "ticker": "SNAP",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "watching",
+      "notes": "Super excited — thinks it makes a big move when it breaks out; needs to tighten up a bit more (fmd)"
+    },
+    {
+      "ticker": "NVAX",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Cost basis much lower so giving it more time; gave back ~$1M in open profit; using LODs as stop after it undercut the 20-day and bounced; will sell if it closes really weak regardless"
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "20-day was acting as support nicely; now acting as resistance — downtrend example"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Sell a position when it closes below the 20-day moving average and the 20-day begins sloping downward",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For a parabolic short setup, wait for a bounce to a target level before entering at half size",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Build a full-size long position by buying in 3-4 equal lots as the trade proves itself",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The 20-day moving average acts as support in uptrends and as resistance in downtrends",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "After a stock undercuts the 20-day and bounces, use the low of day as the stop",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If a stock closes really weak, sell it regardless of cost basis or previous conviction",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Indices doing whatever they want is not the signal — the setup quality is the signal",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Base building and going sideways is what sets up big moves later — need patience to wait it out",
+      "category": "psychology",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "parabolic_short",
+      "description": "Stock that has made an extreme parabolic move and is set up for a short on the backside",
+      "entry_criteria": "Wait for bounce to a target level; enter at half size on the bounce",
+      "exit_criteria": "Not specified in this recap",
+      "keywords": ["parabolic", "backside", "short", "bounce_entry"]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "LRCX",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Sell when price closes below the 20-day and the 20-day starts sloping down — do not hold hoping for recovery"
+    },
+    {
+      "ticker": "AMAT",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Same sell signal as LRCX — 20-day close and slope are the triggers"
+    },
+    {
+      "ticker": "NVAX",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "lesson": "Gave back ~$1M in open profit by not following sell rules — use the LOD as your stop after a 20-day undercut bounce"
+    }
+  ],
+  "market_regime_notes": "May 2021: Lots of fading going on. BNTX was the only large-cap making a big move in the past two months. Indices can go sideways while individual setups still produce results, but conditions were generally choppy.",
+  "key_quotes": [
+    "Indices can do whatever they want, it's the setup we're looking for.",
+    "Sometimes the indices can go sideways but there's a lot of setups and breakouts and follow through.",
+    "I gave back like a million in open profit.",
+    "If it closes really weak I'm gonna sell it no matter what.",
+    "You need a lot of patience as a swing trader, this is base building this is what sets up big moves later, you gotta wait it out, have to wait the tough times out."
+  ]
+}

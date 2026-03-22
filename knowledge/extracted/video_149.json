@@ -1,0 +1,273 @@
+{
+  "video_id": 149,
+  "youtube_url": "https://www.youtube.com/watch?v=g15zVdsJUXo&t=3s",
+  "topics": [
+    "live trading session",
+    "earnings holding strategy",
+    "cruise line shorts",
+    "undercut and reclaim",
+    "market narrowing",
+    "being cautious",
+    "easy money over",
+    "select breakouts working"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "TWTR",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Didn't hold overnight since it closed weak. Bought 50k more shares on open, total 100k. Volume decent at half of average already. Earnings tomorrow pre-market."
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "stopped_out",
+      "notes": "Held overnight since it popped into close. Had finger ready to sell on earnings gap down. Gapped up. Added 1100 shares. Got stopped out for 23k loss. Later stopped out again at 1555.89 - four dollars from the lows. Undercut and reclaimed rising 10-day."
+    },
+    {
+      "ticker": "NCLH",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Shorted 100k shares. Broke down late day yesterday. Adding more. Weakest cruise line with worst balance sheet."
+    },
+    {
+      "ticker": "RCL",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Shorted 30k shares. Cruise lines all breaking down."
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Bought 50k shares. Bitcoin broke out of tight consolidation, multi-month flag. Could double if bitcoin keeps going."
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Losing 20-day MA but undercut and held for now. Building higher lows - bullish sign when undercut and reclaim key MA."
+    },
+    {
+      "ticker": "MU",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Bought 30k shares starter. Coming out of big flag on weekly chart. Whole semi sector breaking out. Missed AMD yesterday."
+    },
+    {
+      "ticker": "ROKU",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Found support on magic line (20 EMA) on 60-min chart. Added and doubled position to 16k shares. Coming out of long range."
+    },
+    {
+      "ticker": "CHWY",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Undercut and bounced off rising 20 EMA."
+    },
+    {
+      "ticker": "BNTX",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Absorbing dope offering. Held rising 20 EMA on 60-min chart. Building another higher low on daily."
+    },
+    {
+      "ticker": "AAPL",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Shorted 10k shares. Breaking down, looks very vulnerable. Earnings next week."
+    },
+    {
+      "ticker": "DDOG",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Stopped out 5-10 minutes ago, now perking higher."
+    },
+    {
+      "ticker": "APT",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Giving a tingly feeling. Thinks it goes to 50."
+    },
+    {
+      "ticker": "LVGO",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Wants to go today. Going to 150 without him. Missed it, didn't follow rules."
+    },
+    {
+      "ticker": "AMD",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Enormous miss from yesterday. Wished he bought it."
+    },
+    {
+      "ticker": "BLNK",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Held rising 20 EMA. A lot of stocks holding this level."
+    },
+    {
+      "ticker": "HTZ",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Bounced off lows. Held rising 10 EMA. Robin Hooders will come back."
+    },
+    {
+      "ticker": "CODX",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Looks great. Just coming out of base. Wished he kept those extra shares."
+    },
+    {
+      "ticker": "NKLA",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Going to be a top short watch. Up 3100% this year. Needs momentum to shift first - currently building higher lows."
+    },
+    {
+      "ticker": "WKHS",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Fading - good he didn't anticipate breakout. Would have been down 50k."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "You have to follow price - can't have opinions. You can have opinions but you always need to trade price.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If a stock closes weak, sell before close rather than risk gap down - especially with large positions",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a stock undercuts a key moving average and reclaims it, that's a bullish sign",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Focus on stocks just coming out of big bases rather than extended names",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When earnings are releasing after hours, be at your computer ready to act instantly",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Magic lines (key EMAs) on 60-minute charts provide reliable support and resistance",
+      "category": "entry",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "For parabolic short candidates, wait for momentum to shift before shorting - don't short while stock is building higher lows",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Use dollar volume indicator instead of share volume for better information",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "One of the rules: shouldn't buy a stock if it's up more than its ATR on the day",
+      "category": "entry",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "undercut_and_reclaim",
+      "description": "Stock undercuts a key moving average (10-day, 20-day) then closes back above it",
+      "entry_criteria": "Buy when stock reclaims the moving average after undercutting it. Sign of shakeout completion.",
+      "exit_criteria": "Low of day",
+      "keywords": [
+        "undercut",
+        "reclaim",
+        "moving average",
+        "shakeout",
+        "bullish sign"
+      ]
+    },
+    {
+      "setup_type": "parabolic_short",
+      "description": "Stock up thousands of percent, needs momentum shift",
+      "entry_criteria": "Wait for stock to stop making higher lows on 60-min chart. Don't short while momentum is still up.",
+      "exit_criteria": "Cover on breakdown follow-through",
+      "keywords": [
+        "parabolic",
+        "momentum shift",
+        "higher lows stop",
+        "overextended"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "general",
+      "metric": "daily_move_percent",
+      "threshold": "ATR",
+      "operator": "max",
+      "direction": "maximum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "TSLA",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Got stopped out at $1555.89, four dollars from the lows. Stock undercut and reclaimed the rising 10-day perfectly. Following price means accepting these shakeouts."
+    },
+    {
+      "ticker": "TWTR",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "Sold 100k shares before close because it closed weak. Gapped up next day - but protecting capital with large positions is the right call."
+    },
+    {
+      "ticker": "MU",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "Coming out of big flag on weekly chart with whole sector breaking out (AMD, NVDA). Bought starter even though missed AMD. Buy at entry from sector breakout."
+    }
+  ],
+  "market_regime_notes": "Same sluggish market as past 10 sessions. No strong conviction either way. Contradictory signals - strength and weakness at same time across different sectors. Cruise lines weakening while airlines bouncing. Growth stocks showing mixed signals. A lot of good setups forming for tomorrow and next week. Market not as aggressive as previous months.",
+  "key_quotes": [
+    "You have to follow price. Can't have opinions, or you can have opinions but you always need to trade price.",
+    "When you get an undercut and reclaim of a key moving average, that's a good thing. That's a bullish sign.",
+    "I want to focus on the ones that are just coming out of big bases.",
+    "For parabolic shorts, the momentum needs to shift. It needs to either do a parabolic or it needs to find backside. Right now it's just building higher lows - there's just nothing here.",
+    "All you need to be a profitable trader is a good setup, good risk management, and some magic. No rocket science involved."
+  ],
+  "video_date": "2020-07-22",
+  "video_title": "On the hunt for the next million dollar opportunity",
+  "recap_num": 159
+}

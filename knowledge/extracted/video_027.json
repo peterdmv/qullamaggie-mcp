@@ -1,0 +1,283 @@
+{
+  "video_id": 27,
+  "youtube_url": "https://www.youtube.com/watch?v=Ab6bXsSfweo",
+  "topics": [
+    "energy sector and refiners",
+    "fuel cell sector momentum",
+    "micro-cap stock setups",
+    "revenue acceleration in IPOs",
+    "portfolio management with many positions",
+    "biotech sector rotation",
+    "mean reversion setups",
+    "longer-term Facebook entry thesis"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "VLO",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Refiner with best setup in the group. Surfing 10-day MA with 20-day catching up. Similar pattern to Sept/Oct 2017 which led to 27% move. Expected 93% earnings growth next year with potential record profitable year. Risk $1 to make $20-30."
+    },
+    {
+      "ticker": "MPC",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Refiner, expected record earnings next year."
+    },
+    {
+      "ticker": "PBF",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Refiner, more volatile earnings. 70% decline this year then expecting 381% growth (likely erroneous estimate)."
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Leader of fuel cell sector. Very liquid with multiple 10M+ volume days. Analyst upgraded with $6 target after following company 20 years, says finally about to go profitable."
+    },
+    {
+      "ticker": "FCEL",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Doubled position. Sold a third at resistance (July highs). Building higher lows on 60-minute chart. Trailing stop from here."
+    },
+    {
+      "ticker": "BLDP",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Bought at 6.20 for fuel cell sector exposure. Very thin stock, bought in smallest account. Gapping up after yesterday's breakout from range."
+    },
+    {
+      "ticker": "SC",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "stopped_out",
+      "notes": "Bought 8000 shares with $1 stop. Incredible revenue acceleration: 40%, 60%, 80%, 118%, 127%, 130%, 198% - never seen anything like it on a recent IPO. Got shaken out at exact low of the day, extremely frustrating."
+    },
+    {
+      "ticker": "ATRX",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Up enormously in past few weeks, not going away. Still holding position."
+    },
+    {
+      "ticker": "PGE",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Got stopped out, gapped down."
+    },
+    {
+      "ticker": "AMRN",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Had FDA briefing docs. Biotech name being stalked."
+    },
+    {
+      "ticker": "VKTX",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Breaking a little flag in biotech. Too thin for his account size but good setup."
+    },
+    {
+      "ticker": "FB",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Liked for potential longer-term entry. Building higher lows for past year. Expected 52% earnings growth - insane for mega cap. Dominant company printing money."
+    },
+    {
+      "ticker": "APPS",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Set new highs. Institutional buying pattern with higher lows all year. Fast growing small cap software stock at reasonable valuation."
+    },
+    {
+      "ticker": "TTD",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Building higher lows and breaking out of range despite slowing growth. Going higher for now."
+    },
+    {
+      "ticker": "HUYA",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Reports after close today. Growing fast, building higher lows for a year. If great numbers, will size down BABA to make room."
+    },
+    {
+      "ticker": "HD",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Building higher lows for over a year, coming out of nice range. Reports after close. Going sideways for 2 years after big 2015-2018 move."
+    },
+    {
+      "ticker": "JD",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Up about 5%, sold some. Holding well."
+    },
+    {
+      "ticker": "BABA",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Lagging a little vs JD. Gapped down and bounced perfectly off rising support/10-day MA - sign of strength."
+    },
+    {
+      "ticker": "INMD",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Potential short if it keeps going straight up to 60+."
+    },
+    {
+      "ticker": "SCS",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Holding gobble-up level with hard stop at 73."
+    },
+    {
+      "ticker": "EMVB",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Breaking the pattern, put hard stop at 399. Thinks it will probably go bankrupt."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "When you sell at the exact low of the day, don't let frustration stop you from buying back. Be willing to rebuy at a higher price if the setup is still intact.",
+      "category": "psychology",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Use hard stops on positions, especially micro-cap and volatile names. Put the stop in the system rather than relying on mental stops.",
+      "category": "risk_management",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Stocks can make huge moves without any earnings. The best moves in the stock market are in stocks that have no earnings or very small earnings.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Revenue acceleration in a recent IPO going from 40% to 198% is extremely rare and bullish - usually IPOs decelerate after coming to market.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When multiple biotech ETFs (IBB, XBI) are breaking out of multi-year ranges with higher lows, that signals risk-on and speculation money returning.",
+      "category": "market_regime",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "When a stock bounces perfectly off the 10-day MA and rising support on a gap down, and immediately goes higher instead of staying down, that's a sign of institutional buying strength.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Cyclical stocks have really good years and really bad years, unlike growth stocks that grow consistently. Look at the estimates cycle.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Check your portfolio and run scans roughly once per hour. Look through scans, watch positions, and check Twitter for news and moving stocks.",
+      "category": "screening",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "flag_pattern",
+      "description": "Stock has a leg up, then surfs the 10-day MA while the 20-day catches up to create a tight flag, then breaks out again for another leg.",
+      "entry_criteria": "Buy on breakout from the flag once the 20-day has caught up to the 10-day and price breaks higher.",
+      "exit_criteria": "Risk $1 to make $20-30. Trail stops using moving averages.",
+      "keywords": [
+        "10-day",
+        "20-day",
+        "surfing",
+        "flag",
+        "breakout",
+        "refiner"
+      ]
+    },
+    {
+      "setup_type": "other",
+      "description": "Sector momentum play: when a whole sector (like fuel cells) lights up with multiple small caps doubling and tripling, it can be like Marijuana stocks in 2018 or crypto stocks - they can double then double then double again.",
+      "entry_criteria": "Identify the sector leader (most liquid, strongest) and buy pullbacks to support. Buy the group for exposure.",
+      "exit_criteria": "Trail stops. Sell into strength in tranches.",
+      "keywords": [
+        "sector",
+        "fuel cell",
+        "momentum",
+        "small cap",
+        "leader"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "dollar_volume",
+      "threshold": "30000000",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "flag_pattern",
+      "metric": "days_in_base",
+      "threshold": "5",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "SC",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Got shaken out at the exact low of the day on the penny. Extremely frustrating but trading is supposed to be hard. If it were easy everyone would be doing it. Plan to rebuy if setup re-emerges."
+    },
+    {
+      "ticker": "FCEL",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Doubled position. Sold a third at resistance (prior highs). Now trailing stops. When a sector is hot, the individual names can make outsized moves."
+    },
+    {
+      "ticker": "BGNE",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Got shaken out. Both SC and BGNE shook him out on the same day - part of the game."
+    }
+  ],
+  "market_regime_notes": "Bull market with no question. Many sectors showing bullish formations. Biotech sector rotation emerging with IBB and XBI breaking multi-year ranges. Fuel cell sector could be like marijuana stocks or crypto - early innings of a big sector move. A lot of micro and small cap stocks that had big moves are now flagging. If Russell goes higher, speculation money is on. Many bullish charts across many sectors - hard to be bearish even with some macro slowdown data.",
+  "key_quotes": [
+    "Stocks can make huge moves without any earnings. The best moves in the stock market are in stocks that have no earnings or very small earnings.",
+    "If it would be easy everyone would be doing it. It always feels the worst when you cover at the top and sell at the bottom.",
+    "I've never seen anything like this revenue acceleration on a recent IPO. Usually it's the other way around - huge growth when they come to market and then it just starts going downhill.",
+    "This could be like the marijuana stocks last summer or the crypto stocks - they could double and then double and then double again. This is a sector I'm watching very closely."
+  ],
+  "video_date": "2019-11-12",
+  "video_title": "Almost end of earnings season",
+  "recap_num": 27
+}

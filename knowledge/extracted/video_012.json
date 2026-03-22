@@ -1,0 +1,216 @@
+{
+  "video_id": 12,
+  "youtube_url": "https://www.youtube.com/watch?v=ebiE01a6XiM",
+  "topics": [
+    "slow market patience",
+    "gold and silver setups",
+    "SaaS sector shorting",
+    "scaling out methodology recap",
+    "market bullish thesis",
+    "chat room pump stocks",
+    "beaten-down names thesis"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "GLD",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Gold still setting up in tight ranges. Bullish pattern."
+    },
+    {
+      "ticker": "SLV",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Silver also setting up in tight ranges. Bullish."
+    },
+    {
+      "ticker": "AMZN",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Amazon breaking down below 200-day for first time in couple of years. Multi-year trendline test - significant level. Question if bought back up or definitive trend break to sub-100."
+    },
+    {
+      "ticker": "NFLX",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Going lower from yesterday's earnings gap. Back into 2-year range. 'Range of death.'"
+    },
+    {
+      "ticker": "ROKU",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Example of scaling out methodology: sell into strength (20-25% at up 10-50%), then first close below 10-day sell quarter/third, close below 20-day sell more, close below 50-day sell rest."
+    },
+    {
+      "ticker": "MNK",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Mallinckrodt. Still stalking. Example of beaten-down stock that could double/triple/quadruple. Doesn't need to know fundamentals, can see from chart company is in trouble."
+    },
+    {
+      "ticker": "FRAN",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Holy - up a lot. Multi-month run. Down 98% in 2-3 years then squeezed. Too thin to trade with size. Example: bigger first leg = bigger second leg."
+    },
+    {
+      "ticker": "MVB",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Got filled on even more shares. Wished bought more but couldn't - bought 50K shares (1% of daily volume). Strong, approaching 200-day MA at ~$6.15. Reclaiming declining 100-day, air pocket above."
+    },
+    {
+      "ticker": "NDP",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Selling more into strength. Nice follow-through continues."
+    },
+    {
+      "ticker": "JCP",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Trying to get out of range but no volume."
+    },
+    {
+      "ticker": "IPH",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Tried to break out, fell back into pattern. A bit weak."
+    },
+    {
+      "ticker": "DVIS",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Holding at rising support."
+    },
+    {
+      "ticker": "IGV",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Shorted 3,000 shares of this SaaS/software ETF at $210 as longer-term short (months or longer). $2 stop. Risking $2 to potentially make $50-100. SaaS names highly valued at 10-20x sales with slowing growth."
+    },
+    {
+      "ticker": "CFIR",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Low-priced stock, up ~28%. Not much there."
+    },
+    {
+      "ticker": "AR",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Beaten-down energy name being stalked."
+    },
+    {
+      "ticker": "RRC",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Beaten-down energy name being stalked."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Always sell into strength first, then use moving average closes to scale out: 10-day close = sell a third, 20-day close = sell another third, 50-day close = sell the rest",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Chat room pumped stocks can't be trusted - when volume comes in, that could be the top. These ultra-thin names are easily influenced by chat rooms.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Multi-year trendlines matter - these are big, significant levels",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You don't need to know the fundamentals of beaten-down stocks - you just need to see the trend from the chart",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Need a lot of patience when signals are mixed - some things bullish, some bearish. Wait for clarity.",
+      "category": "psychology",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Follow price action, not people's opinions. Most opinions are worthless. The market and price action are the only things to listen to.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Bullish indices patterns (higher lows for years, tight ranges) suggest potential 6-12 month rally when they break out",
+      "category": "market_regime",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "other",
+      "description": "Longer-term sector short: when high-valuation sectors (SaaS at 10-20x sales) show slowing growth and leading names start breaking down, short the sector ETF with wide stop for multi-month hold.",
+      "entry_criteria": "Leading names breaking down (Atlassian, etc), high valuations (10-20x sales), slowing growth. Short sector ETF (IGV) with $2 stop.",
+      "exit_criteria": "Multi-month or multi-quarter hold. Looking for $50-100 move on $2 risk.",
+      "keywords": [
+        "SaaS",
+        "valuation",
+        "sector rotation",
+        "ETF",
+        "short"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "other",
+      "metric": "price_to_sales",
+      "threshold": "10-20",
+      "operator": "range",
+      "direction": "maximum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "IGV",
+      "setup_type": "other",
+      "direction": "short",
+      "outcome": "still_holding",
+      "lesson": "Longer-term sector thesis short: SaaS names at sky-high valuations with slowing growth. Risking $2 to potentially make $50-100 over months. Already down ~$1 since entry."
+    },
+    {
+      "ticker": "MVB",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Beaten-down name approaching key MA levels. Could only buy 50K shares (1% of daily volume) due to thin liquidity - position sizing limited by liquidity."
+    }
+  ],
+  "market_regime_notes": "Mixed signals: gold/silver bullish, indices near all-time highs with bullish patterns (higher lows for 2 years), but SaaS/software sector breaking down, Amazon testing multi-year trendline. Very slow market, lowest volume since 2017 recently. Brexit deal news positive. Believes great Q4 possible. China charts look bullish (higher lows). Narrow rally concerning but indices themselves look healthy. Extreme boredom - playing World of Warcraft. Thinks when indices break out of tight ranges, could see 6-12 month rally.",
+  "key_quotes": [
+    "Trading doesn't have to be complicated - just simple things you do over and over again and the money will compound, with long periods of extreme boredom in between. That's trading in a nutshell.",
+    "I follow price action - that's what I learned. You can't listen to people's opinions because most of the time they're worthless.",
+    "The only thing you have to listen to is the market and the price action.",
+    "Since I started trading and joined Twitter, I've seen these experts and economics people so bearish for years and years, and still markets are going higher.",
+    "You don't even need to know the fundamentals - you just need to see the trend. I can see from the chart that this company is in big trouble.",
+    "Sometimes when these beaten-down things catch momentum they double, triple, quadruple in no time - sometimes even more explosively than the best growth stocks."
+  ],
+  "video_date": "2019-10-18",
+  "video_title": "2019-10-18_16-13-27",
+  "recap_num": 12
+}

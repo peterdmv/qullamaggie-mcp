@@ -1,0 +1,351 @@
+{
+  "video_id": 176,
+  "youtube_url": "https://www.youtube.com/watch?v=vgAoK49ZfNA&t=287s",
+  "topics": [
+    "market correction continuation",
+    "playing defense",
+    "covering shorts",
+    "boat purchase",
+    "front side vs back side",
+    "moving averages as support/resistance",
+    "scaling profits",
+    "TVIX story",
+    "scam awareness"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "TQQQ",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "35000 shares from opening range lows, up 300k near lows, break even on bounce, re-shorted pre-market, up 650k at one point, covered aggressively near 50-day target"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Covered 4000 shares before close, held 10000 overnight, total up 1.2M including previous day. Perfectly rejected off declining 20/65 EMAs on 60min"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Bitcoin trying to find support on rising 50-day"
+    },
+    {
+      "ticker": "OSTK",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Covered on Friday, home run trade, down 52% in two weeks from highs"
+    },
+    {
+      "ticker": "NVAX",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Covered, went lower after covering but already locked in profits, rejected on 65 EMA"
+    },
+    {
+      "ticker": "TWTR",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Holding up really well, sized down by a third"
+    },
+    {
+      "ticker": "FSLY",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Got stopped out, this is what stops are for"
+    },
+    {
+      "ticker": "AMD",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Sold before 20-day close, didn't want to wait in tanking market, good sale in hindsight"
+    },
+    {
+      "ticker": "UVXY",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "stopped_out",
+      "notes": "Stopped out by 5 cents, would have been up 150k on 50000 shares"
+    },
+    {
+      "ticker": "ZM",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Opening range lows was the trade, missed it, could go to 300"
+    },
+    {
+      "ticker": "TUP",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Up 40% from breakout watched for weeks, true market leader joke"
+    },
+    {
+      "ticker": "GME",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Michael Burry bought 13 years ago, deteriorating business, doesn't understand buying declining businesses"
+    },
+    {
+      "ticker": "JD",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Holding up really well, showing relative strength"
+    },
+    {
+      "ticker": "BILI",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Sized down by a third"
+    },
+    {
+      "ticker": "SILO",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Already long"
+    },
+    {
+      "ticker": "DKNG",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Bought on relative strength breakout midday, still green during market selloff"
+    },
+    {
+      "ticker": "PEN",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "On its own planet, incredible relative strength, surfing 20-day"
+    },
+    {
+      "ticker": "LAC",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Position trade, using 100-day as stop, thinks it could go to 50"
+    },
+    {
+      "ticker": "DOKU",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "9000 shares bounce play on undercut of 50-day, went red"
+    },
+    {
+      "ticker": "NKLA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Could go to 60-70, passed on it"
+    },
+    {
+      "ticker": "W",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Up over 1000%, now breaking down below 10/20 day, good short example of momentum stock losing momentum"
+    },
+    {
+      "ticker": "NUGT",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Gold miners, still holding"
+    },
+    {
+      "ticker": "DXCM",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Referenced as last stock stopped out in February selloff, showed massive relative strength"
+    },
+    {
+      "ticker": "SHDY",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Holding up really well, undercut 20-day then closed above lows"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Love your stops, not your stocks. If you're a trader, no feelings - doesn't matter what the company does or that it makes your favorite product.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Always use market order stops. If you don't get filled on your stop, you're done.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On a fast moving stock that closes below the 10-day, sell all. On slower stocks, wait for the 20-day.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When momentum stocks lose momentum on the front side, the 10/20/65 EMAs act as support. On the back side, the same EMAs act as resistance.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Stocks with big consistent growth (especially revenue) make consistently big moves. Revenue growth is a must.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Your typical risk-reward ratio should be at least 1:10.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The best time to buy breakouts is when there are a lot of setups. Not when there are just a few random ones here and there.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You don't trade your opinions, feelings, wants, or wishes. You trade what's right in front of you. Price action is king, your opinions are worthless.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Going from net long to net short is a process over several days - get stopped out one by one, short setups appear, gradually shift exposure.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Use ADR (average daily range) to filter stocks. Recommend 5%+ ADR minimum. Forced to go as low as 3-4% with larger account.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Never be more than 1% of a stock's daily volume on any given day.",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "EPS and revenue numbers on charts: high growth gives conviction. Higher the growth the better, but momentum trumps everything.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a momentum leader is showing relative weakness while the broader market bounces, that's a strong signal for continued downside.",
+      "category": "entry",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "V-shaped recovery setups are tough to swing trade. Better to buy undercut and bounce at opening range highs.",
+      "category": "entry",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "parabolic_short",
+      "description": "Short momentum leaders that have gone parabolic when they start showing backside characteristics - declining 10/20/65 EMAs on 60-minute chart acting as resistance instead of support.",
+      "entry_criteria": "Opening range lows or first red 5-minute candle after failing at declining EMAs on 60-minute chart. Wait for lower highs pattern.",
+      "exit_criteria": "Target 50-day moving average on daily. Cover aggressively in chunks as target approaches.",
+      "keywords": [
+        "backside",
+        "declining EMAs",
+        "lower highs",
+        "opening range lows",
+        "relative weakness"
+      ]
+    },
+    {
+      "setup_type": "mean_reversion_bounce",
+      "description": "Bounce play on undercut of 50-day moving average after multi-day selloff in strong stock.",
+      "entry_criteria": "Gap down and undercut of 50-day, building higher lows, take opening range highs",
+      "exit_criteria": "Hold for couple of day bounce toward 10/20-day",
+      "keywords": [
+        "undercut",
+        "50-day",
+        "higher lows",
+        "opening range highs",
+        "bounce"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "general",
+      "metric": "adr_percent",
+      "threshold": "5",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "general",
+      "metric": "dollar_volume",
+      "threshold": "1% of daily volume",
+      "operator": "max",
+      "direction": "maximum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "TSLA",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Textbook backside trade. Front side: 10/20/65 EMAs act as support. Back side: same EMAs act as resistance. Shorted when range broke down, lower highs formed. Up 1.2M total. The same range break patterns work on both long and short side."
+    },
+    {
+      "ticker": "OSTK",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Down 52% in two weeks. Stocks that go up the most also go down the most. Must be in the leaders for short setups too."
+    },
+    {
+      "ticker": "DOKU",
+      "setup_type": "mean_reversion_bounce",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Bounce play on undercut of 50-day. Down 30%+ and 3 days down. Had higher lows and good earnings. But piece went red - these bounce plays are risky."
+    },
+    {
+      "ticker": "FSLY",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Got stopped out by market selloff. Love your stops not your stocks - sometimes you get shaken out but other times it saves you from much larger losses."
+    },
+    {
+      "ticker": "UVXY",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Stopped out by 5 cents, would have been up 150k. Trading is hard - narrow stops can cause painful misses."
+    }
+  ],
+  "market_regime_notes": "Market in correction mode. Nasdaq testing 50-day for first time in months. Many breakouts failing. Best approach is patience, defense, and tactical shorts. Covered heavily near 50-day targets on shorts. Expects possible multi-day bounce followed by more selling. A real washout (undercut of 50-day, then rally) would create best buying opportunities. Many former leaders are bear-flagging. The process of going from net long to net short took several days, just like February 2020.",
+  "key_quotes": [
+    "Love your stops, not your stocks.",
+    "You don't trade your opinions, you don't trade your feelings, your wants, your wishes. You trade what's right in front of you. Price action is king, your opinions are worthless.",
+    "You can't go to the boat dealership and buy a boat with your opinions. Just doesn't work that way.",
+    "Stocks with big consistent growth make consistently big moves. They don't necessarily have to have EPS growth but revenue growth is a must.",
+    "My typical risk-reward ratio, I usually look for at least like one to ten.",
+    "The best time to buy breakouts is when there are a lot of setups. Not when there are just a few random ones here and there.",
+    "The ones that go up the most also go down the most. You can't trade some random stuff, you gotta be in the leaders."
+  ],
+  "video_date": "2020-09-03",
+  "video_title": "Finally a froth reset",
+  "recap_num": 186
+}

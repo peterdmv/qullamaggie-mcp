@@ -1,0 +1,233 @@
+{
+  "video_id": 410,
+  "video_date": "2021-10-21",
+  "video_title": "So much opportunity! Hard to get filled",
+  "recap_num": 393,
+  "source": "fewmoredays.io",
+  "youtube_url": null,
+  "topics": [
+    "episodic_pivot_DWAC",
+    "hard_to_get_filled_on_winners",
+    "parabolic_short_HX",
+    "sell_rules_discipline",
+    "imagination_vs_discipline",
+    "crypto_miners_relative_weakness",
+    "laggard_identification",
+    "pull_weeds_water_flowers"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "DWAC",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "stopped_out",
+      "notes": "Bought ORHs; shaken out; then chased back higher at worse avg; had 300k shares then had to rebuild with 200k at higher price; massive volume confirmed EP; Trump media; found it premarket via news; 4M shares in the first candle; ep type of play, could be cult stock; plan was infinity and beyond"
+    },
+    {
+      "ticker": "HX",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Shorted ORLs; got less than 1/4 size filled (wanted 200k, only got 50k); too thin at open; avg 20; down with no bounce in sight; big run, should have chased; kicking self over size issues"
+    },
+    {
+      "ticker": "BTBT",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Sold for small profit after seeing relative weakness; got rejected at 200-day; could not go when coins were strong; now breaking down"
+    },
+    {
+      "ticker": "ANY",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Sold because saw relative weakness; lagged when coins were strong; now breaking down with coins pulling back"
+    },
+    {
+      "ticker": "MSTR",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Looked like RW but picked up steam and hit new highs; was a misjudgment selling it"
+    },
+    {
+      "ticker": "MARA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Still holding above 10-day; still building HLS; strong vs BTBT and ANY which are dying"
+    },
+    {
+      "ticker": "URA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Uranium ETF flagging nicely on 60min; looks powerful; ideally FMD then another 20-30% push"
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "stopped_out",
+      "notes": "Looked great on 60min surfing 20ema; unfortunately did not work out from the EP entry; had good size on it"
+    },
+    {
+      "ticker": "UPST",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "still_holding",
+      "notes": "Sold 285s thinking it looked too extended; went up another 43% in the next month; keeps repeating this mistake (also sold MRNA at 330/340s, went up another 50%)"
+    },
+    {
+      "ticker": "COIN",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "watching",
+      "notes": "Very explosive initial move; wants it to pull back to 10/20-day and build a base; always track stocks that made explosive moves because if they set up right they can make another explosive move"
+    },
+    {
+      "ticker": "ETHE",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "watching",
+      "notes": "Entry yesterday; stop = lows of that day; will exit earlier if it closes weak; been a laggard the whole move; worried about ETH stalling"
+    },
+    {
+      "ticker": "SQ",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "watching",
+      "notes": "18/10/2021 on the weekly: building HLS for a long time; looks like it wants to go to 400 eventually; on daily it is all over the place"
+    },
+    {
+      "ticker": "UCO",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "Breaking 10-day after long run since mid Aug; huge move; missed the bounce off 200-day"
+    },
+    {
+      "ticker": "SGMA",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "watching",
+      "notes": "Pretty explosive earnings; building HLS; could have nice follow through"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "For episodic pivots: find the news premarket, confirm with enormous opening volume (e.g., 4M shares in the first candle); the volume tells you what it wants to do - your job is to listen",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Sell relative weakness immediately: if a stock cannot go when its sector/asset is strong and lags, sell it; when the sector pulls back these laggards will get crushed",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a laggard holds while the main asset is rising, exit because once the main asset stalls the laggard will totally break down (as seen with BTBT and ANY vs BTC)",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Know your sell rules by heart; not following them costs money sometimes and saves money sometimes but on balance you cannot outsmart your own sell rules",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Repeatedly selling too early when a stock looks too extended is a systematic mistake; sell rules exist precisely because extended stocks can keep going",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a shakeout occurs and you get stopped out, do not blindly re-enter at a much higher price with fewer shares; size down on the chase entry",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "It is so hard to get full size on winners; and when you do get full size on something it often does not work out",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Imagination is more important than discipline in trading; you need to be able to imagine a stock making an enormous move and believe it",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Sketchy companies with no long-term value can make the biggest short-term moves; the sketchier the better in the short term",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Always track stocks that made explosive moves over recent weeks/months; if they set up correctly they can make another explosive move (vs sluggish stocks that had only modest flagpoles)",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Pull the weeds and water the flowers: most traders water the weeds (hold losers) and pull the flowers (sell winners); do the opposite",
+      "category": "psychology",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "episodic_pivot",
+      "description": "Stock with major news catalyst (e.g., political/media event) that shows enormous premarket and opening volume (millions of shares in first candle); could become a cult stock",
+      "entry_criteria": "Find news premarket; confirm with enormous opening volume out of the gate; buy ORHs; the volume tells you what it wants to do",
+      "exit_criteria": "Use the opening range structure; if shaken out, reassess and potentially re-enter at smaller size on a chase",
+      "keywords": ["ep", "episodic pivot", "news catalyst", "enormous volume", "cult stock", "premarket news"]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "opening_volume_shares",
+      "threshold": "4000000",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "DWAC",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Found premarket via news; enormous volume right at open (4M shares in first candle) confirmed EP; got shaken out then had to chase at higher price with fewer shares. The volume tells you what it wants to do - your job is to listen. Despite shakeout, the thesis was correct"
+    },
+    {
+      "ticker": "HX",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Only got 50k shares filled of the 200k wanted because too thin at open. Big run, should have chased the entry harder when it was in the 22s then quickly dropped to 19s - was 5 seconds and the opportunity passed. Hard to get full size on winners"
+    },
+    {
+      "ticker": "UPST",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Sold at 285 thinking too extended; went up another 43% the next month. Same mistake made with MRNA (sold 330-340s, went up another 50%). Cannot outsmart own sell rules; imagination needed to believe in enormous moves"
+    },
+    {
+      "ticker": "BTBT",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Correctly sold when it showed relative weakness vs BTC (rejected at 200-day, could not go when coins strong). Now breaking down. Selling RW immediately saves capital for better opportunities"
+    }
+  ],
+  "market_regime_notes": "Tremendous opportunity but hard to get filled properly. Crypto sector seeing rotation as BTC pulls back; laggards (BTBT, ANY) breaking down while leaders (MARA) hold. Uranium still flagging nicely. DWAC was a massive EP opportunity. Market is still providing abundant setups but execution and fills are challenging in fast-moving names.",
+  "key_quotes": [
+    "DWAC had enormous volume right out of the gate, boom 4Mshares in your face, that's what a good ep does it shows the volume, tells you what it wants to do, your job is to listen",
+    "The sketchiest stocks make the biggest moves, at least in the short term, never long term but in the short term the sketchier the better",
+    "I know my sell rules by heart, I don't always follow my sell rules... I haven't been able to outsmart my own sell rules",
+    "I always complain about selling too early bc I think things look too extended",
+    "Imagination is the greatest super power you can have in the stock market, forget about discipline, discipline is for losers, it's imagination",
+    "It was Peter Lynch that said that; pull the weeds and water the flowers, what most people do is they water the weeds and pull the flowers",
+    "It's so hard to get full size on the winners, and then you get full size on something and it doesn't work out, happens all the time"
+  ]
+}

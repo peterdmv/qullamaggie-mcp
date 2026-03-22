@@ -1,0 +1,300 @@
+{
+  "video_id": 134,
+  "youtube_url": "https://www.youtube.com/watch?v=f-SBHehrtR0",
+  "topics": [
+    "parabolic short trading live",
+    "gap down frustration and management",
+    "INO and NVAX short trades",
+    "VXRT short execution challenges",
+    "profit-taking asymmetry longs vs shorts",
+    "market weakness warning signs",
+    "Robin Hood traders risk",
+    "opening range trading",
+    "speed of execution on parabolic shorts"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "NVAX",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "loss",
+      "notes": "Covered half into close, gapped down - missed the move. Lost opportunity on million-dollar day. Covered 10K overnight shares, fat fingered double size, lost $77K."
+    },
+    {
+      "ticker": "INO",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "loss",
+      "notes": "Main watch, day 4. Shorted up to 100K shares. Went from up $300K to taking $90K loss. Covered all. These things bounce hard off support."
+    },
+    {
+      "ticker": "VXRT",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "loss",
+      "notes": "Shorted 50K pre-market, took $22K loss. Missed multiple re-entry opportunities due to speed. Super illiquid, moves too fast."
+    },
+    {
+      "ticker": "FSLY",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "loss",
+      "notes": "Shorted 20K shares, got stopped out. Chased entry, too strong. Risk $3 to make $15-20 but way too strong."
+    },
+    {
+      "ticker": "NKLA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Stopped out of all shares. Was perfectly riding 20 EMA on 60-min chart. Sold into selling."
+    },
+    {
+      "ticker": "NVAX",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "loss",
+      "notes": "Fat fingered double size, lost $77K. Should have corrected mistake immediately."
+    },
+    {
+      "ticker": "WKHS",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Could be short setup for next week. Building lower highs."
+    },
+    {
+      "ticker": "SHLL",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "win",
+      "notes": "Bought 50K shares at 19.94 on Friday, up half million. Already sold a third."
+    },
+    {
+      "ticker": "PCRX",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Long 100K shares from Friday when it took out high of day, broke out of range with big volume."
+    },
+    {
+      "ticker": "BNTX",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Long from about two weeks ago, grinding higher."
+    },
+    {
+      "ticker": "FMCI",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "40K shares, bounced off rising 20-day second time. Could go to 25-30."
+    },
+    {
+      "ticker": "BILI",
+      "direction": "long",
+      "setup_type": "high_tight_flag",
+      "outcome": "win",
+      "notes": "Added 10K shares (total 40K). Incredible relative strength, building higher lows while Nasdaq pulling back. Broke to new all-time highs. Target 50-55."
+    },
+    {
+      "ticker": "PDD",
+      "direction": "long",
+      "setup_type": "high_tight_flag",
+      "outcome": "still_holding",
+      "notes": "Similar setup to BILI, Chinese internet stock. Planning to double/triple position on breakout."
+    },
+    {
+      "ticker": "BLDP",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Entry at 14.26, up 6%. Straight up."
+    },
+    {
+      "ticker": "ZM",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Switched from long to short, 7K shares. Showing relative weakness, building lower highs intraday."
+    },
+    {
+      "ticker": "WRTC",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Bought 15K shares with wide stop. Non-lethal policing weapons, hot sector. Doubled then went sideways, building higher lows."
+    },
+    {
+      "ticker": "GAN",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Building range while DKNG pulled back. Chart screaming breakout."
+    },
+    {
+      "ticker": "GSX",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Using as proxy for speculation money. Both Muddy Waters and smart shorts say it's fraud. Do not trade - risk of halt."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "You need to correct your mistakes immediately. As soon as you realize you made a mistake - fat finger, sizing error, bad entry - correct it right away before it becomes a bigger mistake.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Profit-taking is different on the short side - much more aggressive because of math. A stock can go up 100%+ but unlikely to go down more than 100%.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "There is no such thing as 'I feel like I chased, now I need to hold.' If you made a mistake, correct it immediately.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Never add to a losing trade - that's how you blow up.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't buy dips - wait for stocks to find support and build a range, then buy the breakout.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Pool-backs in an uptrend market are a gift - they're great at sniffing out relative strength.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When you have a momentum stock showing relative weakness, those things can pull back a lot.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Insider buying and selling doesn't matter much in the short-to-mid term timeframes. Momentum trumps all.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The stocks I trade all have clean moves - riding 10 and 20 day moving averages. Avoid choppy, random stocks with no clean trends.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If you go back and look at charts from 50 or even 100 years ago, it's the same setups that occur over and over again. Nothing new under the sun.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "There are mainly three setups that keep repeating every year, every decade.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You do everything systematically. Can't do anything randomly. Do the same thing over and over again.",
+      "category": "psychology",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "parabolic_short",
+      "description": "Extended momentum stock showing first red 5-minute candle after bounce. Short the break below that candle. Also use 60-minute chart ranges for entries.",
+      "entry_criteria": "First red 5-minute candle, then break below. Or 60-minute range breakdown on backside.",
+      "exit_criteria": "Cover aggressively into flushes. Rising 10-day as first target, rising 20-day as second target.",
+      "keywords": [
+        "first red 5-minute candle",
+        "parabolic",
+        "extended",
+        "backside",
+        "60-minute range"
+      ]
+    },
+    {
+      "setup_type": "high_tight_flag",
+      "description": "Stock with relative strength building higher lows during market pullback while surfing rising 10 or 20-day MA. Breaks out when market stabilizes.",
+      "entry_criteria": "Breakout from tight range after building higher lows during market weakness. 60-minute chart trigger (tight candle breakout).",
+      "exit_criteria": "Loss of day as stop, or 60-minute chart support levels",
+      "keywords": [
+        "relative strength",
+        "higher lows",
+        "market pullback",
+        "tight range",
+        "screaming"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "parabolic_short",
+      "metric": "daily_move_percent",
+      "threshold": "First target at 10-day MA (often 20-25% lower)",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "screening",
+      "metric": "dollar_volume",
+      "threshold": "15-20 million minimum for shorts",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "NVAX",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "Fat fingered double the intended size. Should have corrected immediately but wanted to wait for a dip. Lost $77K instead of planned $30-40K risk. Always correct mistakes immediately."
+    },
+    {
+      "ticker": "INO",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "Went from up $300K to losing $90K. These parabolic stocks can bounce violently. Cover aggressively into weakness."
+    },
+    {
+      "ticker": "BILI",
+      "setup_type": "high_tight_flag",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "The chart was screaming relative strength - building higher lows while market pulled back. All you had to do was listen. Broke to new ATH."
+    },
+    {
+      "ticker": "SHLL",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Bought at 19.94 on breakout, up half million in 2 days (74% gain). Kramer bashed it but stock wouldn't go down - that's a sign of demand."
+    },
+    {
+      "ticker": "FSLY",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "Chased entry on short side out of excitement seeing everything selling. Amateur move. Should have done smaller size."
+    }
+  ],
+  "market_regime_notes": "Big down day for parabolic names with INO, NVAX, VXRT all selling off. Market seeing follow-through selling. Warning signs: pretty much everything red for first time in months. However, many growth leaders still holding 10 and 20-day MAs. Robin Hood traders getting hammered. Speculation money still flowing (GSX proxy). Mixed signals but entering more cautious phase.",
+  "key_quotes": [
+    "You need to correct your mistakes immediately. As soon as you realize you made a mistake, correct it right away before it becomes a bigger mistake.",
+    "There is no such thing as 'I feel like I chased, now I need to hold.' If you made a mistake, correct it.",
+    "Never add to a losing trade. That's how you blow up.",
+    "The stocks are screaming at you. All you have to do is listen.",
+    "I'm a swing trader. I don't day trade.",
+    "You need to have very defined setups that you know work overtime if you want to make it in this game.",
+    "It doesn't matter how much money you make - if you use excessive leverage and bad risk management, you are gonna blow up.",
+    "The good times are probably over for now. This is a warning sign."
+  ],
+  "video_date": "2020-06-26",
+  "video_title": "I thought I would make a million bucks today shorting $NVAX $INO and $VXRT",
+  "recap_num": 144
+}

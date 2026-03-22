@@ -1,0 +1,258 @@
+{
+  "video_id": 153,
+  "youtube_url": "https://www.youtube.com/watch?v=5KN9uyYF5uo&t=15s",
+  "topics": [
+    "live_trading",
+    "choppy_market",
+    "short_selling",
+    "relative_weakness",
+    "growth_stocks_strength",
+    "airlines_breakdowns",
+    "crypto_stocks",
+    "scaling_trading"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "GBTC",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "stopped_out",
+      "notes": "Bitcoin ETF, stopped out on gap down. No follow-through on bitcoin"
+    },
+    {
+      "ticker": "AAPL",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Still short, covering 500 shares pre-market to size down. Over $3M position. Could pull back to 350s-340s-330s"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Shorted 1523 average when lost 10-day MA. Covered starter on bounce. Tight stop. Tesla bounced off 20-day"
+    },
+    {
+      "ticker": "BNTX",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Lost 10-day, looks like wants to go lower"
+    },
+    {
+      "ticker": "VXRT",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Gapping down, lost 10-day MA yesterday"
+    },
+    {
+      "ticker": "NVAX",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Lost 96k with $1.50 slippage on first trade. Re-shorted 10k shares, stopped out again for 13k in 30 seconds when no slippage appeared"
+    },
+    {
+      "ticker": "LVGO",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Lost 41k. Reclaimed without touching 20-day - incredible strength"
+    },
+    {
+      "ticker": "MU",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "loss",
+      "notes": "Gapped down, lost 70k on starter. Lesson: don't buy breakouts in choppy markets"
+    },
+    {
+      "ticker": "TWTR",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "loss",
+      "notes": "Lost 119k. Got stopped out then bounced. One of the strongest stocks, shook him out"
+    },
+    {
+      "ticker": "INO",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Shorted 100k shares, target 50-day (26-27% lower). Got stopped out for 40k loss"
+    },
+    {
+      "ticker": "ABUS",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Up 350k. Five-star short setup. Lower highs all day, can't reclaim declining MAs. Average in low 780s, risked 40 cents, made over $3"
+    },
+    {
+      "ticker": "DOKU",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Lost 40k. Shorted 10k shares on clean breakdown, bounced"
+    },
+    {
+      "ticker": "NIO",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "30% to 50-day, building lower highs on 65 EMA 5-min chart"
+    },
+    {
+      "ticker": "AMD",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Only stock on momentum watchlist up through previous day high. Would be up 400k if long 40k shares. Bought wrong stocks instead"
+    },
+    {
+      "ticker": "ROKU",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Building higher lows, holding channel. Going to be leader of next run"
+    },
+    {
+      "ticker": "BE",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Bouncing off 10-day and 65 EMA, been in for almost a month"
+    },
+    {
+      "ticker": "KODK",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Lost 93k on short attempt, then keeps going up"
+    },
+    {
+      "ticker": "RUN",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Better to short than VSLR - same sector but higher price and much more liquid"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "When you get weakness in a bullish uptrend, watch which stocks are holding up - those are the ones you want to get long when they start breaking out.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "This is what makes trading interesting: the randomness. Airlines and cruise lines had random midday pops despite terrible reports. It's all priced in.",
+      "category": "market_regime",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Don't buy breakouts in a choppy market - always have to relearn that lesson.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Scaling: if you double your account you should double your size. Most people wire out profits and keep doing their thing - that's not real scaling.",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When the market bounces, watch which stocks CAN'T bounce - those are the weak ones that will tank if market fades later.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For every one nice winner, three-four losers in a choppy market. That's how the past 10-14 trading days have been.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "ABUS short: risked 40 cents to make over $3. Use VWAP reclaim as initial stop, not high of day, when stock got rejected off VWAP three times.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Stocks look good - hold them based on closes. If it closes weak on day one, that's not good. But big intraday pullbacks that close well are fine.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The exit should be clear even before you enter the stock. You should know where to exit before you enter.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "One nice winner (ABUS 350k) paid for all the losses (NVAX, LVGO, TWTR, MU etc). That's the model - small losses big wins.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "vwap_rejection_short",
+      "description": "Stock gaps up, gets rejected at VWAP multiple times, builds lower highs throughout the day. Clear liquidation pattern on 1-minute chart.",
+      "entry_criteria": "Short on VWAP rejection after multiple failed reclaim attempts. Stop is VWAP reclaim.",
+      "exit_criteria": "Cover into weakness as stock builds lower highs and goes red",
+      "keywords": [
+        "vwap_rejection",
+        "lower_highs",
+        "liquidation",
+        "declining_moving_averages"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "swing_short",
+      "metric": "daily_move_percent",
+      "threshold": "20-30%",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "ABUS",
+      "setup_type": "other",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Five-star short. Risked 40 cents to make $3+. VWAP rejection stop worked perfectly. Stock couldn't reclaim declining MAs on 1-min chart. One winner covered all other losses."
+    },
+    {
+      "ticker": "NVAX",
+      "setup_type": "other",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "Lost 96k with $1.50 slippage (30k just in slippage on one trade). Re-shorted, only 1 cent slippage meant strong bidders present - got stopped immediately."
+    },
+    {
+      "ticker": "MU",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Lost 70k on starter position. Don't buy breakouts in choppy markets - always have to relearn this lesson."
+    },
+    {
+      "ticker": "TWTR",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Lost 119k on 100k shares. Got marginally stopped out then bounced. Shakeout in choppy market."
+    }
+  ],
+  "market_regime_notes": "Very choppy market. Had one nice winner (ABUS +350k) offset by multiple losses (NVAX -96k, LVGO -41k, TWTR -119k, MU -70k, INO -40k, DOKU -40k, NIO -30k). For every winner, 3-4 losers. Past 4 months were easy, now grinding. Equity peaked near $18M early last week. Market keeps showing random strength/weakness. Airlines/cruise lines randomly popping despite horrible fundamentals. Growth stocks holding up well on key MAs.",
+  "key_quotes": [
+    "This is what Minervini calls a hard penny market versus an easy dollar market.",
+    "The exit should be clear even before you enter the stock. You should know where to exit before you enter the stock.",
+    "Scaling: if you double your account you should double your size. A lot of people keep wiring out and trading the same amounts.",
+    "I always wanted to see how good I can get, how much I can make.",
+    "You gotta look at every big mover, go back a month later and see how they did."
+  ],
+  "video_date": "2020-07-28",
+  "video_title": "Lots of bullish flags among the momentum leaders",
+  "recap_num": 163
+}

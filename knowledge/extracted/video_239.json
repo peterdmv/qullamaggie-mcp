@@ -1,0 +1,315 @@
+{
+  "video_id": 239,
+  "youtube_url": "https://www.youtube.com/watch?v=J1LItXxFaBw",
+  "topics": [
+    "SPAC mania",
+    "EV sector strength",
+    "MRNA backside short",
+    "DQ solar setup",
+    "GBTC Bitcoin bull case",
+    "Bitcoin institutional thesis",
+    "shopify launch pad"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "DQ",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "50-day trampoline - undercut and reclaim; going straight up; could go to 70-80; use 10-day as trailing stop"
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Confirmed backside - failed on 10-EMA and 20-EMA on 60-min; building lower highs; short from VWAP rejection; adding when fails key EMAs"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Flagging near all-time highs; Bitcoin at $19-20k about to break out to $30k, $40k; tripling position when it breaks; $1T market cap inevitable"
+    },
+    {
+      "ticker": "SHOPIFY",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "6-month consolidation coming out of tight tight base; weekly looks explosive; entry at 1090-1100s; this is a launch pad; leading stock of bull market; may buy starter"
+    },
+    {
+      "ticker": "PALANTIR",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Big triangle; 20-day catching up; if tightens and breaks out target 40s"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "In stratosphere; not a launch pad anymore; already extended"
+    },
+    {
+      "ticker": "TOKU",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "win",
+      "notes": "Breaking out of tight 6-month base; beautiful setup; could be a grinder but looks great; great on weekly"
+    },
+    {
+      "ticker": "SC",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "stopped_out",
+      "notes": "Showing weakness; close below 20-day - selling; was bought on Singapore banking license news"
+    },
+    {
+      "ticker": "PINTEREST",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Flagging perfectly; building higher lows; can't get below 20-day; getting tight; ready soon"
+    },
+    {
+      "ticker": "SUNO",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Setting up beautifully on base"
+    },
+    {
+      "ticker": "FCEL",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Fuel cell names very strong; long from 300k shares; ADR 20.6% - average daily range of 20%"
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Fuel cell sector strong"
+    },
+    {
+      "ticker": "BLDP",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Fuel cell sector setting up"
+    },
+    {
+      "ticker": "VLDR",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Self-driving sector; looks good; 10-day a bit far but good"
+    },
+    {
+      "ticker": "BE",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Base looking much better now; 20-day caught up; more solid base now vs a few weeks ago"
+    },
+    {
+      "ticker": "AMAZON",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Weekly high-tight flag; breaking 3200 resistance; target $4000+"
+    },
+    {
+      "ticker": "MICROSOFT",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Weekly flag looks amazing; target high 200s; do options not stock due to slow ADR"
+    },
+    {
+      "ticker": "APPLE",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "win",
+      "notes": "Broke out a few weeks ago from flag; surfing 10 and 20 weekly"
+    },
+    {
+      "ticker": "NIO",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "stopped_out",
+      "notes": "Short since Friday; covered pre-market as it gapped to stop level"
+    },
+    {
+      "ticker": "SILO",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Going straight up; amazing trading stock this year"
+    },
+    {
+      "ticker": "AMD",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "win",
+      "notes": "Sold because thought it was slow - what an idiot; it went much higher; lesson about cell rules"
+    },
+    {
+      "ticker": "MELEE",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Sold too early - one of biggest weaknesses; sold into strength thinking extended"
+    },
+    {
+      "ticker": "NVAX",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Sold 135% too early; went up another 135% after selling; lesson about following cell rules"
+    },
+    {
+      "ticker": "MARA",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Crypto going; strong"
+    },
+    {
+      "ticker": "RIOT",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Crypto strong"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Sell one-third to half on day 3-5 and trail the rest with the 10-day - same for every stock, very simple",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Biggest weakness: selling before trailing stops by selling into strength because you think things are getting extended - just follow cell rules instead",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Less thinking, more rules following - don't have the brain power to outsmart the 10 and 20-day consistently",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "10-day and 20-day moving averages are the only indicators you need - 10, 20, and 50-day",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a stock undercuts a leading moving average for the first time in a strong trend, that is typically very bullish (DQ 50-day example)",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Buy launch pads - stocks coming out of solid multi-week/multi-month consolidations, not stocks already in the stratosphere",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On backside of parabolic short, look for 10-EMA and 20-EMA on 60-minute chart to act as resistance instead of support - that confirms backside",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If a stock doesn't go up for 3-5 days, get rid of it - even when in longs that have been working",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Sell weak stocks and keep strong ones - only want to be in the strong names; no tolerance for weakness",
+      "category": "exit",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "base_breakout",
+      "description": "SHOPIFY example - 6 month tight consolidation coming out of. Weekly chart looks explosive. Building higher lows. Called a 'launch pad'. This is where you buy - not when a stock is already extended.",
+      "entry_criteria": "Tight multi-week/month consolidation; higher lows visible; break of range on volume",
+      "exit_criteria": "Close below 10-day or 20-day moving average",
+      "keywords": [
+        "launch pad",
+        "tight consolidation",
+        "higher lows",
+        "6-month base",
+        "weekly setup"
+      ]
+    },
+    {
+      "setup_type": "parabolic_short",
+      "description": "MRNA backside: 60-minute 10-EMA and 20-EMA acting as resistance instead of support confirms backside. Sell when fails these EMAs and builds lower highs.",
+      "entry_criteria": "60-minute 10/20 EMA turning from support to resistance; building lower highs; failed at VWAP",
+      "exit_criteria": "Cover if reclaims VWAP and 60-min EMAs as support",
+      "keywords": [
+        "backside confirmed",
+        "60-minute EMA resistance",
+        "lower highs",
+        "VWAP rejection"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "fuel_cell_stocks",
+      "metric": "adr_percent",
+      "threshold": "20%",
+      "operator": "range",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "stock_filter",
+      "metric": "adr_percent",
+      "threshold": "5%+",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "DQ",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "50-day trampoline - stock undercut 50-day and closed strong on that candle. Got very excited. First undercut + reclaim on strong stock = very bullish. Now launching from that 'pad'. Use 10-day to trail."
+    },
+    {
+      "ticker": "MRNA",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Backside confirmed when 60-min 10/20 EMA went from support to resistance. Built lower highs. Pfizer and BioNTech having better vaccine data in elderly removes one of MRNA's competitive advantages. Classic buy-the-rumor-sell-the-news on vaccine stocks."
+    },
+    {
+      "ticker": "AMD",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Sold AMD because I thought it was a slow mover - what an idiot. It went straight up after I sold. This is my biggest weakness - selling before trailing stops because I think stocks are getting extended. Solution: less thinking, more rules following."
+    }
+  ],
+  "market_regime_notes": "Late 2020 bull market continues. Bitcoin about to break $20k heading to $40-50k. Institutional buying (pension funds) driving new phase of Bitcoin adoption. EV/fuel cell sector (FCEL ADR 20.6%!) extremely hot. SPAC names setting up. Large cap tech (AAPL, AMZN, MSFT, SHOP) also setting up in multi-month bases. Everything going up.",
+  "key_quotes": [
+    "I don't have the brain power to outsmart the 10 and 20-day moving averages - I have been trying for years and I can't do it consistently",
+    "Buy launch pads, not stocks already in the stratosphere",
+    "This is called a launch pad - a stock coming out of a tight 6-month consolidation like SHOPIFY; this is where you buy them",
+    "Sell one-third to half on day 3-5, trail the rest with the 10-day - same for every stock, very simple, no need to ask",
+    "FCEL ADR 20.6% - average daily range of 20%; this thing could go to 15 by end of the week",
+    "Backside confirmed when 60-minute 10 and 20 EMAs act as resistance instead of support"
+  ],
+  "video_date": "2020-12-15",
+  "video_title": "Neverending BULL MARKET",
+  "recap_num": 248
+}

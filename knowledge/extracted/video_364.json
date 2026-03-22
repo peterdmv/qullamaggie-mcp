@@ -1,0 +1,216 @@
+{
+  "video_id": 364,
+  "video_date": "2019-11-25",
+  "video_title": "$250K in profits on $KRTX short! 1,257 views",
+  "recap_num": 31,
+  "source": "fewmoredays.io",
+  "youtube_url": null,
+  "topics": ["short_selling", "long_swing_trades", "position_sizing", "profit_taking", "episodic_pivot", "first_green_day", "small_caps", "biotech"],
+  "tickers_discussed": [
+    {
+      "ticker": "QD",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "win",
+      "notes": "Bought 100k shares; stock was down 45% in 4 days then had first green day; built HLs near open then had a range around 4.31; added 50k shares at range break; risked 10c, up 60c; selling 10k shares every 10c; target low 5s; called it almost a perfect setup"
+    },
+    {
+      "ticker": "STNE",
+      "direction": "long",
+      "setup_type": "earnings_gap",
+      "outcome": "win",
+      "notes": "Big earnings winner; unusual volume pattern: volume accelerated late in the day rather than declining after the open; 90% of stocks have highest volume first 30 mins then decline — this was the rare exception"
+    },
+    {
+      "ticker": "KRTX",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Located 5k shares; entry missed at orls 86.50 and secondary entry at 86; eventually got filled 2200 shares; stock rejected off declining EMA perfectly; covered into weakness; total profits on KRTX approaching $300k (locked in $250k earlier)"
+    },
+    {
+      "ticker": "FCEL",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Bought 150k shares; flagging, surfing the rising 10-day; doubled in a couple of days; mistake was getting stopped out on a spike below 68c; added back at HODs; stopped out of half again"
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Stopped in 50k shares from HTF; thinks PLUG, BLDP, and FCEL all have potential for 50-100% moves from HTFs"
+    },
+    {
+      "ticker": "AMRN",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "watching",
+      "notes": "Had a big move, pulled back, building HLs and a range — identical setup to MYOV"
+    },
+    {
+      "ticker": "TNA",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "IWM breaking out of a 2-year range; TNA is 3x leveraged small cap ETF; risk $1.50 for potential $10-20+ over next few months; no individual stock risk"
+    },
+    {
+      "ticker": "CHK",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "watching",
+      "notes": "Probably going bankrupt but super tight on 60-min; risk ~3c with slippage for potential 50% move; if it goes lower would love to see below 50c"
+    },
+    {
+      "ticker": "LK",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Up almost 45% in a week; power of recent IPOs; considering shorting in another account while keeping long shares; selling half before day's end to lock in profits; greediness hurt in late summer giving back several hundred K on profit"
+    },
+    {
+      "ticker": "MTNB",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Bought 20k shares; chased a little, should have bought a couple cents lower"
+    },
+    {
+      "ticker": "ZGNX",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "watching",
+      "notes": "NDA filing acceptance — 'totally irrelevant news' but biotech market is hot and this is why it's going up; illustrates hot sector dynamics where any news gets bought"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "On first green day setups: stock is down 40-50% in 3-5 days, then has first green day; buy when it builds HLs near the open and then breaks out of a range; risk is 10c for potential 50-60c+",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On every good winner you want to be paid for at least 3-4 losers; target minimum 1:5 reward-to-risk before taking a trade",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For daytrades: if up 2R lock in 1/3 to 1/2 and let the rest ride while raising/lowering stops",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Swing trading allows for 20-50R moves over time; daytrading targets are smaller; know which timeframe you are trading",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Lock in profits while you have them; do not get greedy; greediness can cause giving back several hundred thousand dollars in profit by over-holding",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "I will always be long at the top; do not anticipate where the top is — sell on the downside when stocks start violating the MAs",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Episodic pivot scan: scan for stocks up 8%+ on high volume with likely earnings or biotech news catalyst",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a sector gets hot, stocks go up big on high volume on irrelevant news; this is a sign of sector momentum and should be noted — don't fade the sector momentum early",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Recent IPOs can make 40-50%+ moves in a week; do not underestimate their velocity",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On short setups for stocks you are also long: consider shorting in a separate account to maintain long exposure while hedging short term downside",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When IWM (Russell) is about to break out it means speculation money is coming in; use leveraged ETF (TNA) for amplified returns with no individual stock risk",
+      "category": "market_regime",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "first_green_day",
+      "description": "Stock is down 40-50% in 3-5 days (washout), then has its first green day; choppy action near open, then starts building HLs and forms a range, then breaks out",
+      "entry_criteria": "Buy when stock builds HLs after the open and breaks out of the intraday range on first green day; risk is very small (10c) for potentially large reward",
+      "exit_criteria": "Sell pieces on the way up (e.g., 10k shares every 10c); raise stops; don't get greedy",
+      "keywords": ["first_green_day", "washout", "higher_lows", "range_break", "reversal"]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "first_green_day",
+      "metric": "prior_decline_percent",
+      "threshold": "40-50%",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "first_green_day",
+      "metric": "stop_size_dollars",
+      "threshold": "0.10",
+      "operator": "equals",
+      "direction": "maximum"
+    },
+    {
+      "setup_type": "general",
+      "metric": "reward_to_risk_ratio",
+      "threshold": "5",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "gap_percent",
+      "threshold": "8%",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "QD",
+      "setup_type": "first_green_day",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Stock down 45% in 4 days then had first green day; built HLs then range break; risked 10c, up 60c — almost a perfect setup; these don't happen too often especially on the long side"
+    },
+    {
+      "ticker": "KRTX",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Milked the stock on the downside through multiple short entries on LH confirmations and range breaks; total profits approaching $300k; rejected off declining EMA was a key short confirmation"
+    },
+    {
+      "ticker": "LK",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Up 45% in a week — power of recent IPOs; locked in profits aggressively to avoid repeating summer mistake of giving back hundreds of thousands by over-holding"
+    }
+  ],
+  "market_regime_notes": "Markets are hot as of late November 2019; biotech sector particularly strong with stocks going up big on irrelevant news. Small caps (IWM) about to break out of 2-year range suggesting speculation money coming in. Hot market environment where almost everything works.",
+  "key_quotes": [
+    "It was almost a perfect setup — you can see it so clearly; the stock was down 45% in 4 days, then you had a first green day.",
+    "If you can't see at least a 1 to 5 potential reward, you prob shouldn't take the trade.",
+    "I will always be long at the top. I don't anticipate where the top is gonna be — I'd rather sell on the downside when they start violating the MAs.",
+    "Greediness hurt me a bit late summer — I gave back several hundred k on profit bc I overheld a bunch of stuff — I'm not gonna make the same mistake.",
+    "This is what happens when a sector gets hot — they start going up big on big volume on irrelevant news.",
+    "EP scan is inspired from Stockbee — pretty much scan for stocks up 8%+ on high volume, stocks that prob had some earnings or biotech news or whatever."
+  ]
+}

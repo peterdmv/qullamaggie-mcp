@@ -1,0 +1,89 @@
+{
+  "video_id": 375,
+  "video_date": "2020-06-16",
+  "video_title": "How to make $500K by sleeping",
+  "recap_num": 137,
+  "source": "fewmoredays.io",
+  "youtube_url": null,
+  "topics": ["market_regime", "patience", "relative_strength", "gap_ups", "trading_psychology", "account_management", "setup_waiting", "long_side_bias"],
+  "tickers_discussed": [
+    {
+      "ticker": "IQ",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "watching",
+      "notes": "Had a hit piece, was down in the 16s; now gapping up on Tencent becoming biggest shareholder; illustrates why shorting is very hard — fundamental research doesn't protect you from momentum shifts"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Do not be a short seller unless you have insane amounts of information and very high intelligence; it is much easier to make money on the long side",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Pay attention to relative strength (RS); stocks with RS are the ones to be long",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When everything is gapping up but then taking out orls (gap and crap market), sell a little of everything premarket",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Gap ups are only annoying if you are looking for fresh breakout entries; once already in stocks, gap ups don't matter — it becomes a patience game",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "To succeed in trading you need two things: the ability to take losses without hesitating, and the ability to wait",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The larger your account, the more you should diversify",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The more your account grows, the less risk you should take",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The same patterns that work on the daily and 60-min chart work on the 1-min and 5-min chart; key is always tightness on a strongly trending stock, then trade in the direction of the move",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When there are no good setups, do not trade much; the best time to buy breakouts is when you have many setups and have to pass on things",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Build a database of your own setups (e.g., HTFs photobook, parabolic shorts) to reinforce confidence when there are no current setups",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a strategy is not working, stop doing it and switch to what is working",
+      "category": "psychology",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [],
+  "quantitative_criteria": [],
+  "trade_examples": [],
+  "market_regime_notes": "Market going straight up; Nasdaq hit all-time highs within 2 months of corona crash lows. Up $500K just on gap-ups without doing anything. Up $6M since switching from trying to short the market to going long. Market described as insane — everything gapping higher. Gap-and-crap behavior on some days (gap up then take out orls).",
+  "key_quotes": [
+    "Don't be a shortseller guys, to be a shortseller you need to have insane amounts of information and an insanely high amount of intelligence, it's just too hard, it's so much easier to make money on the long side.",
+    "Yep rs stocks matter, if you're not paying attention to rs, well.. I guess you don't know wth you're doing.",
+    "Remember, it's not the smartest that win at trading, it's the most patient.",
+    "You wanna make it in trading you need two things: you need the ability to take losses without hesitating, and you need to have the ability to wait.",
+    "Trading is not rocket science.",
+    "I was fighting it at first, I was very hesitant to buy stuff, I was trying to short some of the triple etfs, but it didn't work. And then I was like f*ck it, I'm seeing a lot of long setups, the market is just not going down, I'm gonna go long.",
+    "Setups > Friends. Exactly, the trend is your best friend.",
+    "The key is always you want to see some tightness, on a strongly trending stock, could be trending up or down, then when you get a tightness, you trade in the direction of the move."
+  ]
+}

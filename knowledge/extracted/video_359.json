@@ -1,0 +1,151 @@
+{
+  "video_id": 359,
+  "youtube_url": "https://www.youtube.com/watch?v=EPdPBQfjyt0&t=1751s",
+  "topics": [
+    "live trading session",
+    "AMC triangle breakout",
+    "MRNA high-tide flag",
+    "NTLA setup",
+    "sell rules importance"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "AMC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Forming triangle/pennant/wedge formation; if takes out 61 area it's going; candy boy on vacation"
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Beautiful high-tide flag, looks amazing, very explosive"
+    },
+    {
+      "ticker": "BNTX",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Flagging surfing 20-day, slightly weaker than MRNA"
+    },
+    {
+      "ticker": "QFI",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Beautiful flag, couple more days would be ideal but starting to look ready"
+    },
+    {
+      "ticker": "UPST",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Not very explosive, a bit choppy"
+    },
+    {
+      "ticker": "JFU",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Decent setup"
+    },
+    {
+      "ticker": "CLOV",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Getting there, setting up"
+    },
+    {
+      "ticker": "NTLA",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "Very intriguing AP huge volume, owned at 72 area then sold unnecessarily"
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Sold 2 days ago because thought it closed weak - didn't follow sell rules, too impatient"
+    },
+    {
+      "ticker": "AMB",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Why are you trading if less than 1M - ADR too low"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Don't sell based on impatience - only sell when actual sell rule triggers (e.g., close below 20-day)",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If you don't follow your own sell rules you'll get randomly shaken out of good positions",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If account less than 1M: don't trade stocks with ADR too low like AMB - total waste of time",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "AMC forming triangle/pennant - needs to break out of wedge; 61 area is key level",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Enormous amounts of setups right now - just need to pick the right ones",
+      "category": "market_regime",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "flag_pattern",
+      "description": "High-tide flag on momentum stock - series of higher lows in tight range after big move",
+      "entry_criteria": "Stock breaks out of tight high-tide flag area with expansion in volume",
+      "exit_criteria": "Loses the flag support or 20-day moving average",
+      "keywords": [
+        "high-tide",
+        "tight",
+        "higher lows",
+        "momentum",
+        "explosive"
+      ]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "PLUG",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Sold due to impatience (thought it closed weak) without actual sell rule trigger - too impatient, not following your sell rules = random shakeouts"
+    },
+    {
+      "ticker": "MRNA",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "Beautiful high-tide flag on momentum stock - this is exactly the kind of explosive setup to look for"
+    }
+  ],
+  "market_regime_notes": "Enormous amounts of five-star setups. AMC still very active. Vaccine names setting up again. Many stocks ready to move. Great trading environment.",
+  "key_quotes": [
+    "There's enormous amounts of setups right now - just incredible",
+    "AMC is the leader - about to break out of this wedge/triangle/pennant",
+    "PLUG: I sold it because of impatience - advice: don't sell without an actual sell rule trigger"
+  ],
+  "video_date": "2021-06-29",
+  "video_title": "Lots of setups but NASDAQ getting into extended territory",
+  "recap_num": 370
+}

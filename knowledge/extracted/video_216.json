@@ -1,0 +1,285 @@
+{
+  "video_id": 216,
+  "youtube_url": "https://www.youtube.com/watch?v=HyjEctySlqE",
+  "topics": [
+    "NIO parabolic short",
+    "backside vs frontside",
+    "short selling mechanics",
+    "position management",
+    "slippage costs",
+    "sell rules",
+    "frontside vs backside identification"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "NIO",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "200k shares short total; nearing $600k+ profit; 10-day/20-day starting to slope down on 60-min; entering backside; target 37 then 50-day; previously lost $90k on first short attempt"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "12k shares short; opening range lows entry; rejected vwap several times; below 50-day; target 300 area"
+    },
+    {
+      "ticker": "APVO",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "30k shares short; covering on way down; borrow very expensive ($60k/day); building lower highs; still building lower highs"
+    },
+    {
+      "ticker": "SPWR",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "stopped_out",
+      "notes": "Sold to take profits while still green as solars starting to act weak"
+    },
+    {
+      "ticker": "SC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Testing 50-day (first test since April); big level; watching carefully"
+    },
+    {
+      "ticker": "JD",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "win",
+      "notes": "Still holding; undercut 50-day and bounced; building higher lows; constructive"
+    },
+    {
+      "ticker": "BABA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Totally broken; selling off hard"
+    },
+    {
+      "ticker": "SHOP",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Building lower highs for 3 months; could be potential short setup; watching weekly chart"
+    },
+    {
+      "ticker": "FVRR",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Down 30% from Friday highs; stop rules protected those who followed them"
+    },
+    {
+      "ticker": "EMPH",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "stopped_out",
+      "notes": "Accidentally went short when trying to sell (oversold); took small loss on the error"
+    },
+    {
+      "ticker": "CSIQ",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Solar flagging; right on 10 and 20-day; still holding"
+    },
+    {
+      "ticker": "SPWR",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Sold to lock in profits as action looking weak"
+    },
+    {
+      "ticker": "SCDG",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Solar; looks crap now"
+    },
+    {
+      "ticker": "FSLR",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Building higher lows; still potential"
+    },
+    {
+      "ticker": "ROKU",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Bounced off 20-day; very constructive; looking for setup later this week"
+    },
+    {
+      "ticker": "TSLA_WEEKLY",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "On 50-day; sloping down; concerning"
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Strong EV/fuel cell stock; watching"
+    },
+    {
+      "ticker": "SQ",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Sold at break-even on stop; then went down 10% more; right decision"
+    },
+    {
+      "ticker": "OVERSTOCK",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Historical example: shorted when it broke range of lower high on 60-min after going straight up; went down 47% in ~2 weeks"
+    },
+    {
+      "ticker": "JKS",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Historical: went down 36% quickly; same backside pattern"
+    },
+    {
+      "ticker": "SOCCER",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Would have been a 5-star short setup yesterday; missed it"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Frontside: 10/20 EMA acting as support on 60-minute chart; Backside: 10/20 EMA acting as resistance instead of support",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Wait for the 10 EMA to START acting as resistance before entering short on a momentum stock - don't try to pick the top",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On backside shorts, stop is when stock reclaims vwap on the 60-minute chart",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For NIO short: if it reclaims vwap, I'm out - that is the stop",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't hold expensive-to-borrow short positions overnight; cover more frequently due to borrow costs (APVO $60k/day)",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When stop rules are followed and a stock drops 30%, those who held would have been wiped out (FVRR example)",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When taking profits early (selling SPWR), sometimes it's right to lock in gains when action looks weak",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When you have huge position in NIO at 35% of net worth - if it goes wrong it could be catastrophic; be aware of position concentration",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On parabolic shorts, the higher it goes in a straight line, the better the short setup will be when it turns",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Once position has moved big, cover aggressively into weakness - don't try to hold for maximum gain",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If 10-day and 20-day both sloping down on 60-minute chart, those should start acting as resistance levels - that's backside",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "It's easy to not blow up: just don't make any trades in bad markets - hardest part is patience",
+      "category": "psychology",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "parabolic_short",
+      "description": "Identifying frontside vs backside on momentum stocks via 60-minute chart EMAs",
+      "entry_criteria": "FRONTSIDE: 10/20 EMA on 60-min acting as support - don't short. BACKSIDE: 10/20 EMA on 60-min starting to act as resistance instead of support. Look for lower highs, broken ranges, vwap rejection. Entry on vwap fail or range break to downside.",
+      "exit_criteria": "Cover when stock reclaims vwap; or use 10-day MA as trailing stop on daily",
+      "keywords": [
+        "frontside",
+        "backside",
+        "10 EMA resistance",
+        "20 EMA resistance",
+        "lower highs",
+        "vwap fail",
+        "60-minute chart"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "parabolic_short",
+      "metric": "daily_move_percent",
+      "threshold": "Stock needs to be very extended; NIO up 1700% from lows is extreme example",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "NIO",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "200k shares short nearing $600k+ profit after losing $90k on first failed short attempt. The 10 and 20-day EMAs on 60-minute chart switched from support to resistance - that's how you identify backside. Stop: reclaim of vwap. Target: first resistance is 65 EMA on 60-min then 37-ish area then 50-day."
+    },
+    {
+      "ticker": "OVERSTOCK",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Historical: went straight up, then built lower highs. Shorted when broke a lower high range on 60-minute (clear on that timeframe). Went down 47% in ~2 weeks. Same pattern as JKS at 36% down."
+    },
+    {
+      "ticker": "TSLA",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "still_holding",
+      "lesson": "Entered at opening range lows after multiple vwap rejections and building lower highs. Now below 50-day. Target 300 area. 12k shares for manageable risk."
+    }
+  ],
+  "market_regime_notes": "Mixed/cautious environment. Software names (SHOP, TSLA, FVRR) breaking down or struggling. Solar stocks still relatively strong (CSIQ, FSLR, SPWR) but starting to weaken. China names mixed (JD bouncing off 50-day; BABA broken). NIO and TSLA providing excellent short opportunities as they transition to backside. Market seems to be re-entering a difficult period after brief post-election bounce. Key observation: when leading stocks start breaking down one by one, it's time to switch to defense.",
+  "key_quotes": [
+    "Frontside: the 10 and 20 EMA are acting as support. Backside: they start acting as resistance instead. That's how you know.",
+    "You don't want to try to pick the top - you wait for weakness, wait for the 10 EMA to start acting as resistance, THEN you short",
+    "The higher NIO goes in a straight line the better the short setup is going to be when it finally turns",
+    "If you have a momentum stock that closes below the 10-day... look at beyond meat. And now look at it - it's way way lower. That's what cell rules are for.",
+    "On any backside short: when it reclaims vwap, I'm out",
+    "I trade daily charts mostly but I use the weekly chart to understand the bigger picture and the 60-minute to time entries"
+  ],
+  "video_date": "2020-11-10",
+  "video_title": "Growth stocks getting killed",
+  "recap_num": 226
+}

@@ -1,0 +1,280 @@
+{
+  "video_id": 207,
+  "youtube_url": "https://www.youtube.com/watch?v=iVNppv3PWxc",
+  "topics": [
+    "market analysis",
+    "earnings plays",
+    "solar stocks",
+    "china stocks",
+    "episodic pivots",
+    "tight base setups",
+    "market regime filter"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "PTON",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Still short from ~127; holding"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "stopped_out",
+      "notes": "Stopped out near break-even; reclaimed base showing bullish price action"
+    },
+    {
+      "ticker": "NIO",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "stopped_out",
+      "notes": "Stopped out - reclaimed base; incredibly strong stock"
+    },
+    {
+      "ticker": "PENN",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "stopped_out",
+      "notes": "Still short but getting rejected at 20 EMA on 60-min"
+    },
+    {
+      "ticker": "SC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Southeast Asian stock; temporarily bought but hard to get size"
+    },
+    {
+      "ticker": "XPEV",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "Only got 1/10 intended position; too thin; very strong China EV"
+    },
+    {
+      "ticker": "AYX",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Interesting setup in good market would be all over it; thin stock"
+    },
+    {
+      "ticker": "BABA",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Setting up - needs 1-2 more days to tighten; slow stock"
+    },
+    {
+      "ticker": "ROKU",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Bouncing off 20-day; could be 5-star setup; flagging"
+    },
+    {
+      "ticker": "TTD",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Looks very good; could be ready for next session; not for today"
+    },
+    {
+      "ticker": "BILI",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Building higher lows; potential setup"
+    },
+    {
+      "ticker": "SHOP",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Reports in 2 days; 4-month sideways base; could go to 1500 on earnings; tempting"
+    },
+    {
+      "ticker": "JD",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Building higher lows on the 60-min; tight and showing relative strength"
+    },
+    {
+      "ticker": "TDOC",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Reports tomorrow; strong setup; building higher lows"
+    },
+    {
+      "ticker": "LVGO",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Insane looking setup; building higher lows; reports tomorrow after hours"
+    },
+    {
+      "ticker": "HOG",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "win",
+      "notes": "Reported earnings; good volume; episodic pivot; beaten down name with good beat"
+    },
+    {
+      "ticker": "DXCM",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Going sideways 4-6 months; earnings soon could be 5-star EP if big beat"
+    },
+    {
+      "ticker": "FSLR",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Gold and silver tight setups - will pay attention"
+    },
+    {
+      "ticker": "GOLD_SLV",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Gold and silver getting very tight; gold tight like March before a big breakout"
+    },
+    {
+      "ticker": "BBBY",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "Potential episodic pivot similar to HOG; beaten-down name with beat expectations"
+    },
+    {
+      "ticker": "CRVNA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Building higher lows, trying to reclaim 50-day; not ideal as below MAs"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "In a correction, watch which stocks hold up best - they will be the first to explode when correction ends",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "A good market shows higher lows every time it dips; bad market shows lower highs every time it rallies",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't buy breakouts until NASDAQ reclaims the 10-day MA at minimum",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You don't need predictions - let the leading stocks tell you when they're ready",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a stock is below its 10/20/50 MA, it's not a quality breakout setup even if range looks good",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For slow stocks use 20-day MA as trailing stop; for fast stocks use 10-day MA",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Market breadth is less important than knowing which leading sectors/stocks are going up",
+      "category": "market_regime",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Episodic pivots for beaten-down names work when they have a big beat on crappy numbers that still beat analyst expectations",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Keep scans to 50-60 stocks max; tighten criteria if getting 70-80+ stocks",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Follow the instructions (setup criteria) instead of asking the same questions repeatedly",
+      "category": "psychology",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "base_breakout",
+      "description": "Tightness after a big trend - stock moves big then goes sideways and gets very tight, then breaks out",
+      "entry_criteria": "Break above tight range with volume; near all-time highs or near MAs from above",
+      "exit_criteria": "10 or 20-day MA depending on stock speed",
+      "keywords": [
+        "tight",
+        "tightness",
+        "sideways",
+        "higher lows",
+        "volume",
+        "range break"
+      ]
+    },
+    {
+      "setup_type": "episodic_pivot",
+      "description": "Beaten-down or sideways stock that gaps up on earnings beat with big volume",
+      "entry_criteria": "Opening range highs after market open; want to see huge volume early",
+      "exit_criteria": "10-day trailing stop for fast stocks; sell into strength on overextension",
+      "keywords": [
+        "gap up",
+        "earnings beat",
+        "big volume",
+        "surprise",
+        "beaten down",
+        "guidance"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "base_breakout",
+      "metric": "adr_percent",
+      "threshold": "5%+ for use of 10-day stop",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "HOG",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Beaten-down name with decent earnings beat - still works even with falling revenue if it beats analyst expectations. Volume confirmation was key."
+    },
+    {
+      "ticker": "BBBY",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Same pattern as HOG - beaten down, big beat, big volume. These types work too."
+    }
+  ],
+  "market_regime_notes": "Cautious/transitioning environment. Indices still in short-term downtrend; NASDAQ needs to reclaim the 285 area to give green light. However, seeing more stocks setting up with higher lows (ROKU, TTD, JD, BILI, SHOP all forming constructive patterns). Heavy earnings week ahead could catalyze moves. Starting to get more bullish as washout of correction may be nearing completion. Gold and silver forming very tight bases.",
+  "key_quotes": [
+    "You don't need predictions - let the leading stocks tell you what they want to do. That's how you make tens of millions.",
+    "This thing is starting to look really good - this is what you're looking for: tightness, a big trend, a big move, then sideways and tight, then a nice breakout",
+    "The stocks that didn't sell off in the recent pullback are the ones going today - that's why you pay attention to the strongest stocks",
+    "Roku, TTD, Billy - as soon as the market gets better these things are going to blow up to the upside",
+    "You follow the leading stocks and let them tell you when they're ready - no predictions needed, no news needed"
+  ],
+  "video_date": "2020-10-27",
+  "video_title": "Mild bull market pullback so far – positive signs emerging",
+  "recap_num": 217
+}

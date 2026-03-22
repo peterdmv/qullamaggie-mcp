@@ -1,0 +1,302 @@
+{
+  "video_id": 201,
+  "youtube_url": "https://www.youtube.com/watch?v=wMbFuyfL7Xw",
+  "topics": [
+    "live trading session",
+    "sell rules vindication",
+    "NIO higher lows example",
+    "relative strength identification",
+    "FOMO market",
+    "portfolio review",
+    "solar stocks strengthening",
+    "China EV stocks",
+    "TTD short potential",
+    "Cudel bounce off 200 day"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "NIO",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "up 11% pre-market; undercut 10 day then reclaimed and closed above; JPMorgan upgraded to $40; vindication of sell rules - building higher lows all the way to 25+"
+    },
+    {
+      "ticker": "PTON",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "not extended enough yet; not seeing it as a short yet; need 10/20 EMA on 60-min to start acting as resistance"
+    },
+    {
+      "ticker": "TTD",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "straight up; monitoring for short; wished had shorted it; 55% from entry; considering for later"
+    },
+    {
+      "ticker": "CELH",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "celsius holdings; had news; potential entry yesterday but missed"
+    },
+    {
+      "ticker": "XPEV",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "China EV recent IPO; bought in interactive brokers; breaking out now"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "bought pre-market; anticipated breakout; full size; building higher lows"
+    },
+    {
+      "ticker": "LI",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "China EV; recent IPO; breaking out; whole EV sector strong"
+    },
+    {
+      "ticker": "SILO",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "still trailing nicely; setting up again very similar to how it looked in earlier setup"
+    },
+    {
+      "ticker": "CRWD",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "highest position with SC; bought 21st of September"
+    },
+    {
+      "ticker": "FSLY",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "building higher lows after recent pullback"
+    },
+    {
+      "ticker": "TWTR",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "closing below 10 day - watching closely; slower stock so using 20 day"
+    },
+    {
+      "ticker": "DDOG",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "building higher lows"
+    },
+    {
+      "ticker": "NVDA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "higher lows"
+    },
+    {
+      "ticker": "ESTC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "higher lows"
+    },
+    {
+      "ticker": "SC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "oldest position; bought 14th of September before correction's second leg"
+    },
+    {
+      "ticker": "BYON",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "beyond meat; bouncing off 10 day"
+    },
+    {
+      "ticker": "LAC",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "stopped_out",
+      "notes": "closed below 10 day; sold"
+    },
+    {
+      "ticker": "CDEL",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Cudel up 60-70% from bounce off 200 day; built base at 200 day then went back up"
+    },
+    {
+      "ticker": "PEN",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "setting up; could go if earnings come back into play"
+    },
+    {
+      "ticker": "CZR",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "caesar; same sector as PEN; setting up potentially"
+    },
+    {
+      "ticker": "SCDG",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "solar; building potential high tight flag if goes sideways 3-4-5 days; could go to 500"
+    },
+    {
+      "ticker": "PRPL",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "pll dropped off"
+    },
+    {
+      "ticker": "MDRR",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "went up 100%+ in 27 minutes then crashed 50%; micro cap pump"
+    },
+    {
+      "ticker": "APPS",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "chatters bought it at earlier breakout and it worked; person up 40-60%"
+    },
+    {
+      "ticker": "ROKU",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "mentioned by others; broke out 21st September just as correction ended; up 40% from breakout"
+    },
+    {
+      "ticker": "HOME",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "someone made 40% on it; five-star breakout earlier"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Sell rules work: if you follow them you can hold through short-term dips and catch big moves; NIO undercut 10 day then reclaimed - if you sold you missed 11%+ pre-market move",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Do not sell based on emotions, Trump tweets, Fed statements, or China news; only sell based on price action and your rules",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "In a FOMO market (many things going up): be selective; not the time to aggressively build new positions from scratch",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Identify relative strength: which stocks are going up or holding up on down days; those are the ones to keep and buy",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When in a FOMO market the strongest stocks are going up so fast you feel like you're missing out; that's the nature of a good bull run",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For short setups on extended stocks: want to see 10 and 20 EMAs on 60-min chart starting to act as resistance (not support) before entering a swing short",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Stocks moving in stairs: leg higher, pause/pull back, leg higher; your job is to buy at the start of each new leg",
+      "category": "entry",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Two signs of institutional demand in a stock: 1) stock goes up a lot in short time 2) stock barely goes down when market sells off",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Use 20-day trailing stop for slower stocks (ADR 3-4%); use 10-day for faster stocks (ADR 5%+)",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Watering flowers and pulling weeds: get rid of the weak ones that stop you out, keep the strong ones building higher lows",
+      "category": "exit",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "base_breakout",
+      "description": "Stock bounces off 200-day moving average, builds a base/consolidation, then has a big rally back up. Cudel example: went up 60-70% from 200-day bounce. Can build setups around many different things.",
+      "entry_criteria": "When stock breaks out of base at 200 day",
+      "exit_criteria": "Trail with appropriate moving average",
+      "keywords": [
+        "200 day",
+        "bounce",
+        "base",
+        "breakout",
+        "range break"
+      ]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "NIO",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Undercut 10-day then reclaimed and closed above; if you followed sell rules you still held; now up 11% pre-market on JPM upgrade; this is exactly why sell rules exist"
+    },
+    {
+      "ticker": "ROKU",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "missed",
+      "lesson": "Broke out September 21st just as correction ended; up 40% from breakout; strongest stocks break out before the correction ends; this is relative strength"
+    },
+    {
+      "ticker": "APPS",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Someone mentioned had 20+ losses in a row, then APPS covered all of them; shows that with correct method, one winner can more than make up for many losses"
+    }
+  ],
+  "market_regime_notes": "Strong bull run continues; FOMO phase with many stocks making big moves. China EV stocks (NIO, XPEV, LI) having huge days. Leaders continuing higher. Crypto (MARA, RIOT, GBTC) also moving. Solar names consolidating and building potential next flags. TTD, PTON still extended and monitoring for eventual shorts. Portfolio: oldest positions SC and CRWD from September.",
+  "key_quotes": [
+    "This is why sell rules are for - NIO undercut the 10 day, reclaimed it, closed above it, and look at it now - up 11% pre-market",
+    "Do not sell based on emotions or Trump tweets or something the Fed says - follow your rules",
+    "We're getting to that stage of the market where you feel like you're missing out because there's so many things going up making big moves",
+    "Two signs of institutional demand: 1) stock goes up a lot in short time 2) stock doesn't go down much when market sells off",
+    "In this type of market the best thing to do is just sit - trimming and trailing - the sweet traders sit and wait"
+  ],
+  "video_date": "2020-10-14",
+  "video_title": "Potential Hight Tight Flags forming in solar stocks",
+  "recap_num": 211
+}

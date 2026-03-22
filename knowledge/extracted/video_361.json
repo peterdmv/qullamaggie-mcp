@@ -1,0 +1,174 @@
+{
+  "video_id": 361,
+  "video_date": "2019-10-08",
+  "video_title": "Dead cat bounce or bottoming process",
+  "recap_num": 5,
+  "source": "fewmoredays.io",
+  "youtube_url": null,
+  "topics": ["market_regime", "swing_trading", "flag_patterns", "higher_lows", "moving_averages", "position_management", "patience"],
+  "tickers_discussed": [
+    {
+      "ticker": "IPHI",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Bought late day Friday; building higher lows for months, great growth numbers and estimates, fundamentals and technicals aligned despite choppy market"
+    },
+    {
+      "ticker": "SLV",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "watching",
+      "notes": "Building nice bull flag, expecting follow-through breakout later in week or next week"
+    },
+    {
+      "ticker": "GLD",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "watching",
+      "notes": "Just took out a 6/7-year range, building HLs for 4/5 years then broke out; tracking leveraged USLV and NUGT"
+    },
+    {
+      "ticker": "RNG",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Up almost 50% in past 3 sessions, nice follow through from Friday"
+    },
+    {
+      "ticker": "ROKU",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "stopped_out",
+      "notes": "Had 107.40 avg, stopped out Friday after raising stop too tight; setup was rounded bottom breakout on momo stock with great earnings; now going without him"
+    },
+    {
+      "ticker": "RLGY",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "watching",
+      "notes": "Down 90% over 2 years, rallied 50% from lows, building HLs for a month, potential breakout setup"
+    },
+    {
+      "ticker": "RH",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "watching",
+      "notes": "Breaking out of HTF but considered failure-prone; second flag breakout in short time, first flag is usually best"
+    },
+    {
+      "ticker": "SIG",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "watching",
+      "notes": "Building bull flag on weekly off lows, down 90% over 2 years, up 60% from lows, could go another 50% to declining 200-day"
+    },
+    {
+      "ticker": "AMD",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "watching",
+      "notes": "Riding the 200-day for a year, found support almost exactly on the rising 200-day"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Historical reference: one of top 3 biggest money makers ever, perfect breakouts, perfect short and bounce opportunities"
+    },
+    {
+      "ticker": "NVDA",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "watching",
+      "notes": "Former leader, strong earnings gap ups; historical reference: crushed estimates 2017, raised guidance, ran up 140% in less than a year riding MAs with HLs"
+    },
+    {
+      "ticker": "APPS",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "watching",
+      "notes": "Super strong; had big run, pulled back, found support on support line, undercut it, built HLs for a month, now breaking out"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Price is the only thing that matters; level 2 and volume data provide little additional edge and are easily manipulated, especially intraday",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The first flag after a big move is usually the best entry; second flag breakouts in a short time frame are more failure-prone",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Do not raise stops prematurely on a valid setup; getting shaken out by raising a stop too tight on a momo stock is a common mistake",
+      "category": "risk_management",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Wait for the few times per year when you can get big moves; dropping daytrading in favor of short-term swing trading allows you to capture larger moves with less work",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Every year do a little more of what works and a little less of what doesn't; overall do less over time",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "In an ideal bullmarket with low volatility and good breadth you can be 150% long and just sit; these are the market conditions where millions can be made in a short time",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Track leveraged ETFs (e.g., USLV, NUGT, BRZU, TNA) when an underlying commodity or index is setting up for a multi-month breakout",
+      "category": "screening",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "rounded_bottom_breakout",
+      "description": "A momo stock with great earnings and rising MAs finds support, forms a rounded bottom, then breaks out of a range",
+      "entry_criteria": "Buy when the stock breaks out of the range formed by the rounded bottom; all MAs should be rising",
+      "exit_criteria": "Stop out if the stock violates the rounded bottom support; raise stops as it moves higher",
+      "keywords": ["rounded_bottom", "momo", "range_break", "rising_MAs", "higher_lows"]
+    },
+    {
+      "setup_type": "multi_year_base_breakout",
+      "description": "A stock or commodity that has been building higher lows for multiple years then breaks out of a long-term range",
+      "entry_criteria": "Buy when it takes out a multi-year range on the weekly chart; track leveraged vehicles for amplified returns",
+      "exit_criteria": "Trail stops; let it ride if it keeps building HLs",
+      "keywords": ["multi_year_range", "higher_lows", "weekly_chart", "long_term_breakout"]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "ROKU",
+      "setup_type": "rounded_bottom_breakout",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Raised stop too tight and got shaken out; the setup was valid and the stock continued higher after the stop-out"
+    },
+    {
+      "ticker": "GBTC",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Low float names that get hyped can generate enormous moves; GBTC was one of the top 3 biggest money makers"
+    }
+  ],
+  "market_regime_notes": "Market is choppy as of October 2019, making swing trading harder. However, some individual stocks with strong fundamentals and technicals are setting up regardless. Ideal market conditions are a bullmarket with very little volatility and good breadth where 150% long exposure works without much active management.",
+  "key_quotes": [
+    "Price is the only thing that matters.",
+    "Trading is easy, it's the waiting that's hard — waiting for your setups, waiting for the ideal opportunities.",
+    "Every year I do a little bit more of what works and a little bit less of what doesn't work.",
+    "The first flag is usually the best.",
+    "All you need is a few per year.",
+    "In a bullmarket with very little volatility and good breadth you can be 150% long and you really don't have to do anything — you can just sit and wait for months and every day you're making money."
+  ]
+}

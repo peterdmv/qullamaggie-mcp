@@ -1,0 +1,202 @@
+{
+  "video_id": 383,
+  "video_date": "2021-04-23",
+  "video_title": "Things are setting up for next week",
+  "recap_num": 331,
+  "source": "fewmoredays.io",
+  "youtube_url": null,
+  "topics": [
+    "episodic_pivot",
+    "flag_pattern",
+    "earnings_setups",
+    "seasonality",
+    "position_sizing",
+    "account_size_trading_style",
+    "learning_process",
+    "psychology"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "SKX",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "watching",
+      "notes": "Potential EP — breaking out of a 5/6-year range on earnings"
+    },
+    {
+      "ticker": "SNAP",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "Does not like that it is getting rejected by VWAP"
+    },
+    {
+      "ticker": "XME",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "watching",
+      "notes": "Multi-month flag, building higher lows — looks really good"
+    },
+    {
+      "ticker": "NET",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "stopped_out",
+      "notes": "Going straight up but closed weak; sized down then it went — classic"
+    },
+    {
+      "ticker": "FNMA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "watching",
+      "notes": "Decent looking flag"
+    },
+    {
+      "ticker": "CREE",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "Semi name, not great on the daily but not bad on the weekly"
+    },
+    {
+      "ticker": "DQ",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "Was really good yesterday but passed on it"
+    },
+    {
+      "ticker": "SQM",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "watching",
+      "notes": "Super tight in a big flag on the weekly, surfing the 20-week building higher lows — could really go"
+    },
+    {
+      "ticker": "EYES",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "Pump stock surfing the 50-day; needs a pump catalyst — not a strong setup"
+    },
+    {
+      "ticker": "XM",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "watching",
+      "notes": "Nice EP yesterday, traded 3/4x average volume — follow through occurring"
+    },
+    {
+      "ticker": "TNA",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Bought 1/3 size; still range-bound, plan to go full size if it actually breaks out; 2.5-month range building higher lows and getting tighter"
+    },
+    {
+      "ticker": "AMAT",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Looks like a 4-star setup; planning to add more size if it actually breaks out with follow-through"
+    },
+    {
+      "ticker": "TWLO",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "watching",
+      "notes": "Great on the weekly — 4 months sideways; needs to tighten up a little more"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "To have explosive returns you have to take risks, but the key is knowing when to take risks and when not to",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a breakout is still range-bound, start with reduced size (e.g. 1/3) and add to full size only when the stock actually breaks out",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "A 4-star setup warrants adding more size when the breakout is confirmed with follow-through",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For smaller accounts, look for smaller moves and make more trades with more aggressive compounding",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "EP follow-through confirmation: stock should trade 3-4x average daily volume on the EP day",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When you find a successful trader's publicly available content, go through ALL of it — do not ask for shortcuts, just do the work",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Stocks with earnings early in May that can hold their ranges until then may set up big earnings breakouts",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Do not reject a VWAP rejection signal — if a stock is getting rejected by VWAP it is a negative sign",
+      "category": "entry",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "episodic_pivot",
+      "description": "Stock breaking out of a multi-year range on earnings, trading 3-4x average daily volume",
+      "entry_criteria": "Enter when stock breaks above multi-year range on earnings with 3-4x average volume",
+      "exit_criteria": "Not specified in this recap",
+      "keywords": ["earnings", "range_breakout", "volume_confirmation", "multi_year_range"]
+    },
+    {
+      "setup_type": "flag_pattern",
+      "description": "Multi-month flag with higher lows getting tighter on the weekly chart, surfing the 20-week moving average",
+      "entry_criteria": "Enter when price breaks out of the flag with volume",
+      "exit_criteria": "Not specified in this recap",
+      "keywords": ["flag", "higher_lows", "tightening", "20_week", "weekly_chart"]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "volume_vs_average",
+      "threshold": "3-4x",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "NET",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "Sized down then it went — classic mistake of reducing size before a big move"
+    },
+    {
+      "ticker": "TNA",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "Start with 1/3 size when still range-bound, scale to full size only on confirmed breakout"
+    }
+  ],
+  "market_regime_notes": "April 2021: Many stocks setting up with earnings in early May as potential catalysts. Market still needs time to develop. Seasonality ('sell in May') noted as not a reliable trading strategy based on recent history.",
+  "key_quotes": [
+    "To have explosive returns you have to take risks, but it's not about the risk taking, it's about the knowing when to and not to take risks, that's the key.",
+    "If I had a smaller account I would be looking for smaller moves and making more trades, compounding.",
+    "At this point I'm a homerun trader, I don't care about pennies, I want the big trades, but they don't come around that often.",
+    "Any time a successful trader has a lot of info up publicly, you don't ask, you go through ALL the content.",
+    "You need to have that drive, if you don't have that drive, if you don't have the fire inside of you, good luck. I'm not here to give you the fire, you need to find the fire yourself."
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "video_id": 389,
+  "video_date": "2021-07-07",
+  "video_title": "No sun = stream",
+  "recap_num": 372,
+  "source": "fewmoredays.io",
+  "youtube_url": null,
+  "topics": [
+    "market_regime",
+    "index_analysis",
+    "short_selling",
+    "parabolic_short",
+    "backside_trading",
+    "moving_average_support_resistance",
+    "sell_rules",
+    "trailing_stops",
+    "small_account_edge",
+    "halted_stocks"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "QQQ",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Market approaching dangerous territory at extended highs; rally super narrow — only a dozen stocks pushing indices higher"
+    },
+    {
+      "ticker": "TQQQ",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Shorting a little; will add more if it takes out LODs"
+    },
+    {
+      "ticker": "IWM",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "watching",
+      "notes": "Weekly chart shows incredibly powerful flag — 145% move from 2020 lows; surfing 20-week, building higher lows; potential breakout to 300; either a big top or rocket launch site"
+    },
+    {
+      "ticker": "ALEC",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "win",
+      "notes": "Nice volume, perfect EP — looked good"
+    },
+    {
+      "ticker": "MRIN",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Backside trade; 10/20 EMAs now sloping lower and acting as resistance; shorted ORLs in low 19s and mid 12s on prior day. Looking to short again at 22s/high 21s if it bounces back"
+    },
+    {
+      "ticker": "BLIN",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "39% from the 10-day; backside trade; 10/20 EMAs sloping lower acting as resistance; shorted ORLs, low 13s and mid 12s. Just getting started on the backside"
+    },
+    {
+      "ticker": "AMC",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Technicals indicate heading to basement; 50-day is next target, still 23% away; went short — 'joined Kenny boy'"
+    },
+    {
+      "ticker": "NEGG",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Up 200% — 'not a big move for a micro cap, this is what micro cap stocks do, small account edge.' Had a nice HTF on the 60-min late day. Up 155% on the day after already being up ~200%"
+    },
+    {
+      "ticker": "FNGU",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Sold; should have waited for close; easy to buy back if it breaks high 38/low 39s area (flag break); very easy re-entry"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "When the rally is super narrow (only a dozen stocks driving the index), be cautious on new longs — either breadth catches up or we get a pullback",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If you are not already long and strong in names at extended market highs, it is dangerous to initiate new longs — keep long trades shorter duration",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On a backside short, the 10/20 EMAs act as resistance just as they acted as support on the way up — use them to time entries",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Short parabolic backside stocks at ORLs (opening range lows)",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Always trail at least some shares — randomly selling the full position means missing the trades that make your month, quarter, or year",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On a volatile micro-cap that has run 200%+ in a day, use the 10 EMA on the 60-min as a trailing stop or wait until close — the next pullback will be 30-50% and happen in hours, not days",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Do not short frontside of halted stocks — getting stuck in a halt is gambling, not trading",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "After selling too early, if the setup is still valid (flag break), it is very easy to re-enter — do not chase; wait for the clear re-entry signal",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Losses early in trading are valuable lessons worth far more than the money lost — if the trader chooses to learn from them",
+      "category": "psychology",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "parabolic_short",
+      "description": "Stock on the backside of a parabolic move where the 10/20 EMAs have rolled over from sloping up (support) to sloping down (resistance)",
+      "entry_criteria": "Short at ORLs; look for entries when price bounces to the declining 10/20 EMAs",
+      "exit_criteria": "Cover into weakness; these moves are 'just getting started' — trail the position",
+      "keywords": ["backside", "10ema_resistance", "20ema_resistance", "orls", "parabolic"]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "parabolic_short",
+      "metric": "distance_from_10day",
+      "threshold": "39%",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "general",
+      "metric": "pullback_size_percent",
+      "threshold": "30-50%",
+      "operator": "equals",
+      "direction": "target"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "MRIN",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "still_holding",
+      "lesson": "Classic backside trade — EMAs that acted as support now act as resistance; enter at ORLs"
+    },
+    {
+      "ticker": "BLIN",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "still_holding",
+      "lesson": "Same backside pattern as MRIN; 39% from 10-day — these are 'just getting started'"
+    },
+    {
+      "ticker": "NEGG",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "200%+ micro-cap move in a day is normal for small-cap edge stocks; trail with 10 EMA on 60-min or wait for close; next pullback will be 30-50% in hours"
+    },
+    {
+      "ticker": "FNGU",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Should have waited for close before selling; valid re-entry available at flag break (high 38/low 39)"
+    }
+  ],
+  "market_regime_notes": "July 2021: QQQs at dangerous territory with a very narrow rally — only ~12 stocks driving index higher. IWM flagging powerfully on the weekly but unclear if breakout or top. Speculative stocks (AMC, MRIN, BLIN) all on backside fading. Adding short exposure via TQQQ.",
+  "key_quotes": [
+    "This is where people are feeling super bullish but it's an illusion, this is where you should have been bullish not here.",
+    "The rally here rn is super narrow, it's like a dozen stocks pushing the big indices higher, super narrow rally.",
+    "IWM — it's either a big top or a rocket launch site and we don't know until we know.",
+    "This is the backside, you see how the 10/20emas acted as support on the way up, and now they're both sloping lower and acting as resistance.",
+    "Congrats to who bought it, this is what sell rules are for, if you randomly sell without trailing any shares now and then you're gonna miss out on moves like this that are gonna make your month, quarter and even year, you should always trail some.",
+    "Do not short frontside, these halt stocks if you get stuck in them, that's what happened to me on KODK — looking for an entry now it's getting halted all the time is just gambling.",
+    "Why are you feeling terrible for your friend? He's learning some extremely valuable lessons that are worth much more than the 150k."
+  ]
+}

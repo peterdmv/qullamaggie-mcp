@@ -1,0 +1,229 @@
+{
+  "video_id": 51,
+  "youtube_url": "https://www.youtube.com/watch?v=AO35uWnIRZs",
+  "topics": [
+    "earnings season",
+    "position review",
+    "Tesla short thesis",
+    "Bitcoin and GBTC",
+    "cryptocurrency discussion",
+    "keeping trading simple"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "XLRN",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "loss",
+      "notes": "Bought yesterday, tanked quickly, lost ~$9k, stopped out minutes after stream ended"
+    },
+    {
+      "ticker": "VSTM",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "New position, bought 100k shares at 36 cents, risking 4 cents"
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Looks good, holding the dip"
+    },
+    {
+      "ticker": "TDOC",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Looks really good"
+    },
+    {
+      "ticker": "VSTM",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Looks good"
+    },
+    {
+      "ticker": "BABA",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Had a dip but bouncing nicely"
+    },
+    {
+      "ticker": "AVLR",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Looking good"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Added 1000 shares yesterday after getting stopped out of 1500, will hold at least 1500 into earnings after close. Betting on downside but will stop out if it goes up."
+    },
+    {
+      "ticker": "SC",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Looks absolutely amazing"
+    },
+    {
+      "ticker": "FB",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Looks amazing"
+    },
+    {
+      "ticker": "TWXS",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Got stopped out since market is bouncing"
+    },
+    {
+      "ticker": "BYND",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Still needs time, not the day to buy"
+    },
+    {
+      "ticker": "VXRT",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Nice trade, sold some in low-mid ones premarket"
+    },
+    {
+      "ticker": "MNK",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Sold, regretted it, violating rising 10-day"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Looks good on weekly, big run early last year pulled back, not sure if good enough to buy"
+    },
+    {
+      "ticker": "AMD",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Selling off on earnings, had big run into numbers"
+    },
+    {
+      "ticker": "TNDM",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "74 area will be the trigger, been building higher lows for 3-4 months"
+    },
+    {
+      "ticker": "YETI",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Looks great on weekly and monthly, reports in two weeks, building higher lows for a long time"
+    },
+    {
+      "ticker": "CHWY",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Entry at 687, putting hard stop at breakeven"
+    },
+    {
+      "ticker": "PILI",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Setting up nicely, wants sideways for another week"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Keep trading simple - don't add options, futures, and too many instruments or you'll be all over the place",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a stock has run big into earnings, selling off on the report is not unexpected",
+      "category": "entry",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "For earnings trades, hold at least a core position through the report if the thesis is strong",
+      "category": "entry",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "A stock that has been a laggard during market rally but starts showing relative strength could participate in next rally",
+      "category": "screening",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "When you know a stock's 20-day moving average has caught up to a flagging stock, it usually goes soon",
+      "category": "entry",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "flag_into_earnings",
+      "description": "Stock flagging tightly near highs with 20-day catching up, then earnings catalyst",
+      "entry_criteria": "Stock flagging, 20-day moving average catching up, upcoming earnings report",
+      "exit_criteria": "Based on earnings reaction",
+      "keywords": [
+        "flag",
+        "20_day",
+        "earnings",
+        "catalyst"
+      ]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "TSLA",
+      "setup_type": "other",
+      "direction": "short",
+      "outcome": "still_holding",
+      "lesson": "Holding short into earnings is a gamble but defined risk with stops. Reports after hours, expects big move either to 650+ or below 500."
+    },
+    {
+      "ticker": "XLRN",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Biotech gap-up breakouts are tricky - can look like a RDTR situation but just fade immediately. Lost $9k very fast."
+    },
+    {
+      "ticker": "INO",
+      "setup_type": "other",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "Fat-finger cost at least $30k in missed profits over recent period. Looking back, could have easily had a six-figure day."
+    }
+  ],
+  "market_regime_notes": "Cautious on market - thinks next few weeks could be challenging. Not super excited about earnings season movers. Most long positions look good but market could be entering choppy phase. Bitcoin/GBTC showing strength but not committing.",
+  "key_quotes": [
+    "I try to keep it really simple that's why I don't trade options either because if I would start trading futures and options I would be all over the place",
+    "You know a strong stock when the 20 day catches up it usually goes so if there is going to be any legs to this it has to go",
+    "I always buy breakouts I always buy breakouts",
+    "I'm a worst dip buyer maybe if it dips a little bit more maybe I'll buy it just so scary buying dips I hate buying dips"
+  ],
+  "video_date": "2020-01-29",
+  "video_title": "The hunt for the next 6-figure opportunity! Maybe Tesla on earnings tonight",
+  "recap_num": 57
+}

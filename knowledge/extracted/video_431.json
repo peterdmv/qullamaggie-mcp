@@ -1,0 +1,172 @@
+{
+  "video_id": 431,
+  "video_date": "2021-11-23",
+  "video_title": "Pullback time",
+  "recap_num": 414,
+  "source": "fewmoredays.io",
+  "youtube_url": null,
+  "topics": [
+    "breakout_trading",
+    "earnings_breakouts",
+    "flag_patterns",
+    "china_ev_stocks",
+    "crypto_stocks",
+    "market_breadth",
+    "sector_rotation",
+    "bull_market_tops"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "XPEV",
+      "direction": "long",
+      "setup_type": "earnings_gap",
+      "outcome": "win",
+      "notes": "Earnings flag breakout - reported earnings, stock went higher on volume. Described as 4.5-star setup that earnings made 5-star. Bought before prior day highs due to high probability setup with earnings catalyst."
+    },
+    {
+      "ticker": "TAL",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "China education stock - noted as finally going."
+    },
+    {
+      "ticker": "EDU",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "China education stock - finally going."
+    },
+    {
+      "ticker": "NIO",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "Described as looking explosive, strong on weekly and monthly."
+    },
+    {
+      "ticker": "LI",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "China EV - looks good on weekly and monthly."
+    },
+    {
+      "ticker": "LGVN",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "FDA designation catalyst. Had intraday breakout, went up 280% in a few hours. A missed trade - did not participate."
+    },
+    {
+      "ticker": "MARA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "watching",
+      "notes": "Finding support on 50-day, building higher lows."
+    },
+    {
+      "ticker": "PROG",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "Very liquid for small name, keeps going higher despite repeated offerings. Similar to NNDM pattern - diluting but still making big moves."
+    },
+    {
+      "ticker": "NNDM",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "watching",
+      "notes": "Historical example - diluted heavily every month yet made 800% move in 4 months with several beautiful flag setups."
+    },
+    {
+      "ticker": "KTTA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "Up 200% on the day, looks interesting."
+    },
+    {
+      "ticker": "ZS",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Big reversal candle, gave back several weeks of gains - used as example of breakdown in leading stocks."
+    },
+    {
+      "ticker": "ASAN",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "Back where it was 2 months ago after big reversal. Not far from 20-week MA where growth stocks usually find support."
+    },
+    {
+      "ticker": "SNOW",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "watching",
+      "notes": "Classic stairs up, elevator down pattern. Used as example of why shorting can be lucrative if timed right."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Flag range breakouts on earnings are some of the best breakouts - when a stock has a good flag setup into earnings and then breaks out on volume on earnings day, that is a 5-star setup.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Generally never buy before break of previous day highs, but if the range is really good or a high probability setup (especially with earnings catalyst), sometimes you have to take a shot before the breakout level.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "At the end of bull markets breadth gets very narrow - only a few sectors work. Your job is to be in the stocks that are going up, not to worry about the rest of the market.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Follow the 10-day and 20-day moving averages rather than acting on bearish sentiment from others. Do not let fear and bearishness of others keep you out of winning stocks.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Stocks that dilute heavily can still make enormous moves (NNDM example: 800% in 4 months despite monthly dilution). Evaluate the chart setup, not just dilution.",
+      "category": "screening",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "earnings_flag_breakout",
+      "description": "A stock with a well-formed flag pattern going into an earnings report that then breaks out on volume on earnings day. The pre-existing flag setup combined with the earnings catalyst makes it a highest-quality setup.",
+      "entry_criteria": "Stock has flag setup, reports earnings and breaks out on volume. Can buy even before prior day highs given the strong combination of setup + catalyst.",
+      "exit_criteria": "Not specified",
+      "keywords": ["flag", "earnings", "breakout", "volume", "5-star"]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "XPEV",
+      "setup_type": "earnings_flag_breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Earnings flag breakouts are among the best setups. A good flag + earnings catalyst can justify buying even before prior day highs."
+    },
+    {
+      "ticker": "LGVN",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "Missing an FDA designation catalyst that went up 280% in hours - reinforces need to act on episodic pivot setups quickly."
+    }
+  ],
+  "market_regime_notes": "Market experiencing pullback in leading growth stocks (ZS, ASAN had big reversal candles). Bull market breadth getting narrow - similar to 1999-2000 where only a few sectors worked but those sectors made life-changing money. End of bull markets always characterized by low breadth.",
+  "key_quotes": [
+    "Flag range breakouts on earnings, those are some of the best breakouts, my favourite type of breakouts.",
+    "Sometimes you gotta break your own rules, generally my rules are never to buy before break of prev day highs, but sometimes if the range is really good or a high probability setup, you gotta break your own rules.",
+    "The end of bull markets are generally always on low breadth, but it doesn't matter you need to be in the winning stocks.",
+    "99-00 was very low breadth, very few sectors, all the money went into just a few sectors like internet and it and genomics, fibre optics etc, but if you were in those stocks you made life changing money, that's our job, to be in the stocks going up.",
+    "SNOW this is called stairs up and elevator down, this is how stocks move, this is why shorting can be very lucrative if you can time it right."
+  ]
+}

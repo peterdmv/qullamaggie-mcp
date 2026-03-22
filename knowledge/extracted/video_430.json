@@ -1,0 +1,63 @@
+{
+  "video_id": 430,
+  "video_date": "2021-11-22",
+  "video_title": "Markets getting narrow but the things that are working are working really well",
+  "recap_num": 413,
+  "source": "fewmoredays.io",
+  "youtube_url": null,
+  "topics": [
+    "market_regime",
+    "narrow_market",
+    "moving_average_support",
+    "fundamentals_vs_setups",
+    "bull_market_strategy"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "TSLA",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "On Friday had a little higher timeframe flag; could have risked like $10 and it's already up 50 from that entry"
+    },
+    {
+      "ticker": "ABNB",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Doesn't look good; really needs to bounce here; so far bouncing off 20-day"
+    },
+    {
+      "ticker": "LCID",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Taking out Friday's highs; expects it going to 100 will be epic"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Fundamentals alone are not going to pay you — setups are what pay you; you need both a great fundamental story and a great setup",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "In a bull market that is getting narrow, focus on the things that are working and going up; do not waste time with anything else",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Our job is to be in the things that are working, that are going up, and not waste our time with anything else",
+      "category": "market_regime",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [],
+  "quantitative_criteria": [],
+  "trade_examples": [],
+  "market_regime_notes": "November 22 2021; market getting narrow — fewer stocks working — but the ones that are working are working really well; bull market still in effect for leaders; LCID/EV sector still leading",
+  "key_quotes": [
+    "A grade fundamentals.. but where's the setup, we also need a great setup. Fundamentals are not gonna pay you, setups are.",
+    "Remember we're in a bullmarket, it's getting narrow, but the things that are working are working really well, that's our job, our job is to be in the things that are working, that are going up, and not waste our time with anything else."
+  ]
+}

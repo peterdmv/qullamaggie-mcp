@@ -1,0 +1,145 @@
+{
+  "video_id": 358,
+  "youtube_url": "https://www.youtube.com/watch?v=vxDV5UcoE6k&t=2967s",
+  "topics": [
+    "live trading session",
+    "space stocks EP",
+    "AMC as rocket launch pad",
+    "beyond meat strength",
+    "JKS earnings"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "SPACE",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "win",
+      "notes": "Had EP recently but was very extended short-term (up 200% in month and half), volume enormous at entry signal"
+    },
+    {
+      "ticker": "AMC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Looks like NASA rocket launch pad, incredible on 60-min; targeting 100+ eventually 2M"
+    },
+    {
+      "ticker": "BEYOND MEAT",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Strong"
+    },
+    {
+      "ticker": "WORKHORSE",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Follow through from entry last week"
+    },
+    {
+      "ticker": "JKS",
+      "direction": "watching",
+      "setup_type": "earnings_gap",
+      "outcome": "unknown",
+      "notes": "Solid earnings"
+    },
+    {
+      "ticker": "DLA",
+      "direction": "watching",
+      "setup_type": "gap_and_go",
+      "outcome": "unknown",
+      "notes": "Would have been better if gapped 20-25% instead of 55%"
+    },
+    {
+      "ticker": "NIU",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Wanted to buy at 60 46.50 area"
+    },
+    {
+      "ticker": "NTLA",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "Very intriguing, huge volume; owned it before in 72 area and sold for unclear reason"
+    },
+    {
+      "ticker": "TESLA",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Broke out last week on the 23rd"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "When EP stock was already up 200% in a month and half before gap - it's extended short-term even if the EP is valid",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Volume signal for EP entry: when stock had already traded 40-50 million shares by certain time (twice the ADV) - that was the entry signal",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Gap up percentage: too much gap (55%) is worse than sweet spot (20-25%)",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Did not add to SPACE EP lung - should have added; lesson: add to winning EP positions",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Turnover doesn't matter for meme stocks - not trading on fundamentals, irrelevant",
+      "category": "screening",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [],
+  "quantitative_criteria": [
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "relative_volume",
+      "threshold": "2x ADV by mid-morning = strong entry signal",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "gap_and_go",
+      "metric": "daily_move_percent",
+      "threshold": "20-25% sweet spot vs 55% too much",
+      "operator": "range",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "SPACE",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Volume: had already traded 40-50M shares (2x ADV) by early morning - that was the entry signal for the EP"
+    },
+    {
+      "ticker": "NTLA",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "Owned it before in 72 area, sold for unclear reason - now very intriguing with huge volume - lesson: don't sell positions without clear exit criteria"
+    }
+  ],
+  "market_regime_notes": "Many things blowing up. Good environment. Space sector very active. AMC still in focus. Beyond meat strong. Broad-based buying across sectors.",
+  "key_quotes": [
+    "AMC looks like a NASA rocket launch pad - incredible",
+    "The volume on SPACE: once it took out intraday highs it had already traded 40-50 million shares - twice the ADV - that was the tail",
+    "Everything is straight up today - what a month"
+  ],
+  "video_date": "2021-06-28",
+  "video_title": "$AMC the 20-day vs Kenny boy",
+  "recap_num": 369
+}

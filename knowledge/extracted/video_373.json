@@ -1,0 +1,137 @@
+{
+  "video_id": 373,
+  "video_date": "2020-05-06",
+  "video_title": "Earnings season opportunities",
+  "recap_num": 114,
+  "source": "fewmoredays.io",
+  "youtube_url": null,
+  "topics": ["earnings_gaps", "earnings_season", "risk_management", "short_selling", "swing_trading_vs_daytrading", "position_sizing"],
+  "tickers_discussed": [
+    {
+      "ticker": "APT",
+      "direction": "long",
+      "setup_type": "earnings_gap",
+      "outcome": "unknown",
+      "notes": "Reported earnings with impressive EPS and revenue; near zero rev/eps growth for two years but made 39c this quarter vs all of 2019; chart has range at 13.80; bought starter then more on HODs"
+    },
+    {
+      "ticker": "AXNX",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "watching",
+      "notes": "Insane revenue growth sequence; too thin for significant size (500K avg volume); tempted to buy small for fun in case it doubles"
+    },
+    {
+      "ticker": "MELI",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "stopped_out",
+      "notes": "Watching for orhs; previously gapped up over long range and went up 65% in 6 months; bought starter then more (50k risk, ~1/3 of funds); stopped out; would rebuy if reclaims vwap"
+    },
+    {
+      "ticker": "MVIS",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Held through dip; sold some (2/5ths) when it took out $1.50 area and had been below vwap for a few hours; thinks can go higher on event next day"
+    },
+    {
+      "ticker": "DKNG",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "watching",
+      "notes": "Described as a beast; was a buy a few days ago when it perked up over 19.90 area"
+    },
+    {
+      "ticker": "W",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "watching",
+      "notes": "Has range at 162 area; watching for loss of that level late day for a 10-dollar flush; thinks has a lot of downside once it breaks down; hoping it builds lower highs throughout the day"
+    },
+    {
+      "ticker": "NCLH",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Already short; also watching cruiselines generally"
+    },
+    {
+      "ticker": "RCL",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Weakest cruiseline; rejected off 20-day; shorted when it took out yesterday's lows; stopped out; lesson: in hindsight wasn't a great short setup — already down 25% in a few days, chased the candle intraday, should have waited for a better setup"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "When a stock takes out highs of day (HODs) on orhs, buy starter then add more on continuation",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Do not chase stocks that are too thin for significant size; only take small speculative positions if vol is insufficient (e.g., 500K avg volume)",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If a stock you are long breaks below vwap and stays there for a few hours, sell a portion (e.g., 2/5ths) as it becomes vulnerable",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Do not short stocks already down 25% in a few days by chasing intraday; wait for a better setup",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Take small and mid-sized losses, not large ones; the goal is big winners to pay for the small/mid losses",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Day trading is better for new traders than swing/position trading because you can be more consistent and should never have a losing month due to trade frequency",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Swing and position trading involves periods of multiple small/mid losses without big winners — be mentally prepared for this",
+      "category": "psychology",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [],
+  "quantitative_criteria": [
+    {
+      "setup_type": "general",
+      "metric": "avg_volume",
+      "threshold": "500000",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "RCL",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "stopped_out",
+      "lesson": "Stock already down 25% in a few days; chased the candle intraday rather than waiting for a better setup; stopped out with ~80c loss. If it had worked, target was $5-10+ move."
+    },
+    {
+      "ticker": "MELI",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Had 50K risk (~1/3 of funds) in orhs breakout; stopped out. Would rebuy if reclaims vwap and holds — conviction remains."
+    }
+  ],
+  "market_regime_notes": "Earnings season with opportunities from big earnings beats. Markets somewhat extended. Cruiselines/airlines weak. Mixed conditions — some good long setups (earnings gappers) but also short opportunities in extended names.",
+  "key_quotes": [
+    "Big winners, small losses, big winners, small losses.",
+    "The problem is when you get in a period where you take a lot of small/mid sized losses and you don't have any big winners to pay for them, that sucks, but it happens every now and then.",
+    "I really don't recommend swing and position trading to new traders, I think day trading is better in a way, bc you can be more consistent.",
+    "That's fine, that's what it's all about; big winners, small losses, big winners, small losses."
+  ]
+}

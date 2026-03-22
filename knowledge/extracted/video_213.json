@@ -1,0 +1,294 @@
+{
+  "video_id": 213,
+  "youtube_url": "https://www.youtube.com/watch?v=JTtOJdc5EKc",
+  "topics": [
+    "earnings season peak",
+    "episodic pivots",
+    "metals setup",
+    "china stocks",
+    "IPO breakouts",
+    "position management",
+    "year-end rally thesis"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "MELI",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "Good numbers, good guidance; only interesting EP for the day; only 10% higher than last earnings"
+    },
+    {
+      "ticker": "EMPH",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "win",
+      "notes": "Missed the breakout; was watching MELI and metals at open; wish had been watching solars"
+    },
+    {
+      "ticker": "SPWR",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Bought along with EMPH and metals; solar sector very strong"
+    },
+    {
+      "ticker": "SLV",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Silver ETF; bought; metals breaking out of long base"
+    },
+    {
+      "ticker": "NUGT",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Gold miners ETF; bought; metals setup"
+    },
+    {
+      "ticker": "XPEV",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "win",
+      "notes": "Bought 50k shares at opening range highs at ~24.09; up 35% from entry; sold some but holding 40k shares; watching for potential short at 100%+ move"
+    },
+    {
+      "ticker": "JD",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "stopped_out",
+      "notes": "Was in but got stopped out; bought perfectly twice but stopped; third time charm; still best looking setup"
+    },
+    {
+      "ticker": "BILI",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "stopped_out",
+      "notes": "China stock; stopped out unexpectedly on big unusual red candle"
+    },
+    {
+      "ticker": "CHUME",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Bought perfectly; holding well"
+    },
+    {
+      "ticker": "TTD",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Incredibly strong; reports tomorrow; should have been holding this"
+    },
+    {
+      "ticker": "SC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Southeast Asian stock; starting to fade a bit"
+    },
+    {
+      "ticker": "NIO",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Watching for potential short setup if goes parabolic; still showing relative strength"
+    },
+    {
+      "ticker": "ARIE",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Solar name; recent IPO; problem is reports tonight"
+    },
+    {
+      "ticker": "UPWK",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "Episodic pivot; traded 20% of ADV in first minute; too thin for large account"
+    },
+    {
+      "ticker": "PLTR",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "win",
+      "notes": "Recent IPO; strong; entry was 11 area flag; up 40% already"
+    },
+    {
+      "ticker": "CELH",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "win",
+      "notes": "Broke out yesterday; looking good"
+    },
+    {
+      "ticker": "CSIQ",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Another solar; bounced off undercut of 50-day and breaking out"
+    },
+    {
+      "ticker": "JKSE",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Another solar stock going"
+    },
+    {
+      "ticker": "APPS",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Straight up from breakout; missed"
+    },
+    {
+      "ticker": "IIPR",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Leading cannabis/REIT stock"
+    },
+    {
+      "ticker": "ROKU",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Reports after hours; strong base"
+    },
+    {
+      "ticker": "TUP",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Continues from earlier breakout; incredible story"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "When loading up on multiple positions in one day, stop after reaching full exposure - don't add more that day",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Once strongly positioned, the only way to screw it up is doing something stupid - now it's all about waiting",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Sell 1/3 to half of TTD if up 10-15% from entry before earnings; hold rest",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Episodic pivots with big volume (20%+ ADV in first minute) are the best quality setups",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When market has breakout with volume from multiple sectors and big catalyst, usually means at least a few weeks of rally",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "IPO breakouts in hot sectors are some of the most powerful trades - XPEV in China EV",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't buy a stock already up 20% on the day with no clear setup - no edge there",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For episodic pivots, want to see stock hit ADV in first 5-15 minutes - the faster the better",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When you have good fundamental entries across portfolio, give trades room to work - don't watch every intraday tick",
+      "category": "psychology",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "episodic_pivot",
+      "description": "Best EPs: reached ADV in first 5-10 minutes, like SNAP (10x ADV), ROKU on earnings (5-6x ADV), PINS huge volume - these are the best EP trades",
+      "entry_criteria": "Opening range highs; watch for volume in first minutes; can day trade, swing trade, or position trade them",
+      "exit_criteria": "10-day trailing stop for longer holds; sell into 3rd-5th day overextension for day/swing",
+      "keywords": [
+        "ADV in first minutes",
+        "10x volume",
+        "opening range highs",
+        "earnings beat",
+        "big volume"
+      ]
+    },
+    {
+      "setup_type": "base_breakout",
+      "description": "Solar stocks forming series of higher lows with range breakouts - EMPH, SPWR, CSIQ all showing this pattern",
+      "entry_criteria": "Break above resistance level with volume after series of higher lows",
+      "exit_criteria": "10-20 day MA depending on stock speed",
+      "keywords": [
+        "higher lows",
+        "range break",
+        "solar sector",
+        "momentum",
+        "tight"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "relative_volume",
+      "threshold": "20% of ADV in first minute is a very strong signal",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "dollar_volume",
+      "threshold": "35M minimum; 10M for smaller accounts",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "XPEV",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Bought at 24.09 opening range highs on election day; up 35% from entry now; IPO breakout in hottest sector. Sold some along the way."
+    },
+    {
+      "ticker": "UPWK",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "Traded 20% of ADV in first minute - perfect EP volume signal. Too thin for large account (would need 100k shares = too much of daily volume). Volume in first minute is THE key signal."
+    },
+    {
+      "ticker": "ROKU",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Historical: traded 5-6x ADV on earnings day. One of best trades historically. Volume is everything on EP day."
+    }
+  ],
+  "market_regime_notes": "Bullish - year-end rally thesis playing out. Multiple sectors breaking out: solars, China names, metals, recent IPOs, biotech. This is what a good market looks like: many stocks in many sectors breaking out simultaneously. Heavily long with 120-130% net long position. MELI, SPWR, EMPH, SLV, NUGT, XPEV, JD all positions. The only way to screw it up now is to do something stupid - focus on waiting.",
+  "key_quotes": [
+    "When you have an orderly pullback into support and some catalyst overhang going away, followed by a breakout with high volume - that's usually good for at least a few weeks of rally",
+    "Episodic pivots with huge volume in the first minutes - those are the best. SNAP traded 10x its ADV on its EP day. That's what you want to see.",
+    "This is exactly what a good market looks like - so many stocks in so many different sectors breaking out at the same time",
+    "Once you're positioned, the only way to screw it up is doing something stupid - now it's all about waiting",
+    "You only live once - if I think the market could do something amazing I want to be there"
+  ],
+  "video_date": "2020-11-05",
+  "video_title": "Heaviest earnings day for growth stocks today",
+  "recap_num": 223
+}

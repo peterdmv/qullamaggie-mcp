@@ -1,0 +1,334 @@
+{
+  "video_id": 319,
+  "youtube_url": "https://www.youtube.com/watch?v=k8kF0bADoww",
+  "topics": [
+    "live trading",
+    "large 5M swing day recap",
+    "struggling trader review session 3",
+    "riot losses",
+    "narrow market conditions",
+    "russell timing",
+    "position management",
+    "growth stock setups"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "RIOT",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "lost 1.4-1.5M in past two sessions; hate this stock; still building higher lows but below all MAs"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "sold most; Bitcoin holding range building higher lows; not long anymore"
+    },
+    {
+      "ticker": "UPST",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "still_holding",
+      "notes": "small position 3% of portfolio; giving room; trailing with 10-day weekly"
+    },
+    {
+      "ticker": "TNA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "sold because closed weak; gapped up 2% next day; would have been nice to hold"
+    },
+    {
+      "ticker": "GM",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "setting up; slower type but very liquid high priced; maybe next week ideal"
+    },
+    {
+      "ticker": "FUTU",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "preferably few more days; setting up"
+    },
+    {
+      "ticker": "TWTR",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "didn't take profits; still holding"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "should have done; beautiful setup"
+    },
+    {
+      "ticker": "NVDA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "had setup 31 March same day bought TSM; if had done NVDA instead would be richer"
+    },
+    {
+      "ticker": "TSM",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "stopped out of remaining half for tiny profit; too slow mover 2.8 ADR"
+    },
+    {
+      "ticker": "CARVANA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "big flag; building higher lows for months; could go to 350-400; one of favorites right now; five-star"
+    },
+    {
+      "ticker": "W",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "similar to Carvana; beautiful flag; building higher lows"
+    },
+    {
+      "ticker": "SC",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "setting up really nicely; just want 20-day to catch up; maybe next week"
+    },
+    {
+      "ticker": "SNAP",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "if goes sideways another week five-star flag"
+    },
+    {
+      "ticker": "TWILIO",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "recovering tech stock"
+    },
+    {
+      "ticker": "FIVERR",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "looks great on weekly; just needs few more sideways days"
+    },
+    {
+      "ticker": "RBLX",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "building higher lows; looks great"
+    },
+    {
+      "ticker": "PLBY",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "new market leader apparently; NFT angle; did deep fundamental analysis live"
+    },
+    {
+      "ticker": "OCGN",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "bought it in January/February; flag breakout from flagpole; went up significantly; not a bottom bounce"
+    },
+    {
+      "ticker": "GME",
+      "direction": "long",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "mentioned in passing; made lots of money on it parabolic short"
+    },
+    {
+      "ticker": "GROW",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "5 April EP breakout; broke out of multi-month range; surfing 50-day; tight before breakout; went straight up"
+    },
+    {
+      "ticker": "ZIM",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "shipping stock; potential setup"
+    },
+    {
+      "ticker": "PLL",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "great setup; surfing 50-day; tight; building triangle"
+    },
+    {
+      "ticker": "SC_2",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "setting up really nicely"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "When you go on margin and something closes weak, kick out everything not acting 100% correct - then watch it gap up next day",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Big money in micro and small cap stocks is when the Russell is in a strong uptrend (10 day rising, 20 day rising, 10 above 20). When Russell is weak, be super selective with small/mid caps",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "In a narrow market driven by mega caps, you must be more selective - if you can't differentiate 3-star from 5-star setups, don't trade",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't trade CMG, restoration hardware, or other slow movers (very low ADR) - they're not worth the effort",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Every day is an opportunity to lose money not just make money; every week and month too - be super selective",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Shopper markets (choppy markets) are way worse than bear markets - bear markets are kind of easy because there are no setups",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The best time to buy breakouts: when market comes out of multi-month correction. Not when it's been straight up for 2-3 months already",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When buying the only game in town (one stock setting up while nothing else is), be very skeptical - you want many things breaking out simultaneously",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Micro cap pumps: once they've had their day in the sun they fade off; no institutional buying pressure; don't bounce off MAs reliably like mid-large caps",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Struggling trader theme 3: setups not good enough, many were on broken stocks with declining moving averages above; no edge on these types",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Good setup for a stock is the one that looks good AND has the right market conditions - mediocre setup in good market beats great setup in bad market",
+      "category": "market_regime",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "flag_pattern",
+      "description": "Carvana - five-star flag setup: made enormous move, then building higher lows for months in tightening flag; if breaks out with conviction could go to 350-400",
+      "entry_criteria": "Buy when breaks out of tight flag with volume; multiple months of base building is ideal",
+      "exit_criteria": "Trail with 10 or 20-day MA",
+      "keywords": [
+        "tight flag",
+        "months of basing",
+        "higher lows",
+        "tightening",
+        "enormous prior move"
+      ]
+    },
+    {
+      "setup_type": "episodic_pivot",
+      "description": "GROW example - EP breakout: broke out of multi-month range, surfing 50-day, tight before breakout, then gapped up on earnings/news and went straight up",
+      "entry_criteria": "Buy on the gap up day when it takes out multi-month range; must have tight setup before",
+      "exit_criteria": "Trail with moving averages",
+      "keywords": [
+        "multi-month range",
+        "surfing 50-day",
+        "tight before breakout",
+        "straight up"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "general",
+      "metric": "adr_percent",
+      "threshold": "5-6%",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "general",
+      "metric": "dollar_volume",
+      "threshold": "20M+ daily minimum",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "RIOT",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Lost 1.4-1.5M in two sessions. Some stocks are just wrong at certain times despite good setup. Bitcoin miners sometimes decouple from Bitcoin due to company-specific issues"
+    },
+    {
+      "ticker": "TNA",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Sold because closed weak; gapped up 2% next day. When on margin, close weak = sell. But sometimes you shake yourself out too early"
+    },
+    {
+      "ticker": "OCGN",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Was a flag breakout from flagpole in Jan/Feb; not a bottom bounce; buying the flag structure worked"
+    },
+    {
+      "ticker": "GROW",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "April 5th EP breakout: broke out of multi-month range with volume; had been surfing 50-day and tight; went straight up. This is what good EP setups look like"
+    },
+    {
+      "ticker": "TSM",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "2.8 ADR - too slow. If had done NVDA instead (same breakout day) would be richer. ADR matters enormously for opportunity size"
+    }
+  ],
+  "market_regime_notes": "Very narrow market - mostly mega caps moving (FAANG etc). Under the surface not great. Russell weak but still building higher lows - potential big move when it finally breaks. Bitcoin still in uptrend building higher lows around 50-day. Crypto miners (RIOT, MARA) losing momentum. Waiting for earnings season and a wave of EP setups. Comparison: 2020 was best market since 1999-2000. Choppy markets harder than bear markets because you keep getting stopped out of mediocre setups.",
+  "key_quotes": [
+    "I hate this stock - I probably lost like 1.4 to 1.5 million on RIOT alone past two sessions",
+    "Every day is an opportunity to lose money not just make money",
+    "Shopper markets are way worse than bear markets",
+    "The best time to buy breakouts: when the market comes out of a multi-month correction",
+    "Being the only game in town makes me very skeptical - I want many things breaking out simultaneously",
+    "Mediocre setup in good market beats great setup in bad market",
+    "Micro cap pumps once they've had their day in the sun they fade off - no institutional buying pressure"
+  ],
+  "video_date": "2021-04-15",
+  "video_title": "Patience and Deep Fundamental Analysis on PLBY Group",
+  "recap_num": 325
+}

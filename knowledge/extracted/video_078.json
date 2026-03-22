@@ -1,0 +1,205 @@
+{
+  "video_id": 78,
+  "youtube_url": "https://www.youtube.com/watch?v=_Nst8wVuNWo",
+  "topics": [
+    "Boeing analysis",
+    "TVIX backside short attempt",
+    "APRN and BNTX short setups",
+    "coronavirus sector rotation",
+    "SPY lower highs on 60-min",
+    "TC2000 platform lag issues",
+    "oil reversal watching",
+    "patience waiting for setups",
+    "TVIX relative strength frustration"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "BA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Troubled company in troubled sector. Surprised it took so long to break down. Big troubles started a year ago but never went lower because market was strong. Only worth a short mean reversion trade."
+    },
+    {
+      "ticker": "TVIX",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "stopped_out",
+      "notes": "Did a starter, got stopped out. 17-bagger from where he initially sold his long. Incredible relative strength vs SPY - SPY took out highs of day but TVIX not near lows. Too much strength to short aggressively."
+    },
+    {
+      "ticker": "APRN",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Short setup watching but decided not to trade. Quadrupled. Kept going higher - felt like they want to take it to $15. Too dangerous to short when momentum keeps pushing higher."
+    },
+    {
+      "ticker": "BNTX",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Short setup watching. Tripled. Thin stock. Decided not to trade."
+    },
+    {
+      "ticker": "IBIO",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Found support on rising 20-day MA. Some virus plays setting up nicely."
+    },
+    {
+      "ticker": "APT",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Looks decent on 60-min. Some higher lows building."
+    },
+    {
+      "ticker": "CODX",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Building higher lows lately. Not yet ready."
+    },
+    {
+      "ticker": "HTBX",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Higher lows. Holding up nicely."
+    },
+    {
+      "ticker": "DWT",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Big move. Backside short interest if it gets there. 99% probably not trading today."
+    },
+    {
+      "ticker": "SPY",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "60-min chart showing lower highs all the way. 20-period line on 60-min acting as resistance - keeps selling it every time it tries."
+    },
+    {
+      "ticker": "VXRT",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Gapping up 41%. Coronavirus name."
+    },
+    {
+      "ticker": "RAD",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Incredibly strong on weekly chart. Trying to reclaim declining 100-day MA."
+    },
+    {
+      "ticker": "CLX",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Strong. Cleaning/disinfectant beneficiary."
+    },
+    {
+      "ticker": "GRUB",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Food delivery beneficiary. Breaking out of highs."
+    },
+    {
+      "ticker": "LAKE",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Much stronger than APT now. APT was the leader a month ago but LAKE has taken over."
+    },
+    {
+      "ticker": "BMRA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Another new coronavirus name. So many new ones appearing daily."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Not happy with how aggressively he traded TVIX. Going to wait for backside before sizing in. Need to see relative weakness compared to SPY before committing size.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a stock you want to short shows relative strength vs the market (market at highs of day but stock not at lows), don't force the short.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If it feels like they want to take a stock to $15 (momentum keeps pushing higher), don't short it. The same thing happened with APT and CODX - they just kept going.",
+      "category": "entry",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Right now it's all about not doing anything crazy. There are incredible opportunities in the near future but patience is required.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For two days in a row we've undercut previous day's lows then rallied - same pattern. May be a sign of bottoming attempt, but need to take out downtrend line to confirm.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When once the market stops going down on bad news, that will be a very good sign. But right now every piece of bad news sends market lower.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "parabolic_short",
+      "description": "TVIX backside short requiring relative weakness confirmation",
+      "entry_criteria": "TVIX must show relative weakness vs SPY (SPY bouncing while TVIX making new lows). Must be below declining VWAP. Need lows of day break for adds.",
+      "exit_criteria": "Cover into flushes. Trail stops.",
+      "keywords": [
+        "TVIX",
+        "relative weakness",
+        "backside",
+        "VWAP",
+        "premium unwind"
+      ]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "TVIX",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "stopped_out",
+      "lesson": "Got stopped out on starter. TVIX showing too much relative strength vs market. Need to wait for genuine backside instead of forcing shorts on front side."
+    },
+    {
+      "ticker": "APRN",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "unknown",
+      "lesson": "Decided not to short despite having it on radar. Stock kept going higher. Similar to APT and CODX pattern of relentless momentum higher. Good discipline to walk away."
+    }
+  ],
+  "market_regime_notes": "Continued extreme volatility but less action personally. China getting back to normal - good news. US and Europe will get worse before better. Two consecutive days of undercut-and-rally pattern at lows may signal bottoming attempt, but downtrend line not broken yet. SPY showing lower highs on 60-min with 20-period resistance. Not a breakout environment. Oil showing reversal signs but no edge yet. TC2000 experiencing platform lag issues during high volatility. Multiple coronavirus names continue to rotate with new ones appearing daily.",
+  "key_quotes": [
+    "I'm not happy with the way I traded TVIX. I've been too aggressive on it and I haven't waited for backside.",
+    "Right now it's all about not doing anything crazy. I think there's gonna be some incredible opportunity in the near future.",
+    "For two days in a row we've undercut the previous day's lows and then rallied. May be a sign of a bottoming attempt.",
+    "When the market stops going down on bad news or even starts going higher on bad news, that would be a very good sign.",
+    "BA is a troubled company in a troubled sector. I'm surprised it took so long for this thing to break down.",
+    "Once TVIX starts showing relative weakness compared to SPY, that's when to really size in on this thing."
+  ],
+  "video_date": "2020-03-18",
+  "video_title": "Many large cap leaders down $35-40%+. Huge opportunity or a trap",
+  "recap_num": 85
+}

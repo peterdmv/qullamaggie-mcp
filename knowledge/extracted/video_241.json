@@ -1,0 +1,280 @@
+{
+  "video_id": 241,
+  "youtube_url": "https://www.youtube.com/watch?v=YTRrhSIj064",
+  "topics": [
+    "bull market momentum",
+    "flag patterns",
+    "high tight flag",
+    "parabolic short setup",
+    "moving average support",
+    "trader vs investor mindset",
+    "trailing stops",
+    "market regime recognition"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "FIVR",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "high tight flag, relentlessly building higher lows surfing 20 day"
+    },
+    {
+      "ticker": "RIOT",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "bitcoin related stock outperforming peers"
+    },
+    {
+      "ticker": "PLTR",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "43B market cap, 12.7 ADR, very tight range - big move either way; if breaks out target 40, if breaks down mid-teens"
+    },
+    {
+      "ticker": "FUBO",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "beast, keeps going up; eventually will be a great short"
+    },
+    {
+      "ticker": "AIRBNB",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "up 30% in 3 sessions, 82B market cap; watching for short setup after flag forms"
+    },
+    {
+      "ticker": "BLINK",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "re-bought after finding support on 10/20 EMAs on 60min; leading EV name, eventually will be great short"
+    },
+    {
+      "ticker": "DQ",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "high tight flag in hot EV sector, working well"
+    },
+    {
+      "ticker": "JUMIA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "wants to go sideways more before breaking out"
+    },
+    {
+      "ticker": "SNOW",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "200x price-to-sales; if builds nice base will buy; 200x sales is crazy valuation"
+    },
+    {
+      "ticker": "TAN",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "sold at 85-86 regretfully, stock kept going higher; found support on 20 SMA"
+    },
+    {
+      "ticker": "QS",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "stopped_out",
+      "notes": "got stopped out on opening range high, re-bought at 66-66.5 when found support on 10/20 EMAs"
+    },
+    {
+      "ticker": "FUTU",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "China stock, might be a scam but trading the setup"
+    },
+    {
+      "ticker": "INAC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "SPAC with nice looking flag"
+    },
+    {
+      "ticker": "BLDP",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "fuel cell related stock in portfolio"
+    },
+    {
+      "ticker": "FCEL",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "fuel cell stock about to take out yesterday's highs"
+    },
+    {
+      "ticker": "ETHG",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Ethereum related, had reverse split 1:9"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Don't shoot yourself in the foot when heavily exposed; protect profits, don't add aggressively",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Trail two-thirds to half of position with a 10-day moving average stop",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You can perfect buying entries but you cannot perfect selling - selling is always hard",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Stick to your sell rules no matter what; don't tinker with the rules",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On ultra-fast movers (50-100% in a few days), use 10 and 20 EMAs on the 60-minute chart as trailing stop instead of daily moving averages",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On slower stocks (ADR 3.5%) use 20-day as trailing stop; on faster stocks (ADR 7%+) use 10-day",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Let the market tell you what it will do - don't predict, listen to what the market is telling you",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Your job as a trader is to find stocks showing momentum and relative strength",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "As a trader you only rent stocks - don't fall in love with them",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Never average down in a bull market unless with a specific moving average setup",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Buy stocks on technical breakouts and sell on sell signals regardless of how good the underlying business is",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You only need a few bull runs to make life-changing money if you learn the language of setups",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "10, 20, and 50-day moving averages are key rocket fuel lines for momentum stocks - they work across 100+ years and across all markets",
+      "category": "entry",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "high_tight_flag",
+      "description": "Stock makes big initial move, then consolidates in a tight flag pattern, building higher lows while surfing the 20-day MA",
+      "entry_criteria": "Breakout above the flag range on volume",
+      "exit_criteria": "Trail with 10-day MA for fast movers or 20-day for slower movers",
+      "keywords": [
+        "high tight flag",
+        "relentlessly building higher lows",
+        "surfing 20 day",
+        "tight range"
+      ]
+    },
+    {
+      "setup_type": "mean_reversion_long",
+      "description": "Fast momentum stock that has pulled back to key moving average support (10, 20, or 50-day) and starts building higher lows",
+      "entry_criteria": "Stock finds support at moving average and starts building higher lows on 60-minute chart",
+      "exit_criteria": "Trail with 10-day EMA on 60-minute chart",
+      "keywords": [
+        "support",
+        "higher lows",
+        "10 20 ema",
+        "60 minute"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "general",
+      "metric": "adr_percent",
+      "threshold": "7+",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "parabolic_short",
+      "metric": "daily_move_percent",
+      "threshold": "30+",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "general",
+      "metric": "market_cap",
+      "threshold": "43B",
+      "operator": "range",
+      "direction": "maximum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "TAN",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Sold too early at 85-86 instead of trailing with 20-day; stock kept going higher; need more patience"
+    },
+    {
+      "ticker": "QS",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Got stopped out on opening range high but rebought when found support on 10/20 EMAs and built higher lows - classic re-entry setup"
+    },
+    {
+      "ticker": "BLINK",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Same re-entry pattern as QS - stopped out of half, then rebought when found support on 10 EMA on 60min and built higher lows"
+    }
+  ],
+  "market_regime_notes": "December 2020 bull run - mania phase similar to late 1990s internet bubble. Everything gapping up except bitcoin-related names. EV, solar, fuel cell, SPAC names leading. Market is extremely generous, forgiving all mistakes. Warning signs: euphoric feeling dangerous, easy money usually leads to sharp shakeouts. This is the 5% of time trading doesn't suck.",
+  "key_quotes": [
+    "Don't shoot yourself in the foot - there are a few nice looking setups but I'm kind of heavily exposed already",
+    "You can perfect buying but you cannot perfect selling - never",
+    "Stick your rules no matter what - don't tinker with the rules - trust me I've tried",
+    "The market is always going to tell you what it's going to do in advance - all you have to do is listen",
+    "These magic lines [10, 20, 50-day MAs] have been working for like 100 years - whatever time period, whatever country, whatever continent in the world",
+    "You only need if you learn the language of setups language of stocks you only need a few bull runs to make life-changing money",
+    "We only rent these stocks - they're just pieces of paper - if you're going to trade you have to be in a trader's mentality"
+  ],
+  "video_date": "2020-12-18",
+  "video_title": "Why do I keep selling too early",
+  "recap_num": 250
+}

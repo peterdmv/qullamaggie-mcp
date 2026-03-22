@@ -1,0 +1,307 @@
+{
+  "video_id": 238,
+  "youtube_url": "https://www.youtube.com/watch?v=iCQQ-m7VRuE",
+  "topics": [
+    "strong bull market open",
+    "crypto names breakout",
+    "NIO short",
+    "MRNA backside",
+    "position sizing and margin",
+    "IB account management"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "MARA",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Triple from initial entry; double from re-entry; got stopped out instantly on initial add then rebought higher; now at up 20% on the day"
+    },
+    {
+      "ticker": "RIOT",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Crypto names going; Bitcoin mania; strong"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Taking out highs of day; adding to triple position in IB; Bitcoin about to break $20k resistance; target $40k-$50k; institutional buying driving bull case"
+    },
+    {
+      "ticker": "NIO",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Short since Friday, half size; covered half at close; gapping down today which is good"
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "stopped_out",
+      "notes": "Short on Friday but had to cover after hours as it gapped higher in AH; now going straight down - missed the short"
+    },
+    {
+      "ticker": "LASER",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Gift that keeps giving; next stop 20-day (~20-22% lower); only 30k shares left (quarter of peak)"
+    },
+    {
+      "ticker": "SILO",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Great trading stock this year; straight up"
+    },
+    {
+      "ticker": "TOKU",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "still_holding",
+      "notes": "Getting tight; could have breakout tomorrow"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Best trading stock 3-4 years running; technically clean; most volume done in it"
+    },
+    {
+      "ticker": "PINTEREST",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Flagging really nicely; building higher lows; can't get below 20-day; getting tight; toward 100 target"
+    },
+    {
+      "ticker": "SQ",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Strong; flagging"
+    },
+    {
+      "ticker": "DQ",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "50-day trampoline play; going straight up"
+    },
+    {
+      "ticker": "AMAZON",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "About to break 3200 range; high-tight flag on weekly; target 4000+ by January"
+    },
+    {
+      "ticker": "FASTLY",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Options up nicely; 10 and 20-day catching up; real setup may come later this week"
+    },
+    {
+      "ticker": "BLDP",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Fuel cell sector; if closes in low-mid 90s great setup coming"
+    },
+    {
+      "ticker": "FCEL",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Found support on 20-day; watching for breakout"
+    },
+    {
+      "ticker": "PELOTON",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Setting up; going higher"
+    },
+    {
+      "ticker": "SNAP",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Still strong"
+    },
+    {
+      "ticker": "PLTR",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Watching; needs to tighten"
+    },
+    {
+      "ticker": "BB",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Looks decent; watching"
+    },
+    {
+      "ticker": "AIRBNB",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Went parabolic on IPO; if sells down and closes weak today, day trading/short-term swing short opportunity coming"
+    },
+    {
+      "ticker": "SHOP",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Amazing on weekly; 6-month consolidation; explosive setup; leading stock of this bull market"
+    },
+    {
+      "ticker": "DKNG",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Started working after being pennies from stopped out"
+    },
+    {
+      "ticker": "SNDL",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Flagging; cannabis name"
+    },
+    {
+      "ticker": "SUNO",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Setting up really nicely"
+    },
+    {
+      "ticker": "APPS",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Good setup when it was tight; current action is loose - not a setup"
+    },
+    {
+      "ticker": "T-DOC",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Looks great on weekly; 205 break looks awesome on weekly"
+    },
+    {
+      "ticker": "COIN_NAMES",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Going full margin in IB on MARA, RIOT, GBTC and one more; IB smallest account up 1100% this year from 150k to 1.7M"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Tesla is the best trading stock both swing and day trading - most technically clean stock, most volume done in it consistently",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Use 10 and 20-day moving averages and maybe VWAP - these are the only indicators you need",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Shorting momentum stocks is very hard - most people blow up trying to short momentum; only do mean reversion shorts on liquid names",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "In bull market with margin: IB account can go to 200% overnight, 400% intraday - but be very careful with margin",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a stock stops you out and immediately reverses, re-buy higher - the setup is still valid",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The cell rules apply only to longs - shorts have different management approach",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If you have a short position gap against you after hours, cover pre-market or at open - manage the risk",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Bitcoin institutional buying driving new bull case: pension funds starting to buy is a big deal - will likely hit $1T market cap",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Slow stocks with ADR 2-3% are not worth trading; only trade high ADR (5%+) fast-moving stocks",
+      "category": "screening",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "flag_pattern",
+      "description": "PINTEREST example: can't get below 20-day; building higher lows; getting tight; looks like heading to 100. Classic bull flag where stock has been surfing the 20-day MA.",
+      "entry_criteria": "Stock surfing 20-day, building higher lows, tight range forming, 20-day acting as support",
+      "exit_criteria": "Close below 20-day moving average",
+      "keywords": [
+        "20-day support",
+        "higher lows",
+        "tight range",
+        "surfing 20-day"
+      ]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "MARA",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Triple from initial entry; double from re-entry. Got stopped out on initial add then re-bought higher (annoying but correct). Bitcoin mania driving the move. IB account went full margin on crypto names."
+    },
+    {
+      "ticker": "GBTC",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Bitcoin about to break $20k resistance heading to $40-50k. Institutional buying (pension funds) is the new driver. Flagging near all-time highs - powerful setup. Tripling position in IB."
+    },
+    {
+      "ticker": "SILO",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Great trading stock this year - one of the best. Always use 10 and 20-day as only indicators needed."
+    }
+  ],
+  "market_regime_notes": "Endless bull market of late 2020. Bitcoin breaking above $20k resistance heading to $40-50k per Bitcoin analyst thesis. Crypto stocks (MARA, RIOT, GBTC) in mania phase. IPO market hot (AIRBNB, DOORDASH opened 100%+ above IPO price). Everything going up. IB smallest account up 1100% YTD from $150k to $1.7M in wall-street-bets mode.",
+  "key_quotes": [
+    "Bitcoin with pension funds buying - this is going to be a trillion dollar market cap - breaking $20k heading to $40k and $50k",
+    "Tesla is the best trading stock - I have done the most volume in it every year for the past 3-4 years; it is just very technically clean",
+    "10 and 20-day moving averages and maybe VWAP - these are the only indicators you need",
+    "Shorting momentum stocks is very hard - most people blow up because they do a lot of shorting momentum stocks",
+    "IB account: started the year with $150k, now at $1.7M - up 1100%; went full margin in coin names",
+    "Once you are profitable you should be aiming for at least 100% - if you have a small account and you are not making 100% you have some work to do"
+  ],
+  "video_date": "2020-12-14",
+  "video_title": "Bitcoing looks like it wants to double soon",
+  "recap_num": 247
+}

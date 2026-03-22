@@ -1,0 +1,189 @@
+{
+  "video_id": 86,
+  "youtube_url": "https://www.youtube.com/watch?v=fi2acIEmnKU",
+  "topics": [
+    "bear_market_trading",
+    "china_fraud_stocks",
+    "short_selling",
+    "gold_oil_leadership",
+    "patience",
+    "bear_market_rally",
+    "insider_buying"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "LK",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Down 80-85% on fraud, traded 63-76 million shares, reminds him of SNUFF in 2011. Halted most of the day. Almost tripled from pre-market lows."
+    },
+    {
+      "ticker": "APT",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Wanted to buy yesterday but missed 14.70 entry, gapping down. Almost went green during session."
+    },
+    {
+      "ticker": "MAR",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Held tiny short overnight, got stopped out - was already extended to the downside, covered all of it"
+    },
+    {
+      "ticker": "UBER",
+      "direction": "short",
+      "setup_type": "bear_flag",
+      "outcome": "win",
+      "notes": "Shorted on relative weakness, 60-minute setup, took out yesterday's lows. Took small profit."
+    },
+    {
+      "ticker": "SPXL",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Part of short portfolio"
+    },
+    {
+      "ticker": "MGM",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Casino stock showing strength early due to insider buy"
+    },
+    {
+      "ticker": "GSX",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Another China stock suspected of cooking books, shorted it expecting a 30% drop if confidence is lost"
+    },
+    {
+      "ticker": "DKNG",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "One of the strongest stocks"
+    },
+    {
+      "ticker": "TVIX",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Building week-long range in 300s, expects 50% move either direction when it breaks"
+    },
+    {
+      "ticker": "TDOC",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Inverse market stock, goes up when market goes down"
+    },
+    {
+      "ticker": "ZM",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Inverse market stock, not great signs"
+    },
+    {
+      "ticker": "PLD",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Building higher lows of rising 150-day, accelerating revenue growth, strong uptrend"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "No one knows anything - even billionaire hedge fund managers can lose billions on frauds. Don't trust blindly.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Never trust Chinese company numbers - they are very corrupt and you can't trust any number",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Down markets are a perfect time to see which stocks are holding up well and showing relative strength",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Halt risk is huge on crashed/fraud stocks - avoid trading them",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "In the next few months after a crash there will be life-changing amounts of money to be made - just have to wait and have patience",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "In bear markets, focus on the most liquid higher priced stocks and remove thin names from watchlists",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Classic bear market action: strong first couple of hours then fade the rest of the day",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Record insider buying is a signal to watch - but timing may be off",
+      "category": "screening",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "bear_flag",
+      "description": "60-minute bear flag short in bear market",
+      "entry_criteria": "Stock showing relative weakness, taking out yesterday's lows or opening range lows on 60-minute chart",
+      "exit_criteria": "Cover into weakness or on profit target",
+      "keywords": [
+        "bear_flag",
+        "60_minute",
+        "relative_weakness",
+        "opening_range_lows"
+      ]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "LK",
+      "setup_type": "other",
+      "direction": "watching",
+      "outcome": "unknown",
+      "lesson": "Reminds of SNUFF 2011 - John Paulson lost a billion on SNUFF. No one knows anything - even top hedge fund managers get caught in frauds."
+    },
+    {
+      "ticker": "UBER",
+      "setup_type": "bear_flag",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Relative weakness is a key indicator - stock not bouncing with market is a short signal"
+    },
+    {
+      "ticker": "MAR",
+      "setup_type": "other",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "Don't short something already extended to the downside - entry wasn't good"
+    }
+  ],
+  "market_regime_notes": "Full bear market. Classic bear market rally pattern - strong first hours then fade. Gold and oil showing leadership. Waiting for right spots with patience. Down markets are perfect for identifying relative strength leaders for when market eventually turns. Many life-changing opportunities coming in next few months.",
+  "key_quotes": [
+    "No one knows anything. You think these billionaires know - no one knows anything.",
+    "In the next few months I think there's gonna be some life-changing amounts of money to be made in the markets - just have to wait for the right spots, just have to wait and have patience.",
+    "Down markets are a perfect time for seeing which stocks are holding up well and which ones are strong.",
+    "Classic bear market action - you get a strong first couple of hours and then you get a sell-off the rest of the day."
+  ],
+  "video_date": "2020-04-02",
+  "video_title": "My favorite growth stock turned out to be a FRAUD",
+  "recap_num": 93
+}

@@ -1,0 +1,312 @@
+{
+  "video_id": 165,
+  "youtube_url": "https://www.youtube.com/watch?v=vYDDihwS1oM",
+  "topics": [
+    "pre-market scan walkthrough",
+    "episodic pivots",
+    "research methodology",
+    "reverse parabolic (bounce setup)",
+    "overstock short management",
+    "market conditions for breakouts",
+    "studying past winners methodology",
+    "NVAX short setup"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "NVAX",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Watching for gap up to 150s on Monday for reversal short. Compared to TSLA March pattern."
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Third size, trailing with 10/20 day MAs."
+    },
+    {
+      "ticker": "TDOC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "loss",
+      "notes": "Took 76k loss. Failed at moving averages."
+    },
+    {
+      "ticker": "FSLY",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Probably going to stop out. Weakness in growth names."
+    },
+    {
+      "ticker": "OSTK",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Looking for it to get below 10/20 EMAs on 60 min chart."
+    },
+    {
+      "ticker": "GSX",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Still short 6000 shares from 130s. Added 10-15k shares. Target mid-75s (50 day)."
+    },
+    {
+      "ticker": "INO",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "100k shares at 13.22 avg, now at 15. Reverse parabolic setup - momentum stock bounced off key MA after big pullback."
+    },
+    {
+      "ticker": "ROKU",
+      "direction": "watching",
+      "setup_type": "high_tight_flag",
+      "outcome": "unknown",
+      "notes": "Watching for higher low at 147 area. Weekly setting up."
+    },
+    {
+      "ticker": "TWTR",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Setting up nicely for next week. Lower ADR though."
+    },
+    {
+      "ticker": "PINS",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Strongest, surfing 10 day. Looking good for next week."
+    },
+    {
+      "ticker": "NIO",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Passed on breakout that looked exactly like SRNE pattern. Doubled in couple weeks."
+    },
+    {
+      "ticker": "SRNE",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Similar pattern to NIO. Surfed 10 day then 20 day, built higher lows, broke out and doubled."
+    },
+    {
+      "ticker": "JD",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "Reports Monday. If gaps up over mid-63 area on good earnings, will take enormous position."
+    },
+    {
+      "ticker": "PDD",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Breaking down, not looking good anymore."
+    },
+    {
+      "ticker": "DKNG",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Got stopped out on earnings gap down. Smaller position due to known earnings."
+    },
+    {
+      "ticker": "RIOT",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Setting up, pulled back and building ranges."
+    },
+    {
+      "ticker": "MARA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Setting up with RIOT."
+    },
+    {
+      "ticker": "NFLX",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Surfing 50 day, building higher lows. Market momentum leader."
+    },
+    {
+      "ticker": "W",
+      "direction": "long",
+      "setup_type": "high_tight_flag",
+      "outcome": "still_holding",
+      "notes": "Possible 600k trade. Up 40% in 2 weeks."
+    },
+    {
+      "ticker": "FTCH",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "Earnings gapper but already up 300% - higher fail rate on extended stocks."
+    },
+    {
+      "ticker": "SPG",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Long pretty much full size on Amazon news."
+    },
+    {
+      "ticker": "CALX",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "5+ star setup. Huge earnings beat. Could go to 30 on breakout. ADR 24%."
+    },
+    {
+      "ticker": "KUMU",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Trades less than 5M volume - too illiquid, shouldn't be on anyone's scans."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Have at least a 5 or 10 million dollar volume cutoff on your scans. No need to trade ultra-illiquid stocks.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Episodic pivots work best when the stock is coming out of long sideways or weakness, not when already up 300%.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For research: go to DC2000, pull up all US stocks, sort alphabetically, monthly view. Look at every stock that made a big move (couple hundred percent in a year or 1000% in 3-5 years). Put in separate watchlist. Then study daily patterns.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The same breakout patterns repeat over and over again. You need to learn them.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If the stock is way extended and the nearest moving average is 17% lower, generally wait for MAs to catch up. Sometimes fastest stocks don't need to catch up completely.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't get the word 'short squeeze' in your vocabulary. Legitimate short squeezes are very very rare.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Sector rotational bull markets - just follow the setups. Don't overthink it. Focus on good setups and everything else takes care of itself.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The hardest markets to trade are when markets have gone up for months and hang near highs but breakouts don't have follow-through.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Focus on the right things. You don't need to know what Trump's doing, what China's doing, or planetary movements. You need focus.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If you want to get rich in trading, you need to build your own skill set. There is no other way. Invest in yourself.",
+      "category": "psychology",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "reverse_parabolic_long",
+      "description": "Extreme momentum stock that pulls back sharply (40-50%+), bounces off key moving average, then sets up tight for potential move higher.",
+      "entry_criteria": "Momentum stock down 50-70% in few days/weeks, bounces off key MA (50/200 day), wait for tight setup",
+      "exit_criteria": "Trail with moving averages",
+      "keywords": [
+        "reverse parabolic",
+        "bounce",
+        "key moving average",
+        "momentum stock pullback"
+      ]
+    },
+    {
+      "setup_type": "episodic_pivot",
+      "description": "Stocks gapping up on earnings/news from a base or extended sideways period. Best when stock has been going sideways for a long time.",
+      "entry_criteria": "Stock coming out of long sideways period or weakness, gaps up on earnings/news, buy above range",
+      "exit_criteria": "Follow standard sell rules",
+      "keywords": [
+        "episodic pivot",
+        "earnings gap",
+        "sideways base",
+        "news catalyst"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "screening",
+      "metric": "dollar_volume",
+      "threshold": "5000000",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "reverse_parabolic_long",
+      "metric": "daily_move_percent",
+      "threshold": "50",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "INO",
+      "setup_type": "reverse_parabolic_long",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Reverse parabolic long: momentum stock down 40% in 3 days, bounced off rising 105 day MA. 100k shares at 13.22, now at 15."
+    },
+    {
+      "ticker": "TDOC",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "76k loss. When market goes up and growth names pull back while value names are up, that's a bad sign for growth longs."
+    },
+    {
+      "ticker": "W",
+      "setup_type": "high_tight_flag",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Probably a 600k trade. Up 40% in 2 weeks. One really nice trade in a choppy market makes up for 4-5 stops."
+    },
+    {
+      "ticker": "NIO",
+      "setup_type": "breakout",
+      "direction": "watching",
+      "outcome": "unknown",
+      "lesson": "Passed on a breakout that looked identical to SRNE pattern. Both doubled. Patterns repeat - you must learn to recognize them."
+    }
+  ],
+  "market_regime_notes": "Difficult choppy market. Markets near highs but growth names pulling back while value/airline/cruise names rotate in briefly then fade. Breakouts lacking follow-through for 2 weeks. One nice trade then 4-5 stops. Best to be patient and wait for next week's setups.",
+  "key_quotes": [
+    "The same patterns happen over and over and over again. You gotta learn these patterns.",
+    "If you want to get rich in trading you need focus and you need to focus on the right things.",
+    "You don't need to know what's going on in the world. You need to have focus.",
+    "There is no other way. You're not gonna get rich by following someone else. You need to build your own skill set.",
+    "In choppy markets you will have like one really nice trade and then four or five that stop you out."
+  ],
+  "video_date": "2020-08-14",
+  "video_title": "If you want to make millions, YOU have to do the work. I’m just here to guide you and provide inspir",
+  "recap_num": 175
+}

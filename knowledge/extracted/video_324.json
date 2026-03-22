@@ -1,0 +1,280 @@
+{
+  "video_id": 324,
+  "youtube_url": "https://www.youtube.com/watch?v=xnrajRDbw_0",
+  "topics": [
+    "live trading session",
+    "stock screening",
+    "earnings season preparation",
+    "flag patterns",
+    "ETF trading",
+    "market regime analysis"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "CELSIUS",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Mentioned as holding up well, streamer made promise to drink Celsius if goes to 100"
+    },
+    {
+      "ticker": "CCIV",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "SPAC/bomb setup, streamer finds unreliable"
+    },
+    {
+      "ticker": "LRCX",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Stopped out when closed below 20-day, followed rules"
+    },
+    {
+      "ticker": "AMAT",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Stopped out on close below 20-day, but followed rules"
+    },
+    {
+      "ticker": "ETHG",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Sold near lows, then it ran much higher"
+    },
+    {
+      "ticker": "HEQ",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Triple silver ETF, large position, bought with some chasing"
+    },
+    {
+      "ticker": "TNA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Triple Russell ETF, textbook higher lows, watching for breakout, would go full size"
+    },
+    {
+      "ticker": "IWN",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Russell 2000 value ETF, five-star flag setup"
+    },
+    {
+      "ticker": "SNAP",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Looks great on weekly, needs to tighten on daily"
+    },
+    {
+      "ticker": "NET",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Coming out of multi-month range on rising 150-day"
+    },
+    {
+      "ticker": "SQUARE",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Five months sideways, almost a five-star setup"
+    },
+    {
+      "ticker": "ROKU",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Watching for breakout"
+    },
+    {
+      "ticker": "WIX",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Almost year-long base, building higher lows, earnings in 3 weeks, would buy if breaks low 300s"
+    },
+    {
+      "ticker": "CARVANA",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Weekly looks cool, potential breakout candidate"
+    },
+    {
+      "ticker": "SQM",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Tight, surfing 100-day, hot sector lithium, too thin"
+    },
+    {
+      "ticker": "NVAX",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Watching to add more if goes sideways more days"
+    },
+    {
+      "ticker": "NIU",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Electric scooter, surfing rising 150-day, 7 months of higher lows, may be legit"
+    },
+    {
+      "ticker": "MELEE",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Looks like Tesla on weekly before breakout"
+    },
+    {
+      "ticker": "ALB",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Lithium sector, broke out"
+    },
+    {
+      "ticker": "PINTEREST",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Needs more work, building higher lows"
+    },
+    {
+      "ticker": "TAL",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Historical example of five-star setup surfing 50-day"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Follow your rules - even when stopped out on intraday volatility, don't break trading rules",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Stocks that are in long bases (6-12 months) when they break out can make big multi-month moves",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Patience is key - just because the market is open doesn't mean you have to trade",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Look for stocks surfing rising moving averages (10, 20, 50, 100, 150-day) in clean controlled manner vs random stocks",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Triple ETFs can make outsized moves - Russell TNA made 171% when Russell made 40%",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Avoid stocks with barcode patterns - all over the place with no clean trends",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For stocks that close below 20-day, must obey the sell rule regardless of conviction",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Prefer stocks with previous uptrends where you can identify tight consolidation areas before breakout",
+      "category": "entry",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "flag_pattern",
+      "description": "Stock with previous uptrend that goes sideways in controlled manner, building higher lows, surfing major moving averages",
+      "entry_criteria": "Break out of tight consolidation area near highs or above key moving average",
+      "exit_criteria": "Close below 20-day moving average",
+      "keywords": [
+        "higher lows",
+        "surfing",
+        "tight",
+        "clean",
+        "controlled"
+      ]
+    },
+    {
+      "setup_type": "base_breakout",
+      "description": "Stock that has been consolidating for 6-12 months in a long base, then breaks out",
+      "entry_criteria": "Break above resistance of multi-month base on volume",
+      "exit_criteria": "Trail with 20 or 50-day moving average",
+      "keywords": [
+        "long base",
+        "year-long consolidation",
+        "higher lows",
+        "earnings catalyst"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "flag_pattern",
+      "metric": "adr_percent",
+      "threshold": "higher ADR preferred",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "any",
+      "metric": "dollar_volume",
+      "threshold": "sufficient liquidity for size",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "LRCX",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Follow your exit rules - close below 20-day means sell even if you're convinced it will recover"
+    },
+    {
+      "ticker": "TAL",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "September 2013 historical example - surfing 50-day with tight areas led to multi-year runner"
+    },
+    {
+      "ticker": "TNA",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "Triple ETFs amplify index moves - Russell 40% = TNA 171%, consider triple ETFs for sector thesis"
+    }
+  ],
+  "market_regime_notes": "Not many individual stock setups during this period. Market in slow grind higher mode. Hopeful for upcoming earnings season as many leaders have been basing 4-8 months. Russell setting up textbook higher lows pattern. Careful selectivity required.",
+  "key_quotes": [
+    "Just because the market is open doesn't mean you have to trade",
+    "Patience is so important - I'd rather wait for great setups rather than chase random updates",
+    "If you really focus on one thing you can be the best at what you do",
+    "You have to identify randomness versus something where you have an edge in a split of a second",
+    "Our job is to identify the times when the next step higher is going to occur"
+  ],
+  "video_date": "2021-04-22",
+  "video_title": "Lots of things setting up into earnings season",
+  "recap_num": 330
+}

@@ -1,0 +1,159 @@
+{
+  "video_id": 295,
+  "youtube_url": "https://www.youtube.com/watch?v=7FwJ4xIX6aA",
+  "topics": [
+    "bounce setups in downtrend",
+    "triple ETFs",
+    "sector strength",
+    "ADR requirements",
+    "parabolic short on small caps",
+    "screener fundamentals",
+    "earnings quality"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "GME",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Long quarter/third size; building higher lows; bounce not convincing"
+    },
+    {
+      "ticker": "GMBL",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Tiny position; wide stop at lows of Friday; building higher lows around 16 area"
+    },
+    {
+      "ticker": "TQQQ",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Bought because held the dip; less than 10% of account"
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Bought when held 100-day; mean reversion type trade"
+    },
+    {
+      "ticker": "EYES",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Parabolic short; 10-bagger in 2 sessions; located 200k shares"
+    },
+    {
+      "ticker": "FLGT",
+      "direction": "watching",
+      "setup_type": "earnings_gap",
+      "outcome": "unknown",
+      "notes": "Quadruple digit EPS and revenue growth; COVID genetic testing"
+    },
+    {
+      "ticker": "CPE",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Five-star setup doing what five-star setups do"
+    },
+    {
+      "ticker": "TAN",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Bounce buy failed"
+    },
+    {
+      "ticker": "ICLN",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Covered short; made big move down"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "For triple ETFs use the same technical analysis as everything else. Percentage moves are bigger so use smaller position sizes.",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Never buy stocks with an ADR of 2-3% or less if you want to make meaningful money trading.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You want earnings outliers - the mind-blowing ones with holy-shit EPS and revenue numbers.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If you keep trading five-star setups you are going to have five-star results.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "In difficult markets don't try to find the bottom; wait for solid setups you are comfortable with.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "After 10 days is the usual target on parabolic short setups; secondary target is the 20-day.",
+      "category": "exit",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "parabolic_short",
+      "description": "Stock up 1000%+ in 2 sessions; short on weakness after backside develops",
+      "entry_criteria": "Wait for weakness; don't short into strength",
+      "exit_criteria": "10-day moving average as first target; 20-day as secondary",
+      "keywords": [
+        "parabolic",
+        "10-bagger",
+        "backside",
+        "weakness"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "general",
+      "metric": "adr_percent",
+      "threshold": "3.0%+",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "EYES",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "unknown",
+      "lesson": "10-bagger in 2 sessions; parabolic short setup; wait for weakness not strength"
+    },
+    {
+      "ticker": "CPE",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Five-star setup does what five-star setups do; no support until rising 10-day"
+    }
+  ],
+  "market_regime_notes": "Duplicate content of video 290. Market had big bombs on Friday. Bounce attempts but not convinced. Would prefer washout to 200-day. Mixed market mostly shorts. Energy names and crypto names some opportunity.",
+  "key_quotes": [
+    "If you keep trading five-star setups you're going to have five-star results.",
+    "You want the holy-shit moment when you look at earnings.",
+    "Never trade stocks with an ADR of 2-3% if you want meaningful returns.",
+    "After 10 days is my target on parabolic shorts; the secondary target is the 20-day."
+  ],
+  "video_date": "2021-03-17",
+  "video_title": "Late upload – Monday March",
+  "recap_num": 306
+}

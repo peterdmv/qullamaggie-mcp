@@ -1,0 +1,394 @@
+{
+  "video_id": 317,
+  "youtube_url": "https://www.youtube.com/watch?v=ynnCwnIQ5Pg",
+  "topics": [
+    "live trading",
+    "struggling trader review session 1",
+    "riot bitcoin position loss",
+    "setup quality analysis",
+    "biotech EP discussion",
+    "ep criteria detailed",
+    "position sizing",
+    "market conditions"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "RIOT",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "400k loss; stopped out late day; re-bought pre-market; Citron short has piled on"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "kept half from lower basis; Bitcoin holding up; now full size"
+    },
+    {
+      "ticker": "TPL",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "flagging; relentlessly surfing 10-day; would prefer more sideways"
+    },
+    {
+      "ticker": "MU",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "building higher lows relentlessly; gonna break out and go to 130 in straight line once it goes"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "should have done this instead of MU; set up perfectly"
+    },
+    {
+      "ticker": "AMAT",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "sold third yesterday when closed below 10-day; trailing with moving averages"
+    },
+    {
+      "ticker": "UPST",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "still_holding",
+      "notes": "trailing with 50-day; small position; still think could go higher"
+    },
+    {
+      "ticker": "TIGR",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "building higher lows since bounced off rising 100-day"
+    },
+    {
+      "ticker": "FUTU",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "setting up really nicely; ideally few more days for 20-day to catch up"
+    },
+    {
+      "ticker": "PLL",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "much better setup than LAC; surfing 50-day"
+    },
+    {
+      "ticker": "FIVERR",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "better setup than Upwork; surfing moving averages"
+    },
+    {
+      "ticker": "SQ",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "going straight up; should have bought when it bounced off rising 150-day; missed it"
+    },
+    {
+      "ticker": "CRWD",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "undercut rising 150; had breakout day of range; now bouncing higher"
+    },
+    {
+      "ticker": "ROKU",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "bounced off rising 150-day"
+    },
+    {
+      "ticker": "ZS",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "above 150-day; recovering tech software name"
+    },
+    {
+      "ticker": "TTD",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "above 150-day; recovering"
+    },
+    {
+      "ticker": "TWTR",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "bounced off rising 50-day; tight candle day before; not traditional setup but variation - buy leading stocks near major MAs"
+    },
+    {
+      "ticker": "FLGT",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "finding support on rising 100-day; potential entry"
+    },
+    {
+      "ticker": "IWM",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "russell 2000 etf; flagging really nicely; tight flag; watching for breakout"
+    },
+    {
+      "ticker": "TNA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "triple leveraged russell; watching for breakout"
+    },
+    {
+      "ticker": "MARA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "much stronger than RIOT; was leading and now lagging vs bitcoin"
+    },
+    {
+      "ticker": "BNTX",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "in hindsight was good setup surfing rising 150; broke out of consolidation; up 30% but dropped the ball"
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "building higher lows; could have setup in few weeks"
+    },
+    {
+      "ticker": "JD",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "win",
+      "notes": "hybrid EP/breakout; mega cap stock so 4-5% gap was enough; earnings breakout; bought size"
+    },
+    {
+      "ticker": "ASXC",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "struggling trader review - not ideal entry day; market was in correction; setup mediocre"
+    },
+    {
+      "ticker": "OVV",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "struggling trader review - decent setup; bounced off rising 50-day; just failed"
+    },
+    {
+      "ticker": "DSX",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "struggling trader review - five-star setup; 5/5; followed all rules"
+    },
+    {
+      "ticker": "GI",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "stopped_out",
+      "notes": "struggling trader review - solid EP but anticipated breakout; entry wasn't great"
+    },
+    {
+      "ticker": "UAL",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "struggling trader review - decent setup; could have made money following cell rules but defender closed weak"
+    },
+    {
+      "ticker": "FANG",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "oil/gas name; interesting; finding support on 50-day; showing relative strength to sector"
+    },
+    {
+      "ticker": "SBWR",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "example of good setup - clean range break; 5 star"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "EP doesn't necessarily have to be 10% gap all the time - for slower moving large/mega cap stocks, EP can be less than 10%; for JD (mega cap) 4-5% gap was enough",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Favorite type of EP is earnings-related (guidance or earnings releases) - much easier than biotech EPs because biotech has too many moving parts",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "My favorite EP type: the ones that try to break down intraday and then reverse and take out the highs of the day late or mid-day",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You want to buy leading stocks near major moving averages - the same idea as high tight flags; Twitter bounced off rising 50-day was not traditional but a variation",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Square is a variation of the setup - when they pull back and start building higher lows off a major moving average, that's when you buy",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "A breakout is not just a 4% move - it's all relative. 4% on a 1% ADR stock is chasing; 4% on a 5% ADR stock is normal. Don't use arbitrary percentage rules",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Can enter on previous day's highs instead of opening range highs, but make sure you have edge backed by thousands of examples from history",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Confirmed multi-million dollar contracts as EP catalyst: needs to be relevant dollar amount for company, not already priced in, not a renewal - must be genuine positive surprise",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The trader feedback theme: 90% of the setups were shitty - people haven't done homework; need to spend at least a few hundred hours learning what a good setup looks like",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Avoid mean reversion trades - if you can't make money buying simple breakouts, you're not going to make money doing anything else",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Stay away from UVXY and volatility instruments unless you really know what you're doing - they will cut accounts to pieces",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Avoid broken momentum stocks for new entries - look for stocks in uptrend surfing 10, 20, or 50-day",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Only the ones you trade with clean ranges breaking out - these are the setups: clean flag break, linear move, tight range before breakout",
+      "category": "entry",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "episodic_pivot",
+      "description": "Best EP type: earnings or guidance surprise; stock tries to break down intraday, then reverses and takes out highs of day late/mid-day with massive volume surge",
+      "entry_criteria": "Buy when takes out intraday highs with confirmation; look for stocks surfing 20-day in strong market that gap up huge",
+      "exit_criteria": "Trail with moving averages; cut quickly if fails",
+      "keywords": [
+        "earnings gap",
+        "guidance surprise",
+        "reversal",
+        "intraday high",
+        "massive volume"
+      ]
+    },
+    {
+      "setup_type": "flag_pattern",
+      "description": "Good setup example (SBWR, DSX): linear move, stock pulls back to key moving average, builds tight range, then breaks out with clean volume",
+      "entry_criteria": "Buy the breakout day; entry must be on or near the breakout; not inside the range",
+      "exit_criteria": "Follow cell rules: sell third to half after 3-5 days; trail with 10 or 20-day",
+      "keywords": [
+        "linear move",
+        "tight range",
+        "clean break",
+        "not random",
+        "orderly"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "daily_move_percent",
+      "threshold": "10% for most stocks; can be less for mega caps",
+      "operator": "range",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "general",
+      "metric": "adr_percent",
+      "threshold": "5%+",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "RIOT",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Took 400k loss; stopped out late day then it went higher next day. Fundamental shorts (Citron) piling on explained RIOT lagging vs MARA. Re-bought pre-market. Patience needed with good setups"
+    },
+    {
+      "ticker": "JD",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Hybrid EP/breakout on mega cap; only 4-5% gap but it was a mega cap so that was enough; bought big size; went straight up"
+    },
+    {
+      "ticker": "DSX",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Five-star setup; trader followed all rules correctly; sold half after a few days; trailed with 10-day. Perfect execution"
+    },
+    {
+      "ticker": "ASXC",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Not an ideal entry day - should have waited for the actual range break day; bought inside range not on breakout day"
+    },
+    {
+      "ticker": "UVXY_REVIEW",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Struggling trader was trading UVXY - don't trade volatility instruments unless you really know what you're doing; they'll cut your account to pieces"
+    }
+  ],
+  "market_regime_notes": "Mixed environment. Large-cap tech/software recovering nicely from correction (CRWD, ROKU, ZS, TTD, SQ, TWTR all bouncing off major moving averages). Russell 2000 flagging nicely and could break out for big small-cap move. Bitcoin holding up; RIOT lagging due to Citron short thesis. Semis somewhat weak intraday. Still waiting for the really perfect setups. The struggling trader feedback sessions revealed: 90% of submitted setups were bad quality - broken stocks, random entries, low ADR stocks, mean reversion attempts.",
+  "key_quotes": [
+    "I lost about four hundred thousand on riot alone and now it's getting higher",
+    "EP doesn't necessarily have to be 10% all the time - for a mega cap like JD, 4-5% gap was enough",
+    "My favorite type of EP is earnings related - they're just so much easier than biotech EPs",
+    "Stay away from mean reversion - if you can't make money buying simple breakouts you're not going to make money doing anything else",
+    "90% of the setups were shitty - people haven't done their homework",
+    "You need to spend at least a few hundred hours learning what a good setup looks like",
+    "The only thing worse than a random setup is a random setup on a random stock"
+  ],
+  "video_date": "2021-04-13",
+  "video_title": "New project! Struggling trader feedback starting 16.10-16.32 desktop time",
+  "recap_num": 323
+}

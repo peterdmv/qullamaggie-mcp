@@ -1,0 +1,309 @@
+{
+  "video_id": 309,
+  "youtube_url": "https://www.youtube.com/watch?v=9hpxrScUia4",
+  "topics": [
+    "live trading stream",
+    "base building period",
+    "airline sector",
+    "biotech ETF analysis",
+    "MU earnings preview",
+    "zoom short",
+    "semiconductor accumulation",
+    "margin rules",
+    "reminiscences of a stock operator",
+    "prop firms discussion"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "AAL",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Airline; went long; one of strongest sectors"
+    },
+    {
+      "ticker": "JETS",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Airline ETF; strong sector"
+    },
+    {
+      "ticker": "MU",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Reports earnings after close; hoping for gap-up EP tomorrow; mega cap, great trading stock"
+    },
+    {
+      "ticker": "ZOOM",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Relentlessly building lower highs; relative weakness vs bouncing market"
+    },
+    {
+      "ticker": "AMAT",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Semiconductor; full size"
+    },
+    {
+      "ticker": "LRCX",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Semiconductor; full size"
+    },
+    {
+      "ticker": "TSM",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Chip maker; chip shortage beneficiary; watching"
+    },
+    {
+      "ticker": "AMAZON",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Big tight flag, building higher lows; above 3100-3200 breakout"
+    },
+    {
+      "ticker": "NVIDIA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Similar to Amazon; building higher lows"
+    },
+    {
+      "ticker": "PDD",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Bounced off 200-day; 37% drawdown but still in uptrend"
+    },
+    {
+      "ticker": "MELEE",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Riding 200-day, building higher lows"
+    },
+    {
+      "ticker": "SQUARE",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Riding major MA, building higher lows"
+    },
+    {
+      "ticker": "PINTEREST",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Building higher lows, getting tighter"
+    },
+    {
+      "ticker": "ROKU",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Holding rising 150, building higher lows"
+    },
+    {
+      "ticker": "XBI",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Biotech ETF; bear flagging on 200-day"
+    },
+    {
+      "ticker": "ARKK",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "ARK ETF short"
+    },
+    {
+      "ticker": "NIO",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Bouncing off 150-day; lowering stop"
+    },
+    {
+      "ticker": "MARA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Crypto miner; strong candle; ready to go"
+    },
+    {
+      "ticker": "DLA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Gene editing stock; big flag"
+    },
+    {
+      "ticker": "BEAM",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Gene editing; undercut-reclaim 100-day pattern"
+    },
+    {
+      "ticker": "SOXL",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Triple semiconductor ETF; will buy on sector breakout"
+    },
+    {
+      "ticker": "KWEB",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "China tech ETF; watching"
+    },
+    {
+      "ticker": "SAVE",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Airline; good setup"
+    },
+    {
+      "ticker": "TESLA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Covered half; use 10-day as stop for rest"
+    },
+    {
+      "ticker": "IBB",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Biotech ETF; bounced off 200-day beautifully"
+    },
+    {
+      "ticker": "FTCH",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Week down to 200-day; still in uptrend; leading stock in drawdown"
+    },
+    {
+      "ticker": "PFMT",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "South Korea ETF; big flag; low ADR but went 40% last time it broke out"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Only use margin if things are going well — margin is to be EARNED; don't touch it if things are not going well",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For volume on breakouts: I really don't give a f*** about volume UNLESS it's an EP — just buy if it's a good setup",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The only thing I really care about for volume is episodic pivots — if big volume doesn't come in first few minutes, not interested",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For breakouts of major MAs on leading stocks in drawdown: look for undercut-and-reclaim then range breakout",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "To study setups: go through all 6000 US stocks alphabetically on monthly chart; put everything that made big moves in separate list; study setups, news context",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Blow-ups always have one or two things in common: no exit rules OR too much leverage (plus sometimes being a big player in a small market)",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Best trading book ever: Reminiscences of a Stock Operator annotated version — read it to understand human psychology in markets",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Lower your stops to break-even when markets start showing strength — free trades eliminate downside",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When former leaders bounce off their 150-day moving averages with undercut-and-reclaim — lower your short stops; not worth the risk",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Prop firms only make sense for traders who are NOT wildly successful — a really good trader will grow their account on their own and doesn't need outside capital",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When you see a lot of stocks holding/bouncing in different sectors simultaneously — that's constructive, sign of potential market recovery",
+      "category": "market_regime",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [],
+  "quantitative_criteria": [
+    {
+      "setup_type": "general",
+      "metric": "adr_percent",
+      "threshold": "choose highest ADR when two stocks have same quality setup in same sector",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "BILL HWANG/ARCHEGOS",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Started with $200M turned into $10B using massive leverage in a bull market — turned to $0. Blow-ups: no exit rules + too much leverage. Study these to understand what not to do."
+    },
+    {
+      "ticker": "DRUCKENMILLER",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Got FOMO near top of internet bubble, went long tech near peak, everything crashed. Then switched to short side and made money. Study blow-ups and drawdowns of the best traders."
+    },
+    {
+      "ticker": "SOROS",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Thought crash would come in Japan, went long US, shorted Japan — crash came in US. Even the best are wrong sometimes. The key is loss-taking. Soros is the best loss-taker ever."
+    }
+  ],
+  "market_regime_notes": "Duplicate of video 308 transcript content (same word count: 8203). Same session continues with patience theme. Former leaders bouncing off MAs is constructive but not confirmed. Airlines and semiconductors strongest sectors. Being patient, not forcing trades, covering some shorts as market shows strength. Key message: this is base building — wait for it to complete, then profit from it.",
+  "key_quotes": [
+    "Margin is to be EARNED — just because it's there doesn't mean you deserve using it.",
+    "The only thing I care about for volume is episodic pivots — if big volume doesn't come in first few minutes, not interested.",
+    "All blow-ups have in common: no exit rules, or too much leverage.",
+    "Soros is the best loss-taker ever — study Soros.",
+    "What you need is one eye and one brain — don't make things more complex than they are.",
+    "Prop firms only make sense for traders who are not wildly successful."
+  ],
+  "video_date": "2021-03-30",
+  "video_title": "Bullish signs emerging",
+  "recap_num": 315
+}

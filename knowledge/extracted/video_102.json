@@ -1,0 +1,425 @@
+{
+  "video_id": 102,
+  "youtube_url": "https://www.youtube.com/watch?v=48oX0A2V0-0",
+  "topics": [
+    "portfolio_review",
+    "mean_reversion_shorts",
+    "vwap_trading",
+    "opening_range_breakdowns",
+    "cruise_lines",
+    "airline_bear_flags",
+    "top_money_making_setups",
+    "trading_background",
+    "tim_sykes_influence",
+    "60_minute_chart",
+    "position_management",
+    "ino_short",
+    "etsy_short",
+    "w_short"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "INO",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Still short about 40% from yesterday. Had 85K shares intraday yesterday, held 36K overnight. Gapping up on PR. Free trade now (stop at 15 below entry). Looking for opening range lows to add. Target sub-12. Added on opening range lows and VWAP fail. 60-minute chart shows clean technical trading - opening range lows and VWAP fail both days. Super liquid and trader-friendly stock. Should have done more size."
+    },
+    {
+      "ticker": "NUGT",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Building higher lows on 60-minute chart. Going higher with GDX."
+    },
+    {
+      "ticker": "BA",
+      "direction": "short",
+      "setup_type": "bear_flag",
+      "outcome": "stopped_out",
+      "notes": "Free trade. Got stopped out right at open. Looks like crap - mother of all bear flags on 60-minute chart with lower highs."
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Not performing well vs BLDP. Holding for longer-term move."
+    },
+    {
+      "ticker": "XLE",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Keeps grinding higher. 20%+ gain. Holding for longer-term move."
+    },
+    {
+      "ticker": "COUPE",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Tipping up. Waiting to buy if it takes out highs of day. Later bought some. Not super excited - choppy name."
+    },
+    {
+      "ticker": "TLRY",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Gapping up. Free trade. Selling 5% at a time every 50 cents. Homerun trade. First target $9 (declining 50-day), second $10, third $11. Had previous 200% trade on it. Average 7.12."
+    },
+    {
+      "ticker": "CHK",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Gapping lower 15%. Quarter-size left. Got partial fill before halt. Stock collapsed as market realized equity worthless. Beast of a trade overall."
+    },
+    {
+      "ticker": "W",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Up 400%+ in a month. Took small starter on opening range lows. Added on day 2. First target $100. Thinks 20-30% pullback coming. Short squeeze - bears fundamentally right but stock keeps squeezing. Watching for 60-minute chart breakdown. Never been this extended before."
+    },
+    {
+      "ticker": "ETSY",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "On big support level (20 EMA) on 60-minute chart. Doubled from earnings. Target $63. Had slippage - should have had stops set."
+    },
+    {
+      "ticker": "RCL",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Bought on 60-minute range break. Tight for two weeks. Near highs of day. Some reversal late day."
+    },
+    {
+      "ticker": "CCL",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Taking out highs. Big position. Saudi stake. Breaking out of bottom flag."
+    },
+    {
+      "ticker": "SAVE",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Bought. Airlines looking weak late day but SAVE holding up."
+    },
+    {
+      "ticker": "LUV",
+      "direction": "watching",
+      "setup_type": "bear_flag",
+      "outcome": "unknown",
+      "notes": "Had offering. Weakest airline. Bear flagging for months. Starting to break down. Took out lows of day."
+    },
+    {
+      "ticker": "BLDP",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Illiquid but bought both BLDP and PLUG since both illiquid. Spread position across both."
+    },
+    {
+      "ticker": "FCEL",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Up almost 40% from entry. Moving stop through price and time."
+    },
+    {
+      "ticker": "LVGO",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Not touching. Sold 20% yesterday. Up 40%. Small position so can withstand pullback. First target low 60s."
+    },
+    {
+      "ticker": "CHPT",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Trailing stop to declining 200-day (~$2.30). Extremely beaten down name."
+    },
+    {
+      "ticker": "SEDG",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Solar name. Very strong. Looks very good."
+    },
+    {
+      "ticker": "NAT",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Tanker/shipper leader. Could go to $10. Missed the gap up entry."
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Flagging. Could have big move either way. Watching $47 break for short."
+    },
+    {
+      "ticker": "DKNG",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Hard to borrow for shorts. Buy the rumor sell the news."
+    },
+    {
+      "ticker": "CVNA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Up many hundreds of percent from lows. Watching for reversal."
+    },
+    {
+      "ticker": "TDOC",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Owned when it broke out at mid-70s. Now up 107% since. Regrets managing too actively."
+    },
+    {
+      "ticker": "SC",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "loss",
+      "notes": "Lost money. No stop set. Reversing. Faulty base. Lost 20K total, 10K preventable."
+    },
+    {
+      "ticker": "NCLH",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Going higher. Breaking downtrend."
+    },
+    {
+      "ticker": "CGC",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Marijuana stock. Pre-bankruptcy run in the sector."
+    },
+    {
+      "ticker": "BYND",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Missed short yesterday. Had reversal of 200-day."
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "On its own planet. One of biggest winners from lows due to short squeeze."
+    },
+    {
+      "ticker": "DDOG",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Hit piece bounced off rising 50-day MA for second time. Can't take it down."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "INO-style short: use opening range lows for entry, VWAP fail for add. Both signals worked two days in a row - technically trader-friendly stock.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a trade becomes free (stop above/below entry), size becomes less stressful and you can let it run",
+      "category": "risk_management",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Top money making setups: 1) Mean reversion shorts (supernovas like INO, APT) 2) Earnings breakouts from long sideways consolidations (like SC, TDOC)",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Shorting backside is where the real money is - playing front side is risky and leads to chopping. But it's hard to know when the backside starts.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "I track my trades in Excel - nothing fancy",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When trimming profitable positions, sell into strength and move stop higher. Sell about 20% into strength, keep rest for bigger move.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For the 60-minute chart, look for tight ranges on stocks that made big moves. Buy or sell the range break. Use moving averages for trend and support/resistance.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When you have many positions, use margin carefully - it boosts returns when done right but can go bad. Takes many weeks/months to build up to margin.",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Never hold bankrupt stock for long-term value - equity is worthless. It's purely a momentum trade. Get in, get your bounce, get out.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When everything including trash stocks goes straight up, it doesn't feel right. Experience and gut feeling matter - size down on mediocre positions.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "I don't use RSI - I don't think it's a valuable indicator",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "My timeframes get longer with the years - started as day trader, now swing/position trader. 60-minute chart has much less noise than shorter timeframes.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Learned the 60-minute chart from Dan Shapiro (AccessTrader.com) who trades 60-minute channels on liquid stocks like Amazon, Google, Tesla",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Risk 1-2% per trade with smaller accounts. Nowadays rarely risk more than 0.5% per trade with large account.",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When nearing a sharp pullback (trash stocks rallying, extended names everywhere), be ready to rotate from longs to shorts quickly",
+      "category": "market_regime",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "parabolic_short",
+      "description": "Mean reversion short (supernova). Stock that had a massive run, now showing signs of exhaustion. Use opening range lows and VWAP failure as entry signals.",
+      "entry_criteria": "Short opening range lows or on VWAP rejection/failure. Wait for lower highs on 60-minute chart. Don't short front side.",
+      "exit_criteria": "Cover into lows. Trail stop. Target sub-key levels (e.g., sub-12 for INO).",
+      "keywords": [
+        "mean_reversion",
+        "supernova",
+        "opening_range_lows",
+        "vwap_fail",
+        "lower_highs",
+        "60_minute"
+      ]
+    },
+    {
+      "setup_type": "episodic_pivot",
+      "description": "Earnings breakout from long sideways consolidation. Stock reports great earnings and breaks out of a multi-week/month base. Like SC when it broke out on earnings, or TDOC.",
+      "entry_criteria": "Buy the breakout on earnings from a long base. Gap up on volume.",
+      "exit_criteria": "Hold for extended move. Trail stop to rising 10-day or 20-day.",
+      "keywords": [
+        "earnings_breakout",
+        "consolidation",
+        "base",
+        "gap_up",
+        "volume"
+      ]
+    },
+    {
+      "setup_type": "flag_pattern",
+      "description": "60-minute chart range break on beaten-down cruise lines and airlines. Stocks that were in tight ranges for weeks, initially looking like bear flags, then breaking out to the upside.",
+      "entry_criteria": "Buy the 60-minute range break to the upside. Risk to recent lows.",
+      "exit_criteria": "Hold for retest of previous highs (30-50% potential). Trail stop.",
+      "keywords": [
+        "60_minute",
+        "range_break",
+        "cruise_lines",
+        "bottom_flag",
+        "beaten_down"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "parabolic_short",
+      "metric": "daily_move_percent",
+      "threshold": "100",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "other",
+      "metric": "adr_percent",
+      "threshold": "0.5",
+      "operator": "max",
+      "direction": "maximum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "INO",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Perfect supernova/mean reversion short. Opening range lows and VWAP fail worked as entries two days in a row. Had 85K shares intraday. Technically very trader-friendly. Should have done more size. This is his top money-making setup type."
+    },
+    {
+      "ticker": "TLRY",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Previous 200% trade on same stock. Now another homerun. Average 7.12, selling 5% every 50 cents. Free trade. Targets $9, $10, $11. The big money is in catching big moves with size."
+    },
+    {
+      "ticker": "FCEL",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Textbook weekly chart flag break. Higher lows for two months. Up 40% from range break. Moving stop through price and time. It doesn't get more textbook than this."
+    },
+    {
+      "ticker": "W",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "still_holding",
+      "lesson": "Up 500% in a month. Shorted on opening range lows and on break of previous day's last 60-minute candle. Target $100. Be patient with mean reversion shorts - they need time to work. Don't short front side, wait for backside."
+    },
+    {
+      "ticker": "CHK",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Pre-bankruptcy bounce can collapse violently when market suddenly realizes equity is worthless. Lock in profits and move stops. Had partial fill before halt. Overall still a beast trade."
+    },
+    {
+      "ticker": "SC",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Always set stops. Lost 10K extra because no stop was set. Even on what looks like a good setup, protect yourself."
+    }
+  ],
+  "market_regime_notes": "Near a potential sharp pullback. Trashiest stocks rallying (Macy's, BBBY, beaten-down names). Extended names everywhere. When trash rallies after prolonged market rally, usually late-stage. But right now lots of buying pressure that has been there for a month. Following setups not predictions. Market dictates which positions to hold. SPY trying to break 50-day. Airlines still bear flagging. Cruise lines working. Many positions on - 17 positions at one point. Using margin.",
+  "key_quotes": [
+    "My top money making setups are the mean reversion shorts - the supernovas like Tim Sykes likes to call them. INO is a perfect example. And earnings breakouts from long sideways consolidations - those are my top two.",
+    "Tim Sykes attracted me into trading - if he can do it I can do it. That's where I learned the supernova setups. But I don't like him as a person.",
+    "Shorting when they start going down - backside - is where the real money is. I wish I was only shorting backside but it's kind of hard to know when the backside starts.",
+    "Most of your money is gonna come from a few trades or in a short amount of time. Rest of the time it's just grinding it out.",
+    "I started trading thanks to Tim Sykes. I was in his room for a month or two. The SMS alerts I just chased. But I learned good setups from his DVDs.",
+    "I was down to 8,000 bucks after two years of trading. On one day (May 2013 shorting Fannie Mae) I went from 8K to 12K - that was the turning point. After that I stopped losing money consistently.",
+    "I learned the 60-minute chart from Dan Shapiro at AccessTrader.com.",
+    "Money gives you leverage. I could stop trading today and be unemployed for the rest of my life and be fine."
+  ],
+  "video_date": "2020-04-28",
+  "video_title": "Million dollar setups. Entries done, now it’s all about waiting for them to play out",
+  "recap_num": 109
+}

@@ -1,0 +1,307 @@
+{
+  "video_id": 155,
+  "youtube_url": "https://www.youtube.com/watch?v=KsozMIjFBis&t=7s",
+  "topics": [
+    "live_trading",
+    "earnings_reactions",
+    "pinterest_earnings",
+    "swing_trading_setups",
+    "nasdaq_high_tide_flag",
+    "tesla_relative_weakness",
+    "airlines_shorts",
+    "selling_into_strength",
+    "kodak_re-short",
+    "position_management"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "PINS",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "stopped_out",
+      "notes": "Earnings gap up, numbers not great (ARPU down), but volume was huge. Bought 40k shares starter, stopped out quickly as it faded from open"
+    },
+    {
+      "ticker": "SRNE",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Gapping up, sold a little pre-market. Raised stop. Has active ATM offering"
+    },
+    {
+      "ticker": "SQ",
+      "direction": "long",
+      "setup_type": "high_tide_flag",
+      "outcome": "loss",
+      "notes": "Sold yesterday, now breaking out of high tide flag. Regrets selling. Reports in 2 days"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Showing relative weakness. 1500 area as support/resistance level. Could go to 2000 if reclaims or 1200 if breaks. Covered for 65k loss. Multiple short attempts"
+    },
+    {
+      "ticker": "ROKU",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Bought 16k shares, very powerful looking. Reminds of ZM back in February. Reports on Wednesday. Year-long base breakout"
+    },
+    {
+      "ticker": "TTD",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Friday entry, continuation breakout. Relative strength. Thinks can go to 500+. Reports in couple weeks"
+    },
+    {
+      "ticker": "BA",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Still short full 15k shares, continues fading"
+    },
+    {
+      "ticker": "UAL",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Short from last week, covered some. Airlines showing follow-through on weakness"
+    },
+    {
+      "ticker": "AAL",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Shorted a little, big bear flag, showing weakness"
+    },
+    {
+      "ticker": "SAVE",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Shorted 60k shares, $14k loss. Bear flag"
+    },
+    {
+      "ticker": "KODK",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Re-shorted 30k shares, located at expensive borrow. 21 cents/share. Failing at VWAP repeatedly"
+    },
+    {
+      "ticker": "PDD",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Going straight up, very strong China name. Passed on it, should have bought instead of TTD"
+    },
+    {
+      "ticker": "WKHS",
+      "direction": "long",
+      "setup_type": "high_tide_flag",
+      "outcome": "still_holding",
+      "notes": "Bought 100k shares. USPS contract pending. If doesn't go now, never will"
+    },
+    {
+      "ticker": "DXCM",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "still_holding",
+      "notes": "Reported earnings, bought starter. Wants to go to 500+"
+    },
+    {
+      "ticker": "ZM",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Bought 10k shares starter at 259 average. Biggest growth story, reports early September. Thinks 300+ in August. Surfing 50-day"
+    },
+    {
+      "ticker": "PTON",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Bouncing off rising 20-day, stop at lows of day"
+    },
+    {
+      "ticker": "BILI",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Friday entry on 50-day bounce with high volume breakout"
+    },
+    {
+      "ticker": "BABA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "China names looking really good, big bull flags. Can't take on more long exposure"
+    },
+    {
+      "ticker": "TME",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "China music name, looks good but reversing"
+    },
+    {
+      "ticker": "NVAX",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Insanely nice flag. CEO hasn't sold any shares. Bouncing off rising 10-day - sign of strength"
+    },
+    {
+      "ticker": "TDOC",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "still_holding",
+      "notes": "Rebought, showing big strength"
+    },
+    {
+      "ticker": "W",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Straight up, selling tiny pieces into strength"
+    },
+    {
+      "ticker": "OCTA",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Sold randomly near open, would have been up 70k on those shares. Gotta get feelings out of trading"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Don't buy stocks before earnings reports. That's gambling, not trading. We are traders, not gamblers.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For short covering on earnings plays: don't want to gamble into earnings without profit cushion. If stock had dipped to give profit cushion, might hold partial into earnings.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Short covering into weakness. That's the exit strategy on shorts.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When your longs go up and your shorts go down simultaneously - that's the best type of market.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Selling tiny pieces into strength - 5-10% of position at a time, every 3-5-7% move on momentum leaders.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Since we've already had an extended run in the markets, selling a bit more aggressively. These stocks are kind of getting extended, not multi-month holds but maybe a week or two.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Short stocks that are showing relative weakness when the market is strong. If market weakens, those will be even weaker.",
+      "category": "entry",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "TSLA relative weakness example: Nasdaq building higher highs and gapping up big, while Tesla building lower highs and barely gapping up. Textbook relative weakness.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When heavily long (19M exposure), need to size down before close. Don't take on more exposure when maxed out.",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If we close weak, sell long inventory. If we close weak, don't want to risk a weak open Monday.",
+      "category": "exit",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "high_tide_flag",
+      "description": "Nasdaq QQQ itself is in a high tide flag pattern. Could go parabolic from this little flag. 320s-310s as next target.",
+      "entry_criteria": "Buy breakout of the tight flag on indices or individual stocks",
+      "exit_criteria": "Trail with 10-day MA close",
+      "keywords": [
+        "high_tide_flag",
+        "nasdaq",
+        "parabolic",
+        "tight_flag"
+      ]
+    },
+    {
+      "setup_type": "bear_flag_breakdown",
+      "description": "Airlines (AAL, UAL, SAVE) in big bear flags with lower highs. When they break, big moves to downside.",
+      "entry_criteria": "Short when breaking below bear flag support. Risk 15 cents to make 3-4 dollars. Wait for opening range lows break.",
+      "exit_criteria": "Cover into weakness",
+      "keywords": [
+        "bear_flag",
+        "lower_highs",
+        "airlines",
+        "breakdown"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "bear_flag_short",
+      "metric": "risk_reward",
+      "threshold": "Risk 15 cents to make 3-4 dollars",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "PINS",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Numbers weren't great (ARPU down) but volume was massive (traded average daily volume in pre-market). Bought starter, stopped out quickly. Need to see actual big beat for conviction."
+    },
+    {
+      "ticker": "ROKU",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "Reminds of ZM in February. Year-long consolidation breaking out. Big move, consolidation, higher lows, breakout. Same pattern repeats across time."
+    },
+    {
+      "ticker": "TSLA",
+      "setup_type": "other",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "Multiple short attempts on relative weakness. Lost 65k on remaining position. Couldn't break down because market was too strong. Need both stock AND market weakness for shorts to work."
+    },
+    {
+      "ticker": "OCTA",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Sold randomly near open out of fear, would have been up 70k. Need to get feelings out of trading, stick to methodology."
+    }
+  ],
+  "market_regime_notes": "Markets gapping up, Nasdaq breaking out of high tide flag pattern. Strong stocks triggering one by one. Airlines showing weakness while growth names are going higher - ideal divergence. Heavily long at $19M exposure with $11M short. Market gap-and-crap initially but then growth leaders triggered nicely. China names very strong. Some earnings misses but overall leaders leading.",
+  "key_quotes": [
+    "Don't buy stocks before earnings reports. That's gambling, not trading. We are traders in this room, no gamblers welcome.",
+    "When your longs go up and your shorts go down - that's the best type of market.",
+    "Tesla textbook relative weakness: Nasdaq building higher highs, Tesla building lower highs.",
+    "Gotta get feelings out of your trading as much as possible. That's why you need solid methodology.",
+    "You can start with every amount you want. You're gonna get to a million eventually if you follow a setup that works and follow your process."
+  ],
+  "video_date": "2020-07-31",
+  "video_title": "Swing trading school coming",
+  "recap_num": 166
+}

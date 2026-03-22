@@ -1,0 +1,272 @@
+{
+  "video_id": 112,
+  "youtube_url": "https://www.youtube.com/watch?v=wD4q_XHL8B0",
+  "topics": [
+    "pump stocks",
+    "COVID-19 vaccine plays",
+    "position management",
+    "FOMO trading",
+    "late cycle chasing",
+    "risk management",
+    "electric vehicles",
+    "thermal cameras theme",
+    "speculation market",
+    "adapting to market"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "CODX",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Left half million on table selling at 16.60, could have been huge trade, regrets deeply"
+    },
+    {
+      "ticker": "VTIQ",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Also left huge money on table selling at 21, lost $115k shorting it"
+    },
+    {
+      "ticker": "CHGG",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Getting stopped out, can't bounce off rising 20-day"
+    },
+    {
+      "ticker": "MARK",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Patient with this one, needs to hold rising support on 60-min, thinks it can go to $5-10"
+    },
+    {
+      "ticker": "IBIO",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Not seeing anything setup-wise but sector works"
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Setting up as potential long over 66-67 area, but also shorted 15k shares with $1 stop, lost $16.5k in 4 minutes, then lost $40k total on two shorts"
+    },
+    {
+      "ticker": "NVAX",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Bouncing, stopped out"
+    },
+    {
+      "ticker": "AYTU",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Bought 100k shares on range break, piece of crap pump, has earnings tomorrow"
+    },
+    {
+      "ticker": "PSTD",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "5 star flag setup, decent position, involved with HC Wainwright"
+    },
+    {
+      "ticker": "FMCI",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Bought 150k shares aggressively, speculation on Impossible Foods SPAC merger, avg 11.05, stop at 10.80"
+    },
+    {
+      "ticker": "IAMX/IMPX",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Bought 100k-200k shares, thermal camera pump, Microsoft connection rumored, risking $15k"
+    },
+    {
+      "ticker": "PDD",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Going straight up, great entry"
+    },
+    {
+      "ticker": "AAL",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Shorted through lows, airlines super weak"
+    },
+    {
+      "ticker": "NCLH",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Down almost 20% in 2 hours, profitable short"
+    },
+    {
+      "ticker": "TDOC",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Missed stop, should have been out at 178"
+    },
+    {
+      "ticker": "FIVR",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "New all-time highs"
+    },
+    {
+      "ticker": "DKNG",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Breaking higher"
+    },
+    {
+      "ticker": "GDX",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Gold miners breaking out, gold super bullish"
+    },
+    {
+      "ticker": "NKLA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Reviewed Nikola investor presentation, fascinating company with heavy names in management, could go up big long term"
+    },
+    {
+      "ticker": "W",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Incredibly strong, got rejected on 60-min chart but considering getting back in short"
+    },
+    {
+      "ticker": "APDN",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Setting up, COVID play, had big volume move that fizzled"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "In a risk-on market, what's the point of trading if you don't take risk? But you must be prepared to lose.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You have to constantly adapt. What worked 20 years ago won't work going forward. Being able to adapt is the greatest superpower in life and business.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When you see money flowing into a sector, that's where you want to be even if the stocks are piece of crap",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "In a speculation market, don't ask questions - ask questions later. These environments happen maybe once or twice per year.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If something like UAVS went from 60 cents to $5 on pure speculation, similar speculation plays can work - but position sizing matters",
+      "category": "position_sizing",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "When volume doesn't go away on a pump stock, there's something there - the volume keeps coming back day after day",
+      "category": "screening",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Tomorrow will either be really happy or really unhappy when taking aggressive speculation positions - no in between",
+      "category": "risk_management",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "flag_pattern",
+      "description": "5-star bull flag setup on pump/COVID stock",
+      "entry_criteria": "Stock has higher lows for over a month, building tight range, enter on range break with volume",
+      "exit_criteria": "Tight stop below range support",
+      "keywords": [
+        "5 star",
+        "bull flag",
+        "higher lows",
+        "range break",
+        "volume"
+      ]
+    },
+    {
+      "setup_type": "other",
+      "description": "Pump stock speculation approach - buying portfolio of COVID/theme stocks",
+      "entry_criteria": "Hot theme, money flowing into sector, risk small amount per trade for potential multi-bagger moves",
+      "exit_criteria": "Tight 15-30 cent stops, willing to lose $15-50k per position",
+      "keywords": [
+        "pump",
+        "speculation",
+        "theme",
+        "COVID",
+        "portfolio approach"
+      ]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "FMCI",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "Bought 150k shares aggressively in speculation on Impossible Foods SPAC merger. Chased a little on last buy. If it works could make $500k-2M, if not lose $50-150k. In a risk-on market, take the shot."
+    },
+    {
+      "ticker": "MRNA",
+      "setup_type": "other",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "Lost $40k on two short attempts in one day. Shorting COVID vaccine names not working. When blue chip leaders hold, laggards explode."
+    },
+    {
+      "ticker": "CODX",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Sold three days too early. Between CODX and VTIQ left easily half million on table. Sometimes the best trade is not selling."
+    },
+    {
+      "ticker": "AYTU",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "With pump stocks make sure it's not a big position because they can gap down 50% overnight"
+    }
+  ],
+  "market_regime_notes": "Extreme speculation market with money flowing into COVID-19 vaccine plays, thermal camera stocks, EV/fuel cell theme, and SPAC plays. Airlines and cruise lines breaking down while growth/software names keep going higher. Enormous strength with a lot of speculation money in micro caps. Bears and shorts getting destroyed. Happens maybe once or twice per year. Sports gamblers opening brokerage accounts adding to speculation. Every sector strong except airlines, cruise lines, some financials.",
+  "key_quotes": [
+    "You have to constantly adapt. That is the greatest superpower. You don't have to be the hardest worker, the smartest person, the fastest person - but what you have to do is being able to adapt.",
+    "In this market you don't ask questions. You ask questions later. I've seen these types of market environments before, they happen maybe once twice per year.",
+    "Tomorrow I will either be really happy or really unhappy. There's like nothing in between.",
+    "Sometimes the best trade is not selling something you own. That's the best trade.",
+    "I'm gonna sacrifice a goat. And then I'm gonna eat the goat."
+  ],
+  "video_date": "2020-05-14",
+  "video_title": "The most speculative portfolio ever. Can $FMCI double-triple",
+  "recap_num": 119
+}

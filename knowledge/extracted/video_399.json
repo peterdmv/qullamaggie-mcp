@@ -1,0 +1,124 @@
+{
+  "video_id": 399,
+  "video_date": "2021-09-21",
+  "video_title": "Expecting chop ahead",
+  "recap_num": 382,
+  "source": "fewmoredays.io",
+  "youtube_url": null,
+  "topics": [
+    "market_regime_analysis",
+    "parabolic_short",
+    "episodic_pivot",
+    "chop_avoidance",
+    "trading_tools",
+    "psychology_of_trading"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "QQQ",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "Just ran into the sideways 50-day. Expecting chop over next few weeks. Likely to just rally into declining MAs then stall."
+    },
+    {
+      "ticker": "BNTX",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "Holding up really well, looks like it wants to go higher."
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "Holding up really well, looks like it wants to go higher."
+    },
+    {
+      "ticker": "ZS",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "stopped_out",
+      "notes": "Bought the EP on 26/5/2021 then got stopped out a few days later. Referenced as context."
+    },
+    {
+      "ticker": "QS",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "still_holding",
+      "notes": "Potential EP coming out of a long base, former momo stock with good news. Volume already above average 30 mins in. Similar to LCID. Thought it was a good risk/reward. Probably going to end up 30-40M volume on the day."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "When all major indices have the 10/20-day sloping lower with the 10-day below, do not look for breakouts - this is not a breakout market",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "In a choppy market with declining MAs, do not churn your account looking for breakouts - there is no edge for a swing trader in this environment",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Shorting triple ETFs with a slightly longer time horizon is one valid approach in a declining market",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If you are going to short parabolics, MAKE SURE it is a true parabolic or you will blow up - there are very few true parabolics",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Do not recommend most people short parabolics due to difficulty of correctly identifying true parabolics vs. mere uptrends",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For EP identification: volume already above average 30 minutes into the session is a confirming sign",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You do not need 4 monitors or an expensive terminal to trade - a 13-inch laptop works 95% of the time",
+      "category": "psychology",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "episodic_pivot",
+      "description": "Former momo stock that had news/catalyst, coming out of a long base. Volume above average within 30 minutes of the open confirms institutional participation. Similar dynamic to LCID.",
+      "entry_criteria": "Buy at the open or on ORHs when former momo stock has a catalyst and is coming out of a long base. Confirm with above-average volume within 30 mins.",
+      "exit_criteria": "Trail with higher lows or 10-day moving average.",
+      "keywords": ["ep", "former_momo", "long_base", "catalyst", "high_volume", "orh"]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "volume_confirmation_time",
+      "threshold": "above average within 30 minutes of open",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "projected_daily_volume",
+      "threshold": "30-40M shares",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [],
+  "market_regime_notes": "QQQs rallied into the sideways 50-day. Expecting several weeks of chop as indices rally into declining moving averages. 10-day and 20-day sloping lower on major indices. No edge for a swing trader looking for breakouts right now. Rules dictate no breakout trading when the 10-day is below the 20-day and both are sloping lower.",
+  "key_quotes": [
+    "There's no edge in this market for a swing trader right now, unless you're shorting like triple ETFs with a little bit of a longer time horizon.",
+    "Don't churn your accounts, don't look for breakouts right now - this is not a breakout market, all the major indices the 10/20-day sloping lower, 10-day below - you know the rules.",
+    "If you're gonna short parabolics, MAKE SURE IT'S A F*CKING PARABOLIC, or you're gonna blow up.",
+    "This is why I don't recommend most people short parabolics - there are very few true parabolics.",
+    "Who the f*ck needs 4 monitors to trade - I have a 13 inch laptop I trade off 95% of the time."
+  ]
+}

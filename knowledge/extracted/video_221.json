@@ -1,0 +1,223 @@
+{
+  "video_id": 221,
+  "youtube_url": "https://www.youtube.com/watch?v=xv4off5Vyfk&t=70s",
+  "topics": [
+    "EV sector watching",
+    "NIO short",
+    "FUTU long",
+    "breakout setups",
+    "market regime",
+    "vaccine news immunity",
+    "year-end rally"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "NIO",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "stopped_out",
+      "notes": "Added tiny bit pre-market; lowered stop to yesterday's highs; earnings report after hours; incredibly strong - can't get below 10-day"
+    },
+    {
+      "ticker": "MARA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Sold tiny bit; crypto run continuing"
+    },
+    {
+      "ticker": "RIOT",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Sold some pre-market; crypto run"
+    },
+    {
+      "ticker": "FUTU",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Reports tomorrow; up 40%; sold some; insane numbers 1000%+ EPS growth, 276% revenue growth; may keep half into earnings"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Going straight up; would like sideways for add spot"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Starter position; found support on rising moving averages; reclaiming 430"
+    },
+    {
+      "ticker": "DOKU",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Looks ready; just needs to break 215-216; could go to 300"
+    },
+    {
+      "ticker": "CSIQ",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Breaking out of nice flag but earnings concern"
+    },
+    {
+      "ticker": "SNAP",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Looks great; needs a few more days"
+    },
+    {
+      "ticker": "XPEV",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Shaking up; watching for short opportunity"
+    },
+    {
+      "ticker": "LI",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Weakest of China EVs; watching for short"
+    },
+    {
+      "ticker": "KOOPA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Breaking out of 4-5 month range"
+    },
+    {
+      "ticker": "APPS",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Could work if breaks out in next few days; decent setup"
+    },
+    {
+      "ticker": "SOLO",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "EV stock; thin"
+    },
+    {
+      "ticker": "ARRY",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Recent solar related IPO; still long"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "When holding into earnings: sell half before earnings if no large profit cushion; keep second half if stock is deep in the green",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Stocks with triple digit EPS and revenue growth are the type that can make enormous moves",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't focus on news - follow price action; you'll be more profitable tuning off the news",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The 10 and 20 day moving averages are significant support levels for the strongest stocks",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If the 10-day can't hold, reduce size; if 20-day fails, exit most of position",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "In a bull market: buy breakouts in all sectors, manage by selling non-performers and adding to winners",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Vaccine news impact on growth stocks diminishes with each announcement - market immunizes to surprise",
+      "category": "market_regime",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "There is no setup on beaten down stocks like airlines - focus on the strong stocks for strong results",
+      "category": "screening",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "base_breakout",
+      "description": "Earnings day with spectacular numbers (1000%+ EPS growth, 276% revenue growth) breaking out of multi-month flag",
+      "entry_criteria": "Buy on earnings day breakout; huge numbers confirm setup",
+      "exit_criteria": "Sell half before next earnings; trail rest with 20-day moving average",
+      "keywords": [
+        "triple digit EPS",
+        "revenue growth",
+        "earnings",
+        "flag breakout"
+      ]
+    },
+    {
+      "setup_type": "high_tight_flag",
+      "description": "NIO style setup - surfing 10-day moving average for months, building higher lows, forming tight range",
+      "entry_criteria": "Buy at opening range highs when breaking out of tight flag; use 10-day as support",
+      "exit_criteria": "Trail with 10 and 20 day; add on secondary high tight flags",
+      "keywords": [
+        "high tight flag",
+        "10-day surfing",
+        "higher lows",
+        "secondary entry"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "screening",
+      "metric": "daily_move_percent",
+      "threshold": "triple digit EPS growth and high double digit revenue growth for best candidates",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "FUTU",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "1000%+ EPS growth, 276% revenue growth; bought at flag breakout; these are the type of setups that lead to enormous moves; sell half before earnings if uncertain"
+    },
+    {
+      "ticker": "NIO",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "stopped_out",
+      "lesson": "Bought original long at mid-high 19s; biggest mistake was not adding at subsequent high tight flag breaks on same stock; those are add spots"
+    }
+  ],
+  "market_regime_notes": "Third vaccine Monday (third vaccine news event). Tech stocks barely reacted this time vs huge crash on Pfizer day. Market immunizing to vaccine news. Many growth stocks breaking out or about to. Crypto sector on fire. Solar heating up. Year-end rally momentum building with many multi-month bases resolving higher. Many stocks in 'just need a few more days' pattern.",
+  "key_quotes": [
+    "Triple digit EPS and revenue growth - this is what you want to see; these are the type of stocks that can make enormous moves",
+    "Don't look at news; follow price action; you'll be more profitable that way",
+    "There are so many good setups developing - a lot of things setting up for later this week",
+    "The 10 and 20 day moving averages are so significant - the strongest stocks rarely violate those"
+  ],
+  "video_date": "2020-11-18",
+  "video_title": "Markets near highs but stocks are so so",
+  "recap_num": 231
+}

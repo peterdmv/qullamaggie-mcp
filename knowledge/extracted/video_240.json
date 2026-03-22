@@ -1,0 +1,340 @@
+{
+  "video_id": 240,
+  "youtube_url": "https://www.youtube.com/watch?v=p8WQ_4XdNPY&t=3806s",
+  "topics": [
+    "bull market continuation",
+    "DKNG breakout",
+    "QS continuing run",
+    "Bitcoin GBTC",
+    "crypto mania management",
+    "draftkings breakout recovery",
+    "PINTEREST flag",
+    "MARA/RIOT management"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "DKNG",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "win",
+      "notes": "Was pennies from stopped out, then recovered and launched; trim and trail in bull market; raised stops"
+    },
+    {
+      "ticker": "SHOPIFY",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "win",
+      "notes": "Bought at 1090-1100 level as it broke out; went straight up from launch pad; regret not buying earlier when identified"
+    },
+    {
+      "ticker": "MARA",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Triple from initial entry; double from re-entry; crypto mania"
+    },
+    {
+      "ticker": "RIOT",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Crypto strong"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Scaling up; Bitcoin about to break $20k; adding when takes out high 22 area"
+    },
+    {
+      "ticker": "QS",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "still_holding",
+      "notes": "Still thinks goes to 120; good setup from 50-day area"
+    },
+    {
+      "ticker": "PINTEREST",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Main long watch; surfing 10 and 20-day; building higher lows; can't get below 20-day; very strong"
+    },
+    {
+      "ticker": "PLTR",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Perfect 20-day bounce; breaking out of range on 60-min; good setup"
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Want to cover, then re-short at VWAP; bounced right into 10-EMA then rejected; backside confirmed"
+    },
+    {
+      "ticker": "BE",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Fuel cell sector; very solid base now"
+    },
+    {
+      "ticker": "FCEL",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Already up significantly; trimming"
+    },
+    {
+      "ticker": "LGVW",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Textbook flag; SPAC merging with Butterfly Network (medical imaging); could go to 20"
+    },
+    {
+      "ticker": "NVAC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Gapping up pre-market; vaccine name"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Still grinding up to S&P inclusion"
+    },
+    {
+      "ticker": "CS",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Decent setup"
+    },
+    {
+      "ticker": "CELH",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Celsius energy drink; going to 50+ without me; sold too early"
+    },
+    {
+      "ticker": "KEYA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "China EV strong; one of leading stocks in market; thinks goes to 120"
+    },
+    {
+      "ticker": "SLV",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Range breakout; looks great on weekly; 100k-150k shares if had buying power"
+    },
+    {
+      "ticker": "CLF",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Steel name; breaking out with other basic materials"
+    },
+    {
+      "ticker": "FCX",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Copper; breaking out with basic materials"
+    },
+    {
+      "ticker": "AIRBNB",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Went parabolic on IPO; watching for short setup; ridiculously overvalued like SNOW"
+    },
+    {
+      "ticker": "DASH",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "IPO went parabolic; watching"
+    },
+    {
+      "ticker": "FTCH",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Had great setup lower; now too extended; pass"
+    },
+    {
+      "ticker": "SUNO",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Setting up beautifully"
+    },
+    {
+      "ticker": "BLNK",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Good breakout; continuation setup from lower"
+    },
+    {
+      "ticker": "SPWR",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Solar continuing"
+    },
+    {
+      "ticker": "DOKU",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Setting up tight; has earnings in a couple weeks; could go 300-350 by January; not a COVID play - had 300% revenue before COVID"
+    },
+    {
+      "ticker": "AMZN",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "High-tight flag on weekly; target $4000+; breaking 3200 range"
+    },
+    {
+      "ticker": "MSFT",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Flag on weekly; do with options"
+    },
+    {
+      "ticker": "SHOP",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "win",
+      "notes": "Leading stock; launch pad executed perfectly; straight up from tight base"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "In a bull market: trim and trail, raise your stops - that's what you do. No complicated strategies needed.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Not every breakout goes straight up - some fall back into the range, build a higher low, then launch (DKNG example)",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Low volume is bullish - stocks go up on light volume; that's a good sign",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Short squeezes are very rare - most stocks going up are just momentum, not short squeezes; only 1% of market is short",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Sell one-third to half on day 3-5, trail with 10-day - same sell rules for every single stock, no need to ask about specific stocks",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't buy stocks at IPO parabolic prices (AIRBNB, DOORDASH) - these open far above IPO price, overvalued",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "DOKU is not a COVID play - study the company fundamentals before making assumptions",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Working from home is here to stay - not going back to the 1800s; companies like ZOOM and DOKU benefit long-term",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a stock stops you out and immediately rebounds, buy it back higher and accept the worse entry - the setup is still valid",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Too many positions (21 stocks) is hard to manage - try to cut down by getting rid of tiny irrelevant 1-1.5% positions",
+      "category": "risk_management",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "base_breakout",
+      "description": "SHOPIFY launch pad - 6-month tight consolidation with building higher lows. When it breaks out it's explosive. Best setups are solid multi-month bases, not stocks already extended.",
+      "entry_criteria": "Multi-month tight consolidation; higher lows; break of range on volume",
+      "exit_criteria": "Sell one-third to half on day 3-5, trail with 10-day",
+      "keywords": [
+        "launch pad",
+        "tight base",
+        "6-month consolidation",
+        "higher lows",
+        "explosive breakout"
+      ]
+    },
+    {
+      "setup_type": "flag_pattern",
+      "description": "LGVW textbook flag example - clean flag pattern, textbook setup, could go straight to 20 on breakout",
+      "entry_criteria": "Clean flag formation; tight range; prior trend intact",
+      "exit_criteria": "Close below 10-day or 20-day",
+      "keywords": [
+        "textbook flag",
+        "clean pattern",
+        "prior trend"
+      ]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "DKNG",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Was pennies from stopped out after breakout, then recovered, built a higher low, and launched. Not every breakout goes straight up - some fall back into range then launch. Still valid setup as long as you don't get stopped out."
+    },
+    {
+      "ticker": "SHOPIFY",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "6-month tight consolidation = launch pad. Was the exact template for what a great base looks like. Identified it correctly, bought around 1090-1100. Went straight up. Leading stock of the bull market coming out of perfect multi-month base."
+    },
+    {
+      "ticker": "MRNA",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Backside confirmed - 60-min EMAs acting as resistance, building lower highs. Buy-the-rumor-sell-the-news dynamic: even if whole world buys vaccine from MRNA, the run could be over because it's already priced in. Markets are forward-looking."
+    }
+  ],
+  "market_regime_notes": "Late 2020 extreme bull market. Bitcoin about to break $20k (heading to $40-50k per thesis). Crypto stocks (MARA, RIOT, GBTC) in major mania. SHOPIFY and DKNG executing perfectly off launch pads. Basic materials (steel, copper) starting to break out. IPO market red hot with AIRBNB and DOORDASH opening 100%+ above IPO price. Best approach: trim and trail, raise stops. Avoid IPO parabolic names until they set up as proper shorts or build bases.",
+  "key_quotes": [
+    "In a bull market: trim and trail, raise your stops. That's what you do.",
+    "Short squeezes are very rare - most stocks going up are just momentum; only 1% of the stock market is short",
+    "Not every breakout goes straight up - some fall back, build a higher low, then launch (DKNG)",
+    "Low volume is bullish - stocks go up on low volume; do not need to be scared of low volume up days",
+    "SHOPIFY - this is a launch pad; coming out of tight 6-month base; this is the leading stock of this bull market",
+    "The same sell rules apply for every stock: sell one-third to half on day 3-5, trail with 10-day - no need to ask about specifics"
+  ],
+  "video_date": "2020-12-17",
+  "video_title": "Everything going higher",
+  "recap_num": 249
+}

@@ -1,0 +1,244 @@
+{
+  "video_id": 325,
+  "youtube_url": "https://www.youtube.com/watch?v=OQvR8w6SaCI",
+  "topics": [
+    "live trading session",
+    "stock screening",
+    "episodic pivots",
+    "stock selection quality vs randomness",
+    "market regime"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "GME",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Nice breakout on weekly but needs more work"
+    },
+    {
+      "ticker": "TESLA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "In uptrend all time frames, watching closely"
+    },
+    {
+      "ticker": "NVAX",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Whole sector strong, may add if goes sideways more"
+    },
+    {
+      "ticker": "BNTX",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Vaccine sector strong"
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Vaccine sector strong"
+    },
+    {
+      "ticker": "SONOS",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Surfing 50-day, very controlled non-random movement, decent setup"
+    },
+    {
+      "ticker": "CARVANA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Intriguing on weekly, but in choppy range on daily, passing"
+    },
+    {
+      "ticker": "FCX",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Was stopped out, then stock pulled back to rising 50-day and set up again - better setup second time"
+    },
+    {
+      "ticker": "LAC",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Breaking out of range but not clean enough, not my type"
+    },
+    {
+      "ticker": "AMD",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Earnings tomorrow after close, long flag, potential big earnings breakout"
+    },
+    {
+      "ticker": "SQM",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Small position in IB account, beautiful long flag surfing 100-day, hot sector"
+    },
+    {
+      "ticker": "TNA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Large position, Russell triple ETF, very hopeful"
+    },
+    {
+      "ticker": "ALB",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Broke out Friday, only got two-thirds of desired size"
+    },
+    {
+      "ticker": "CCL",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Bought opening range highs, stopped at opening range lows"
+    },
+    {
+      "ticker": "SWKS",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Example of RANDOM stock - all over the place, no clean trends"
+    },
+    {
+      "ticker": "AMAT",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Clean stock example - clean breakout, clean moves, surfing 10 and 20"
+    },
+    {
+      "ticker": "LRCX",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Clean stock example, much cleaner than SWKS"
+    },
+    {
+      "ticker": "SNAP",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Looks great on weekly, needs to tighten on daily"
+    },
+    {
+      "ticker": "SQUARE",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Five months sideways on rising 20-day, almost five-star"
+    },
+    {
+      "ticker": "CREE",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Semi name, multi-month range breakout on weekly"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "If the only method to trade, it would be episodic pivots - trail with 20 or 50-day moving average",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When stopped out, stock may go lower and put in another higher low - the second setup is often stronger than the first",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Learn to identify randomness vs stocks with edge - randomness is the hardest thing to spot",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "In selective markets, need to be extremely choosy - can't buy anything decently good and expect profit like in easy markets",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Avoid stocks that look like barcodes - wide and loose with no clean trends",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Clean stocks have clean trends, controlled pullbacks to moving averages, clean breakouts, vs random up/down with no pattern",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Big moves happen when stocks break out of 5-8 month bases - AMD broke out of 5-6 month flag and went up 65% in a month",
+      "category": "entry",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "episodic_pivot",
+      "description": "Stock gaps up on significant earnings/news and starts a new trend from the gap level",
+      "entry_criteria": "Buy on the breakout from the earnings gap, not the gap itself",
+      "exit_criteria": "Trail with 20 or 50-day moving average",
+      "keywords": [
+        "earnings gap",
+        "volume",
+        "new trend",
+        "institutional buying"
+      ]
+    },
+    {
+      "setup_type": "flag_pattern",
+      "description": "Clean non-random stock that breaks out, then consolidates in controlled fashion surfing moving averages",
+      "entry_criteria": "Stock surfaces key moving average cleanly, then breaks out of tight consolidation",
+      "exit_criteria": "Loses key moving average used to trail",
+      "keywords": [
+        "clean",
+        "controlled",
+        "surfing",
+        "non-random",
+        "tight"
+      ]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "AMD",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Historical - broke out of 5-6 month flag and went up 65% in a month - these are the moves to wait for"
+    },
+    {
+      "ticker": "FCX",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Got stopped out, then stock put in another higher low at rising 50-day - second setup can be stronger than first"
+    }
+  ],
+  "market_regime_notes": "Highly selective market - not like March 2020 to February 2021 where anything decent worked. Must be very selective. Earnings season approaching with many stocks basing for 4-8 months as catalysts.",
+  "key_quotes": [
+    "If there's only one method I would trade it would be episodic pivots",
+    "You have to be so selective in this market - it's not like January-February you could buy anything that looked decently good",
+    "Randomness is the hardest thing - it's not that easy to just look at chart patterns",
+    "When stopped out the stock goes lower and puts in another higher low - the setup is gonna be a stronger setup than it was"
+  ],
+  "video_date": "2021-04-26",
+  "video_title": "things setting up nicely into earnigns season",
+  "recap_num": 332
+}

@@ -1,0 +1,331 @@
+{
+  "video_id": 279,
+  "youtube_url": "https://www.youtube.com/watch?v=wejub-sXQ2c",
+  "topics": [
+    "market correction signals",
+    "reducing long exposure",
+    "building short exposure",
+    "crypto stock weakness",
+    "failed breakouts as warning sign",
+    "scan methodology",
+    "shorting extended stocks",
+    "market listening"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "QS",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Got stopped out and re-bought at 1/3 size; had been choppy; now watching"
+    },
+    {
+      "ticker": "RIOT",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Sold pre-market for a triple; 170% in less than 2 weeks; now looking at short side; bought initially around $3.90-$4.05; up 1000%+ annualized"
+    },
+    {
+      "ticker": "MARA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Hitting new highs; bought around $2.80; enormous gains"
+    },
+    {
+      "ticker": "SCDG",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Had negative EPS growth, negative revenue growth but beating estimates; holding from position of strength"
+    },
+    {
+      "ticker": "CBAT",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Got stopped out; re-bought 1/3 size; needs to go to 30 for decent profit now"
+    },
+    {
+      "ticker": "GME",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Breaking down; dollar volume down 99% from peak; volume completely gone; short setup but too illiquid"
+    },
+    {
+      "ticker": "SOS",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Shorting SOS; breaking down"
+    },
+    {
+      "ticker": "SQUARE",
+      "direction": "short",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Shorted on reversal candle/bounce after breaking 20-day; breakdown setup"
+    },
+    {
+      "ticker": "ARKK",
+      "direction": "short",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Short as long as below 65 EMA on 60-min; losing momentum"
+    },
+    {
+      "ticker": "TESLA",
+      "direction": "short",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Short from two weeks ago; still below declining 10 and 20-day MAs; perfect target is 100-day near mid-600s"
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "short",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Short; 50-day then 100-day targets"
+    },
+    {
+      "ticker": "FUBO",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "One of very few long setups; undercut 20-day, reclaimed, building higher lows, tight candles; 4.5-5 star"
+    },
+    {
+      "ticker": "NIO",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Part of EV names being sold"
+    },
+    {
+      "ticker": "DRAFTKINGS",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Got stopped out; too thin; didn't rebuy"
+    },
+    {
+      "ticker": "CHEWY",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Stopped out as part of reducing long exposure"
+    },
+    {
+      "ticker": "FISKER",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Stopped out as part of reducing long exposure"
+    },
+    {
+      "ticker": "MSTR",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Sold; pulled back 32% even though Bitcoin stayed strong"
+    },
+    {
+      "ticker": "LASER",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Sold as part of reducing longs"
+    },
+    {
+      "ticker": "BMTX",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Sold as part of reducing longs"
+    },
+    {
+      "ticker": "CCIV",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Still have small position; very dangerous stock on Lucid rumor"
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Sold as part of reducing longs"
+    },
+    {
+      "ticker": "CLSK",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Crypto/coin name; no setup currently"
+    },
+    {
+      "ticker": "SNAP",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Looks great; apps and snap showing incredible strength"
+    },
+    {
+      "ticker": "APPS",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Incredible earnings; up 7000% in two years"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "When you see many stocks in different sectors showing weakness at the same time it is a signal to reduce long exposure and start building shorts",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When multiple breakouts from the prior week fail it is an important warning sign - stop buying breakouts",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When unsure, get out - you can always re-enter on a good setup; being proactive about reducing exposure beats being reactive",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The best time to buy breakouts is when the market comes out of a correction or long consolidation; not near the top of a multi-month run",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Being net short is a valid position when you see no long setups and multiple extended names breaking down",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You can average 100-150% per year just trading breakouts on the long side if you are good; 300-500% in exceptional years",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Do not recommend shorting to most people - most will blow up very quickly shorting",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Three scans: 1-month gainer, 3-month gainer, 6-month gainer will catch parabolic shorts too if you understand what the scan finds",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a momentum stock that has been surfing the 20-day breaks it, bad things usually happen - study this pattern historically",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Listen to what the market is telling you - put the pieces together; no long setups + extended stocks + failed breakouts = correction coming",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Shorting gives you a smoother equity curve and allows you to make money when the long side is not working",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Do not mix trading with long-term investing - they require completely different mentalities and accounts",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Get a hobby outside markets for slow periods - gaming, sports, etc. Doing nothing when conditions are unfavorable is an edge",
+      "category": "psychology",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "breakdown",
+      "description": "Extended stock breaks below 20-day or 10-day moving average after surfing it for weeks/months. First sign of trend change. Short on bounce back to declining MA.",
+      "entry_criteria": "Stock breaks 20-day MA, bounces into it, gets rejected - short on rejection or on break of intraday range to downside",
+      "exit_criteria": "Reclaims 20-day MA with conviction",
+      "keywords": [
+        "breakdown",
+        "20-day break",
+        "declining MA",
+        "rejection",
+        "lower highs"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "parabolic_short",
+      "metric": "daily_move_percent",
+      "threshold": "down 25% intraday from high",
+      "operator": "range",
+      "direction": "maximum"
+    },
+    {
+      "setup_type": "any",
+      "metric": "dollar_volume",
+      "threshold": "150M",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "any",
+      "metric": "adr_percent",
+      "threshold": "3.5%",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "RIOT",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Triple in less than 2 weeks from flag breakout; bought at ~$3.90, sold pre-market for triple. Perfect exit before potential reversal."
+    },
+    {
+      "ticker": "MSTR",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Pulled back 32% even though Bitcoin stayed strong - crypto mining stocks can have independent corrections even if underlying asset stays strong"
+    },
+    {
+      "ticker": "GME",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Dollar volume down 99% from peak; timing was wrong; stock too illiquid to trade with any size; lost significant sum"
+    },
+    {
+      "ticker": "CCIV",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Up 500% in a month on Lucid rumor; bought several times and sold too early each time; dangerous stock - could drop 50% if merger deal falls through"
+    }
+  ],
+  "market_regime_notes": "Market correction beginning (Feb 2021). Clear warning signs: multiple breakouts failing, no new long setups, leading stocks extended and starting to break 10/20-day MAs. Qullamaggie went from ~20% long / 0% short to ~0% long / net short with TSLA, PLUG, SOS, SQUARE, ARKK shorts. This is a transitional period - the 11-month easy bull market is ending temporarily.",
+  "key_quotes": [
+    "When unsure you get out - sometimes the market is gonna make you look like a fool but in the long run you will win",
+    "The best time to buy breakouts is when the market comes out of a correction or a long consolidation period - not up here",
+    "It's all about listening to the market - when you see many different things starting to line up it's been building for weeks",
+    "100-150% per year just trading the long breakout if you're good - some years you'll make 300% 500% maybe even 1000%",
+    "The market is trying to tell us something - there are no long setups, a lot of extended names going lower",
+    "Educate yourselves during this period - let the losers churn their accounts, let them blow up while you sit on your hands and study"
+  ],
+  "video_date": "2021-02-17",
+  "video_title": "Many extended names getting sluggish. $RIOT parabolic short",
+  "recap_num": 288
+}

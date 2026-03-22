@@ -1,0 +1,179 @@
+{
+  "video_id": 417,
+  "video_date": "2021-11-02",
+  "video_title": "Things getting heated",
+  "recap_num": 400,
+  "source": "fewmoredays.io",
+  "youtube_url": null,
+  "topics": [
+    "runaway_moves",
+    "momo_stocks",
+    "short_timing",
+    "laggard_trading",
+    "sector_rotation",
+    "htf_breakout",
+    "chasing_laggards"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "FUBO",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "watching",
+      "notes": "Kinda missed it, didn't want to buy in the 32s."
+    },
+    {
+      "ticker": "BTBT",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "Huge laggard in the crypto space. Laggards perking up — sometimes can make nice moves but many times it's just not. Watching but not interested yet."
+    },
+    {
+      "ticker": "CAR",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "watching",
+      "notes": "Breakout insane on weekly, up 400% since pre-corona, up 100% on the day. Not shorting on day 1 — too many scars. Wait for either when they blow everyone out or when no one in chat wants to short anymore. 'Doesn't matter if it's up 100% — this is day 1.' Could still double from here. HTZ went bankrupt but CAR is up 400% since pre-corona."
+    },
+    {
+      "ticker": "GME",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "watching",
+      "notes": "Didn't trust it — had no volume. Should have had 20M volume to confirm. Woke up nice after hours."
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "A lot of people trying to pick the top. Could go to 1500/1700 without pullback. HTF breakout on 60-min looks perfect. Sometimes daily looks extended but 60-min just looks perfect — use both timeframes."
+    },
+    {
+      "ticker": "TNA",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "watching",
+      "notes": "Finally broke out yday — laggard sector finally breaking out. A lot of laggards broke out yday. Not necessarily a good sign — could signal short-term pullback incoming."
+    },
+    {
+      "ticker": "LCID",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "still_holding",
+      "notes": "Pulling back now, below EMAs on 60-min. Studied AMC May 2021 hourly chart — pulled back for a week, found support on 10-day, then just went. Still hopeful LCID does the same. This volume was really hoped for something big."
+    },
+    {
+      "ticker": "XPEV",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "watching",
+      "notes": "Could be interesting if it builds on 60-min more. Let 20-day catch up. Leading China EV name currently (NIO is the laggard now)."
+    },
+    {
+      "ticker": "NIO",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "Used to be the China EV leader — now it's the laggard, looks poor. XPEV is now the leader."
+    },
+    {
+      "ticker": "BKKT",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Played intraday break in mid-40s — was good for 22% long. Hoping for 60 but let it overstay. If it builds a range here with HLs could be good for another push."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Do not short on day 1 of a parabolic move — too many scars. Wait for either a blowout move or until no one in chat wants to short anymore.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Even a stock up 100% on the day is still day 1 — it could still double from here. Do not short day 1 regardless of the percentage move.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For volume confirmation on breakouts: GME needed 20M volume minimum to confirm — without it, don't trust the setup.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When many laggard sectors break out simultaneously on the same day, that can be a signal of short-term topping — be cautious, not bullish.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "After a momo stock pulls back from its highs, compare to historical analog (e.g., AMC May 2021) — if it finds support on 10-day after a week of pullback, the next leg can be explosive.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When stock is below the EMAs on the 60-min, that's not the ideal time to add — wait for it to reclaim and build a base.",
+      "category": "entry",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "When you miss leaders, it's very easy to start chasing laggards — but overdoing it is not a great thing.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Sometimes the daily chart looks so extended it causes concern, but then you look at the 60-min and it just looks perfect — use multiple timeframes before deciding.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Identify sector leaders vs laggards: trade the leader (XPEV), avoid the laggard (NIO) even in a hot sector.",
+      "category": "screening",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "parabolic_short",
+      "description": "Waiting for the right short entry on an extreme momo stock. Key criteria: (1) blowout move that exhausts buyers, or (2) when no one in chat wants to short anymore (sentiment extreme). Never short day 1.",
+      "entry_criteria": "Wait for exhaustion signals. Do not short on day 1. Look for blowout volume, no new buyers, everyone capitulating to the long side.",
+      "exit_criteria": "Not specified.",
+      "keywords": ["day1", "no_shorting", "blowout", "exhaustion", "sentiment_extreme"]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "base_breakout",
+      "metric": "volume",
+      "threshold": "20M shares",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "BKKT",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Played intraday break in mid-40s for 22% gain. Hoped for 60 but let it overstay — exited sub-optimal. Lesson: sell adds into strength; don't let overstay destroy a good entry."
+    },
+    {
+      "ticker": "CAR",
+      "setup_type": "base_breakout",
+      "direction": "watching",
+      "outcome": "watching",
+      "lesson": "Up 100% on the day = still day 1. 'Doesn't matter if it's up 100% — this is day 1.' Could still double from here. Never short day 1 regardless of magnitude. Wait for exhaustion signals."
+    }
+  ],
+  "market_regime_notes": "Early November 2021. Things 'getting heated' — multiple momo plays firing simultaneously (LCID, TSLA, CAR, BKKT, GME, etc). Many laggards breaking out on TNA day — potentially a warning sign of near-term pullback. Crypto space active with laggards perking up (BTBT). The environment is making it easy but caution warranted with laggard breakouts.",
+  "key_quotes": [
+    "I don't short on day 1 — have too many scars from day 1.",
+    "CAR is up 100% on the day — that's not a big move for a 12B mcap stock, looks crazy but could still double from here.",
+    "I'm gonna be interested when no one in chat wants to short it anymore.",
+    "A lot of laggards broke out yday — that's not necessarily a good sign.",
+    "Sometimes you look at the daily like woah it's so extended, but then you look at the 60-min and it just looks perfect.",
+    "It's very easy if you missed a bunch of leaders, it's very easy to start chasing laggards — and it's not a great thing, if you overdo it."
+  ]
+}

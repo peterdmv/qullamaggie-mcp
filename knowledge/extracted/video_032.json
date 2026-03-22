@@ -1,0 +1,257 @@
+{
+  "video_id": 32,
+  "youtube_url": "https://www.youtube.com/watch?v=_esqrDEJJdg",
+  "topics": [
+    "position management",
+    "short selling biotech stocks",
+    "intraday range breaks",
+    "KRTX profitable short series",
+    "China stocks setup",
+    "volume analysis on earnings gaps"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "QD",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Bought 100K shares. Got stopped out on first 50K trade for small loss. Re-bought building higher lows, added at range breaks. Sold some, still holding 70K shares. Risky stock but thinks it could go above 5."
+    },
+    {
+      "ticker": "SDME",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "win",
+      "notes": "Wished he bought more. Volume accelerated late in the day which is unusual for earnings gaps - usually volume decelerates. Didn't buy more due to thin trading (some days less than 1M shares)."
+    },
+    {
+      "ticker": "KRTX",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Closed all shorts on Friday. Nearing $300K overall profits. One of his most profitable stocks ever, top ten. Used lower highs and range breaks on 60-min chart to milk it on downside. Down 50% from highs."
+    },
+    {
+      "ticker": "CCXI",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Up 300% on gap, shorted it. Had $14K loss initially from stop shakeout, re-entered. Covered some at lows near $30. Swing position expecting fade to $25 or lower. Stock traded half the float in one session."
+    },
+    {
+      "ticker": "CLBS",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Biotech up a lot. Watching for potential short setup but not for today."
+    },
+    {
+      "ticker": "MOMO",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Reported earnings, kind of slow. One of the stronger China names. Still inside triangle pattern."
+    },
+    {
+      "ticker": "ICPT",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Shorted on pops. Using tight stops. Short-term trade opportunity."
+    },
+    {
+      "ticker": "JCP",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Bought 100K shares near close. Rising lows and building higher lows for two months. Risking 6 cents to potentially make 60+ cents."
+    },
+    {
+      "ticker": "LK",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Conflicted - sees short-term short setup developing but thinks long-term it goes to 50. Still long 10K shares. Thinking about shorting in other account while keeping long shares."
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Has 50K shares, up 10%. Holding position."
+    },
+    {
+      "ticker": "ERWR",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Keeps going higher throughout the stream. Strong performer."
+    },
+    {
+      "ticker": "GBT",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Already extended stock, faded hard on irrelevant/old news. Short setup developing - close strong then further strength could be short-term short."
+    },
+    {
+      "ticker": "BLDP",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Gapping down a little bit. May get stopped out. Closed weak on Wednesday."
+    },
+    {
+      "ticker": "FB",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Strong, building higher lows for a month and a half."
+    },
+    {
+      "ticker": "DDOG",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "New highs. Strong performer."
+    },
+    {
+      "ticker": "FCEL",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Flagging, building higher lows. 200-day is 100% higher which would be first resistance."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "On earnings gaps, volume usually decelerates through the day. If volume accelerates late in the day, it's unusual and bullish",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When you see a stock building higher lows within a range, buy the range breakout and add on subsequent range breaks",
+      "category": "entry",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Don't get greedy on very risky stocks - sell into strength and manage position actively",
+      "category": "exit",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "On 300% gap ups in biotech, expect significant fade. Short on pops after initial momentum breaks",
+      "category": "entry",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Use lower highs and range breaks on 60-minute charts to systematically short parabolic stocks on the way down",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Risk 6 cents to make 60+ cents - look for 10:1 risk/reward setups on base breakouts",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You can be long-term long and short-term short on the same stock in different accounts",
+      "category": "entry",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Willing to risk 30-50K on a high-conviction short if potential is 100K+ profit",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On short trading days and weekends, avoid holding shorts with expensive borrows",
+      "category": "risk_management",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "parabolic_short",
+      "description": "Short a 300% biotech gap on pops after initial momentum breaks. Use lower highs and range breaks on 60-min chart",
+      "entry_criteria": "After initial gap up momentum fades, look for failure at VWAP, lower highs forming. Short on pops to VWAP or declining MAs",
+      "exit_criteria": "Cover into weakness at support levels. Be prepared for violent bounces. Use tight stops above recent lower highs",
+      "keywords": [
+        "300% gap",
+        "biotech",
+        "lower highs",
+        "VWAP fail",
+        "range break",
+        "60-minute"
+      ]
+    },
+    {
+      "setup_type": "base_breakout",
+      "description": "Stock building higher lows for months with a range developing at the top. Buy breakout of the range",
+      "entry_criteria": "Higher lows for 2+ months, range developing, breakout with higher volume",
+      "exit_criteria": "6 cent stop for 60+ cent potential (10:1 R/R)",
+      "keywords": [
+        "higher lows",
+        "range breakout",
+        "base",
+        "months"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "parabolic_short",
+      "metric": "daily_move_percent",
+      "threshold": "300",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "base_breakout",
+      "metric": "days_in_base",
+      "threshold": "60",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "CCXI",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "On a 300% gap up biotech, be patient for the right entry. Got shaken out initially for $14K loss but re-entered and the trade worked. Expect violent shakeout candles ($2 candles from nowhere)."
+    },
+    {
+      "ticker": "QD",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Build position through higher lows and range breaks. Got stopped out on first try but re-entered on better setup. Patience in building position pays off."
+    },
+    {
+      "ticker": "KRTX",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Systematically milked this stock on the downside using lower highs and range breaks on 60-min chart. One of his top 10 most profitable trades ever, nearing $300K total profit."
+    },
+    {
+      "ticker": "JCP",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "Risk 6 cents to potentially make 60+ cents. Higher lows for two months building into range breakout attempt."
+    }
+  ],
+  "market_regime_notes": "Biotech sector extremely hot - many setups developing for shorts on overextended names. China names still in triangle/consolidation patterns. Short day before weekend. Market pullback expected soon based on frothy biotech action. Many short setups developing for next week. Software stocks still strong. Small caps showing follow-through.",
+  "key_quotes": [
+    "I'm fully willing to risk thirty to fifty thousand on this thing and I'll keep adding if I see good setups... it could potentially be a hundred thousand dollar trade.",
+    "On KRTX: you can clearly see on a 60-minute chart lower highs, range break, another range break, another range break. I've just been milking this thing on the downside.",
+    "This has been one of the most profitable stocks in my life, probably top ten.",
+    "I don't want to have a lot of shorts on especially ones that have expensive borrows. I don't want to keep any of those over the weekend."
+  ],
+  "video_date": "2019-11-25",
+  "video_title": "$250K in profits on $KRTX short! 1,257 views",
+  "recap_num": 31
+}

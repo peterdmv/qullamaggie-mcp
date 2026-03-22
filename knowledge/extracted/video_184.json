@@ -1,0 +1,331 @@
+{
+  "video_id": 184,
+  "youtube_url": "https://www.youtube.com/watch?v=obo0RcmxNNE",
+  "topics": [
+    "live trading session",
+    "tesla battery day",
+    "relative strength",
+    "choppy market trading",
+    "breakout failures",
+    "short selling tesla",
+    "crowdstrike loss",
+    "fastly breakout",
+    "sector strength analysis",
+    "opening range highs"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "TSLA",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Bought 10k shares on incredible relative strength gapping up while market gapped down. Flagging on 60-min. Got stopped out, $66k loss. Expected run into battery day."
+    },
+    {
+      "ticker": "CRWD",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "loss",
+      "notes": "Bought Friday, not a great setup. Market tanking - shouldn't buy breakouts when 10-day below 20-day sloping lower. Got stopped out, lost $180k by being stupid."
+    },
+    {
+      "ticker": "FSLY",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Amazing setup breaking out on weekly chart from 3-4 month flag. Tried to buy 50k shares on dip, only got 6k. Then got 25k at highs of day. Using wide stop. Such a good setup it wouldn't dip."
+    },
+    {
+      "ticker": "ROKU",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Took out highs of the day, hitting new highs. Missed it - was in it twice before, stopped out. Bought 50k shares in imaginary account at opening range highs."
+    },
+    {
+      "ticker": "NIO",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Tanking but high tight flag still building. Powerful setup getting tighter. If builds higher low, setup intact."
+    },
+    {
+      "ticker": "PINS",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Nice bull flag building higher lows. Opening range breakout long candidate."
+    },
+    {
+      "ticker": "ZM",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Taking out Friday highs, hitting new highs. Lockdown stock super strong."
+    },
+    {
+      "ticker": "PTON",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Really strong candle on Friday, lockdown stock"
+    },
+    {
+      "ticker": "W",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "About to take out Friday highs. Beast."
+    },
+    {
+      "ticker": "SILO",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Holding up well"
+    },
+    {
+      "ticker": "DKNG",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Incredibly strong, near yesterday's highs"
+    },
+    {
+      "ticker": "APPS",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Tuesday breakout still strong, green on the day"
+    },
+    {
+      "ticker": "TUP",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Up 1800% on pure momentum. No fundamentals - losing money, bad margins, high debt. Just momentum."
+    },
+    {
+      "ticker": "SQ",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Undercut 50-day and put in higher low. Market leader, good sign."
+    },
+    {
+      "ticker": "FVRR",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Thinner name but looks really good"
+    },
+    {
+      "ticker": "TWLO",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Building higher lows off rising 100-day"
+    },
+    {
+      "ticker": "SC",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Great setup, potential trigger"
+    },
+    {
+      "ticker": "PEN",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "On its own planet, really strong"
+    },
+    {
+      "ticker": "UAL",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Airlines breaking down hard. Bear flag setups could go down 30-40% over months."
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Had strong day, annoying - bought, stopped out, then went higher"
+    },
+    {
+      "ticker": "GME",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Doubled in past month. Should be bankrupt. Pure momentum."
+    },
+    {
+      "ticker": "UPWK",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Not a momentum leader. Would rather go with FVRR."
+    },
+    {
+      "ticker": "CHWY",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "90% of float was short. Explains short squeeze mechanics on heavily shorted stocks."
+    },
+    {
+      "ticker": "SHLL",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Was watching for short but gap down ruined setup"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Don't buy breakouts when the 10-day is below the 20-day and both are sloping lower, and price is below the 50-day. This is an avoid-breakout market.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "It's easier to short SPY/SPXL or TQQ instead of individual stock shorts.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The faster and more violent the decline, the better for swing traders. Quick drops create better bounce setups.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You don't need to understand fundamentals. Momentum is enough. No one asks how you made the money when you spend it.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "September and October are historically really bad months for markets.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't trust bounces in choppy declining markets. Expect rallies to get rejected at declining 10 and 20 EMAs.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "In choppy markets, breakouts look good, stop you out, then go higher. That's the nature of choppy markets.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Heavily shorted stocks (90% of float short) can have massive squeezes when shorts panic cover.",
+      "category": "entry",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "If you want to buy breakouts in a risky market, make sure it's a really good one because you may get another big gap down.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Bear flag breakdown setups in weak sectors (airlines) can lead to 30-40% declines over a couple months.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You can use ATR for stops since it adapts to recent volatility.",
+      "category": "risk_management",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "weekly_breakout",
+      "description": "FSLY breaking out of 3-4 month consolidation on weekly chart. Building higher lows for two months. Amazing setup that wouldn't dip to give easy entry.",
+      "entry_criteria": "Break above weekly consolidation range",
+      "exit_criteria": "Wide stop given weekly timeframe",
+      "keywords": [
+        "weekly chart",
+        "3-4 months",
+        "higher lows",
+        "wide stop",
+        "won't dip"
+      ]
+    },
+    {
+      "setup_type": "bear_flag",
+      "description": "Airlines (UAL) forming bear flags - broken down stocks consolidating weakly before continuing lower.",
+      "entry_criteria": "Break below bear flag support",
+      "exit_criteria": "Reclaim of flag highs",
+      "keywords": [
+        "bear flag",
+        "airlines",
+        "breakdown",
+        "30-40% decline"
+      ]
+    },
+    {
+      "setup_type": "high_tight_flag",
+      "description": "NIO getting tighter and tighter. Powerful setup where stock builds higher lows in a narrowing range.",
+      "entry_criteria": "Break above flag highs",
+      "exit_criteria": "Break of higher lows pattern",
+      "keywords": [
+        "tighter",
+        "higher lows",
+        "powerful",
+        "narrowing"
+      ]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "TSLA",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "$66k loss. Bought on relative strength into catalyst (battery day) but couldn't withstand market selling."
+    },
+    {
+      "ticker": "CRWD",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "$180k loss from buying breakout when market structure was bearish (10-day below 20-day, both declining, price below 50-day). Self-described as being stupid."
+    },
+    {
+      "ticker": "FSLY",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "Tried to buy 50k shares on dip, only got 6k because it wouldn't pull back. Best setups don't give easy entries - had to chase with half size."
+    },
+    {
+      "ticker": "ROKU",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "Missed incredible breakout. Was in twice, stopped out both times. In choppy markets you get stopped out then miss the real move. Bought 50k in imaginary account."
+    },
+    {
+      "ticker": "TUP",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "Up 1800% on pure momentum with terrible fundamentals. You don't need to know why - momentum is the explanation."
+    }
+  ],
+  "market_regime_notes": "Choppy declining market. NASDAQ expected to rally into 10 or 20 EMA then get rejected and go lower. Pattern: rally, reject at declining MAs, sell off again. Many lockdown stocks (ZM, ROKU, PTON) hitting new highs despite market weakness. Airlines breaking down with bear flags. SPY rejected at declining 20 EMA. Best stocks showing incredible relative strength gapping up while market gaps down. Worst market for swing traders - many good setups that don't follow through.",
+  "key_quotes": [
+    "You shouldn't buy breakouts when the 10-day is below the 20-day sloping lower and the 20-day starts to slope lower and price is below the 50. This is really an avoid breakout type of market.",
+    "I lost 180k on Crowdstrike by being stupid.",
+    "If you bought that breakout you want to spend that money, no one is going to ask you how you made that money.",
+    "Who the hell buys Tupperware? 90 percent of their core customers are gonna die natural deaths within the next 10 years.",
+    "The fastest and more violent a decline, the better. We want to see some panic to get a nice tradable bottom."
+  ],
+  "video_date": "2020-09-21",
+  "video_title": "Chop but a lot of stocks setting up",
+  "recap_num": 194
+}

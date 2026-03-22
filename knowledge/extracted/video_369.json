@@ -1,0 +1,130 @@
+{
+  "video_id": 369,
+  "video_date": "2020-01-13",
+  "video_title": "$30K loss on $CPAH in MINTUES",
+  "recap_num": 47,
+  "source": "fewmoredays.io",
+  "youtube_url": null,
+  "topics": ["short_selling", "stop_management", "losses", "swing_trading", "higher_lows", "position_management"],
+  "tickers_discussed": [
+    {
+      "ticker": "CPAH",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "loss",
+      "notes": "Stalked for a short; looking for bounce then failed bounce; missed initial entry; got filled but stock found support and went higher; stopped out; lost $30k; then got stopped into again at 5.13 avg when it flushed then held vwap; stock has been building HLs the whole time"
+    },
+    {
+      "ticker": "TRIL",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Passed on this trade Friday; could have been a 50k trade; stock was in high 3.40s, went down to 2.70s; in hindsight should not have passed — not a market to pass on setups because most things are working"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "stopped_out",
+      "notes": "Short since prior day; 2/3rds short remaining; gapping higher; likely to get stopped out; building HLs on rising EMA — a warning sign for shorts; signs of strength must be paid attention to especially on the short side since shorting is more dangerous than going long"
+    },
+    {
+      "ticker": "MOMO",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Breaking higher from a very nice range; built HLs all of last year"
+    },
+    {
+      "ticker": "NVTA",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "Position trading setup; pulled back to rising 100-week MA that has been support; put in a higher low; positive guidance next quarter; could be a multi-month entry"
+    },
+    {
+      "ticker": "BYND",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "watching",
+      "notes": "Hoping it closes strong today so there is a reversal setup tomorrow; up $10 today; could easily put in a $10 down day; wants to be there when it has that big down day"
+    },
+    {
+      "ticker": "FCEL",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "watching",
+      "notes": "If it starts fading and takes out LODs, no support until 1.50s; risking 5-6c to potentially make 50c — good r/r; ONCY and SAVA going lower are similar stocks going lower at same time"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "When a stock is building HLs the entire day on the short side, pay close attention — this is a sign of strength that makes the short dangerous; HLs are signs you have to pay attention to especially on the short side",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Shorting is generally more dangerous than going long; need to be extra vigilant about signs of strength like HLs on a rising EMA",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "In a market where most things are working, do not pass on a valid setup; passing on TRIL cost a potential 50k trade",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The key for a short setup confirmation is to see if the stock can put in a lower high; if it keeps making HLs the short is not confirmed",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "After a big up day on a momo stock, wait for it to close strong that day; then look for a reversal setup the next morning; this is when big down days ($10) can happen",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "A stop-loss is a stop-loss: took a shot on CPAH, got stopped for 30k loss, that's okay; accept the loss and move on",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a stock flushes then holds vwap, that is a potential long entry (or at minimum a reason to be cautious on the short side)",
+      "category": "entry",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [],
+  "quantitative_criteria": [
+    {
+      "setup_type": "parabolic_short",
+      "metric": "risk_to_reward_ratio",
+      "threshold": "5c risk / 50c target",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "CPAH",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "Stock kept building HLs all day; key confirmation for a short is a lower high — without it the short has no confirmation; took 30k loss; that's okay, it was a valid attempt with a stop"
+    },
+    {
+      "ticker": "TRIL",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "unknown",
+      "lesson": "Passed on a valid setup in a hot market; stock went from high 3.40s to 2.70s — a potential 50k trade; in a market where most things are working you should not pass on setups"
+    }
+  ],
+  "market_regime_notes": "January 2020: markets just keep grinding higher. Most setups are working. This is not a market to pass on setups. Shorting individual momo stocks remains dangerous when they are building higher lows.",
+  "key_quotes": [
+    "This is not a market to pass on setups, bc most things are working.",
+    "The key is to see if it can put in a lower high — that's the key.",
+    "Stopped out, lost 30k, that's okay, took a shot.",
+    "These are all signs you have to pay attention to, especially on the short side since shorting is generally more dangerous than going long."
+  ]
+}

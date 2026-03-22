@@ -1,0 +1,351 @@
+{
+  "video_id": 311,
+  "youtube_url": "https://www.youtube.com/watch?v=WVzkaofrqQQ",
+  "topics": [
+    "live trading stream",
+    "MU earnings gap-up EP",
+    "TSM setup",
+    "semiconductor heavy positioning",
+    "market breadth improvement",
+    "margin on confirmation",
+    "pocket pivot deep dive",
+    "account size poll results",
+    "from small account to large account"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "MU",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "still_holding",
+      "notes": "Earnings gap-up EP; 20% of average daily volume in 18 minutes; approaching half of daily volume in 34 minutes; mega cap standard is different; big forward guidance; started heavy position; risking ~500k if stopped out"
+    },
+    {
+      "ticker": "TSM",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Bought full size; low ADR concern; planning to sell and switch to MU which is better momentum stock; slow mover 3.6 ADR"
+    },
+    {
+      "ticker": "LRCX",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Straight up from entry; started getting going; could double from here"
+    },
+    {
+      "ticker": "AMAT",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Straight up from entry; started getting going"
+    },
+    {
+      "ticker": "CLF",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "win",
+      "notes": "Up 25% since bought a few days ago; still valid EP setup on 60-min testing rising MAs"
+    },
+    {
+      "ticker": "SOXL",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Triple semiconductor ETF; went in big size; breaking out of high tide flag on entire sector"
+    },
+    {
+      "ticker": "TQQ",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Triple Nasdaq ETF; long; holding the 50-day"
+    },
+    {
+      "ticker": "MARA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Crypto miner; very strong; surfing 50-day building higher lows; could go up 50%+ on breakout"
+    },
+    {
+      "ticker": "RIOT",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Crypto miner; setting up; building higher lows; surfing 50-day beautifully"
+    },
+    {
+      "ticker": "BITCOIN",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Flagging; surfing 50-day; going sideways for 1.5 months; building higher lows; target $100-200k"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Will break out when Bitcoin breaks out; going sideways just like Bitcoin"
+    },
+    {
+      "ticker": "NTLA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Gene editing; follow-through from entry; went straight up — perfect setup behavior"
+    },
+    {
+      "ticker": "UPST",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "still_holding",
+      "notes": "Setting up again; building higher lows violently surfing 10-day"
+    },
+    {
+      "ticker": "ALB",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Lithium; bought for diversification; if closes weak will sell"
+    },
+    {
+      "ticker": "AAL",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Airline; if doesn't close strong will size down"
+    },
+    {
+      "ticker": "JETS",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Airline ETF; if doesn't close strong will size down"
+    },
+    {
+      "ticker": "OXY",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Oil; getting really tight; setting up"
+    },
+    {
+      "ticker": "FANG",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Oil; flagging"
+    },
+    {
+      "ticker": "PINTEREST",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Pocket pivot — nice follow-through; surfing rising 200-day, building higher lows"
+    },
+    {
+      "ticker": "ROBLOX",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Needs to tighten up on daily; potential future blue chip"
+    },
+    {
+      "ticker": "UBER",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Building higher lows 5-6 months; nice setup developing"
+    },
+    {
+      "ticker": "PDD",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Looks good; on watch for setup"
+    },
+    {
+      "ticker": "CORSAIR",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "Making move; potential EP; checking news"
+    },
+    {
+      "ticker": "AMD",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Semiconductor; building higher lows but getting rejected at declining 50-day — don't like that"
+    },
+    {
+      "ticker": "SCI",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Semi name; kind of choppy but decent"
+    },
+    {
+      "ticker": "APHA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Cannabis; decent setup"
+    },
+    {
+      "ticker": "SMH",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Semiconductor ETF; big high tide flag on sector; beautiful breakout"
+    },
+    {
+      "ticker": "TDOC",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "win",
+      "notes": "Historical example — pocket pivot bought in early January; kind of weak close but still went up 45% in a month"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "When market is confirming recovery with many sectors showing strength, increase margin exposure — this is when you deserve to use margin",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "I'm 150% long (on margin) — but when using margin, if stocks don't show immediate follow-through, I will cut them, zero tolerance",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For mega caps on EPs: they won't trade 10x average daily volume like small caps — 2-4x is sufficient signal; mega cap can EP on lower relative volume and still make big moves",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Momentum stocks surface the 10-day MA during their trend — if MARA is surfing the 50-day and building higher lows, it's ready to go on breakout",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When many different sectors are up and stocks are breaking out or holding their MA trends — that is a sign of a strong market, not just one or two sectors",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Going from $10k to $1M (9000% return) is much harder than going from $1M to $5M (400%); once you get to first million, sky is the limit if you did it the right way",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If you're using margin: be proactive — if stocks don't act well even without hitting your stop, size down or exit; position management must be active",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Pocket pivot: breakout inside the range — stock still inside larger base but breaks out of tiny mini range inside; must have higher lows leading into it",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Fundamentals give you conviction; technicals tell you when to act — combining both gives the best results",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Momentum stocks' fundamentals ARE the driver (earnings, revenue growth) combined with the hype/theme; the technicals just tell you when",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Study thousands of EPs — go through all stocks alphabetically on TC2000, monthly chart, sort by alphabetical, find every stock that made a big move; study the EP, the news, the market conditions",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "High ADR stocks are better even if smaller — you won't get moves like tiger (up 30% in a day) on low ADR stocks; this is why ADR matters for account growth",
+      "category": "screening",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "other",
+      "description": "Pocket pivot — detailed explanation with TDOC and Pinterest examples. Stock is inside a base/range, has higher lows building, then breaks out of a tiny mini range within the larger base. It's like an early anticipation breakout. Different from full base breakout — stock is still within the larger consolidation. Morales and Kacher book referenced.",
+      "entry_criteria": "Stock must have higher lows leading into it; break of the mini range within the larger base; should have relative strength; ideally above rising 10 or 20-day MA",
+      "exit_criteria": "If it closes weak, reconsider; trail with 20-day once it gets going; if it goes immediately that's the best sign",
+      "keywords": [
+        "pocket pivot",
+        "inside range",
+        "mini range break",
+        "higher lows",
+        "early breakout",
+        "anticipation",
+        "within the base"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "relative_volume",
+      "threshold": "20% of average daily volume within 18 minutes for mega cap EP",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "relative_volume",
+      "threshold": "approaching half average daily volume within 34 minutes for solid mega cap EP confirmation",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "MU",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "Mega cap EP with big guidance; 20% of daily volume in 18 min; approaching 50% in 34 min. Risking 500k on it. Mega caps don't need same volume explosion as small caps — 2-4x is enough. Big forward estimates from Husky Trader tool show insane growth expectations."
+    },
+    {
+      "ticker": "TSM",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Bought as slow mover (3.6 ADR) before MU earnings; planning to sell and move to MU which is better momentum. ADR matters — you won't get big moves from low ADR stocks."
+    },
+    {
+      "ticker": "TDOC",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Bought pocket pivot in early January — kind of weak close the day of entry but still went up 45% in a month. Pocket pivots don't always go immediately — sometimes they dip first then run."
+    },
+    {
+      "ticker": "AMD",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Historical trade — bought AMD EP, had huge size (half of account), got stopped out on intraday. Reversed and went up almost 100% without him. He hesitated and never bought back in. Biggest lesson: if a stock stops you out and then reverses hard, buy back in."
+    }
+  ],
+  "market_regime_notes": "Strong bull market recovery confirmed. 150% long on margin. Many sectors showing simultaneous strength: semiconductors (AMAT, LRCX, MU, SOXL), steel (CLF), crypto miners (MARA, RIOT), airlines (AAL, JETS), cannabis (APHA, CGC), gene editing (NTLA), oil (OXY, FANG). Bitcoin surfing 50-day building higher lows — expecting next leg to $100-200k. Nasdaq weekly breaking out of flag. Account size poll: ~14% under $5k, ~25% $5-25k, ~33% $25-100k, ~27% $100k-$1M, ~7% $1M-$10M, few 10M+. Key message: first million is hardest — once there, sky is the limit if done correctly.",
+  "key_quotes": [
+    "I went from 10k to 1M four times. The first million is the hardest and it's not even close.",
+    "High ADR stocks are so good — you won't get moves like tiger (30% in a day) on low ADR stocks.",
+    "When using margin, if it doesn't act perfectly, I will cut it immediately — zero tolerance for non-performing margin positions.",
+    "Fundamentals give you conviction; technicals tell you when to act — combining both gives the best results.",
+    "Momentum is what makes you money — not fundamentals. But knowing fundamentals gives you conviction.",
+    "If a stock stops you out and then reverses hard up, buy it back — I hesitated on AMD and missed a near-double.",
+    "For mega caps on EP: 2-4x average daily volume is sufficient — they can't trade 10x like micro caps."
+  ],
+  "video_date": "2021-04-01",
+  "video_title": "Semiconductors nice follow through",
+  "recap_num": 317
+}

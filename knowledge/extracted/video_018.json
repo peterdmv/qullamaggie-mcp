@@ -1,0 +1,304 @@
+{
+  "video_id": 18,
+  "youtube_url": "https://www.youtube.com/watch?v=Z1ywOzX05uA",
+  "topics": [
+    "portfolio management and position sizing",
+    "China stocks breakout",
+    "beaten down stocks bottoming pattern",
+    "oil and gas names breaking out",
+    "Tiffany short trade",
+    "market regime bullish breakout",
+    "risk reward philosophy",
+    "maximum portfolio exposure"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "NUGT",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Fading back, gold/silver had failed breakouts initially. Gold fell back into range."
+    },
+    {
+      "ticker": "USLV",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Holding up better than NUGT. Silver holding above prior range."
+    },
+    {
+      "ticker": "KL",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "stopped_out",
+      "notes": "Gold stock, got stopped out with slight miss on stop"
+    },
+    {
+      "ticker": "MU",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Sold some pre-market up 4-5%"
+    },
+    {
+      "ticker": "BRCU",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Home run trade, nearing $90K+ profit. Selling small pieces at a time. First target $33.70."
+    },
+    {
+      "ticker": "PBR",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Brazilian oil name, strong"
+    },
+    {
+      "ticker": "TIF",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Shorted pre-market at 129ish with $1 stop. Covered some on weakness. Got stopped out of half when it reclaimed VWAP. Made about $1,600 overall."
+    },
+    {
+      "ticker": "JD",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "stopped_out",
+      "notes": "Bought on opening range highs, stopped out quickly. Rebought 20K shares later, stopped out again. China name breaking out of range."
+    },
+    {
+      "ticker": "XNET",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Hopes it goes to 7-8 bucks. Follow-through from earnings."
+    },
+    {
+      "ticker": "SDN",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Brazilian name breaking out of range, wants to buy on pullback at mid 35s"
+    },
+    {
+      "ticker": "WLL",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Oil and gas, beaten down stock establishing bottom, clearing declining resistance on weekly chart. Bought 82,000+ shares total. Could run 50% like early 2016 pattern."
+    },
+    {
+      "ticker": "SWN",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Oil and gas name breaking range. Fading back after initial breakout."
+    },
+    {
+      "ticker": "BLDP",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Fuel cell stock, strong"
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Fuel cell stock, strong"
+    },
+    {
+      "ticker": "MOMO",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "China stock, super coiled for 2.5-3 years, will move explosively when it breaks out"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Holding above key support line, could go to 420. Regrets being bearish - should have been open-minded and bought the intraday higher lows breakout."
+    },
+    {
+      "ticker": "MNK",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Keeps grinding higher, no resistance until $4/low $4s. Sold some at $3.50."
+    },
+    {
+      "ticker": "ACAD",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Fading back, on rising 10-day. Close to being stopped out."
+    },
+    {
+      "ticker": "ORLGY",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "win",
+      "notes": "Strong day, sold some at $9.30. Took 2-3 small losses before nailing the breakout, now up $2.20."
+    },
+    {
+      "ticker": "RBC",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Has 50,000 shares located for short, watching for setup. Ideally goes to 7-8 then short."
+    },
+    {
+      "ticker": "SPOT",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Having follow-through from opening range highs. At declining MA resistance. Loves the product, been a user for 12 years. Would love to own it as a setup."
+    },
+    {
+      "ticker": "FB",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Building higher lows, riding 200-day all year, big cup and handle. Could go to 250."
+    },
+    {
+      "ticker": "MSFT",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Biggest stock in market, 1.1 trillion market cap, breaking out of bull flag"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Individual stock positions are usually 5 to 20 percent of portfolio. Currently at about 160% invested overall (on margin).",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "I'm not the kind of guy that goes 200% long. I never have been. About 160% is my max.",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You can be wrong 7-8 out of 10 times and still make money. It's all about risk reward.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Bought on opening range highs, risk was 40 cents, now up $4. You need to find scenarios where you can get great risk reward - 9x initial risk.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When I get biased sometimes it costs me. Need to be open-minded. The clues were there on Tesla's intraday higher lows but I was short-biased.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Use 60-minute pivots and daily pivots, look for lower highs and higher lows to set stops manually rather than automatic trailing stops",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Every time the market has been going sideways for 2 years in an uptrend, there has been a 1-2 year rally following that",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Sell small pieces into strength over time - 500-1000 shares at a time every couple of dollars on winners",
+      "category": "exit",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "base_breakout",
+      "description": "Beaten down stocks that have bottomed and are building flag patterns: multi-year declines that find bottom, build higher lows, then break declining resistance on weekly chart",
+      "entry_criteria": "Stock has established bottom, building higher lows, breaking declining resistance. Buy on range breakout with low of day as stop.",
+      "exit_criteria": "Trail stops using daily/60-min pivots. Sell pieces into strength.",
+      "keywords": [
+        "beaten down",
+        "bottom",
+        "higher lows",
+        "declining resistance",
+        "weekly chart",
+        "retail",
+        "oil gas"
+      ]
+    },
+    {
+      "setup_type": "breakout",
+      "description": "Opening range highs breakout on gap ups - standard entry technique",
+      "entry_criteria": "Buy opening range highs with low of day as stop",
+      "exit_criteria": "If it works, sell pieces into strength. If stopped out, re-enter if setup is still intact.",
+      "keywords": [
+        "opening range",
+        "gap up",
+        "low of day stop"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "breakout",
+      "metric": "dollar_volume",
+      "threshold": "1000000",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "BRCU",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Bought opening range highs at 29.40, risk 40 cents, up $4+. Over $90K profit. This is what trading is all about - 9x initial risk. Can be wrong 8 out of 10 times and still make money."
+    },
+    {
+      "ticker": "TIF",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Shorted pre-market with $1 stop. Covered some into weakness. Got stopped out of half on VWAP reclaim. Made $1,600 overall - not the big trade hoped for but still profitable."
+    },
+    {
+      "ticker": "JD",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Stopped out twice on opening range breakout attempts. China names breaking out but couldn't hold. Missed stops due to too many things happening at open."
+    },
+    {
+      "ticker": "ORLGY",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Took 2-3 small 20-25 cent losses before nailing breakout on 3rd/4th attempt, now up $2.20. One winner pays for many small losses."
+    },
+    {
+      "ticker": "WLL",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "Beaten down oil/gas stock establishing bottom, clearing declining resistance. Similar to early 2016 pattern that led to 75% run."
+    }
+  ],
+  "market_regime_notes": "Indices broke out of coiled pattern and going higher. Nasdaq looks great. Russell still lagging in its range. Almost fully invested at ~160% long. First couple weeks lost $150K, now recovered $200-250K. China names, Brazil names, beaten down retail and oil/gas stocks all breaking out simultaneously. SPY and QQQ sideways for 2 years - historical precedent suggests 1-2 year rally follows. Lots of millions to be made if early stages of a long rally.",
+  "key_quotes": [
+    "This is what trading is all about. You can be wrong seven out of ten times and still make money. You can be wrong eight out of ten times and still make money.",
+    "There are good times and there are bad times for every type of trader.",
+    "I got biased sometimes. The clues were there, I just had to be open-minded. I wasn't open-minded unfortunately.",
+    "Every time the market has been going sideways for two years in an uptrend, we've gotten higher. Every time.",
+    "I'm almost fully invested. I'm about 160% long and that's all it's gonna be. I don't want to go crazy."
+  ],
+  "video_date": "2019-10-28",
+  "video_title": "Markets breaking out and my accounts too",
+  "recap_num": 18
+}

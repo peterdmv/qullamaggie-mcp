@@ -1,0 +1,300 @@
+{
+  "video_id": 57,
+  "youtube_url": "https://www.youtube.com/watch?v=8BkmpMsuORk",
+  "topics": [
+    "Tesla 60-minute chart analysis",
+    "fuel cell sector strength",
+    "market regime extended but trending",
+    "macro opinions irrelevant",
+    "buy and hold vs trading",
+    "gold miners lagging gold",
+    "higher lows series pattern",
+    "China stocks strength despite coronavirus",
+    "EEM long-term thesis",
+    "overtrading confession"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "TSLA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Shorted opening range lows. Got stopped out, added back on first red 5-minute candle. Building higher lows on 60-min for past week - could go to 800+. Declining moving averages at 760 area potential resistance. Hard to trade, considering switching to long bias."
+    },
+    {
+      "ticker": "FCEL",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "200k shares from yesterday. Gapping up on big volume (41M shares). Failed first base, rounded bottom building lower base, range break above 20-day. Target $4."
+    },
+    {
+      "ticker": "BLDP",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Broke out yesterday, gapping up. Still holding."
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "At new highs. Very strong fuel cell group."
+    },
+    {
+      "ticker": "LACC",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Bought yesterday mid-day in smallest account. Nice follow-through. Potential 10-bagger over years."
+    },
+    {
+      "ticker": "CODX",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Gapping up despite offering a few days ago. Building higher lows, range break at 355-360 intriguing. Pump PRs concern. Tight stop."
+    },
+    {
+      "ticker": "SHOP",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Extended, up 40%+ from base. Didn't want it to go higher before earnings. Incredibly strong."
+    },
+    {
+      "ticker": "APT",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Coronavirus stock, not going away."
+    },
+    {
+      "ticker": "VXRT",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Small coronavirus stock waking up on China news."
+    },
+    {
+      "ticker": "MNK",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Stalking, just below declining 200-day, room to 10-15 on weekly."
+    },
+    {
+      "ticker": "SCDG",
+      "direction": "watching",
+      "setup_type": "earnings_gap",
+      "outcome": "unknown",
+      "notes": "Amazingly good chart, earnings next week. Hopes it goes sideways until then."
+    },
+    {
+      "ticker": "CRWD",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Gapping up, tempted to buy but no buying power. Reports in ~5 weeks."
+    },
+    {
+      "ticker": "JD",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Looks cute, earnings in couple weeks. Amazingly good."
+    },
+    {
+      "ticker": "ROKU",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Nice day but reports in 2 days. Rather buy after report."
+    },
+    {
+      "ticker": "ACMR",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Got stopped out, super weak."
+    },
+    {
+      "ticker": "EEM",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Mostly China stocks. Higher lows for years, launch pad for rocket. Thinks could double/triple over next few years like 2003-2008 move."
+    },
+    {
+      "ticker": "MSFT",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Up 35% in few months, smooth higher lows, amazing chart."
+    },
+    {
+      "ticker": "AAPL",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Strong, higher and higher, race to $2 trillion with MSFT."
+    },
+    {
+      "ticker": "NUGT",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Triple gold miner ETF. Went up 650% in 2016 when gold rose 28%. Currently gold miners lagging gold - not excited."
+    },
+    {
+      "ticker": "DGAS",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Starting to shape up. Could go to 400-500. Conservative target."
+    },
+    {
+      "ticker": "AVLR",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Reports today. Up 17%, holding."
+    },
+    {
+      "ticker": "BABA",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Really good earnings numbers. Half trillion dollar stock with amazing growth. Couldn't care less about coronavirus."
+    },
+    {
+      "ticker": "SC",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Keeps grinding higher."
+    },
+    {
+      "ticker": "TME",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Starting to come out of long range, higher lows past few months."
+    },
+    {
+      "ticker": "SPCE",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Slowly grinding higher. Hopes it starts speeding up to 35-40."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Remember you don't have to trade every single day - the big money is in the waiting, waiting for good setups and great stocks to trigger",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "No one knows anything about macro or what will reverse the market - just follow the price action especially of the leaders",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Money is made by holding, not by trading - patience is key, overtrading is chronic weakness",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Should cut trading in half and would be much more profitable - chronic overtrader",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Even if you correctly predict macro events, you also have to get the timing right - Big Short funds were 2-3 years too early",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When gold miners lag gold's move, it's a warning sign for gold miner trades - compare relative performance",
+      "category": "screening",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "100% long and 50-60% short simultaneously is very heavily invested - be aware of total exposure",
+      "category": "position_sizing",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "When stocks building higher lows approach a resistance level on 60-minute chart, wait for the break rather than shorting into strength",
+      "category": "entry",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "eem_long_term_base",
+      "description": "Multi-year base with series of higher lows building toward range breakout, like a launch pad for a rocket",
+      "entry_criteria": "Years of higher lows, tight range at resistance, breakout above multi-year level",
+      "exit_criteria": "Long-term hold, use weekly/monthly moving averages",
+      "keywords": [
+        "multi_year_base",
+        "higher_lows",
+        "launch_pad",
+        "long_term"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "fuel_cell_base_breakout",
+      "metric": "relative_volume",
+      "threshold": "41000000",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "gold_miner_comparison",
+      "metric": "daily_move_percent",
+      "threshold": "650",
+      "operator": "max",
+      "direction": "maximum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "TSLA",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "still_holding",
+      "lesson": "Building higher lows on 60-min chart for a week. Every day same pattern: morning rush then fade. But the higher lows series is a clear bullish signal. Getting exhausted from size and constant management."
+    },
+    {
+      "ticker": "FCEL",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "200k shares position. Stock failed its first base, built rounded bottom lower, then range break above declining 20-day. Target $4 if fuel cell stocks keep running."
+    },
+    {
+      "ticker": "TSLA",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "still_holding",
+      "lesson": "60-minute chart white line (65 EMA) has been support for entire run - every bounce off it confirms trend. Technical analysis really works on momentum stocks."
+    }
+  ],
+  "market_regime_notes": "Markets extended but incredibly strong. Semiconductor, biotech, solar, fuel cell, software sectors all strong. China stocks acting well despite coronavirus fears. Bears have been wrong for years calling tops. Price action of leaders is only reliable signal. Nasdaq could speed up into blow-off top like late 90s. No reason to be bearish until price action changes.",
+  "key_quotes": [
+    "The big money is in the waiting - that's the key, waiting for those good setups, waiting for those great stocks to trigger",
+    "I've unfollowed so many people on Twitter and completely stopped financial media because I realized no one knows anything - it's all just entertainment",
+    "Money is made by holding stuff, having patience - that's my biggest weakness, trading too much, overtrading. I'm a chronic overtrader",
+    "I should probably cut my trades in half and I would be much more profitable",
+    "Just follow the price - the price will always tell me when it's time to get out and when it's time to get in, not the interest rates, not media, no one other than price",
+    "These higher lows - that's rocket fuel"
+  ],
+  "video_date": "2020-02-11",
+  "video_title": "Earnings season and the hunt for the next 6-figure opportunity is here",
+  "recap_num": 64
+}

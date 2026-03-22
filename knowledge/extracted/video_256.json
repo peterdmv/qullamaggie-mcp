@@ -1,0 +1,245 @@
+{
+  "video_id": 256,
+  "youtube_url": "https://www.youtube.com/watch?v=GUVurDIMKrI",
+  "topics": [
+    "live trading session",
+    "gap down management",
+    "short setups",
+    "parabolic short",
+    "tesla short",
+    "relative strength identification",
+    "5-star setup framework",
+    "crypto stocks"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "MARA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Five-star short setups ruined by gap down in pre-market; sold before close on Friday"
+    },
+    {
+      "ticker": "RIOT",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Sold before close on Friday — fear of giving back profits exceeded fear of missing out; good decision"
+    },
+    {
+      "ticker": "MSTR",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Gapping down big because of bitcoin; only half size unfortunately"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Went heavily short; tight stop of ~12%; found support above 20 EMA initially, then started fading"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Gapping to the 10-day; still holding"
+    },
+    {
+      "ticker": "NIO",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Big gap up; sold down on NIO because getting overextended; trailing with 10-day"
+    },
+    {
+      "ticker": "BILLY",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Re-shorted; can risk 2 to make 20-30; five-star setups ruined by gap down"
+    },
+    {
+      "ticker": "FUBO",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Held 15-day MA, building higher low, potentially interesting in a few days"
+    },
+    {
+      "ticker": "SNAP",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Stopped out two weeks ago, not showing relative strength or weakness currently"
+    },
+    {
+      "ticker": "ROKU",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Warned NOT to short — showing most relative strength right now; not extended"
+    },
+    {
+      "ticker": "TTCF",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Tattooed Chef very strong during market weakness"
+    },
+    {
+      "ticker": "BINGO",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Up on COVID-19 PR, department stores strong"
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Five-star short setup ruined by gap down"
+    },
+    {
+      "ticker": "NVIDIA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Just breaking out of a big big flag"
+    },
+    {
+      "ticker": "AIRBNB",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Not showing relative strength"
+    },
+    {
+      "ticker": "HGEN",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Nothing to do here"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "When fear of giving back profits exceeds fear of missing out, it is a valid signal to sell and lock in gains.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Wait for your edge — if pre-market gaps destroy your setup, wait for the edge to reform rather than forcing trades.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For short setups on extended stocks: wait for them to rally back and then start failing those rallies — that's the edge.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Use a tight stop of around 10-12% for parabolic short positions.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Identify relative strength vs relative weakness to know which stocks are long candidates vs short candidates.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Do not short a stock showing the most relative strength (like ROKU) — it needs to be very extended OR showing relative weakness.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Trail long positions with the 10-day moving average; if the 10 EMA is lost, sell the long.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Sell down extended stocks that are showing signs of selling the news even if still profitable.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Bitcoin's action is the key guidance for all crypto proxy stocks; watch the 20-day and 50-day MAs on Bitcoin.",
+      "category": "screening",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "parabolic_short",
+      "description": "Stocks that are very extended get stopped up, fail at VWAP or declining MAs, then build lower highs — ideal short setup. MARA and RIOT were 5-star setups before gap down ruined them.",
+      "entry_criteria": "Stock fails at VWAP or declining 10/20 EMA, builds lower highs, takes out a level",
+      "exit_criteria": "Stock reclaims VWAP or breaks above recent high with 10-12% stop",
+      "keywords": [
+        "parabolic",
+        "VWAP",
+        "lower highs",
+        "failing rallies",
+        "short"
+      ]
+    },
+    {
+      "setup_type": "flag_pattern",
+      "description": "For longs: stock building higher lows on a 5-star setup means it has been surfing the 10 or 20 EMA and then breaks to new highs.",
+      "entry_criteria": "Break above the flag on volume",
+      "exit_criteria": "Close below 10 or 20 EMA",
+      "keywords": [
+        "flag",
+        "10-day",
+        "20-day",
+        "higher lows"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "parabolic_short",
+      "metric": "adr_percent",
+      "threshold": "12",
+      "operator": "max",
+      "direction": "maximum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "RIOT",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Selling before close when fear of giving back profits exceeded fear of missing out was the right call — good risk management in extended bull markets."
+    },
+    {
+      "ticker": "TSLA",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "unknown",
+      "lesson": "Went heavily short TSLA with a ~12% stop. Key level: if it holds 20 EMA it could bounce, if it fails it goes to 65 EMA. Clear risk/reward defined."
+    },
+    {
+      "ticker": "MSTR",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Only had half size and stock gapped down 11% — frustrating not to have full size but still profitable. Always try to get full size on high-conviction setups."
+    }
+  ],
+  "market_regime_notes": "Note: Video 256 transcript is identical to video 255. Same session content covering gap down management, short setups in TSLA/MSTR, relative strength identification. Department stores and meme stocks strong. Crypto/EV names pulling back with Bitcoin weakness. Regime: mixed market with sector divergence.",
+  "key_quotes": [
+    "It gets to a point where the fear of giving back profits is bigger than the fear of missing out.",
+    "Gotta wait for your edge — my edge just got destroyed in pre-market.",
+    "For ROKU short — horrible idea — it's showing the most relative strength right now.",
+    "You can risk two bucks to make 20 or 30 — that's the short setup.",
+    "This is a good time to see what has relative strength and what has not relative strength."
+  ],
+  "video_date": "2021-01-11",
+  "video_title": "Healthy crypto pullback setting the stage for more upside",
+  "recap_num": 264
+}

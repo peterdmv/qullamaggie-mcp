@@ -1,0 +1,309 @@
+{
+  "video_id": 136,
+  "youtube_url": "https://www.youtube.com/watch?v=0pD5-sFX4Vk",
+  "topics": [
+    "sector momentum fuel cells",
+    "ADR criteria for stock selection",
+    "momentum leader identification",
+    "linearity and clean price action",
+    "why float doesn't matter much",
+    "EPS and revenue growth criteria",
+    "bearish finance Twitter commentary",
+    "MRNA 50-day bounce setup",
+    "hot sector awareness for conviction",
+    "fast vs slow stocks"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "DKNG",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Hit 50-day yesterday, covered bunch but still half size. Could be long setup if it bounces off 50-day and builds higher lows."
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Rebought 15K shares at $1002 late day. Up 20% since. Super clean stock that obeys 10 and 20-day MAs. Could go 1200-1300."
+    },
+    {
+      "ticker": "PDD",
+      "direction": "long",
+      "setup_type": "high_tight_flag",
+      "outcome": "still_holding",
+      "notes": "Added to position, doubled up. Surfing rising 10-day beautifully. Super strong."
+    },
+    {
+      "ticker": "BILI",
+      "direction": "long",
+      "setup_type": "high_tight_flag",
+      "outcome": "win",
+      "notes": "Nice gains, screamed at traders yesterday. Sold 3K shares but still 37K."
+    },
+    {
+      "ticker": "FMCI",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Long 40K shares. If breaks 1750-1800 area, will add more. Target 25-30. Bounced off rising 20-day twice."
+    },
+    {
+      "ticker": "BE",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Bought 50K shares at 9.65 on Samsung Heavy Industries PR. Hot fuel cell sector, plug/BLDP running. Biggest volume day. Risk 50 cents, potential $5 upside."
+    },
+    {
+      "ticker": "WRTC",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Looks great, higher lows, hot momentum theme. 5-star setup."
+    },
+    {
+      "ticker": "INO",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "loss",
+      "notes": "Lost 70K more. Can't win on this thing. Total losses on INO approaching $170K+."
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Bought 20K starter at 50-day bounce. $2 stop. Sneaky setup off 50-day. 50-day bounces can lead to 160%+ moves (like INO did from 50-day)."
+    },
+    {
+      "ticker": "SHOP",
+      "direction": "long",
+      "setup_type": "high_tight_flag",
+      "outcome": "win",
+      "notes": "Almost at new highs, riding 10-day. Breaking out."
+    },
+    {
+      "ticker": "WKHS",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Up 50% today, 80% since sold. Will be short setup eventually. Stalking but not excited yet."
+    },
+    {
+      "ticker": "NKLA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Warrants exercisable soon. Both long and short setup potential. Borrow super expensive."
+    },
+    {
+      "ticker": "SOXL",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Prefers triple leveraged SOXL over individual semi stocks (NVDA, XLNX, TSM) because they're too slow."
+    },
+    {
+      "ticker": "RH",
+      "direction": "long",
+      "setup_type": "high_tight_flag",
+      "outcome": "still_holding",
+      "notes": "Bought some late day. Surfing 20-day, building high tight flag. Risk ~$10, potential $30-70 upside."
+    },
+    {
+      "ticker": "TXCM",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Momentum leader, growth leader. Very linear, obeyed 10-day then found support on 50-day. Getting tighter, ready for new run."
+    },
+    {
+      "ticker": "GAN",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Up almost 10% from entry."
+    },
+    {
+      "ticker": "AVNO",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Another one building flag. Not a momentum leader."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "ADR (Average Daily Range) should preferably be above 4%. The best momentum stocks have ADR of 6, 8, 10+. Stocks below 4% ADR are too slow to get rich trading.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Float doesn't matter much. Shopify and Tesla have high floats but make enormous moves. Focus on past momentum and linearity instead.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Look for stocks that obey the 10 and 20-day moving averages cleanly. Avoid choppy, erratic stocks with random moves.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Growth numbers matter - prefer stocks with EPS and revenue growth both over 40%.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Sector momentum gives conviction. When a sector is hot (e.g., fuel cells with PLUG, BLDP running), new breakouts in that sector have higher probability.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Past momentum is a good indicator of future momentum. If the stock has made big moves before, it can do it again.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The 50-day moving average bounce can lead to really good setups on big linear momentum stocks.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Most bearish finance Twitter personalities are broke. They've been wrong for years. Follow price action, not opinions.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Sell rules: when stocks close below the 10-day, size down. This is a systematic exit process.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Stick to momentum leaders. Don't trade second or third-rate stocks in a hot sector. Use triple leveraged ETFs (like SOXL) if individual sector stocks are too slow.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Take everything with a big grain of salt and verify for yourself. Spend 1000 hours looking at big winners. Develop your own setups. No shortcuts.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When researching news, use Briefing.com, Fly on the Wall, Seeking Alpha, and Twitter as main tools.",
+      "category": "screening",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "high_tight_flag",
+      "description": "Momentum leader that has had a big run, pulls back to rising 10 or 20-day MA, builds higher lows, gets tight, then breaks out on volume. The stock must be linear - cleanly obeying moving averages.",
+      "entry_criteria": "Breakout from tight flag above rising 10/20-day MA with volume. Stock must be momentum leader in hot sector with growth >40% EPS/revenue.",
+      "exit_criteria": "Close below 10-day for fast stocks, 20-day for slower institutional stocks",
+      "keywords": [
+        "momentum leader",
+        "linear",
+        "clean",
+        "surfing",
+        "10-day",
+        "20-day",
+        "higher lows",
+        "ADR"
+      ]
+    },
+    {
+      "setup_type": "fifty_day_bounce",
+      "description": "Big linear momentum stock pulls back to rising 50-day MA and bounces. Can lead to very large moves (100%+).",
+      "entry_criteria": "Bounce off rising 50-day on a stock with strong prior momentum",
+      "exit_criteria": "Close below 50-day or loss of day as stop",
+      "keywords": [
+        "50-day",
+        "bounce",
+        "linear",
+        "momentum"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "general",
+      "metric": "adr_percent",
+      "threshold": "4",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "general",
+      "metric": "adr_percent",
+      "threshold": "6-10+",
+      "operator": "range",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "screening",
+      "metric": "dollar_volume",
+      "threshold": "Higher volume criteria now - 60 million minimum",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "growth_criteria",
+      "metric": "eps_growth_percent",
+      "threshold": "40",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "growth_criteria",
+      "metric": "revenue_growth_percent",
+      "threshold": "40",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "BE",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "Hot sector (fuel cells - PLUG, BLDP running), Samsung PR as catalyst, coming out of long consolidation, biggest volume day ever. Risk 50 cents to make potentially $5. Sector awareness gave conviction."
+    },
+    {
+      "ticker": "TSLA",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Rebought at $1002 after selling earlier. Super clean stock that obeys 10/20-day MAs. Up 20% since rebuy. Shows value of rebuying good setups."
+    },
+    {
+      "ticker": "INO",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "Lost another $70K. Can't win on this stock. Sometimes the best trade is no trade."
+    },
+    {
+      "ticker": "TXCM",
+      "setup_type": "flag_pattern",
+      "direction": "watching",
+      "outcome": "unknown",
+      "lesson": "Perfect example of what to look for: momentum leader, growth leader, very linear, obeys moving averages, not choppy. Doubled while barely touching 10-day, then found support on 50-day twice. Getting tight for new run."
+    }
+  ],
+  "market_regime_notes": "Many high tight flags breaking out (SHOP, PDD, BILI). Fuel cell sector getting hot. Semiconductors breaking out. Growth leaders mostly holding 10/20-day MAs. Market environment still supportive for longs despite recent pullback. Parabolic names (WKHS, NKLA) setting up future short opportunities. Mixed: some names showing fatigue but leaders remain strong.",
+  "key_quotes": [
+    "Stick to the momentum leaders if you want to make big money in the markets. You can't sit there and trade second or third-rate stocks.",
+    "I don't really give a shit about the float. I'm looking at past momentum and linearity - how well it obeys the 10 and 20-day moving averages.",
+    "Preferably big EPS and revenue growth, both over 40%.",
+    "Most people on finance Twitter are broke. There's no reason to listen to them. Follow the price action.",
+    "Take everything I say with a big grain of salt and verify everything for yourself. There are no shortcuts.",
+    "You shouldn't take anything I say as gospel. Spend a thousand hours looking back at the big winners in the stock market.",
+    "These are universal setups that have been working in stocks for 150 years."
+  ],
+  "video_date": "2020-06-30",
+  "video_title": "If you don’t trade the momentum leaders, you have no future",
+  "recap_num": 146
+}

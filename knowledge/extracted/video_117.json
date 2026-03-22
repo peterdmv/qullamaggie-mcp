@@ -1,0 +1,454 @@
+{
+  "video_id": 117,
+  "youtube_url": "https://www.youtube.com/watch?v=KciAjkEFA6s&t=1489s",
+  "topics": [
+    "methodology overview",
+    "parabolic short setup",
+    "parabolic long (mean reversion bounce)",
+    "earnings gap breakout",
+    "IPO breakouts",
+    "high tide flag patterns",
+    "VWAP usage",
+    "opening range highs and lows",
+    "first green/red candle concept",
+    "scanning methodology",
+    "portfolio management",
+    "swing trading vs day trading",
+    "Evernote database for pattern study",
+    "position sizing overview"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "INO",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Up 300% in 5 sessions, 5th day euphoric gap up then tanks, shorted opening range lows. Later had similar setup in April going up 100% in 5-6 sessions"
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Up 500% in 6 months for large cap, gapped up on weak vaccine data from 8 patients, late day tight range then fade, risk $2 to make $20-25"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Bitcoin ETF Dec 2017, doubled in a week, blow-off day then VWAP fail. Also played the bounce long - down 70% in 4 sessions, 4th day washout, reclaimed VWAP, bounced 110% in 2 days"
+    },
+    {
+      "ticker": "TDOC",
+      "direction": "long",
+      "setup_type": "earnings_gap",
+      "outcome": "win",
+      "notes": "Beat EPS and revenue, guided higher, gapped up on big volume, took out multi-year range. Went up 160% in months. Sold too early around 105."
+    },
+    {
+      "ticker": "DXCM",
+      "direction": "long",
+      "setup_type": "earnings_gap",
+      "outcome": "win",
+      "notes": "EPS grew 261% YoY, revenue 49%, gapped up out of year-long range on big volume. More than doubled."
+    },
+    {
+      "ticker": "IBIO",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Theme stock COVID-19, range break over several months, former momentum stock"
+    },
+    {
+      "ticker": "W",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Up 840% in a few months, lost rising 20-day for first time, showing relative weakness"
+    },
+    {
+      "ticker": "LVGO",
+      "direction": "long",
+      "setup_type": "earnings_gap",
+      "outcome": "win",
+      "notes": "IPO breakout, 6-month sideways move, guided higher on earnings, gapped up on volume. Still holding half shares."
+    },
+    {
+      "ticker": "FSLY",
+      "direction": "long",
+      "setup_type": "earnings_gap",
+      "outcome": "win",
+      "notes": "IPO breakout, 38% revenue growth, big big volume, traded average daily volume in first 5-10 minutes"
+    },
+    {
+      "ticker": "NVAX",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Up 1400% in a few months, first day of weakness took out opening range lows, tested VWAP failed"
+    },
+    {
+      "ticker": "MELI",
+      "direction": "long",
+      "setup_type": "earnings_gap",
+      "outcome": "unknown",
+      "notes": "Year-long range break on big volume earnings day, earnings beat, guides higher"
+    },
+    {
+      "ticker": "ARCT",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Small COVID-19 vaccine hype play, bought inside flag on higher lows in low 45s"
+    },
+    {
+      "ticker": "PDD",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "High tide flag, China growth stock, bought when bounced off rising 20-day after long range breakout"
+    },
+    {
+      "ticker": "SHAK",
+      "direction": "long",
+      "setup_type": "earnings_gap",
+      "outcome": "unknown",
+      "notes": "Earnings breakout over long year-long base"
+    },
+    {
+      "ticker": "SC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Flagged after COVID bounce, broke out of little flag, fastest growing stock in market"
+    },
+    {
+      "ticker": "FMCI",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Pump play, thin name"
+    },
+    {
+      "ticker": "EMPH",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Straight up with 5 legs, shorted 3rd day midday on 60-min range breakdown, $1 risk"
+    },
+    {
+      "ticker": "PEN",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Opening range lows, failed VWAP twice, shorted opening range lows"
+    },
+    {
+      "ticker": "VTIQ",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "loss",
+      "notes": "Took 125k loss being too aggressive too early, then played the bounce long"
+    },
+    {
+      "ticker": "BLDP",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Fuel cell sector hype, bull flag, gapped up on big volume, bought opening range highs"
+    },
+    {
+      "ticker": "MARK",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Pump stock but same concept - flag then buy"
+    },
+    {
+      "ticker": "FAS",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Triple financial ETF, flagging off lows then gapped up on high volume, bought opening range highs"
+    },
+    {
+      "ticker": "NCLH",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Range break breakout on beaten-down name with range"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "On parabolic shorts, wait for the stock to go up 3-5 days before shorting. Don't short on day 1 or day 2.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Wait for weakness before shorting - use opening range lows or mid/late day fades. Don't randomly pick tops.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Use VWAP primarily for shorting: when price fails at VWAP and holds below it, that confirms the short",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For parabolic longs (bounces), wait for the first green 5-minute candle on an oversold stock, use that candle's low as stop, add more on opening range highs",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The opening range can be the 1-min, 5-min, or first hourly candle - all are valid timeframes",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For earnings gap breakouts, the stock needs to gap up on good earnings, beat analyst estimates, guide higher, have big volume",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "IPO breakouts can be super powerful - look for long sideways move after IPO then gap up on earnings",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "About 60-70% of trades are losses or breakevens, yet wildly profitable because small losers and big winners",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Everything in portfolio is green because you sell your losers and keep your winners",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Sell longs into strength and cover shorts into weakness, then trail stops",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Look for relative strength on longs and relative weakness on shorts as confirmation",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You want to be in the growth stocks, the ones with bright futures, not negative earnings or slow growth",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Trade stocks with range and volume - that's where the money is. Don't trade stocks with no volume in the middle of a range.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Study thousands of stocks to train your brain to recognize patterns, news, and how they relate to market. Build your own database.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Stop following paid chat rooms and stock tip services. Do the research yourself to build mastery.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Primarily a swing trader - holds shorts for days/weeks, longs for weeks/months",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On earnings plays, the best ones trade average daily volume in the first 5 minutes",
+      "category": "entry",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "parabolic_short",
+      "description": "Stock goes up 200-1000%+ in a short time (3 days to 2 weeks), preferably on nothing/speculation/hype. Wait for day 3-5, then short on opening range lows or late day fade after VWAP failure.",
+      "entry_criteria": "1) Stock up 200%+ in short time on hype/speculation 2) Wait for day 3-5 of the move 3) Look for euphoric gap up 4) Short opening range lows OR mid/late day tight range breakdown 5) Confirm with VWAP failure",
+      "exit_criteria": "Trail stop, look for multi-day decline. These often drop 30-70% from top.",
+      "keywords": [
+        "parabolic",
+        "extended",
+        "opening range lows",
+        "VWAP fail",
+        "day 3-5",
+        "euphoric gap"
+      ]
+    },
+    {
+      "setup_type": "parabolic_short",
+      "description": "Variation: Large cap stock up 500% in 6 months, already extended, gaps up on weak news. Wait for late day tight range then fade.",
+      "entry_criteria": "Stock overextended for timeframe, gaps up on news, builds tight range late day, then starts fading. Risk the tight range width.",
+      "exit_criteria": "Trail stop on multi-day decline",
+      "keywords": [
+        "overextended",
+        "late day fade",
+        "tight range",
+        "weak news catalyst"
+      ]
+    },
+    {
+      "setup_type": "other",
+      "description": "Parabolic long / mean reversion bounce: Stock down 40-70% in 3-5 sessions, gets washout day with big gap down, starts to reclaim VWAP and hold above it.",
+      "entry_criteria": "1) Stock down 40-70% in 3-5 days 2) Wait for washout/gap down day 3) First green 5-min candle - buy with stop at that candle's low 4) Add on opening range highs 5) Confirm with VWAP reclaim",
+      "exit_criteria": "Quick trade, sell within 1-2 days on bounce. These can bounce 50-110%.",
+      "keywords": [
+        "mean reversion",
+        "parabolic long",
+        "bounce",
+        "washout",
+        "VWAP reclaim",
+        "first green candle"
+      ]
+    },
+    {
+      "setup_type": "earnings_gap",
+      "description": "Stock gaps up on good earnings report, beats estimates, guides higher, breaks out of long multi-month or multi-year range on big volume.",
+      "entry_criteria": "1) Good earnings - beat EPS and revenue estimates 2) Guide higher 3) Big volume (trade average daily volume in first 5 mins) 4) Breaking out of long range 5) Growth stock in right sector",
+      "exit_criteria": "Hold for weeks/months, trail with 10-day or 20-day moving average",
+      "keywords": [
+        "earnings beat",
+        "guide higher",
+        "range break",
+        "big volume",
+        "growth stock",
+        "IPO breakout"
+      ]
+    },
+    {
+      "setup_type": "flag_pattern",
+      "description": "High tide flag on momentum stock - stock has big move, pulls back/goes sideways forming tight flag, then breaks out on volume.",
+      "entry_criteria": "Momentum stock in right sector, tight flag/base after big move, buy on breakout with volume",
+      "exit_criteria": "Trail with 10-day or 20-day moving average",
+      "keywords": [
+        "high tide flag",
+        "bull flag",
+        "tight flag",
+        "momentum",
+        "theme stock"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "parabolic_short",
+      "metric": "daily_move_percent",
+      "threshold": "200-1000%",
+      "operator": "range",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "parabolic_short",
+      "metric": "days_in_base",
+      "threshold": "3-5",
+      "operator": "range",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "earnings_gap",
+      "metric": "relative_volume",
+      "threshold": "average daily volume in first 5 minutes",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "other",
+      "metric": "dollar_volume",
+      "threshold": "60000000",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "other",
+      "metric": "adr_percent",
+      "threshold": "2.4",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "other",
+      "metric": "daily_move_percent",
+      "threshold": "25",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "INO",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Up 300% in 5 sessions, 5th day euphoric gap up, short opening range lows. Key: wait for day 3-5, don't short day 1-2."
+    },
+    {
+      "ticker": "MRNA",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "500% in 6 months for large cap, gapped on weak 8-patient data. Late day tight range breakdown, risk $2 to make $20-25. Variation of parabolic short."
+    },
+    {
+      "ticker": "GBTC",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Bitcoin ETF doubled in a week Dec 2017, blow-off day, VWAP fail then straight down 70% in 4-5 days. Then played the bounce long for 110% in 2 days."
+    },
+    {
+      "ticker": "TDOC",
+      "setup_type": "earnings_gap",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Beat EPS/revenue, guided higher, broke multi-year range on big volume. Went up 160%. Sold way too early at 105 - it doubled after selling."
+    },
+    {
+      "ticker": "DXCM",
+      "setup_type": "earnings_gap",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "261% EPS growth YoY, broke year-long range on earnings. More than doubled. Growth stock in right sector."
+    },
+    {
+      "ticker": "LVGO",
+      "setup_type": "earnings_gap",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "IPO breakout after 6-month sideways. IPO breakouts can be super powerful."
+    },
+    {
+      "ticker": "FSLY",
+      "setup_type": "earnings_gap",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "IPO breakout, 38% revenue growth, traded average daily volume in first 5-10 minutes - a sign of a strong earnings day."
+    },
+    {
+      "ticker": "VTIQ",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "125k loss from being too aggressive too early. Then played the bounce. Don't be too aggressive shorting, wait for proper setup."
+    }
+  ],
+  "market_regime_notes": "Technology and software are the dominant sectors with best momentum in current market cycle. COVID-19 vaccines are the hot theme. Market cycle determines which sectors dominate - can be commodities, cyclicals, biotech depending on the cycle. Currently in a market where beaten-down names have range and momentum stocks are extended.",
+  "key_quotes": [
+    "About 60 percent of my trades are losses. Even more - I think 70 percent of my trades were losses or breakevens last year, and yet I'm wildly profitable. That's because you have to have small losers and big winners.",
+    "You don't randomly short them. You wait for them to actually start going lower. You don't start randomly picking tops.",
+    "I'm mostly a swing trader. I don't do day trades. When I do a trade I do it to hold for several days or weeks if I'm short, and generally for weeks and months if I go long.",
+    "This is how you build an edge - I have a huge database of charts and stocks that I've been building for years and years.",
+    "You gotta do this work yourself. No one can help you with this. Stop following these stupid day traders that are pumping stocks on Twitter.",
+    "If you learn these concepts you can make millions per year for the rest of your life, but you really need to do your own research.",
+    "The key is to trade stocks with range. I see a lot of people trading stocks with no volume, no range, in the middle of a range, getting super excited. No - trade stocks that have volume and range. That's where the money is."
+  ],
+  "video_date": "2020-05-27",
+  "video_title": "My setups, methodology, and how to build trading mastery",
+  "recap_num": 124
+}

@@ -1,0 +1,290 @@
+{
+  "video_id": 230,
+  "youtube_url": "https://www.youtube.com/watch?v=BpR5Q4AVO00",
+  "topics": [
+    "earnings breakouts",
+    "episodic pivots",
+    "mean reversion shorts",
+    "position sizing",
+    "trading psychology",
+    "annual return expectations"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "CRWD",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "win",
+      "notes": "3-month base breakout on earnings, went straight up; missed entry - one of 4 earnings reporters that all worked"
+    },
+    {
+      "ticker": "ESTC",
+      "direction": "long",
+      "setup_type": "earnings_gap",
+      "outcome": "win",
+      "notes": "earnings breakout, 2-month base; strong volume; too thin for full size"
+    },
+    {
+      "ticker": "OKTA",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "win",
+      "notes": "2-month base breakout on earnings; missed entry"
+    },
+    {
+      "ticker": "ZS",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "win",
+      "notes": "earnings breakout, strong setup; missed entry"
+    },
+    {
+      "ticker": "NIO",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "mean reversion setup - multi-day bounce, watching 65 EMA as resistance; backside of parabolic"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "on its way to 1000, watching for continuation; showed relative strength"
+    },
+    {
+      "ticker": "NVDA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "bought small, sold half before close, too slow; sold before close"
+    },
+    {
+      "ticker": "QS",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "solid state battery stock, hot sector, interesting story with VW and Bill Gates invested"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "high-tight flag, looking good"
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "got stopped out of this EV name"
+    },
+    {
+      "ticker": "SNOW",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "wants to set up as short next week after big parabolic run"
+    },
+    {
+      "ticker": "PLTR",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "variant of parabolic short setup, liquid enough for 200k shares"
+    },
+    {
+      "ticker": "MARA",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "more than doubled from entry in IB account"
+    },
+    {
+      "ticker": "RIOT",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "more than doubled from entry"
+    },
+    {
+      "ticker": "SILO",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "watch list, getting tight"
+    },
+    {
+      "ticker": "KOOPA",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "bought when it broke out of base"
+    },
+    {
+      "ticker": "DKNG",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "big solid base, watching"
+    },
+    {
+      "ticker": "AVLR",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "setting up"
+    },
+    {
+      "ticker": "LASE",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "taking out opening range highs as day trading setup"
+    },
+    {
+      "ticker": "JUMIA",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "very strong name, never gave a good setup - just kept grinding higher; was long at $17, stopped out, then tripled"
+    },
+    {
+      "ticker": "BILL",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "win",
+      "notes": "earnings EP combined with base breakout - bought opening range highs on episodic pivot day, went straight up"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "When there are 4 earnings reports on the same day, it is hard to pick - sometimes you freeze and miss them all",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "FOMO is not a good feeling - if you miss a trade and start chasing, you are dead sooner rather than later",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The best episodic pivots are ones that break out of bases and don't gap up too much - they break out of solid bases",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "A stock just breaking out doesn't mean it has to go up fast - the market doesn't owe you anything",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Low volume is bullish for market indices - red bars are generally bigger than green bars (down days have more volume than up days)",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If you are a full-time short-term trader with a small account, you should be aiming for at least 100% annual returns",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Three main setups to scale: breakouts, episodic pivots, and mean reversion shorts on liquid stocks",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If a stock doesn't go anywhere for 3-5 days, sell it",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Mean reversion setups are most profitable day trading setup; combined with earnings opening range highs is also a great day trading setup",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Read the winning books: Market Wizards, William O'Neil books, Nicolas Darvas book - learn from the winners",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The difference between the EP and a regular earnings breakout: EP gaps up 10-15-20%, earnings breakout may only gap 4-5%",
+      "category": "entry",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "episodic_pivot",
+      "description": "Stock gaps up 10-20% on big earnings surprise, breaking out of a multi-week to multi-month base. The best ones are ones that had been neglected for a while and suddenly have blow-out earnings.",
+      "entry_criteria": "Opening range highs on earnings day. Big gap up (10-20%+). Breaking out of solid multi-week/month base.",
+      "exit_criteria": "Opening range lows (stop), then trail with 10-day moving average",
+      "keywords": [
+        "earnings gap",
+        "base breakout",
+        "opening range highs",
+        "neglected stock",
+        "big surprise"
+      ]
+    },
+    {
+      "setup_type": "mean_reversion_short",
+      "description": "Short stocks that have bounced multi-day off lows but are approaching resistance. Best day trading setup.",
+      "entry_criteria": "Multi-day bounce running into resistance (65 EMA, VWAP, daily resistance levels)",
+      "exit_criteria": "Opening range lows on short side, or failure at resistance",
+      "keywords": [
+        "mean reversion",
+        "bounce",
+        "resistance",
+        "VWAP",
+        "65 EMA"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "daily_move_percent",
+      "threshold": "10-20%",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "stock_filter",
+      "metric": "adr_percent",
+      "threshold": "5%+",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "BILL",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Not exactly an EP out of the gate (didn't gap enough), but it was a combination of earnings EP and base breakout - bought on the break of the range which became an EP. Favorite setups are ones breaking out of bases that don't gap too much."
+    },
+    {
+      "ticker": "JUMIA",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Was long at $17, stopped out, then tripled - super annoying, never gave a clean setup, just kept grinding higher. Sometimes strong stocks never give you another entry."
+    }
+  ],
+  "market_regime_notes": "Bull market in EV, battery, crypto, and software sectors. Many earnings breakouts working. Low volume grind higher is healthy. Market has been going sideways in a low-volume grind (late 2020). Speculation money abundant. Avoid chasing - wait for proper setups.",
+  "key_quotes": [
+    "FOMO is not a good feeling - many people can't handle it, start chasing, and if you start chasing you are going to be dead sooner rather than later",
+    "If you are a full-time short time trader if you don't make at least 100% you are pretty bad",
+    "Three methods I trade: breakouts, episodic pivots, mean reversion shorts - if you just focus on the liquid ones these are very scalable",
+    "The best EPs are ones that have been neglected for a while then suddenly have big earnings out of nowhere - something like Pinterest or Snapchat with insane volume",
+    "Low volume is good - indexes go up on low volume, they go down on high volume",
+    "Stop reading what losers write online - read what winners write: Market Wizards, William O'Neil, Nicolas Darvas"
+  ],
+  "video_date": "2020-12-03",
+  "video_title": "Mini earnings season today",
+  "recap_num": 240
+}

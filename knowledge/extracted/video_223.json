@@ -1,0 +1,293 @@
+{
+  "video_id": 223,
+  "youtube_url": "https://www.youtube.com/watch?v=hY8TKnSNmKM",
+  "topics": [
+    "year-end rally",
+    "base breakouts",
+    "earnings growth criteria",
+    "KCAC battery play",
+    "cannabis sector",
+    "bull market strategy",
+    "sell rules",
+    "Tesla breakout"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "TSLA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Sold tiny bit; weekly chart shows big flag breakout; target 600; building higher lows"
+    },
+    {
+      "ticker": "CELH",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Just broke out of big pattern on weekly; small position; holding"
+    },
+    {
+      "ticker": "MELEE",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Finally strong breakout from tight range with higher lows; holding"
+    },
+    {
+      "ticker": "SNAP",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Bought yesterday; broke out of tight range; most excited about this one"
+    },
+    {
+      "ticker": "DOKU",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Bought some down into close; lightened up when didn't go"
+    },
+    {
+      "ticker": "AMD",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Small position; building higher lows relentlessly"
+    },
+    {
+      "ticker": "BLDP",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Grinding higher"
+    },
+    {
+      "ticker": "FUTU",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Keeps grinding higher; building higher lows"
+    },
+    {
+      "ticker": "KOOPA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Strong; from sneaky breakout entry"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Bitcoin strong; crypto run continuing"
+    },
+    {
+      "ticker": "GRWG",
+      "direction": "long",
+      "setup_type": "earnings_gap",
+      "outcome": "still_holding",
+      "notes": "Holding position from earnings breakout"
+    },
+    {
+      "ticker": "TAN",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Finally breaking out; full size 20000 shares"
+    },
+    {
+      "ticker": "SC",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "win",
+      "notes": "Bought opening range highs; big day; going straight up"
+    },
+    {
+      "ticker": "UBER",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "High tight flag on 60-min; bought some; watching closely"
+    },
+    {
+      "ticker": "KCAC",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Battery play; very intriguing; did due diligence; could go to 100; Dantes following"
+    },
+    {
+      "ticker": "CVAC",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Breaking out; possible high tight flag on 60-min"
+    },
+    {
+      "ticker": "BLINK",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Could be parabolic short if goes to 30+"
+    },
+    {
+      "ticker": "MARA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Crypto name; still in run"
+    },
+    {
+      "ticker": "RIOT",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Crypto name; still in run"
+    },
+    {
+      "ticker": "MRTX",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Getting tight; high tight flag if can tighten a bit more"
+    },
+    {
+      "ticker": "SPWR",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Still building high tight flag; shook out earlier"
+    },
+    {
+      "ticker": "NVCR",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Thin name; decent flag; when combine technicals and fundamentals in good market this happens - straight up"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "In a bull market: most of these stocks need just to break out and then the market takes care of the rest; the more you do the more you sabotage yourself",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You can never really stop watching the market - you don't know when the next bull run will start; can't go away from markets",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Avoid the bear markets and then get aggressive when good markets come; you can't predict when, you just need to be ready",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The market doesn't give a f**k about earnings in the late stages of a bull market; hype and future expectations matter more",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Revenue growth is more important than earnings in this type of market environment; momentum + revenue growth",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "CAN SLIM fundamentals (EPS and revenue growth) work very well across market cycles; filter 99.95% of stocks and focus on quality",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When getting heavily invested in bull run: have 10M dollar potential in portfolio if rally continues",
+      "category": "position_sizing",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "A and B stocks only: A = best technically and fundamentally; B = good but not excellent",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "GBTC could still double from here; trail with wide stop; crypto runs can go much further than expected",
+      "category": "exit",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "The big money is made after bear markets in the first and last stages of a bull market",
+      "category": "market_regime",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "base_breakout",
+      "description": "Multiple stocks in same sector (solar, software, crypto) all breaking out of 4-6 month bases simultaneously - mass sector breakout",
+      "entry_criteria": "Buy on opening range highs as stocks break out of long bases; need sector confirmation",
+      "exit_criteria": "Trail with 10 and 20 day moving averages; sell partial into strength",
+      "keywords": [
+        "mass breakout",
+        "sector",
+        "4-6 month base",
+        "simultaneous"
+      ]
+    },
+    {
+      "setup_type": "other",
+      "description": "Battery/EV theme play: stock in hot emerging sector with intriguing story; needs volume to materialize",
+      "entry_criteria": "Wait for big volume day; breaking out of base on above average volume",
+      "exit_criteria": "Use 10-day moving average as trailing stop",
+      "keywords": [
+        "battery",
+        "EV",
+        "theme play",
+        "story stock",
+        "volume"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "screening",
+      "metric": "daily_move_percent",
+      "threshold": "revenue growth 30-100%+ for quality candidates",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "SPWR",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Sold at mid-18s thinking would get stopped out when EMPH broke down; SPWR held and is now at 23-24; stick to sell rules"
+    },
+    {
+      "ticker": "BLDP",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Big flag on weekly chart; hot sector; building higher lows since June; looks great on weekly"
+    },
+    {
+      "ticker": "CELH",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "Just broke out of big weekly pattern; bear hit pieces didn't stop the higher lows pattern forming; real product company"
+    }
+  ],
+  "market_regime_notes": "Year-end rally is happening. Mass breakouts across all sectors. Many 4-6 month bases resolving higher simultaneously. 38M worth of stock positions. 10M dollar potential if year-end rally materializes. Market in speculative mode with lots of hype money. Revenue growth more important than earnings in this environment. Vaccine news no longer surprises market. Cannabis sector starting to set up. Battery/EV theme emerging.",
+  "key_quotes": [
+    "In a bull market: position yourself correctly and then just wait - the more you do the more you sabotage yourself",
+    "You can never really stop watching the market - you don't know when the next bull run starts",
+    "There's gonna be a time when the market cares about earnings again but right now it's not that time",
+    "Revenue growth + momentum - that's what matters right now",
+    "The big money is made after bear markets in the first and last stages of a bull market",
+    "Nasdaq could go to 14000 before year end"
+  ],
+  "video_date": "2020-11-20",
+  "video_title": "Getting follow through so far on breakouts",
+  "recap_num": 233
+}

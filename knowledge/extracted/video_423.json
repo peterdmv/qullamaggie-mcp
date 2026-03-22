@@ -1,0 +1,123 @@
+{
+  "video_id": 423,
+  "video_date": "2021-11-10",
+  "video_title": "Good bounces",
+  "recap_num": 406,
+  "source": "fewmoredays.io",
+  "youtube_url": null,
+  "topics": [
+    "episodic_pivots",
+    "mean_reversion",
+    "moving_average_support",
+    "earnings_plays",
+    "biotech_trading",
+    "position_management"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "GLD",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Breaking out, up 1.84%, outperforming portfolio that day; previously made fun of it on twitter"
+    },
+    {
+      "ticker": "COIN",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "stopped_out",
+      "notes": "Held into earnings at half size; gapped down unfortunately; sold in after-hours when it lost the 10-day MA; then bounced off rising 20-day MA strongly"
+    },
+    {
+      "ticker": "LCID",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Price action not liked today; TSLA had big powerful bounce but LCID not so much; sold about 20% when it lost yesterday's lows; LCID undercut and reclaim of 20 EMA noted as very strong action"
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Built another higher low; looks really nice; ideally goes sideways 2-3 more days in low 40s area, tighten up, let 20-day catch up, then have another run"
+    },
+    {
+      "ticker": "PUBM",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "Traded 3x avg daily volume; big beat, big guidance; had been going sideways for a long time; gapped up above the MA, initial sell-off, held, then reclaimed — very positive pattern"
+    },
+    {
+      "ticker": "RNXT",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Mentioned as missed opportunity to buy opening range highs"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "When holding a position into earnings, reduce to half size to manage risk of an adverse gap",
+      "category": "risk_management",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "If a stock loses the 10-day MA in after-hours after an adverse earnings gap, sell immediately",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Every time a stock is in a range and cannot gap above the MAs on an EP, that is a red flag",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "An undercut and reclaim of the 20 EMA is a sign of very strong price action",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a stock gaps up on an EP, look for the pattern: initial sell-off, holds, then reclaims — that is a key sign of strength",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Trade biotechs only when the biotech sector is leading; when biotech leads, even if you buy something mediocre it works because the money is flowing in",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "After a flag consolidation, ideally the stock goes sideways 2-3 more days to tighten up and let the 20-day MA catch up before the next run",
+      "category": "entry",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "episodic_pivot",
+      "description": "Stock in a sideways range that gaps up above MAs on big earnings beat with high volume; initial sell-off holds and then reclaims — gap above MAs is critical",
+      "entry_criteria": "Buy when stock reclaims after initial sell-off; stock must gap above key MAs, not open below them",
+      "exit_criteria": "Sell if stock loses 10-day MA in after-hours or at open; reduce size on holds into earnings",
+      "keywords": ["ep", "gap_above_ma", "reclaim", "volume", "earnings_beat"]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "COIN",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Held half size into earnings; gapped down and lost 10-day MA in after-hours — correct to sell immediately rather than hope for recovery"
+    }
+  ],
+  "market_regime_notes": "November 10 2021 bounce day; stocks bouncing nicely after pullback; LCID/EV sector still showing strength on bounces",
+  "key_quotes": [
+    "Every time I see a stock that's in a range and they can't gap above the MAs that's a red flag.",
+    "LCID undercut and reclaim of the 20ema that's very strong.",
+    "Biotechs — the only time I do pretty much is when biotechs are really hot, like 2012-2015 was a big period for Biotechs, they were outperforming, they were the leaders. When Biotech's are leading sector that's pretty much the only time I focus on biotechs.",
+    "Only losers have bagholds."
+  ]
+}

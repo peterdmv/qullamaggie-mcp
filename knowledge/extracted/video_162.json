@@ -1,0 +1,397 @@
+{
+  "video_id": 162,
+  "youtube_url": "https://www.youtube.com/watch?v=gHowL9YTRbg",
+  "topics": [
+    "swing_trading_school",
+    "six_month_gainer_scan",
+    "breakout_setup_examples",
+    "parabolic_short_setups",
+    "sector_momentum",
+    "sell_rules",
+    "trailing_stop_10_day",
+    "earnings_proximity_rule",
+    "scanning_criteria",
+    "staircase_pattern",
+    "setup_variations"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "GSX",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Went from down 100k to up 400k. Still have 7000 shares, target sub 90. Covered 2/3 in low 100s on Friday"
+    },
+    {
+      "ticker": "OSTK",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Main watch, starter 14000 shares at 105.40, added 14000 more opening range lows Monday. Building lower highs on 60-min. Target 20-30% pullback"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Short 3900 shares, $5.5M position, biggest position. Took out Friday's lows. 10/20/65 EMAs acting as resistance. Could pull back to $1000"
+    },
+    {
+      "ticker": "ALT",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Good setup, high tight flag, ADR 15%. Would be five-star with inside day. Too thin"
+    },
+    {
+      "ticker": "MELI",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Amazon of South America, incredible earnings, dominant e-commerce/payments platform. Very extended, needs weeks of sideways"
+    },
+    {
+      "ticker": "TTO",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Good setup surfing 20-day, 1-2 months sideways, higher lows. COVID sector, ADR 9.3%. Could go 50-100%"
+    },
+    {
+      "ticker": "FSLY",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Bouncing off 50-day, building higher lows. Normal pullback for stock up 500-900%"
+    },
+    {
+      "ticker": "SRNE",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "win",
+      "notes": "Selling some shares. Home run trade, double from entry. Perfect setup with higher lows surfing 20-day"
+    },
+    {
+      "ticker": "WKHS",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "loss",
+      "notes": "Stopped out Friday, gapped down. Lost 200k on it over multiple attempts"
+    },
+    {
+      "ticker": "ACMR",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Five-and-a-half star setup: big move, sideways, surfing 20-day, higher lows, tight range breaks on volume"
+    },
+    {
+      "ticker": "CELH",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Multiple setups: high tight flag, five-star bounce off 20-day. Don't buy within days of earnings"
+    },
+    {
+      "ticker": "CLS",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Decent setup, higher lows off 10-day, would prefer tight range day before breakout"
+    },
+    {
+      "ticker": "KODK",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Six-star setup historically: tighter and tighter range, narrow range day before breakout, high volume"
+    },
+    {
+      "ticker": "CVNA",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Two good setups, 300% move from trigger. Fastest moving stocks"
+    },
+    {
+      "ticker": "NLS",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Several good setups shown"
+    },
+    {
+      "ticker": "NVAX",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Following sell rules would keep you in up 260% - never closed below 10-day"
+    },
+    {
+      "ticker": "OPK",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "In hot sector, 3.5-4 star setup counts as 5-star due to sector momentum"
+    },
+    {
+      "ticker": "PRTS",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Seven-star setup: the perfect staircase. Big move, sideways, incredibly tight range, breakout"
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Good setup, even gaps over entry can work with opening range highs stop"
+    },
+    {
+      "ticker": "DFS",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Five-star setup: big move, pullback to rising 20-day, higher lows, tight range, gaps up on volume. +55% in weeks"
+    },
+    {
+      "ticker": "TRVN",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Decent setup surfing 20-day, breaking out on volume. Entry no higher than lows + ATR"
+    },
+    {
+      "ticker": "KUMU",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Five-star setup for tiny accounts only. Surfing 20-day, higher lows, tight range"
+    },
+    {
+      "ticker": "NAIL",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "ETFs follow same patterns - high ADR, high momentum"
+    },
+    {
+      "ticker": "LVGO",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Still short. Multiple historical setups shown"
+    },
+    {
+      "ticker": "SPG",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Bought 31000 shares on sector momentum, weekly chart high tight range"
+    },
+    {
+      "ticker": "JMIA",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Sold on red day when 60% above 10-day MA. Too extended to trail on moving averages"
+    },
+    {
+      "ticker": "PENN",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Multiple setups, some worked some stopped out"
+    },
+    {
+      "ticker": "PTON",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Will get out if closes below 10-day"
+    },
+    {
+      "ticker": "AVNW",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Building higher lows, could be good if breaks out. Very low volume, only for tiny accounts"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Never buy stocks within 2-3 days of earnings even if the setup looks perfect",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a sector has momentum, a 3.5-4 star setup counts as a 5-star because sector momentum increases probability of success",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Stocks move like stairs: leg higher, sideways, leg higher, sideways. Identify tight areas for the next step up",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Entry should be no higher than lows of day plus one ATR - otherwise stop is too wide",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When stock is 60%+ above 10-day MA, too extended to trail on 10-day - sell on first red day/weakness",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Use 10-day as trailing stop for beginners. Can use 10 or 20 depending on the stock for experienced traders",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Once stock breaks below range, moving averages on 60-min chart flip from support to resistance",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For insider buys/sells - doesn't matter for traders. Trade momentum, not fundamentals",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Low ADR = bad. High ADR = gold. Don't trade low ADR stocks regardless of setup quality",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "ETFs can be traded with the exact same breakout methodology - same scans, same patterns",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Put next earnings date on your charts to avoid buying near earnings",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For smaller accounts: decrease dollar volume to 5-20M and increase ADR to 5-6% in scans",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Spend at least a few hours studying setups every weekend - looking at big winning stocks and recurring patterns",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You might find patterns others don't see. Build a trading method around recurring patterns and you'll make a lot of money",
+      "category": "psychology",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "base_breakout",
+      "description": "The staircase pattern: stocks move in steps. Find tight consolidation areas near moving averages (10/20/50-day). Look for higher lows, tight range, narrow range day before breakout, high volume on breakout. Numerous variations exist but core pattern is the same",
+      "entry_criteria": "Buy opening range highs on breakout of tight range near MA. Stop at lows of day. Max entry = lows of day + 1 ATR",
+      "exit_criteria": "Sell 1/3 to 1/2 after 3-5 days. Move stop to breakeven. Trail rest on 10-day MA. Exit on first close below 10-day. If 60%+ above 10-day, sell on first weakness",
+      "keywords": [
+        "staircase",
+        "higher_lows",
+        "tight_range",
+        "narrow_range_day",
+        "volume",
+        "10_day",
+        "20_day",
+        "50_day"
+      ]
+    },
+    {
+      "setup_type": "high_tight_flag",
+      "description": "Stock makes massive move (200%+), then builds tight flag surfing moving averages with higher lows",
+      "entry_criteria": "Same as base breakout",
+      "exit_criteria": "Same as base breakout",
+      "keywords": [
+        "high_tight_flag",
+        "massive_move",
+        "surfing",
+        "higher_lows"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "scanning",
+      "metric": "adr_percent",
+      "threshold": "5-6%",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "scanning",
+      "metric": "dollar_volume",
+      "threshold": "5000000",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "scanning",
+      "metric": "adr_percent",
+      "threshold": "2%",
+      "operator": "max",
+      "direction": "maximum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "GSX",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "From down $100k to up $400k. Shaken out at 138, took $100k loss, reshorted and added on confirmation. Covered 2/3 in low 100s. Key: persistence and adding on confirmation of direction"
+    },
+    {
+      "ticker": "NVAX",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Following sell rules (sell 1/3 to 1/2 after 3-5 days, trail on 10-day) would have kept you in for 260% gain. These trades grow accounts exponentially"
+    },
+    {
+      "ticker": "WKHS",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Lost $200k over multiple attempts. Good setups don't always work. Got stopped out twice, re-bought, then stopped out again on gap down"
+    },
+    {
+      "ticker": "PRTS",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "Seven-star setup: the perfect staircase pattern. Big move, sideways, incredibly tight range that keeps getting tighter, then breakout. Memorize this pattern"
+    },
+    {
+      "ticker": "JMIA",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Sold on first red day when stock was 60% above 10-day MA. When stocks are that extended, don't even try to trail on moving averages - just sell on weakness"
+    }
+  ],
+  "market_regime_notes": "Sector rotation continuing - oil, airlines, cruise lines leading while QQQ/tech names and COVID stocks weakening. Classic rotation day. TSLA breaking down from range. Still good overall market but rotation happening. Some growth names building setups for next week.",
+  "key_quotes": [
+    "Stocks move like stairs. Leg higher, sideways, leg higher, sideways. We are trying to identify the areas when the next step higher could be formed.",
+    "We're looking for tight areas so we can get a tight stop so we can get a good risk reward. This is how stocks have moved in 100 years.",
+    "When a sector has momentum, a three and a half, four star setup still counts like a five-star setup because there is increased probability of success.",
+    "Never buy stocks within three days of earnings.",
+    "Low ADR is equal to shit. High ADR is equal to gold.",
+    "Don't forget to study setups on your own. It's all about looking at big winning stocks and looking at recurring patterns.",
+    "Maybe you will find patterns that I don't see. If you can build a trading method around it you're going to make a lot of money."
+  ],
+  "video_date": "2020-08-10",
+  "video_title": "Sector rotation from leaders to laggards today – Swing Trading School last 55 minutes",
+  "recap_num": 172
+}

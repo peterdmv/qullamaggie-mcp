@@ -1,0 +1,313 @@
+{
+  "video_id": 104,
+  "youtube_url": "https://www.youtube.com/watch?v=Na2y_RrKZZI",
+  "topics": [
+    "UAVS conference call pump and dump",
+    "portfolio management",
+    "earnings season",
+    "short selling",
+    "speculation trades",
+    "position trailing",
+    "cyclical trading performance"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "UAVS",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "win",
+      "notes": "Made ~$300K on speculation about Amazon drone partnership. Conference call revealed pump job - no substance, CEO full of BS. Sold most shares, kept core. Stock up 1000%"
+    },
+    {
+      "ticker": "INO",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Below 13.40-13.50 resistance area on 60-min chart, watching for downside. Huge laggard not gapping up"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Gapping higher, no trade, great company but not a setup here"
+    },
+    {
+      "ticker": "AR",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Small nat gas name reclaiming 200-day MA, missed good buying opportunity"
+    },
+    {
+      "ticker": "ZM",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Nearing 50-day, misleading business practices"
+    },
+    {
+      "ticker": "NCLH",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Big gap up yesterday, gapping down today with market, strongest cruise line"
+    },
+    {
+      "ticker": "RCL",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Hit 50-day, watching 60-min MAs for support, using lows of day as stop"
+    },
+    {
+      "ticker": "COF",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Shorted at 60-min low 70s area, covering into gap down, up on it"
+    },
+    {
+      "ticker": "SAVE",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Weakest of bottom stocks, using yesterday's size as stop"
+    },
+    {
+      "ticker": "MARK",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Gapping higher on PR, had 200K shares sold half yesterday, either stops at 43 cents or goes to $1.50-$2"
+    },
+    {
+      "ticker": "ETSY",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Showing relative weakness, added to short position slightly, working nicely"
+    },
+    {
+      "ticker": "SHOP",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Below rising 20 EMA on 60-min, potential short or long depending on action, relentless higher lows"
+    },
+    {
+      "ticker": "DFS",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Getting rejected at 50-day around 44.30, shorted 20K shares"
+    },
+    {
+      "ticker": "CAPR",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Doubled intraday to $11, missed by 30 seconds - major regret trade from yesterday"
+    },
+    {
+      "ticker": "PCRX",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Long yesterday took loss, rebought today on relentless higher lows and volume profile accumulation, 135K shares"
+    },
+    {
+      "ticker": "WLL",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "loss",
+      "notes": "Bankrupt oil name, 60-min bull flag, bought 100K shares in anticipation, got stopped out at 127"
+    },
+    {
+      "ticker": "OAS",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "watching",
+      "notes": "Similar to WLL, both breaking out of big flags on 60-min chart, better setup than RIG"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Shorted on relative weakness, opening range low break, got partial fill 644 shares, risking $20K to make $100-150K"
+    },
+    {
+      "ticker": "BILI",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "China name setting up, looks great"
+    },
+    {
+      "ticker": "BABA",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Found support on rising 20-day, going sideways with higher lows, looks absolutely stunning"
+    },
+    {
+      "ticker": "AMD",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "A couple more days could have a buy setup, watching closely"
+    },
+    {
+      "ticker": "PTON",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Five star setup if can go sideways with higher lows for a few more days, riding rising 20-day, but reports in 2 days so can't buy"
+    },
+    {
+      "ticker": "CHPR",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Natural gas play, held rising 65 EMA perfectly, still have 60% of shares"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "When a stock is up 1000% in weeks on speculation, sell into strength and trail stops - it could be a pump job",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Conference calls for speculative micro-caps can be sell-the-news events regardless of outcome - if bad news stock crashes, if good news may still sell off",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Look at relative strength/weakness vs the market - if a stock shows relative weakness while indices bounce, that's a shorting signal",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When tempted to take screenshots of your P&L, that's usually when you peak - cyclical trading performance",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Sell tiny percentages at a time (few percent) as position moves higher to lock in profits",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't hold shorts into earnings - especially if the stock hasn't moved in your favor",
+      "category": "risk_management",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Options are too complex - stick to stocks for simplicity",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Quality curated Twitter following list is important for finding trade ideas",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Be patient on short side - don't chase shorts, wait for setups",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Use lows of the day as trailing stops on long positions during a rally",
+      "category": "exit",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "speculation_trade",
+      "description": "Buying a micro-cap stock ahead of a catalyst event based on speculation about a major partnership",
+      "entry_criteria": "Stock running on speculation, forward-looking event catalyst, huge volume, tight setup before breakout",
+      "exit_criteria": "Trail stops, sell into strength before event, sell on no-substance conference call",
+      "keywords": [
+        "speculation",
+        "conference call",
+        "catalyst",
+        "pump",
+        "forward-looking event"
+      ]
+    },
+    {
+      "setup_type": "relative_weakness_short",
+      "description": "Shorting stocks showing relative weakness vs market on bounce day",
+      "entry_criteria": "Market bouncing but stock taking out opening range lows, showing relative weakness",
+      "exit_criteria": "Stop above highs of day",
+      "keywords": [
+        "relative weakness",
+        "opening range lows",
+        "short"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "speculation_trade",
+      "metric": "daily_move_percent",
+      "threshold": "1000%",
+      "operator": "max",
+      "direction": "maximum"
+    },
+    {
+      "setup_type": "relative_weakness_short",
+      "metric": "relative_volume",
+      "threshold": "showing relative weakness vs market",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "UAVS",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Made ~$300K on speculation trade. Conference call revealed pump job with no substance. Always have stops and sell into strength before catalyst events. Classic pump and dump pattern."
+    },
+    {
+      "ticker": "CAPR",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "Missed intraday double by hesitating 30 seconds. Sometimes you have to chase - but you never know when the right time to chase is"
+    },
+    {
+      "ticker": "TSLA",
+      "setup_type": "other",
+      "direction": "short",
+      "outcome": "still_holding",
+      "lesson": "Shorted on relative weakness showing vs market, risking $20K to potentially make $100-150K"
+    },
+    {
+      "ticker": "ETSY",
+      "setup_type": "other",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Added on relative weakness - stock red on a green market day, testing lows while SPY bouncing"
+    }
+  ],
+  "market_regime_notes": "Cyclical trading performance - past two weeks everything turning to gold, previous two weeks couldn't get anything going. Market gapping down ruining setups. Seeing peak euphoria signs in bottom bouncers. Airlines and cruise lines hitting resistance at declining 50-days. Mixed regime - some longs working and shorts setting up simultaneously. A lot of earnings coming next week creating opportunity.",
+  "key_quotes": [
+    "Every time I am tempted to take a screenshot I should just clear my portfolio",
+    "I literally peaked when I took the screenshot. Every single time.",
+    "I hope people who chase this thing learn something from this experience",
+    "It's just taking bets, it really is",
+    "I hope the guy goes to jail. That was disgusting.",
+    "You never know when the homerun trades come. You never know.",
+    "Ninety percent of my fat finger trades work against me but sometimes they work in my favor"
+  ],
+  "video_date": "2020-04-30",
+  "video_title": "Short setups, classical music and $UAVS scam",
+  "recap_num": 111
+}

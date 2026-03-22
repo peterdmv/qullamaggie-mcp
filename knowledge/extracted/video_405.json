@@ -1,0 +1,155 @@
+{
+  "video_id": 405,
+  "video_date": "2021-10-13",
+  "video_title": "Growth stocks strong again",
+  "recap_num": 388,
+  "source": "fewmoredays.io",
+  "youtube_url": null,
+  "topics": [
+    "growth_stock_breakouts",
+    "mean_reversion_setup",
+    "alternative_energy",
+    "episodic_pivot",
+    "sector_rotation_clean_energy",
+    "SNAP_weekly_setup"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "AMD",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Bought breakout; looks good"
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "still_holding",
+      "notes": "Broke down initially then bought afterwards after seeing volume on 60min; potential EP breaking sideways range of 10 months; big former runner in alternative energy"
+    },
+    {
+      "ticker": "SLV",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "Looks so bad"
+    },
+    {
+      "ticker": "GLD",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "watching",
+      "notes": "Doesn't look that bad on the monthly; flagging"
+    },
+    {
+      "ticker": "SI",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "watching",
+      "notes": "Was watching in the 110s (29/9/2021) but didn't pull trigger; was too early a few times"
+    },
+    {
+      "ticker": "TAN",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "watching",
+      "notes": "Clean energy ETF; once breaks high 80s / low 90s expects move to 150+; will take many months but big move coming"
+    },
+    {
+      "ticker": "FNGU",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "watching",
+      "notes": "Big flag on monthly chart"
+    },
+    {
+      "ticker": "CAR",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Mean reversion setup: many up days in a row, then a red day; used to trade these frequently; good for day trades or very short-term swings"
+    },
+    {
+      "ticker": "NET",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "watching",
+      "notes": "100-day bounce on 5/10/2021; didn't pull trigger; got away; been a beast"
+    },
+    {
+      "ticker": "DATS",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "watching",
+      "notes": "Mean reversion play: ORLs was entry, stop at HOD, first target base on 60min in mid 13s; decided to pass"
+    },
+    {
+      "ticker": "SNAP",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "watching",
+      "notes": "One of the most exciting setups: looks very powerful on the weekly; next move to 100 if breaks out"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "For potential episodic pivot plays: look for big former runners breaking out of a 10-month sideways range on increased volume on the 60-minute chart",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For mean reversion setups on stocks that have had many up days in a row: enter at ORLs, stop at HOD, first target at nearest support on the 60-minute chart",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Mean reversion setups (many up days in a row preceding a red day) are best for day trades or very short-term swing trades",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Wait for a sector to set up properly after its initial move; do not chase the first run; setups will come in a few weeks as in uranium",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When you were too early on a stock multiple times (SI in the 110s), it can prevent you from pulling the trigger when the setup finally materializes",
+      "category": "psychology",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "other",
+      "description": "Mean reversion setup: stock has had many consecutive up days making it prone to a red day reversal; not a parabolic but a systematic reversion",
+      "entry_criteria": "Enter at ORLs on the reversal day; stop at HOD; first target at nearest base/support on 60-minute chart",
+      "exit_criteria": "First target at 60-minute support; good for day trades or very short-term swings",
+      "keywords": ["mean reversion", "many up days", "ORLs", "HOD stop", "60 minute", "day trade"]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "PLUG",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "Initially broke down, but after seeing high volume on 60min recognized potential EP breaking 10-month range. Big former runner in hot alternative energy sector - odds favored long"
+    },
+    {
+      "ticker": "DATS",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "watching",
+      "lesson": "Mean reversion play: ORLs entry, stop HOD, target 60min base. Decided to pass; down 41% from ORLs in two sessions - missed opportunity when he waited for one more day"
+    }
+  ],
+  "market_regime_notes": "Growth stocks strong again. Multiple setups appearing across clean energy, tech, alternative energy. SNAP weekly setup very exciting. Market conditions improving significantly compared to prior weeks. Setups in uranium proven to be timely (correct call to wait for setup).",
+  "key_quotes": [
+    "PLUG: I saw the volume on the 60min and this may be a potential ep, it's just breaking this range, it's pretty much been going sideways for ten months",
+    "CAR: it's definitely not a parabolic but it's a mean reversion setup, I used to trade these types all the time",
+    "DATS: orls was the entry, stop hod, first target would be this base on the 60min",
+    "SNAP is one setup I'm really excited about, this thing looks so powerful on the weekly"
+  ]
+}

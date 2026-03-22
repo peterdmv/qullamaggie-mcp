@@ -1,0 +1,364 @@
+{
+  "video_id": 320,
+  "youtube_url": "https://www.youtube.com/watch?v=FKliYFtPHjI",
+  "topics": [
+    "live trading",
+    "parabolic discussion",
+    "tna re-entry",
+    "doge/crypto market",
+    "market conditions",
+    "watchlist review",
+    "struggling trader review",
+    "setup study methodology",
+    "account building methodology"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "TOSHKO",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "called a parabolic at 50B market cap; joked about it"
+    },
+    {
+      "ticker": "SMH",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "semiconductor ETF flagging nicely just below all-time highs"
+    },
+    {
+      "ticker": "CCJ",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "uranium stock; would prefer more higher lows; too early"
+    },
+    {
+      "ticker": "TIGR",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "still in from couple weeks ago; still holding"
+    },
+    {
+      "ticker": "TNA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "regretted selling; re-bought when took out high 92 range; looking for 20-30 point move; risk is about 1.50"
+    },
+    {
+      "ticker": "DOGE",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "dogecoin at 50B market cap; money flowing from bitcoin to doge"
+    },
+    {
+      "ticker": "BTC",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "hovering just below 50-day; pulling back; money flowing to doge"
+    },
+    {
+      "ticker": "RBLX",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "looking great; could go to 100+"
+    },
+    {
+      "ticker": "CARVANA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "five-star flag setup; extremely powerful; could go to 350+"
+    },
+    {
+      "ticker": "W",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "beautiful flag; five-star setup"
+    },
+    {
+      "ticker": "SNAP",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "hope it goes sideways for another week for 20-day to catch up"
+    },
+    {
+      "ticker": "SQ",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "holding well; want it to go sideways so 20-day catches up"
+    },
+    {
+      "ticker": "ROKU",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "want sideways so 20-day catches up"
+    },
+    {
+      "ticker": "TRIP",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "looks good; if goes sideways few more days with 20-day catching up"
+    },
+    {
+      "ticker": "LYFT",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "building higher lows"
+    },
+    {
+      "ticker": "UBER",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "building higher lows"
+    },
+    {
+      "ticker": "SPG",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "has earnings in about a month; not doing much"
+    },
+    {
+      "ticker": "AA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "surfing 10-day; found support on 20; building higher lows; what was missing was one more tight day before breakout"
+    },
+    {
+      "ticker": "MRO",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "decent setup; oil name; looks a bit weak right now"
+    },
+    {
+      "ticker": "TQQS",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "triple leveraged Nasdaq; trimmed some exposure yesterday"
+    },
+    {
+      "ticker": "AMAT",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "semiconductor; trailing with 20-day; stopped out since 50-day rejected it"
+    },
+    {
+      "ticker": "GP",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "struggling trader review - green power; bought at market peak; March conditions explained failure"
+    },
+    {
+      "ticker": "FSRN",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "stopped_out",
+      "notes": "struggling trader review - bought EP type EV name; failed because end of big run"
+    },
+    {
+      "ticker": "PELOTON",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "struggling trader review - decent setup but huge laggard during bull market; market started correcting mid-Feb"
+    },
+    {
+      "ticker": "TWTR_REVIEW",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "struggling trader review - high tight flag; gapped up but late February market was soft; 10-day had started sloping down"
+    },
+    {
+      "ticker": "NIO_EXAMPLE",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "lesson": "Similar setup to Twitter at that time but worked because market had just come out of multi-month correction"
+    },
+    {
+      "ticker": "CORSAIR",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "struggling trader review - good setup but lagged during bull market; market peaked shortly after"
+    },
+    {
+      "ticker": "COIN",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "coinbase; just IPO'd; needs more data; at least a few weeks of trading before trading it"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "The best time to buy breakouts: when market comes out of multi-month correction; not when market has already run straight up for 2-3 months",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Laggards that start to break out after a multi-month bull run have a much higher failure rate - they're usually late to the party",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When 10-day starts sloping down and 20-day is sideways: warning sign - you shouldn't be buying breakouts",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't trade new IPOs right away - need at least a few weeks of trading data; too little information",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Exit rules: sell a third to half after three to five days, then trail it with the 10-day - not complicated",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Small account strategy: sell half after three days; larger account: sell a third after five days; smallest accounts should be most aggressive taking profits",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Setup study methodology: go through all US stocks on monthly chart, find stocks with big moves, build watch list of 1000-2000 names with dollar volume over 500M/month (20M/day), then study setups on tradingview daily going back to 1990s",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Do 3 stocks per day study = 1000+ stocks per year; use evernote/onenote to screenshot entry and exit; after a year you'll be much better at identifying good setups",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When you have one stock breaking out while nothing else is, be skeptical - one stock breaking out is a fool's game; want many things breaking out",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Dollar volume cutoff for scan: at least 20 million dollars daily dollar volume = 440-500M monthly; anything below is too thin",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "In a choppy market, the longer stocks go sideways and build higher lows, the bigger the eventual moves will be",
+      "category": "market_regime",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "other",
+      "description": "Setup study methodology: scan all US stocks monthly for big moves with dollar volume 500M+/month. Build watch list 1000-2000 names. Study each on daily in TradingView going back to 1990s. 3 stocks/day = 1000+ stocks/year. Screenshot entry/exit points in Evernote. After 1 year brain is trained to identify good setups instantly.",
+      "entry_criteria": "After studying thousands of examples, you'll instantly recognize the patterns",
+      "exit_criteria": "Learn exit timing from studying historical moves",
+      "keywords": [
+        "setup study",
+        "evernote",
+        "daily chart",
+        "monthly scan",
+        "dollar volume",
+        "500M monthly"
+      ]
+    },
+    {
+      "setup_type": "flag_pattern",
+      "description": "Carvana five-star: made big move, building higher lows for months in tightening flag; when breaks out can go to 350-400. The contrast: FUTU broke out prematurely in bad market and failed",
+      "entry_criteria": "Buy on confirmed breakout from tight multi-month base with volume",
+      "exit_criteria": "Trail with 20-day",
+      "keywords": [
+        "five-star",
+        "months of basing",
+        "tightening",
+        "higher lows",
+        "big prior move"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "general",
+      "metric": "dollar_volume",
+      "threshold": "20M daily / 440-500M monthly",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "general",
+      "metric": "adr_percent",
+      "threshold": "5%+",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "TNA",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Regretted selling when closed weak; re-bought when took out high 92 range. Risk about 1.50 for potential 20-30 point move. Re-entries are the master move"
+    },
+    {
+      "ticker": "NIO_VS_TWTR",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "NIO worked (came out of multi-month correction) vs Twitter failed (market already 2-3 months into bull run). Same pattern, different market regime = different outcome"
+    },
+    {
+      "ticker": "FUTU",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Great setup 4.5 stars but failed because bad market. Mediocre setup in good market beats great setup in bad market. Right market conditions matter"
+    },
+    {
+      "ticker": "CORSAIR",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Good setup but huge laggard during bull market - when laggards start breaking out after multi-month run, failure rate is much higher"
+    },
+    {
+      "ticker": "GP_REVIEW",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Bought at market peak (March 2021); market conditions explained why failed; even good setups fail in bad market conditions"
+    }
+  ],
+  "market_regime_notes": "Narrow market with mega caps leading. Russell still building higher lows but not broken out yet. Bitcoin pulling back to 50-day while doge taking money. Semiconductors flagging below all-time highs. Choppy environment where you must be super selective. Key lesson from reviewing struggling traders: 80% of losses came from buying at wrong time in market cycle - buying laggards when market had already run 2-3 months or when 10-day was sloping down. Right time to buy: when market comes out of multi-month correction. Wrong time: when it's been straight up for months.",
+  "key_quotes": [
+    "The best time to buy breakouts is when the market comes out of a multi-month correction, not when it has already been going straight up for 2-3 months",
+    "Exit rules: sell a third to half after three to five days, then trail with the 10-day - it's not complicated",
+    "Dollar volume cutoff: at least 20 million dollars per day",
+    "Do 3 stocks per day study, after a year you'll have gone through 1000 stocks and your pattern recognition will be dramatically better",
+    "One stock breaking out while nothing else is - that's a fool's game",
+    "Even in shitty markets like 2008 you had two pretty decent bull runs"
+  ],
+  "video_date": "2021-04-16",
+  "video_title": "Patience",
+  "recap_num": 326
+}

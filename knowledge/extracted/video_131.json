@@ -1,0 +1,356 @@
+{
+  "video_id": 131,
+  "youtube_url": "https://www.youtube.com/watch?v=Nb1NvTY5Ulk",
+  "topics": [
+    "best week ever in trading",
+    "position management with 20+ positions",
+    "relative strength examples",
+    "how to study stocks",
+    "good vs bad setups detailed",
+    "market froth warning signs",
+    "risk management on margin",
+    "moving averages education",
+    "psychology vs process",
+    "portfolio construction"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "NKLA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Bought 15K shares yesterday, added 15K today for 30K total. Got stopped out on opening range lows. High tight flag, could go to 90-100"
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Building higher lows relentlessly on 60-min, 66-67 breakout area. Very good setup, wants it for next week not today"
+    },
+    {
+      "ticker": "UONE",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "25K shares located for short, expensive borrow on Friday. Halted multiple times. Wants setup to develop more"
+    },
+    {
+      "ticker": "NVAX",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Sold some pre-market, perfect high tight flag example. Up 20% in few sessions"
+    },
+    {
+      "ticker": "NVDA",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Breaking out but very slow and choppy stock, needs wide stop"
+    },
+    {
+      "ticker": "PEN",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Riding 20-day, took out opening range highs, decent looking"
+    },
+    {
+      "ticker": "AMD",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Still stuck in range, building higher lows, needs to break 55-56 area"
+    },
+    {
+      "ticker": "APT",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Acting better than LAKE"
+    },
+    {
+      "ticker": "LAKE",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Lagging"
+    },
+    {
+      "ticker": "DKNG",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Upsized offering multiple times (14M to 19M to 33M to 40M shares at 40) - bullish sign of demand"
+    },
+    {
+      "ticker": "FSLY",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "About 1/5 size from 29 area entry, selling last shares"
+    },
+    {
+      "ticker": "SC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Looks like reversal day yesterday but about to take new highs today. Incredible market."
+    },
+    {
+      "ticker": "OKTA",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Entered two days ago, moved stop to breakeven, keeping tight leash"
+    },
+    {
+      "ticker": "WKHS",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Gapping up 15%, VP Pence at truck event Thursday, could go to double digits"
+    },
+    {
+      "ticker": "ZM",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Building higher lows, super tight on 60-min, next stop 270"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Looks like it wants 1200"
+    },
+    {
+      "ticker": "SHOP",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Stopped out day one, rebought, now straight up. 900 target."
+    },
+    {
+      "ticker": "BILL",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Power of relative strength - held 20-day on big down days, then broke out"
+    },
+    {
+      "ticker": "LVGO",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Building higher lows on 60-min, another higher low and big green candle"
+    },
+    {
+      "ticker": "LABU",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Bought 15K shares, biotech sector rotation day"
+    },
+    {
+      "ticker": "DDOG",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Need to sell some, up 4%"
+    },
+    {
+      "ticker": "MELI",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Gapping higher"
+    },
+    {
+      "ticker": "IDEX",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Sold last 80K shares due to S-3 filing, was 200K shares, more than tripled in few days"
+    },
+    {
+      "ticker": "GLD",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Big bull flag, thinks going to 200, would trade via GDX/GDXJ"
+    },
+    {
+      "ticker": "CVNA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Extended, no edge. Good entry was when tight on rising 20-day, not now when in no-man's land"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Over 20 million in long exposure with 24 positions. Diversification across many positions to manage risk, never concentrate in just 3-4 stocks on margin",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When anticipating a pullback: first get off margin, then depending on action may aggressively sell down from 150% long to 50% long in a few days",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "First to sell are positions that haven't moved yet and the most extended ones. Reduce risk and lock in profits.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "90% of orders are market orders",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Close below 20-day MA means no reason to hold unless building a higher low, in which case hold some but scale out",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Use 10 and 20-day MAs as trailing stops for momentum leaders. The 50-day is too slow for fastest movers. Learned this lesson painfully giving back 1 million on ROKU and EMPH in 2019",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You only need one bull market to get rich and change your financial futures",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Focus on what you can control (setups, risk management) and stop worrying about things you can't (macro events, what politicians do)",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't make predictions - follow the price action and act accordingly. No one's predictions are worth anything.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Keep politics and personal opinions out of your investing and trading - one of the most profitable pieces of advice",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Every day the market goes higher without a pullback, the risk/reward gets worse for new positions",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Best week ever with least amount of effort - just trailing stops and trimming into strength. Made as much in 2.5 months as in previous 9 years.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Spend 5-10 hours studying stock market and setups during the weekend - that's what you have to do for years",
+      "category": "psychology",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "flag_pattern",
+      "description": "Stock surfing rising 10/20-day MAs, tight range, building higher lows. When market sells off, stock shows relative strength by holding or going up. Then breaks out when selling eases.",
+      "entry_criteria": "Buy on breakout from tight range. Stock must be close to 10 and 20-day MAs, not extended. Opening range highs with loss of day as stop.",
+      "exit_criteria": "Sell some into strength. Close below 10-day sell partial, close below 20-day sell all unless building higher low.",
+      "keywords": [
+        "relative strength",
+        "higher lows",
+        "tight range",
+        "surfing MAs",
+        "breakout"
+      ]
+    },
+    {
+      "setup_type": "parabolic_short",
+      "description": "Extended stock far above 10 and 20-day MAs with potential for significant pullback. Need to wait for candles to develop on 60-minute chart.",
+      "entry_criteria": "Wait for stock to develop range on 60-minute chart below VWAP. Opening range lows or breakdown from 60-minute range.",
+      "exit_criteria": "Cover into weakness, use 60-minute chart levels",
+      "keywords": [
+        "extended",
+        "above MAs",
+        "VWAP rejection",
+        "60-minute range"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "flag_pattern",
+      "metric": "days_in_base",
+      "threshold": "21-60",
+      "operator": "range",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "portfolio",
+      "metric": "market_cap",
+      "threshold": "diversify across 20+ positions on margin",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "BILL",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Power of relative strength: On two big down days (June 11-12), BILL tried to go lower but found support on 20-day and actually broke out on Friday while markets kept going. Stock was literally yelling 'I want to go higher'. All you have to do is listen."
+    },
+    {
+      "ticker": "LVGO",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Tripled in few months, built higher lows for a month, built range for a month, didn't go down at all when market sold off. Stock is telling you it wants to go higher."
+    },
+    {
+      "ticker": "IDEX",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "More than tripled in few days from 200K share position. Sold due to S-3 filing. Can't complain about the gain."
+    },
+    {
+      "ticker": "FSLY",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Double from opening range highs on earnings day over 6 weeks. Best market for swing trading."
+    },
+    {
+      "ticker": "SC",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Looked scary at reversal day, could have sold in panic, but stayed above 10-day. Next day: new highs. Extended can always become more extended."
+    }
+  ],
+  "market_regime_notes": "Best week ever in trading with least effort. Over 20 million long exposure across 24 positions. Market feels euphoric - warning bells starting to ring. Worst losses always come after very good periods. Getting better at reading warning signs every year. Rug pull could come at any moment. Froth visible in retail chasing behavior. 95% of Robin Hooders will give back all gains eventually. Made as much in past 2.5 months as in previous 9 years.",
+  "key_quotes": [
+    "You only need one bull market to get rich and change your financial futures",
+    "If you trade random stocks you're gonna get random results. You don't want random results, you want good results",
+    "All you have to do is listen. The stock is literally yelling in your face I want to go higher",
+    "The biggest secret to the markets is there is no secret. Just hard work",
+    "I refuse to give back. I've had my best week ever and I've literally only made maybe seven or eight trades this week",
+    "Made as much money past two and a half months as I made in the previous nine years",
+    "Keep politics and personal opinions out of your investing and trading. That's one of the most profitable advices I can give",
+    "A lack of method and process and knowledge of markets, people mistake them for bad psychology",
+    "No one's predictions are worth anything. What you can do is follow the price action and act accordingly",
+    "Spend 5-10 hours studying the stock market and setups during the weekend. That's what I did for years and years"
+  ],
+  "video_date": "2020-06-19",
+  "video_title": "Frothy market, and I LOVE IT",
+  "recap_num": 140
+}

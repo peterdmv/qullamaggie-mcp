@@ -1,0 +1,222 @@
+{
+  "video_id": 416,
+  "video_date": "2021-10-29",
+  "video_title": "Easy money environment continues",
+  "recap_num": 399,
+  "source": "fewmoredays.io",
+  "youtube_url": null,
+  "topics": [
+    "episodic_pivot",
+    "momo_stocks",
+    "runaway_moves",
+    "sector_rotation",
+    "breakout",
+    "position_sizing",
+    "market_regime",
+    "htf_breakout"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "GME",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "watching",
+      "notes": "Very interesting on weekly and monthly — coiled. Reminds of AMC back in 13/5/2021. Had huge volume breakout, grinded, pulled back, found support on 10-day, then went. Building HLs for ~10 months. 'Can't sell too early — better to sell breakeven than let an opp like this pass.'"
+    },
+    {
+      "ticker": "AMC",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "win",
+      "notes": "Historical reference: May 2021. HTF on 60-min, gapped up then just kept going. Pulled back about a week to 10-day then went parabolic. Classic runaway move pattern studied for application to current setups."
+    },
+    {
+      "ticker": "LCID",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "still_holding",
+      "notes": "Enormous position. Added yday after-hours and at open today. Volume: already traded $1B worth of stock, over 100M shares — 'absolutely nuts.' Held most shares from ORHs at 25s on 25/10/2021. Not selling until stopped below 10-day. Rationale: breaking out of long flag, that's why it's going up."
+    },
+    {
+      "ticker": "NIO",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "win",
+      "notes": "Historical reference: 2020 runaway move. Multiple HTF breakouts, gapped up then just kept going. Classic example of underestimating momo stocks."
+    },
+    {
+      "ticker": "TEAM",
+      "direction": "watching",
+      "setup_type": "earnings_gap",
+      "outcome": "watching",
+      "notes": "Worked last earnings season from 3-6 month consolidation. Now extended — continuation EP with much lower success rate."
+    },
+    {
+      "ticker": "LC",
+      "direction": "watching",
+      "setup_type": "earnings_gap",
+      "outcome": "watching",
+      "notes": "Worked last earnings season from 3-6 month consolidation. Now extended — continuation EP with much lower success rate."
+    },
+    {
+      "ticker": "QS",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Bought breakout. Coming out of a big base. Exact sector (EV batteries) that has been working. Chart just right, volume just right, call buying, theme right, stop slightly wider than ATR but not a big deal given the potential."
+    },
+    {
+      "ticker": "TAN",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Really annoyed — just had to shake him out. Shook out twice."
+    },
+    {
+      "ticker": "MSTR",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Crypto related, big previous momo, big base HLs. Potential — stays on watchlist."
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Trading off the 60-min HTF. HTF on 60-min, risking $10/12 to potentially make 100/200. Runaway move thesis — could go to 1500 just keeps grinding. Extended but these runaway moves just keep going."
+    },
+    {
+      "ticker": "BKKT",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "watching",
+      "notes": "Tiny starter position. Want to see it go sideways for a few days first to build a solid range."
+    },
+    {
+      "ticker": "ATEN",
+      "direction": "watching",
+      "setup_type": "earnings_gap",
+      "outcome": "watching",
+      "notes": "3 months sideways, numbers not triple-digit but acting really well with high volume. First 1-min candle: 120K shares (~25% of avg daily volume) — that's very significant."
+    },
+    {
+      "ticker": "URA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Stop is LODs — do or die. Bouncing with CCJ and URNM."
+    },
+    {
+      "ticker": "CCJ",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Bouncing. Stop at LODs."
+    },
+    {
+      "ticker": "URNM",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Bouncing. Uranium names — stop at LODs."
+    },
+    {
+      "ticker": "IWM",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "watching",
+      "notes": "Building HLs — if Russell finally breaks out it will be an enormous free-money environment, even more money lying around to pick up."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "On extreme momo stocks with extreme volume, you keep thinking they're too high and then they double — these are where the money is. Study and never underestimate them.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "These types of momo setups (GME/AMC/NIO type) only work in momo markets — do not attempt in weak/bear markets.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On runaway momo stocks, hold until stopped out below the 10-day MA — it's better to get stopped out at breakeven than pass on the opportunity for a huge move.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Do not use market orders when slippage is too high — use limit orders to avoid excessive slippage on entries.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For HTF (high tight flag) breakouts on 60-min: risk $10-12 to potentially make $100-200 — these runaway moves justify wider stops for the asymmetric r/r.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When buying a breakout where everything aligns (chart right, volume right, call buying, theme right, right sector), a slightly wider-than-ATR stop is acceptable.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For continuation EPs from already-extended stocks, the success rate is much lower than fresh base EPs — adjust size/conviction accordingly.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When uranium names close below the 10-day, size down — stop for remaining position is LODs (do-or-die level).",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a laggard sector (IWM/Russell) finally breaks out late in a rally, that is sometimes a signal that the move is getting extended — be aware.",
+      "category": "market_regime",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "runaway_move",
+      "description": "High tight flag (HTF) on 60-min or daily. Stock gapping up and just keeps going on repeated HTF breakouts. Examples: TSLA 2020-2021, NIO 2020, AMC May 2021. Common pattern: first breakout → grind sideways → pull back to 10-day → explode to new highs.",
+      "entry_criteria": "Buy the 60-min HTF breakout. Risk $10-12 for potential $100-200 gain. Can also buy the pull back to 10-day after initial breakout.",
+      "exit_criteria": "Hold until stopped out below 10-day MA. Better to be stopped at breakeven than miss a potential 2x-5x from the entry.",
+      "keywords": ["htf", "high_tight_flag", "runaway", "60min", "10day", "momo", "extreme_volume"]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "earnings_gap",
+      "metric": "first_minute_volume_percent_of_adv",
+      "threshold": "25",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "LCID",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "Already traded $1B in a day, 100M+ shares. The rationale is simple: breaking out of a long flag. Hold until stopped below 10-day. Enormous position — held shares from 25s ORHs, added AH and at open. Do not let others' short-scalping shake you out of legitimate breakouts."
+    },
+    {
+      "ticker": "QS",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "When everything aligns — right sector (EV batteries), chart right, volume right, call buying, theme right — a slightly wider stop is acceptable. Not a random breakout."
+    }
+  ],
+  "market_regime_notes": "Late October 2021. Described as 'easy money environment continues.' Multiple momo plays active simultaneously (LCID, TSLA, MSTR, QS). Uranium names at key do-or-die levels. IWM building HLs — potential Russell breakout would amplify already-strong environment. SPY/QQQ in rally mode.",
+  "key_quotes": [
+    "I mean this is day 1, doesn't matter if it's 100% this is day 1 — I don't short on day 1, have too many scars from day 1.",
+    "Rationale for LCID going up? It's breaking out of this long flag — that's why it's going up.",
+    "These are the stocks you cannot sell them too early — it's better to sell them breakeven than let an opp like this pass by.",
+    "Extreme momo stocks with extreme volume — you keep thinking they're too high and then they double one more time, this is where the money is.",
+    "I barely use market orders anymore, I just can't — the slippage is too much.",
+    "If Russell starts finally breaking out — if you thought the past week has been free money, there's gonna be so much money lying around, all you have to do is pick it up."
+  ]
+}

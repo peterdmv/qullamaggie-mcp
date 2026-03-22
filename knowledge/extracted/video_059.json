@@ -1,0 +1,308 @@
+{
+  "video_id": 59,
+  "youtube_url": "https://www.youtube.com/watch?v=DrZPOU_gi7o",
+  "topics": [
+    "Tesla short exit and potential long switch",
+    "Shopify earnings trade loss",
+    "pushing position size to new levels",
+    "Meili long-term investment thesis",
+    "LK Luckin Coffee setup",
+    "CODX coronavirus momentum",
+    "technical analysis white line support",
+    "trading size progression psychology",
+    "comfort zone expansion"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "TSLA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Exited all remaining ~1200 shares. No edge right now. Covered mostly for small profit on recent adds. Peak was +$650k, gave back more than half. Building higher lows on 60-min, white line support held every time. Now considering LONG above 790. Two weeks of shorting done."
+    },
+    {
+      "ticker": "SHOP",
+      "direction": "long",
+      "setup_type": "earnings_gap",
+      "outcome": "loss",
+      "notes": "Had to sell at $532, stop was $527. Was up $50-55k right out of the gate but stock faded all day. Should have bought MELI instead."
+    },
+    {
+      "ticker": "MELI",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Had big day yesterday, passed on it. Would buy at $675 dip with $30 stop. Thinks $100B market cap in 5 years."
+    },
+    {
+      "ticker": "NK",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Looks good, stalking. If reclaims declining 200-day could double/triple. Leader in opioid stocks group. Entry $10 stop on potential buy."
+    },
+    {
+      "ticker": "HUYA",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Breakout a month ago, faded to rising 50-day. Could be buy with $10 stop, target $250."
+    },
+    {
+      "ticker": "LK",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Favorite name on watchlist. Needs another week sideways building higher lows. 39 breakout is huge. Not ready yet. May report Feb 19."
+    },
+    {
+      "ticker": "CRWD",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Continuing to stalk, building higher lows."
+    },
+    {
+      "ticker": "VXRT",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Coronavirus stock waking up."
+    },
+    {
+      "ticker": "CODX",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Gapping up, not going away. Range break at 355-360 intriguing. People very bearish on Twitter. Price holding up despite being a 'piece of shit.' Reminds of SAVA explosive scenario."
+    },
+    {
+      "ticker": "INO",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Follow-through from yesterday, coronavirus play."
+    },
+    {
+      "ticker": "APT",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Faded back."
+    },
+    {
+      "ticker": "BLDP",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Half size, willing to double if breaks 11.50 on volume. Higher lows for month, very explosive looking."
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Hanging below new highs, few more days sideways ideal."
+    },
+    {
+      "ticker": "FCEL",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Still holding, bullish on fuel cell stocks."
+    },
+    {
+      "ticker": "ROKU",
+      "direction": "watching",
+      "setup_type": "earnings_gap",
+      "outcome": "unknown",
+      "notes": "Bought pre-market on good earnings. Nice beat. Building higher lows for a year, sideways 6 months. Starter position."
+    },
+    {
+      "ticker": "SC",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Keeps grinding higher. 9500 shares, bought ~$38.50-39."
+    },
+    {
+      "ticker": "AVLR",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "New all-time highs, very good."
+    },
+    {
+      "ticker": "AXSM",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Great earnings, continuation."
+    },
+    {
+      "ticker": "STNG",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Setting up nicely, 3-year IPO base with higher lows. Revenue growth good but no profitability in sight."
+    },
+    {
+      "ticker": "SPCE",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Pissed missed all the run. Saw breakout, passed every time."
+    },
+    {
+      "ticker": "BILY",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Keeps going higher, missed big time."
+    },
+    {
+      "ticker": "BYND",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Reports Monday. Needs to hold 123 area for flag break."
+    },
+    {
+      "ticker": "DXCM",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Sold some into opening rush."
+    },
+    {
+      "ticker": "BABA",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Alibaba looking good since undercutting 50-day, building higher lows straight up."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "To take trading to the next level you have to force yourself to push size and get comfortable with big P&L swings - otherwise you stay in your comfort zone forever",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Every year want to increase size and get better - many successful traders trade same size as 5-7 years ago because they can't get out of comfort zone",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When technical analysis gives clear signal (white line bounces, higher lows) and you're fighting it, recognize and adapt - switch bias if needed",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If stock has no edge, get out completely rather than holding small position hoping - clear head is worth more than small position",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When everyone on Twitter is bearish on a stock but price keeps holding up and building higher lows, that's actually bullish",
+      "category": "screening",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Use weekly moving averages as stops for stocks coming out of long solid bases - give more room. Use daily moving averages for extended names or small caps.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For stocks from long bases (like DXCM, AVLR), use 10-weekly and 20-weekly as stops. For extended stocks (like AYX), use 10 and 20-day moving averages.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Slow-moving stocks get tighter stops - don't want to hold slow movers that retest lows, want to get stopped out quickly and move on",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Small cap stocks like PLUG and BLDP use daily timeframe because they go up 50-100% quickly or they don't - different behavior than large caps",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Gold stocks are disgustingly difficult to trade because they're more based on commodity than fundamentals",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Can't catch them all - passing on setups is part of trading, don't beat yourself up",
+      "category": "psychology",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "stop_methodology_by_stock_type",
+      "description": "Different stop strategies based on whether stock is from a long base, already extended, slow-moving, or small cap",
+      "entry_criteria": "N/A - this is about stop placement after entry",
+      "exit_criteria": "Long base stocks: weekly 10/20 MA. Extended stocks: daily 10/20 MA. Slow movers: tighter stops. Small caps: daily only, quick moves expected.",
+      "keywords": [
+        "stop_loss",
+        "weekly_moving_average",
+        "daily_moving_average",
+        "position_management",
+        "stock_type"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "parabolic_short",
+      "metric": "daily_move_percent",
+      "threshold": "150",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "long_base_breakout",
+      "metric": "days_in_base",
+      "threshold": "180",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "TSLA",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Overall $200-300k trade after giving back more than half from $650k peak. Pushed size to 3-5.7k shares ($3-4M positions) - biggest size ever traded. Good experience pushing comfort zone even though didn't maximize. Technical analysis worked perfectly - white line support held every time. Should have covered more at $650k profit."
+    },
+    {
+      "ticker": "SHOP",
+      "setup_type": "earnings_gap",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Was up $50-55k quickly on earnings gap buy then it faded all day. Gap up was too big (15%) - would have been better with small gap or flat open. Keeping initial stop was right approach but stock closed weak."
+    },
+    {
+      "ticker": "TSLA",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Key lesson on pushing size: held 2-3k shares overnight, up to 5.7k intraday, $3-4M positions. Never traded this much before. That's how you take trading to next level - force yourself to push size."
+    }
+  ],
+  "market_regime_notes": "Incredibly strong bull market. Started trading May 2011 and market has done nothing but go up with periodic corrections (2015, 2016, 2018). Bears calling tops for years and being wrong. Only follow price action of leaders. Fuel cell, software, biotech, China stocks all strong. Coronavirus plays choppy but some still running. Extended market but could keep going like 2013 or 2017.",
+  "key_quotes": [
+    "That's how you take your trading to a new level - you have to force yourself to push size, you have to get comfortable with big P&L swings",
+    "I see a lot of successful traders on Twitter that have been following over the years but they cannot push their size - they trade the same size as five seven years ago",
+    "Technical analysis really works on these momentum stocks - all you had to do is buy at the white line",
+    "I've unfollowed so many people - all these bears always talk about what can go wrong but no one ever talks about what can go right",
+    "No one really knows anything - only thing one needs to do is follow the price",
+    "For stocks from long solid bases you want to give them more room - use weekly moving averages. For extended stocks use daily."
+  ],
+  "video_date": "2020-02-13",
+  "video_title": "Tesla is flagging, can it go to $2000",
+  "recap_num": 66
+}

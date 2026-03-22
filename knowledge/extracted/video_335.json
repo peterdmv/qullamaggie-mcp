@@ -1,0 +1,116 @@
+{
+  "video_id": 335,
+  "youtube_url": "https://www.youtube.com/watch?v=Jowe-jOVVAM&t=76s",
+  "topics": [
+    "live trading session",
+    "post-earnings season",
+    "slow market",
+    "commodity stocks",
+    "recent IPOs"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "GBTC",
+      "direction": "short",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Got stopped out of half of short on Friday, bitcoin sold off"
+    },
+    {
+      "ticker": "IWN",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Bought Friday, market gapping down"
+    },
+    {
+      "ticker": "HEQ",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Triple silver ETF, doing okay"
+    },
+    {
+      "ticker": "ROBLOX",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Recent IPO, looks decent"
+    },
+    {
+      "ticker": "PATH",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Recent IPO, looks decent"
+    },
+    {
+      "ticker": "CLF",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Steel, thinking about rebuying, about where sold it"
+    },
+    {
+      "ticker": "TESLA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Looks like death, can't reclaim 20 EMA on 60-min"
+    },
+    {
+      "ticker": "BNTX",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Keeps going, looks like it wants to go higher"
+    },
+    {
+      "ticker": "LPI",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Energy name looking at setup"
+    },
+    {
+      "ticker": "ARC",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Building higher lows on daily, good sign"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "95% of earnings season is over - slow period but micro/small caps always have opportunities",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Recent IPOs are worth watching as setups - institutions haven't had time to buy yet, they're exciting",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If you don't follow your own rules you have no business complaining about results",
+      "category": "psychology",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Nasdaq rejected at declining 10-day and below 100-day - downtrend still intact for now",
+      "category": "market_regime",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [],
+  "quantitative_criteria": [],
+  "trade_examples": [],
+  "market_regime_notes": "Post earnings season lull. Two earnings seasons in a row that were slow/dead. Bitcoin broke down weekly 20-day. Nasdaq in downtrend still. Some commodity and energy names strong. ARC building higher lows is one positive sign.",
+  "key_quotes": [
+    "There's not much to be super excited about - just don't see anything five star",
+    "IPOs tend to work very well - there's an edge just focusing on IPOs because they're new stocks, institutions haven't had time to buy them yet"
+  ],
+  "video_date": "2021-05-17",
+  "video_title": "Deep fundamental research on Nat Gas",
+  "recap_num": 344
+}

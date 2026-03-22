@@ -1,0 +1,168 @@
+{
+  "video_id": 425,
+  "video_date": "2021-11-12",
+  "video_title": "Study what actually works in the markets and tune out financial media",
+  "recap_num": 408,
+  "source": "fewmoredays.io",
+  "youtube_url": null,
+  "topics": [
+    "supply_and_demand",
+    "episodic_pivots",
+    "moving_averages",
+    "short_selling",
+    "short_squeezes",
+    "price_action_vs_media",
+    "position_management",
+    "intraday_breakouts"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "RIVN",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Sold most on Friday; looks like it wants to go much higher; also considered as a short — thought it would be a nice short but held up and flagged; textbook supply and demand pattern"
+    },
+    {
+      "ticker": "SNDL",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "Failing at the 200-day MA; EP opened below MAs — not good; cited as example of weakness when EP can't gap over MAs"
+    },
+    {
+      "ticker": "BGFV",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Clean breakout on the weekly; highly shorted stock; that's likely why it's going"
+    },
+    {
+      "ticker": "MRAM",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "Traded 200k shares on first 1-min candle and 400-500k by time it took out ORHs — 4-5x avg daily volume; broke multi-year range; had losses for 3-4 years, now profitable past 2 quarters, accelerated rev and eps, big beat; up 24% in an hour; textbook microcap EP"
+    },
+    {
+      "ticker": "FAS",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Will sell if it closes below 140; been in it for about a month and hasn't made a big move; getting rid of the weeds"
+    },
+    {
+      "ticker": "DWAC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "watching",
+      "notes": "Super tight intraday; watching for potential squeeze like GME did (fell, got super tight, then went up 500% in 3 weeks); wants to see dips hold and higher lows build before adding more; wants more volume and sustained buying"
+    },
+    {
+      "ticker": "PHUN",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Paired with DWAC as potential Friday squeeze candidates; watching for same pattern"
+    },
+    {
+      "ticker": "BTC",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Rallied to ATH then falling back into range; may need to retest 50-day or 10-week MA before trying to break out again"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Price action is always correct; market crash predictions are almost always wrong — been promised a crash 4 times per year since 2011, only one crash occurred in that time",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Get rid of positions that haven't made a big move after being held for about a month — get rid of the weeds and keep the flowers",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On a potential short-squeeze setup: need to see dips hold, higher lows build, and then intraday highs break an hour or two into the close before adding size",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For a short-squeeze or momo setup to be real, need sustained buyers and strong hands, not just chatroom buyers; volume must be real and sustained",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Turnaround/EP setups: company had losses for 3-4 years, past 2 quarters profitable with accelerating rev and eps, big beat, breaks multi-year range — these are textbook",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For a microcap EP: 200k+ shares traded in first 1-minute candle, 4-5x average daily volume by time it takes out ORHs is confirmation",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Supply and demand works on any timeframe — the same patterns that work on a daily chart work on a 60-minute chart, but only on stocks with a reason to go somewhere",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Our job is to be in the stocks that other people or funds want; identify where money is flowing",
+      "category": "screening",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "episodic_pivot",
+      "description": "Microcap turnaround: company had losses for 3-4 years, now profitable for past 2 quarters with accelerating revenues and EPS, big beat, breaks multi-year range on 4-5x average daily volume",
+      "entry_criteria": "Buy opening range highs with 4-5x average daily volume confirmed; 200k+ shares in first 1-minute candle",
+      "exit_criteria": "Trail stop; use 10/20-day MA as reference",
+      "keywords": ["turnaround", "microcap", "multi_year_range", "accelerating_earnings", "volume_surge"]
+    },
+    {
+      "setup_type": "flag_pattern",
+      "description": "Extended stock pulling back tightly after a big move, building higher lows, compressing — potential squeeze setup",
+      "entry_criteria": "Buy when dips hold and HLs are confirmed, then stock breaks intraday highs ideally 1-2 hours before close on expanding volume",
+      "exit_criteria": "Sell if dips fail to hold and lower lows are made",
+      "keywords": ["tight_flag", "short_squeeze", "higher_lows", "intraday_breakout", "volume"]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "volume_ratio_first_minute",
+      "threshold": "200k+ shares in first 1-min candle; 4-5x average daily volume by ORH breakout",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "MRAM",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Textbook microcap EP: losses for 3-4 years turned profitable, accelerating rev/eps, big beat, broke multi-year range on 200k shares first minute — 24% up in first hour; can't get more textbook"
+    },
+    {
+      "ticker": "FAS",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "If a position has been held for about a month and has not made a big move, sell it — get rid of the weeds and keep the flowers"
+    }
+  ],
+  "market_regime_notes": "November 12 2021 late-week Friday; market still in strong bull environment; EV sector and momo names working well; crash predictions consistently wrong while price action consistently right",
+  "key_quotes": [
+    "I've been promised a market crash probably 4 times per year since I started trading in 2011 and we've only had like one during that time, that's one for 40... you know what's always correct? Price action.",
+    "This is called supply and demand, and if you understand these things you'll outperform 99% of the boomerberg people.",
+    "Our job is to be in the stocks that other people or funds want.",
+    "It's all about getting rid of the weeds and keeping the flowers.",
+    "I want to see more volume but most importantly of all I want to see this dip hold, we need sustained buyers, strong hands not weak hands.",
+    "This is so textbook can't get any more textbook."
+  ]
+}

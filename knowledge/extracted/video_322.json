@@ -1,0 +1,257 @@
+{
+  "video_id": 322,
+  "youtube_url": "https://www.youtube.com/watch?v=nJAEHJFvnf4",
+  "topics": [
+    "live trading",
+    "struggling trader review session 5",
+    "slow market conditions",
+    "futu offering disappointment",
+    "earnings season anticipation",
+    "upst win",
+    "patience philosophy",
+    "market history education"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "FUTU",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "had an offering; priced at 164; failing; if gets back to high 150s might buy some; great setup but wrong market"
+    },
+    {
+      "ticker": "DOGE",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "still holding up well around 50B market cap; joked about buying at 50B sell at 500B"
+    },
+    {
+      "ticker": "BTC",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "hovering just below 50-day; watching"
+    },
+    {
+      "ticker": "UPST",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "win",
+      "notes": "sold yesterday; 90% in two days from entry; pretty decent EP move"
+    },
+    {
+      "ticker": "NXST",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "struggling trader review - okay setup maybe 4-star; should have been stopped day 2; why exited all on same day unclear"
+    },
+    {
+      "ticker": "RIOT_REVIEW",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "struggling trader review - RIOT was the one good setup in the review"
+    },
+    {
+      "ticker": "CITIGROUP_REVIEW",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "struggling trader review - 2.2 ADR; shouldn't be trading it; decent setup but wrong stock type"
+    },
+    {
+      "ticker": "OLM",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "struggling trader review - very bad setup; not tight before breakout; all over the place; random"
+    },
+    {
+      "ticker": "EMMA_MARCUS",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "struggling trader review - good setup; orderly; surfing 50-day; tight; building higher lows; just failed because bad market"
+    },
+    {
+      "ticker": "KRE",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "had beautiful charts; really looking forward to this; but market didn't cooperate"
+    },
+    {
+      "ticker": "DPSD",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "financial ETF; had beautiful chart; market conditions killed it"
+    },
+    {
+      "ticker": "TCAT",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "perfect bounce of rising 50-day; can trade it in bad market if quick to take profits"
+    },
+    {
+      "ticker": "NASDAQ",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "bouncing; semis bouncing; commodities selling off"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Our job is not to trade - our job is to wait. Once you understand that you have a good shot of making it in trading",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Save ammunition for earnings season - if not seeing great setups, hold off and wait for EP opportunities in earnings season",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "In bad market, even great setups fail - FUTU is an example: four and a half stars but failing because of market conditions",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When market is slow: this is when you hone your skills, study setups, read market history - when conditions improve you'll have huge edge over those who blew up",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "In average market year there are 2-3 decent bull runs - look at Dow Jones going back to 1910s-1920s to verify this",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Even in worst market years like 2008 there are 2 decent bull runs - there's always opportunity",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't lose confidence when market is slow - chill, it's not the end of the world; always something flowing into certain sectors",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "In a choppy market, good setups can still work if you take profits very quickly - find micro cap bouncing off 50-day and sell quickly",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Offering on a stock in bad market means it will fail; in good market stock would be 5% higher - market conditions override everything else",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Former momentum stocks that have been basing 7-8 months are the best candidates for upcoming earnings EP trades",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Pradeep's free blog (since 2005-2006) is a goldmine - go back through all posts and study the setups; takes several days but full of good info",
+      "category": "screening",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "episodic_pivot",
+      "description": "UPST EP trade: sold yesterday after 90% gain in two days from entry. Classic EP - earnings gap up out of multi-month base with big volume. The only real EP trade of the entire earnings season for this period.",
+      "entry_criteria": "Gap up on strong earnings with volume out of tight base; buy opening range highs",
+      "exit_criteria": "Trail with moving averages; sell at least partial after 2-3 days",
+      "keywords": [
+        "90% in two days",
+        "earnings gap",
+        "big volume",
+        "multi-month base"
+      ]
+    },
+    {
+      "setup_type": "flag_pattern",
+      "description": "Good setup example (Emma Marcus review): surfing 50-day, very orderly, tight, building higher lows. This IS an edge - just needs right market conditions to work consistently",
+      "entry_criteria": "Buy when breaks out of tight range built above key rising moving average",
+      "exit_criteria": "Trail with moving averages",
+      "keywords": [
+        "surfing 50-day",
+        "orderly",
+        "tight",
+        "higher lows",
+        "good setup bad market"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "general",
+      "metric": "adr_percent",
+      "threshold": "5-6%",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "daily_move_percent",
+      "threshold": "90% in two days (UPST example)",
+      "operator": "range",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "UPST",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Sold yesterday after 90% move in two days from entry. The only good EP trade of the earnings season. Classic example of what EP can produce"
+    },
+    {
+      "ticker": "FUTU",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Had an offering at 164; failing. Four and a half star setup but market conditions caused failure. In good market would have been 5% higher from the offering. Market > setup"
+    },
+    {
+      "ticker": "RIOT_REVIEW",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Struggling trader correctly identified RIOT as a good setup - the first really good setup in the review; failed initially then worked"
+    },
+    {
+      "ticker": "OLM_REVIEW",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Surfing 10 and 20-day but NOT tight before breakout - needs to be tight. Random-looking stock that failed immediately"
+    },
+    {
+      "ticker": "EMMA_MARCUS_REVIEW",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Genuinely good setup - orderly, surfing 50-day, tight, building higher lows. Just failed because market was shitty. Good setups fail in bad markets"
+    }
+  ],
+  "market_regime_notes": "Very slow/sluggish market. Described as 'whack-a-mole' - as soon as something pops it gets slammed down. FUTU is the example: great setup but failing due to market. Commodities selling off while semis and Nasdaq bounce. Russell still weak. Excitement building for upcoming earnings season - many former momentum stocks have been basing 7-8 months and could produce big EP moves. Key message: be patient, study, wait for the right conditions. Every year has at least 2-3 decent bull runs regardless of overall conditions.",
+  "key_quotes": [
+    "Our job is not to trade, our job is to wait - and once you understand that you have a good shot at making it",
+    "A mediocre setup in a good market will work better than a great setup in a bad market",
+    "In bad market, it's failing because of market conditions not because of the offering",
+    "Former momentum stocks basing for 7-8 months are the best candidates for earnings season EP trades",
+    "Even in the worst market year like 2008 you had two pretty decent bull runs",
+    "The UPST was 90% in two days from entry - that's what a good EP can produce",
+    "Study Pradeep's free blog going back to 2005-2006 - it's a goldmine of setups and ideas"
+  ],
+  "video_date": "2021-04-20",
+  "video_title": "zzz",
+  "recap_num": 328
+}

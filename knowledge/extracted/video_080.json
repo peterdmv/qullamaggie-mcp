@@ -1,0 +1,257 @@
+{
+  "video_id": 80,
+  "youtube_url": "https://www.youtube.com/watch?v=ZUjdlhuu03k",
+  "topics": [
+    "TVIX epic short trade walkthrough",
+    "relative weakness trading",
+    "volatility product premium unwinding",
+    "million dollar days",
+    "technical analysis on volatility products",
+    "bear market bounces",
+    "marijuana stocks outlook"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "TVIX",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Epic trade - two million dollar days in one week. Up 1.5-1.6M at lows on Thursday. Shorted based on relative weakness vs SPY - TVIX taking out ranges to downside while SPY went sideways. Added on 5-min range breaks. Held 2500 shares overnight, covered some after hours to avoid gap risk. Covered more as it went sub-300"
+    },
+    {
+      "ticker": "BLPH",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "loss",
+      "notes": "Up 550-600% on the day, extremely hard to trade due to constant halts. Took 4600 shares, wanted 15000. Lost 63K on it. Got shaken out, bought back starter"
+    },
+    {
+      "ticker": "TLRY",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Bought at 3.32 in smallest account, up almost 45% in premarket. Bought because it was building higher lows and had big volume, anticipated breakout"
+    },
+    {
+      "ticker": "BMRA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Still holding short from yesterday, covered some in premarket, continued covering on dips"
+    },
+    {
+      "ticker": "PMRA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Covered on dips"
+    },
+    {
+      "ticker": "APRN",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Opening range lows short, massive downside potential"
+    },
+    {
+      "ticker": "HTBX",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Stopped out from yesterday's long"
+    },
+    {
+      "ticker": "PEN",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Nearing 200% bounce from lows, potential short at mid-high 12"
+    },
+    {
+      "ticker": "CODX",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Could be a short if breaks below opening range"
+    },
+    {
+      "ticker": "UBER",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Building interesting formation with higher lows and lower highs, hoping it goes to mid-high 20s"
+    },
+    {
+      "ticker": "SPY",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Bouncing off key level, air pocket from mid-200s to 256-257"
+    },
+    {
+      "ticker": "AMD",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Favorite stock technically and fundamentally, bouncing off 200-day, was up almost 3000% in a few years and holding above 200-day - sign of strength"
+    },
+    {
+      "ticker": "GSX",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Incredible strength, breaking out"
+    },
+    {
+      "ticker": "ZM",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Going straight up, potential short watchlist later this week if hits 200"
+    },
+    {
+      "ticker": "TDOC",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Near new all-time highs, incredible stock"
+    },
+    {
+      "ticker": "CGC",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Partnership with Constellation Brands, probably won't go bankrupt unlike most marijuana stocks"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Potential short watch into Monday, high-priced and liquid"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "When a leveraged volatility product starts showing relative weakness vs the underlying index (building lower highs while index goes sideways), it signals premium is unwinding - add size aggressively",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Technical analysis works on volatility products even though they don't trade on supply and demand - use 60-minute ranges, moving averages, and relative strength/weakness",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Leveraged volatility products like TVIX are programmed to go toward zero - as soon as fear leaves, premium unwinds. They built premium over a month and it all unwinds",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Cover some overnight positions in after-hours to reduce gap risk even if it means missing more downside",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When trading halted stocks, you often have only seconds to get fills - having a starter position is critical",
+      "category": "entry",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "If a multi-day bear market rally is setting up, stocks bouncing 50-100-200% right into declining supply will create epic shorting opportunities",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On backside of parabolic moves, bad things happen - this is where the best short opportunities are",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Act decisively when you see conviction setups after waiting patiently",
+      "category": "psychology",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "parabolic_short",
+      "description": "Shorting TVIX when it decouples from SPY showing relative weakness - premium unwinding trade",
+      "entry_criteria": "TVIX building lower highs and taking out ranges to downside while SPY goes sideways or builds lower highs. Add on 5-minute and 60-minute range breaks to the downside",
+      "exit_criteria": "Cover into flushes, cover some overnight to manage gap risk, cover when relative weakness disappears",
+      "keywords": [
+        "relative weakness",
+        "decoupling",
+        "premium unwinding",
+        "TVIX",
+        "volatility",
+        "range break"
+      ]
+    },
+    {
+      "setup_type": "base_breakout",
+      "description": "Stocks holding above rising 200-day moving average during market crash showing extreme relative strength - future leaders",
+      "entry_criteria": "Stock holds above rising 200-day during broad market selloff, building higher lows",
+      "exit_criteria": "Hold for longer-term swing",
+      "keywords": [
+        "200-day",
+        "relative strength",
+        "leader",
+        "bottoming"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "parabolic_short",
+      "metric": "daily_move_percent",
+      "threshold": "30%",
+      "operator": "min",
+      "direction": "minimum",
+      "notes": "TVIX went down over 30% in an hour or two once premium unwinding began"
+    },
+    {
+      "setup_type": "other",
+      "metric": "daily_move_percent",
+      "threshold": "550%",
+      "operator": "min",
+      "direction": "minimum",
+      "notes": "BLPH up 550% on the day - extreme moves in halted stocks"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "TVIX",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Two million dollar days in one week shorting TVIX. Key insight was watching for relative weakness - for two weeks TVIX always showed relative strength to SPY, but when that changed and TVIX started building lower highs while SPY went sideways, that was the signal to add big size. The 60-minute range break was clearly visible. Covered some after-hours to avoid gap risk."
+    },
+    {
+      "ticker": "BLPH",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Lost 63K on a halted stock that was up 550% - extremely hard to trade stocks with constant halts. Got shaken out multiple times. Could only get 1/3 of desired position filled."
+    },
+    {
+      "ticker": "TLRY",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Bought at 3.32 when building higher lows with big volume coming in. Stock was down 90% - enormous opportunities exist during mass panic liquidation if you can preserve cash beforehand."
+    }
+  ],
+  "market_regime_notes": "COVID-19 crash with extreme bear market volatility. Two million dollar winning days and one million dollar losing day in same week. Markets down 32-33% from highs in one month. SPY bouncing off key trendline support. TVIX peaked at 1000 and started unwinding as fear left the market. Hundreds of trading halts daily. Many triple-leveraged ETFs being discontinued or reduced from 3x to 2x leverage. China internet stocks among the strongest groups.",
+  "key_quotes": [
+    "Bad things happen on backside. Bad bad things happen on backside. Unless you're short.",
+    "If you wait for it and act decisively when you see it, you will clearly see the 60-minute range break to the downside",
+    "Technical analysis works even if you trade something that's not working on supply and demand",
+    "This has been the greatest trading vehicle I've ever seen, it's not even close",
+    "Once we start getting a full day of buying on the SPY, this thing goes to the 300s",
+    "Enormous opportunities exist during panic mass liquidation if you can preserve cash before it happens"
+  ],
+  "video_date": "2020-03-20",
+  "video_title": "$1.3M gain on $TVIX",
+  "recap_num": 87
+}

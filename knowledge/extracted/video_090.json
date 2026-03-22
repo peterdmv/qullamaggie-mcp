@@ -1,0 +1,241 @@
+{
+  "video_id": 90,
+  "youtube_url": "https://www.youtube.com/watch?v=lPlvRt2p4Rk",
+  "topics": [
+    "bear_market_trading",
+    "short_selling",
+    "opening_range_lows",
+    "relative_weakness",
+    "position_management",
+    "60_minute_chart",
+    "no_conviction"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "SOXS",
+      "direction": "short",
+      "setup_type": "opening_range_breakdown",
+      "outcome": "still_holding",
+      "notes": "Shorted opening range lows as alternative to SPXL. Planning to hold short term 2-3 sessions."
+    },
+    {
+      "ticker": "TQQ",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Raised stop, longer term play willing to hold for months as long as not stopped out"
+    },
+    {
+      "ticker": "W",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "loss",
+      "notes": "Gapping down with market gap up. Wanted $72 gap down for re-entry. Too strong, kept showing relative strength. Got stopped out of starter. Totally ignoring it going forward."
+    },
+    {
+      "ticker": "TLRY",
+      "direction": "short",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Was long weeks ago for 200%+ gain, now great looking short with higher lows over 4 days. Got stopped out, didn't get momentum."
+    },
+    {
+      "ticker": "NVAX",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Had PR, raised stop. Working well."
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Got stopped out near lows of the day at $31. Last sales were pennies from the low. Annoying - intraday lows undercut by 7 cents to stop him out. Still bounced off rising 10-day."
+    },
+    {
+      "ticker": "TCEHY",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Sold because didn't like week close. Was down on the day."
+    },
+    {
+      "ticker": "SHAK",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Kept because it closed better than Tencent"
+    },
+    {
+      "ticker": "PEN",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Mean reverting big time"
+    },
+    {
+      "ticker": "CAKE",
+      "direction": "watching",
+      "setup_type": "bear_flag",
+      "outcome": "unknown",
+      "notes": "Bear flag watch - could go sub-$10 on next leg lower if breaks $16"
+    },
+    {
+      "ticker": "TOL",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Bought 20,000 shares on 60-minute range break to downside, also losing rising 10-day. Starter position, will add if takes out lows of day later."
+    },
+    {
+      "ticker": "LVGO",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "still_holding",
+      "notes": "Working so far, going higher. Not full sized."
+    },
+    {
+      "ticker": "JD",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Looks ok, will sell if closes below certain level"
+    },
+    {
+      "ticker": "APT",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Not holding its gap, sad"
+    },
+    {
+      "ticker": "MBRX",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Mentioned on watchlist"
+    },
+    {
+      "ticker": "ETH",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Right at 200-day, watching for bounce or break"
+    },
+    {
+      "ticker": "LIFT",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Watching for short, taking out opening range lows"
+    },
+    {
+      "ticker": "GSX",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Fading, missed the short entry"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "When you don't have conviction, keep size low and stops tight in this kind of environment",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "There is no point in shorting a stock showing relative strength - find weaker names instead",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "60-minute chart range break to the downside combined with losing the rising 10-day is a short entry signal",
+      "category": "entry",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "When everything is correlated with the market, it's more about getting the overall market direction right",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If a stock closes below a key level, sell even if not fully stopped out - manage risk proactively",
+      "category": "exit",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Don't chase anything on gap ups in bear market rallies - the entries were yesterday",
+      "category": "entry",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "opening_range_breakdown",
+      "description": "Short triple ETFs on opening range low break in bear market bounce environment",
+      "entry_criteria": "Market gapping up approaching resistance, short opening range lows on leveraged ETFs (SOXS, SPXL)",
+      "exit_criteria": "Stop at highs of day, hold 2-3 sessions",
+      "keywords": [
+        "opening_range_lows",
+        "triple_etf",
+        "bear_market",
+        "resistance"
+      ]
+    },
+    {
+      "setup_type": "other",
+      "description": "60-minute range break to downside combined with losing rising 10-day on daily",
+      "entry_criteria": "Stock has 60-minute range break to downside, also losing rising 10-day on daily chart",
+      "exit_criteria": "Hold overnight if closes weak, add on further breakdown",
+      "keywords": [
+        "60_minute",
+        "range_break",
+        "rising_10_day",
+        "downside"
+      ]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "W",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "No point in shorting a stock showing relative strength - find weaker names. W kept showing strength despite being massively extended."
+    },
+    {
+      "ticker": "TLRY",
+      "setup_type": "flag_pattern",
+      "direction": "short",
+      "outcome": "stopped_out",
+      "lesson": "Great looking short setup with higher lows but didn't get momentum. Even perfect setups fail."
+    },
+    {
+      "ticker": "TOL",
+      "setup_type": "other",
+      "direction": "short",
+      "outcome": "still_holding",
+      "lesson": "60-minute range break to downside combined with losing rising 10-day is a clean short entry"
+    },
+    {
+      "ticker": "MRNA",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Got undercut by 7 cents on intraday lows, triggering stop. Extremely tight stops in volatile markets can get you shaken out on normal noise."
+    }
+  ],
+  "market_regime_notes": "Market gapping up again but approaching serious resistance at declining 50-day. Everything trading together - very correlated with market direction. No conviction on either side. Bear market rally mode. Think pullback to declining 20-day coming in major indices. Both long and short simultaneously. Not the right time to chase anything. Very few individual stock opportunities because everything moves with the market.",
+  "key_quotes": [
+    "There's no point in shorting stocks showing relative strength - so many better names to short.",
+    "Everything is trading the same - the market goes up all these names go up. It's more about getting the overall market direction right now.",
+    "I just don't have any conviction right now on anything. Everything could go either way.",
+    "Gotta keep the size low and stops tight in this kind of environment.",
+    "Not really many individual trades right now - everything is trading with the markets."
+  ],
+  "video_date": "2020-04-08",
+  "video_title": "Where are we headed from here",
+  "recap_num": 97
+}

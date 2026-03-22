@@ -1,0 +1,153 @@
+{
+  "video_id": 376,
+  "video_date": "2020-06-22",
+  "video_title": "Opportunities of a lifetime",
+  "recap_num": 141,
+  "source": "fewmoredays.io",
+  "youtube_url": null,
+  "topics": ["parabolic_short", "bull_flag", "breakout", "relative_strength", "trailing_stops", "market_psychology", "intraday_setups", "volume_clues"],
+  "tickers_discussed": [
+    {
+      "ticker": "NVAX",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Straight up 6 days in a row, up almost 40% from entry. Entry was sub-49 when coming out of tight range. Also noted a reversal/shorting setup appeared intraday — described as perfect 5-star parabolic short setup."
+    },
+    {
+      "ticker": "NKLA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Originally watching for short if rejected at mid/low 64 area; couldn't get borrows; went long instead. One of the most perfect bull flags — extended stock building higher lows in tight range; added 10K shares on HOD. Could easily go down to $40."
+    },
+    {
+      "ticker": "ZM",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Super tight on 60-min; could squeeze to $300; $5 risk to maybe $50 upside; reminds of TSLA in Dec/Jan 2020 bouncing off 10-day repeatedly. Doubled up, bought another 3600 shares."
+    },
+    {
+      "ticker": "FSLY",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "6-bagger in 3 months, up 500%; sold like 2/3 already, every 5-7% sold a piece. Using 10/20-day trailing stop for the rest. Still a long way to the 10/20-day."
+    },
+    {
+      "ticker": "UONE",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "watching",
+      "notes": "Identified short setup with lower highs below vwap and range break to downside; didn't short because didn't want to hold over the weekend ($120K borrow cost); would have been a winning short"
+    },
+    {
+      "ticker": "NVTA",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "watching",
+      "notes": "Gapped on acquisition news; avg 2.5M share daily volume; first 5 minutes traded 1M shares (almost half daily avg vol in first 5 mins) — this is a volume clue that should not be ignored"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Always stalk momentum stocks; you can never lose sight of them — they can set up for both long and short entries at different points",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For a parabolic short: buy was down at sub-49 on NVAX when just coming out of tight range; do not pick tops on running stocks — wait for the tight range entry, not the extended move",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For an extended stock building higher lows in a tight range, this is a very good risk/reward setup — one of the most perfect bull flag patterns",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Cannot short without available borrow; inability to borrow changes the trade entirely — go long instead if setup is also bullish",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For a stock up 500%+ in 3 months, sell 2/3 of position by selling every 5-7%; use 10-day/20-day trailing stop for remaining position",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Factor in borrow costs when deciding whether to hold a short over the weekend; $120K borrow cost can change the risk/reward",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a stock trades half its daily average volume in the first 5 minutes, that is a major clue of institutional interest; do not ignore these volume signals",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The market is always right; throw your own thoughts aside and listen to price action — stocks sometimes go up on bad news and down on good news",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Buying something up 4-5 days in a row is not an edge; that is a short setup potentially",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Do not short without clear backside signals (stock below 10/20-day acting as resistance); picking tops does not work — need the 10/20-day to act as resistance first",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Getting complacent and losing hunger during a good trading stretch is a risk; periods of very good results can reduce focus",
+      "category": "psychology",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "bull_flag",
+      "description": "An extended stock building higher lows in a tight range after a big move. Stock is relentlessly strong, compressing into a tight range before the next breakout.",
+      "entry_criteria": "Buy when the stock takes out the high of the tight range (HOD breakout); add more on continuation",
+      "exit_criteria": "Sell into strength every 5-7%; trail with 10/20-day MA for remaining position",
+      "keywords": ["bull_flag", "tight_range", "higher_lows", "extended", "hod_breakout"]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "volume_first_5min_vs_avg",
+      "threshold": "50% of daily average volume",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "NVAX",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Entry was sub-49 when coming out of tight range; up 40% in 6 days. Key lesson: buy the tight range breakout, not the extended move."
+    },
+    {
+      "ticker": "UONE",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "watching",
+      "lesson": "Had perfect setup with lower highs below vwap and range break to downside; did not short because of $120K weekend borrow cost. Lesson: borrow costs must be factored into risk/reward."
+    }
+  ],
+  "market_regime_notes": "Extraordinary market conditions with once-in-a-lifetime opportunities. All airlines/cruiselines at 20-day MA — watching to see if they can hold and close green for potential long setups. Robinhood retail traders very active, creating opportunities for educated traders with process and risk management.",
+  "key_quotes": [
+    "You always have to stalk them [momo stocks].",
+    "One of the most perfect bullflags, look how relentless, if you have an extended stock, building hls, in a tight range, this is a very good r/r setup.",
+    "I'm trying to approach it the other way round, I'm always wrong and the market is always right, and the market knows better.",
+    "It's not easy but it's simple. You're never gonna make it in this business if you don't have an edge, and buying something up 4/5 days in a row, that's not an edge, that's a short setup potentially.",
+    "I'm always talking about tightness, the entry was down here, sub 49 (NVAX), last Monday, you gotta buy them when it's just coming out of these tight ranges.",
+    "All you have to do is throw your own thoughts aside, and listen, observe."
+  ]
+}

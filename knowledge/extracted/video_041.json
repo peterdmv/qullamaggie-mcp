@@ -1,0 +1,247 @@
+{
+  "video_id": 41,
+  "youtube_url": "https://www.youtube.com/watch?v=o3IoaGLCxz4&t=5s",
+  "topics": [
+    "RAD pullback long setup (CLVS analog)",
+    "scanning methodology - strongest stocks across timeframes",
+    "market resilience and second strongest market since 2011",
+    "SAVA short continuation",
+    "CEI breakout and quick momentum trade",
+    "too many positions (33) causing stress",
+    "fundamental data sources (Koyfin, Market Smith)",
+    "GBT episodic pivot example",
+    "ESPM breakout on news"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "RAD",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Comparing to CLVS analog - both beaten-down, 200%+ move, 50% pullback to rising 20-day MA. CLVS bounced 60% from there. Bought 30K shares at 12.70. Risking less than 20 cents for potential $2-4 move. Target 15-16."
+    },
+    {
+      "ticker": "SAVA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Covered down to quarter size. Up close to $250K on this thing in past 3 days. Building lower highs. Target low 6s (rising 10-day and 60-min rising MA)."
+    },
+    {
+      "ticker": "CEI",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Bought at 2.40-2.50 area, 15K shares. Beaten-down stock, move from lows, pulled back, higher lows, big flag on 60-min chart, then breakout. Went up 40% then almost 90% from entry after hours. Target high 5s."
+    },
+    {
+      "ticker": "GBT",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "still_holding",
+      "notes": "Revenue estimates: 2019 $600K, this year $50M, next year $270M. Amazing growth. Looks great technically. Good pivot - went up immediately, not sluggish. This is how strong stocks act."
+    },
+    {
+      "ticker": "ESPM",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "still_holding",
+      "notes": "Bought 35K shares on Walmart licensing news. Beaten-down stock with news. Could have big moves. Already above average volume."
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "still_holding",
+      "notes": "Already above average volume. Selling 10% at a time, very conservative. Still has 37K shares. Looks amazing on weekly and daily."
+    },
+    {
+      "ticker": "DT",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Only got 40% of position. Looks explosive. Recent IPO."
+    },
+    {
+      "ticker": "DSDM",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Bought more - now 14K shares. Maxed out margin in smallest account. Immediate follow-through from opening range highs pivot."
+    },
+    {
+      "ticker": "ICPT",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Got stopped out. Failed to make a move once it got into the gap. Broke uptrend of higher lows."
+    },
+    {
+      "ticker": "AMD",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Showing relative weakness to semi sector. If closes below rising 10-day, will sell. Extended."
+    },
+    {
+      "ticker": "LK",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Building higher lows on rising 20-day MA. Something to pay attention to."
+    },
+    {
+      "ticker": "TAL",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "One of biggest misses last earnings season. Starting to speed up. Coming out of flag. Looks amazing."
+    },
+    {
+      "ticker": "STRL",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Very close to stopping out. Want to get stopped out to reduce positions."
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Building higher lows on 60-min chart. Needs to take out 467.50 area for short. Would short for 50-point swing."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Scan for the strongest stocks across different timeframes: past month, 3 months, 6 months, 1 year, 1.5 years, and 2 years. Always scanning for momentum.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "A good pivot goes up immediately - it's not sluggish, not hanging around. Many times you don't even get filled at the price you want. If a stock is sluggish at entry, that's a warning.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Opening range can be anything - first 1-min candle, 3 min, 5 min, 10 min. Pick your own timeframe. Doesn't matter - if the stock is going to go up, it's going to go up.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Compare current setups to historical analogs. RAD pulling back 50% to rising 20-day is exactly what CLVS did before bouncing 60%. Use these patterns.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "In this market you can't have any opinions about anything. Just trade price action. Forget about politics. Only price action makes you money.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When you start speeding up - consolidations become shorter and price action speeds up - that could signal a blow-off top like January 2018",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If the rising 20-day moving average on SPY gets violated, sell down aggressively, lock in profits, close positions, raise stops. Protect profits at times like these.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If you have a small account, stay away from options. Trading is hard enough without the time decay aspect. Options are for large accounts that have been successful for many years.",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Use Koyfin (free site) for revenue estimates and earnings data. Security snapshot shows best estimates for next two years and revenue growth.",
+      "category": "screening",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "flag_pattern",
+      "description": "Beaten-down stock with a move from lows, pullback, building higher lows into a big flag on 60-min chart, then breakout with volume. Can go up 40-90% quickly.",
+      "entry_criteria": "Beaten-down stock, prior move from lows, 50% pullback with higher lows, flag on 60-min chart, breakout with volume.",
+      "exit_criteria": "Sell some into strength. Target based on prior resistance levels. Trail stops to breakeven after initial move.",
+      "keywords": [
+        "beaten-down",
+        "higher lows",
+        "60-min flag",
+        "volume breakout",
+        "quick momentum"
+      ]
+    },
+    {
+      "setup_type": "episodic_pivot",
+      "description": "Stock breaks out on good news (earnings estimates, contract news, Walmart licensing). Revenue growth estimates are key. A good pivot goes up immediately - not sluggish.",
+      "entry_criteria": "Meaningful news catalyst, strong revenue growth estimates, price goes up immediately on volume. Not sluggish.",
+      "exit_criteria": "Sell small portions into strength every 4-5%. Keep majority for bigger move.",
+      "keywords": [
+        "revenue growth",
+        "pivot",
+        "immediate move",
+        "not sluggish",
+        "news catalyst"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "other",
+      "metric": "daily_move_percent",
+      "threshold": "50",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "SAVA",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Close to $250K profit in 3 days. Covered to quarter size. Traded both long and short almost perfectly. Only regret is not having more size on the long. Best thing that could happen was getting stopped out of long so he could focus on the short."
+    },
+    {
+      "ticker": "CEI",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Beaten-down stock, big flag on 60-min, breakout. Bought 15K at 2.40-2.50. Went up 90% from entry in after-hours. These are the moves that happen in crazy bull markets."
+    },
+    {
+      "ticker": "GBT",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "A good pivot goes up immediately. Revenue growth from $600K to $50M to $270M estimated. This is how strong stocks act - not sluggish. When the pivot works right away, you know you have something."
+    },
+    {
+      "ticker": "RAD",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "Used CLVS as a historical analog. Both had 200%+ moves, 50% pullbacks to rising 20-day. CLVS bounced 60%. RAD could bounce 20-30%. Risk 20 cents to potentially make $3-4. Not expecting it to go above 20 though."
+    },
+    {
+      "ticker": "ICPT",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Failed to make a move once it got into its gap area. Broke uptrend of higher lows. When the price action breaks the pattern, get out. Don't wait."
+    }
+  ],
+  "market_regime_notes": "Second strongest market since starting to trade in 2011. Only late 2017/early 2018 was stronger. May be entering a speed-up phase like Jan 2018 where consolidations shorten and price action accelerates. SPY's rising 20-day is the key level - if violated, sell aggressively. Currently 140% long and only 15-20% short. Very one-sided. 33 positions - never had this many. Made about a million bucks in past month.",
+  "key_quotes": [
+    "In this market you can't have any opinions about anything. You just have to trade price action. Forget about politics. Only thing that makes you money is price action.",
+    "If we start violating this rising 20-day line on SPY, I'm gonna sell down aggressively. I'm gonna lock in profits, close a bunch of positions, raise my stops.",
+    "A good pivot goes up immediately. It's not sluggish, it's not hanging around. Many times you don't even get filled at the price you want. This is how strong stocks act.",
+    "Preparation meets opportunity. That's exactly what this is. I've been preparing with my setups for the past nine years.",
+    "If you have a small account you should stay away from options. Trading is hard as it is, you don't need the time decay. Options are for people who have large accounts that have been successful for many years."
+  ],
+  "video_date": "2020-01-07",
+  "video_title": "$SAVA what a beast long and a beast short",
+  "recap_num": 43
+}

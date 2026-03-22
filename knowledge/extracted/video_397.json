@@ -1,0 +1,159 @@
+{
+  "video_id": 397,
+  "video_date": "2021-09-17",
+  "video_title": "Buy my course for $9999.99",
+  "recap_num": 380,
+  "source": "fewmoredays.io",
+  "youtube_url": null,
+  "topics": [
+    "breakout_setups",
+    "fundamentals_vs_technicals",
+    "premarket_trading",
+    "market_breadth",
+    "small_cap_edge",
+    "setup_identification",
+    "psychology_of_trading"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "AMAT",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "watching",
+      "notes": "Finally broke out of a long range yesterday."
+    },
+    {
+      "ticker": "AMD",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "watching",
+      "notes": "Found support on the rising 50-day. Little bit of a range. Ideally it goes sideways a few more days with higher lows, tightens up."
+    },
+    {
+      "ticker": "MARA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "watching",
+      "notes": "Actually has momentum, actually in a flag. Has some kind of an edge here."
+    },
+    {
+      "ticker": "BNTX",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "Looked too random, wasn't tight. Though he notes it wasn't tight in a previous winning setup either (14/7/2021)."
+    },
+    {
+      "ticker": "APPS",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "watching",
+      "notes": "Yesterday was the breakout day, today is just continuation. Better setup was yesterday."
+    },
+    {
+      "ticker": "IWM",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "watching",
+      "notes": "If it breaks out could make a big move into year end. One hell of a flag, or a potential top - he doesn't need to know which one, just follow the price action."
+    },
+    {
+      "ticker": "SOXL",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Sold at the lows - called himself an idiot. Bought anticipating the move while still inside the range, didn't have a specific setup."
+    },
+    {
+      "ticker": "FLGT",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "Random stock going sideways for a long time. No momentum, no setup - would need an EP to get going."
+    },
+    {
+      "ticker": "DDD",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "Random stock going sideways for a long time. No momentum, no setup visible. These types need an EP to get going."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "To make tens or hundreds of millions you don't need fundamentals - if you can figure out where the money is flowing, that is sufficient",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Only buy things premarket that are EPs, and very rarely - premarket is for gamblers and people with tiny accounts; prefer ORHs for entry",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You don't need to know if a setup will resolve to the upside or downside - just follow the price action",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Do not anticipate a move while a stock is still inside the range - wait for the actual breakout to avoid getting sold at the lows",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Random stocks going sideways for a long time with no momentum do not look like any valid setup - they need an EP to get going",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If you are losing money it is because of you, not because of anyone else - if you get angry, get angry at yourself",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Everything available from trading educators is available for free - the core principles are buying breakouts, buying and shorting exhaustion, and buying breakaway gaps",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The best breakout entry is the day of the breakout, not the continuation day - buying continuation is a lower-quality entry",
+      "category": "entry",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [],
+  "quantitative_criteria": [
+    {
+      "setup_type": "general",
+      "metric": "compq_stocks_below_52wk_high",
+      "threshold": "35% of COMPQ stocks down 35% from 52-week highs while index looks fine",
+      "operator": "equals",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "general",
+      "metric": "spx_stocks_below_52wk_high",
+      "threshold": "40% of SPX stocks down 10%+ from 52-week highs while index looks fine",
+      "operator": "equals",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "SOXL",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Bought anticipating the move while still inside the range without a specific setup. Got sold at the lows. Do not anticipate - wait for the breakout trigger."
+    }
+  ],
+  "market_regime_notes": "Average COMPQ stock down 35% from 52-week highs while the index looks fine. 40% of SPX stocks down 10%+ from 52-week highs while the index looks fine. Indexes do not tell the whole story - breadth is actually very poor despite index strength. IWM if it breaks out could make a big year-end run.",
+  "key_quotes": [
+    "To make tens or even hundreds of millions you don't need any fundamentals - if you can figure out where the money is flowing you don't need to know fundamentals.",
+    "Only thing I buy premarket are EPs - premarket is for gamblers and people with tiny accounts, I prefer ORHs for entry.",
+    "I don't need to know which one it is - just follow the price action.",
+    "If you're losing money it's because of you not because of anyone else.",
+    "Everything is available for free - I'm just using principals that have been working for hundreds of years: I buy breakouts, I sometimes buy and short exhaustion, and I buy breakaway gaps.",
+    "The average stock in the COMPQ is down 35% from 52 week highs but the index itself looks like this - indexes don't tell you the whole story."
+  ]
+}

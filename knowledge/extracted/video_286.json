@@ -1,0 +1,332 @@
+{
+  "video_id": 286,
+  "youtube_url": "https://www.youtube.com/watch?v=iBex0umEpOc",
+  "topics": [
+    "RKT IPO base breakout",
+    "EP candidates review",
+    "meme stock continuation",
+    "market in limbo",
+    "30 position indicator",
+    "ARKK flash crash potential",
+    "oil and gas sector",
+    "market cycle recognition"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "RKT",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Long; IPO base; high short float (38%); not super liquid; half size; potential EP-like setup"
+    },
+    {
+      "ticker": "DRAFTKINGS",
+      "direction": "long",
+      "setup_type": "earnings_gap",
+      "outcome": "win",
+      "notes": "Working out nicely; earnings catalyst; not a huge gap but held and trending"
+    },
+    {
+      "ticker": "GME",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Late day fade yesterday; textbook; not looking actively"
+    },
+    {
+      "ticker": "MARA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Perfect rejection third day bounce at 10-day; textbook short setup; bounce to declining MA then short"
+    },
+    {
+      "ticker": "RIOT",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Down with MARA; all crypto shorts working"
+    },
+    {
+      "ticker": "TESLA",
+      "direction": "short",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Gapping up; some shorts gapping up (less profitable); core short from mid-800s still held"
+    },
+    {
+      "ticker": "AMC",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Late day fade was textbook setup; tight whole day then loses VWAP late day"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Still surfing 20-day; building higher lows; potential long setup if sets up"
+    },
+    {
+      "ticker": "SARK",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "EP candidate but negative EPS and revenue growth next two years; high short interest may be driver"
+    },
+    {
+      "ticker": "AIRBNB",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Showing relative strength; not sure of setup yet - needs more time"
+    },
+    {
+      "ticker": "BAIDU",
+      "direction": "short",
+      "setup_type": "breakdown",
+      "outcome": "unknown",
+      "notes": "Shorted; bear flag; lost 20-day; building lower highs; next stop 50-day"
+    },
+    {
+      "ticker": "SNAP",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Holding up well; champion stock; near 20-day"
+    },
+    {
+      "ticker": "PINTEREST",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Social media; holding up well"
+    },
+    {
+      "ticker": "NIO",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Potentially losing 100-day; watching for short"
+    },
+    {
+      "ticker": "ARKK",
+      "direction": "short",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Thinks could have flash crash; too many weak hands; 20-year-old analysts who've never seen down market"
+    },
+    {
+      "ticker": "UVXY",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Bought top at ~$10.70; stopped out in high $9s when it lost VWAP; low probability trade but big upside if markets waterfall; this was a yolo"
+    },
+    {
+      "ticker": "CCL",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Cruise line; broke out of channel; reopening play"
+    },
+    {
+      "ticker": "MRO",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Oil stock up 170%; oil sector doing well"
+    },
+    {
+      "ticker": "WLL",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Oil stock up 400%+; oil sector very hot"
+    },
+    {
+      "ticker": "P10",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Oil/gas; broke out last week; was a good setup"
+    },
+    {
+      "ticker": "ILAND",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Clean energy ETF; solar names finding support on rising 100-day"
+    },
+    {
+      "ticker": "TAN",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Solar ETF; building higher lows; too early to tell direction"
+    },
+    {
+      "ticker": "TDOC",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Pocket pivot; bought there; was biggest long winner; now building new base"
+    },
+    {
+      "ticker": "TWITTER",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Champion stock; tight range before breakout; surfing 200-day; great setup in hindsight"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "30 position indicator: every time Qullamaggie reaches 30 positions in portfolio after a multi-month bull run the market pulls back; now at 8 positions so no concern",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "AMC textbook fade: stock up 4 days in a row on big move, gets tight all day, then loses VWAP late day - that is a big edge pattern",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "MARA textbook short: second day bounce (of multi-day decline) reaches declining 10-day and gets rejected - that is the perfect short entry",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When all earnings cappers are fading on their first day gap, that is a sign the market is not ready to buy breakouts",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Easy money is followed by easy money making periods; be really careful after an extended easy period",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The best time to buy after a correction is when you get a proliferation of setups again - free money",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Key rule: do not lose money during the correction - that is the most important thing; rules protect capital during adverse conditions",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Three ways to adapt in hard markets: do fewer trades; decrease size; sell more aggressively on winners",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If no alerts trigger in first 30 minutes at market open it is a bad sign - proprietary community indicator",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "UVXY trade: 5% chance of working, 95% chance of losing money - only trade when odds are very favorable, not on speculation",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't buy breakouts in bad markets because you will take a lot of small losses that decimate your account - adapt to market conditions",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "AMC/GME short squeeze type: up 4 days in a row, tight consolidation, loses VWAP = short; OR up big and tight then breakout = long - same technical pattern",
+      "category": "entry",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "mean_reversion",
+      "description": "AMC-type late day fade: stock up 4 consecutive days, big momentum move. Gets tight the whole day (very little range). Then in afternoon loses VWAP and the tight range. This is a high edge short setup.",
+      "entry_criteria": "Stock loses VWAP after tight day following multi-day move up; range break to downside",
+      "exit_criteria": "Reclaims VWAP or day's range",
+      "keywords": [
+        "late day fade",
+        "VWAP loss",
+        "tight day",
+        "4 days up",
+        "range break downside"
+      ]
+    },
+    {
+      "setup_type": "parabolic_short",
+      "description": "Second day bounce short: after initial big drop, stock bounces 1-2 days back to declining 10-day or 20-day MA on 60-min. Gets rejected there. Short when it starts building lower highs and takes out the bounce range low.",
+      "entry_criteria": "Bounce to declining MA; rejection confirmed; taking out lows of bounce",
+      "exit_criteria": "Reclaims the declining MA",
+      "keywords": [
+        "bounce to declining MA",
+        "rejection",
+        "lower highs",
+        "second day bounce",
+        "60-minute"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "breakout",
+      "metric": "dollar_volume",
+      "threshold": "100M+",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "short",
+      "metric": "float",
+      "threshold": "38% short float for RKT as notable",
+      "operator": "range",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "MARA",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Perfect rejection at declining 10-day on second day bounce - textbook parabolic short. Learn this setup and you'll make a lot of money."
+    },
+    {
+      "ticker": "UVXY",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Yolo trade on fear spike potential; bought at top ~$10.70; stopped out in high $9s. Only ~5% probability of working. Don't trade low probability events."
+    },
+    {
+      "ticker": "AMC",
+      "setup_type": "other",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Stock up 4 days big, tight all day, loses VWAP late day = textbook fade setup. Big edge if you learn this pattern."
+    },
+    {
+      "ticker": "BAIDU",
+      "setup_type": "breakdown",
+      "direction": "short",
+      "outcome": "unknown",
+      "lesson": "Lost 20-day MA; building lower highs like a bear flag; shorted; next target 50-day. Opposite of bull flag on upside."
+    }
+  ],
+  "market_regime_notes": "Hard penny market (March 2021). Qullamaggie ~85% short, <15% long. Year up ~2000% in 14 months (from 2020 bull). This is now a 'hangover' from the best markets in 20 years. Many people who quit their jobs thinking they were good traders will find out they were just 'bull market geniuses'. The key is not giving back profits during this period.",
+  "key_quotes": [
+    "Easy money is followed by easy money losing periods - rinse and repeat; that's all you need to know about the markets",
+    "The 30 position indicator: every time I hit 30 positions after a multi-month bull run the market pulls back shortly thereafter",
+    "If no alerts trigger in the first 30 minutes that hasn't happened since 2019 or February/March last year - another bad sign",
+    "I've been trading for ~14 months and I'm up 2000% - it just feels like a video game, it's unreal",
+    "Key is to not lose your money during the correction - that's why rules are so important",
+    "AMC textbook late day fade: stock up 4 days in a row gets tight then loses VWAP late day - that's a big edge if you learn this"
+  ],
+  "video_date": "2021-02-26",
+  "video_title": "Market in limbo",
+  "recap_num": 295
+}

@@ -1,0 +1,80 @@
+{
+  "video_id": 395,
+  "video_date": "2021-09-14",
+  "video_title": "Spot on the 1 min chart where I bought and sold $BNKU lol",
+  "recap_num": 378,
+  "source": "fewmoredays.io",
+  "youtube_url": null,
+  "topics": [
+    "etf_trading",
+    "sector_rotation",
+    "market_regime_analysis",
+    "small_cap_vs_large_cap",
+    "high_adr_selection"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "IWM",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "watching",
+      "notes": "One of the most insane flags ever seen. Question is whether it resolves to the upside or downside. Holding its range very well, maybe small cap outperformance ahead."
+    },
+    {
+      "ticker": "SPY",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "Looks vulnerable. Has had incredible momentum for a long time - question is not if it can gain momentum but if it can lose the momentum. Still holding for now."
+    },
+    {
+      "ticker": "FAS",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Bought opening range highs. Financials were the only interesting sector."
+    },
+    {
+      "ticker": "BNKU",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Quick trade. Lost approximately 600k. Described with humor - asked viewers to spot on the 1-min chart where he bought and sold. Quick 600k in the trash can."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "When you find a good setup in a sector, trade the ETFs or stocks with the highest ADRs in that sector to maximize returns",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If you want explosive returns, you need to play explosive stocks",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Nothing interesting - stick to the best sector when the rest of the market is boring",
+      "category": "screening",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "BNKU",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Quick in-and-out trade that resulted in a 600k loss. Trading leveraged ETFs with momentum requires very precise entry and exit. Accept the loss and move on."
+    }
+  ],
+  "market_regime_notes": "SPY vulnerable but still holding momentum. IWM in one of the most insane flags ever seen - unclear if it resolves up or down. Financials were the only interesting sector. Nothing interesting other than financials.",
+  "key_quotes": [
+    "IWM is one of the most insane flags I've ever seen, question is will it resolve to the upside or downside.",
+    "If you find a good setup in a sector, you trade the ones with the highest ADRs, including ETFs.",
+    "If you want explosive returns, you need to play explosive stocks.",
+    "That was a quick 600k in the trash can."
+  ]
+}

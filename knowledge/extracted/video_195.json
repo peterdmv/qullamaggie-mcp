@@ -1,0 +1,326 @@
+{
+  "video_id": 195,
+  "youtube_url": "https://www.youtube.com/watch?v=1HWK6UOYvNM",
+  "topics": [
+    "position management",
+    "trimming into strength",
+    "trailing stops",
+    "market regime",
+    "sector analysis",
+    "swing trading vs day trading",
+    "60-minute charts",
+    "margin management",
+    "short selling",
+    "election uncertainty"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "DKNG",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Testing 20-day. If it closes below 20-day, will sell. Went up 60% from entry in ~3 weeks."
+    },
+    {
+      "ticker": "WR",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Shorted in pre-market starter size. Watching for entry spots. Got rejected at VWAP multiple times. Building higher lows on 60-min chart concerning."
+    },
+    {
+      "ticker": "SILO",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Sized down a little yesterday. Up 25% from add spot."
+    },
+    {
+      "ticker": "PTON",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Going straight to 150. Wants to speed up. Starting to get extended, watching for short."
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Setting up nicely. Getting really tight. If breaks out could make big move. Looks like better long."
+    },
+    {
+      "ticker": "FSLY",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Entry at 88.75 when broke out of base about 2.5 weeks ago. Up 35% from entry. Broke out when showing relative strength and building higher lows. Selling pieces into strength."
+    },
+    {
+      "ticker": "PLL",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Up more than 50%. Sold some to lock in profits. Trailing with 10 and 20-day MA."
+    },
+    {
+      "ticker": "BYND",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Straight up since bought."
+    },
+    {
+      "ticker": "NIO",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Straight up."
+    },
+    {
+      "ticker": "DDOG",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Straight up. Building another setup - getting very tight."
+    },
+    {
+      "ticker": "SNOW",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Bought on breakout day, market tanked to close, took 60k loss. Next day it broke out again."
+    },
+    {
+      "ticker": "CZAR",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Holding up. Interesting setups for later this week."
+    },
+    {
+      "ticker": "LI",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Building IPO base. Hot sector - EV maker, China."
+    },
+    {
+      "ticker": "LVNG",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Setting up for each day. Looks really good. Could go to 200."
+    },
+    {
+      "ticker": "BILL",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "New highs, taking out series highs in pre-market."
+    },
+    {
+      "ticker": "CVNA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Starting to set up. Big momentum stock. Flagging, building higher lows."
+    },
+    {
+      "ticker": "GRWG",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Going up. Tricky setup - not very tight before breakout."
+    },
+    {
+      "ticker": "XCRS",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Good looking setup. Beautiful. Very linear, surfing 20-day. A bit thin."
+    },
+    {
+      "ticker": "NVX",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Getting tight. Hot sector (vaccines)."
+    },
+    {
+      "ticker": "INO",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Looks good. Thinks next leg higher to 25."
+    },
+    {
+      "ticker": "WKHS",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Setting up. Has alert set. Maybe in a couple of days if holds and tightens."
+    },
+    {
+      "ticker": "JKS",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Very strong. Watching for potential short if it starts failing."
+    },
+    {
+      "ticker": "TCON",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Good setup. Absolutely."
+    },
+    {
+      "ticker": "INVX",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Hot sector, surfing 100-day. Getting tighter, building higher lows."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "When selling into strength: sell 3-5% of position at a time. High ADR stocks (like PLL at 18) sell every 10-15% move up. Low ADR stocks (like TWTR at 3.7) sell every 4-5% move up. Trail remaining with 10 and 20-day MA.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If a stock can't hold a key moving average (like the 20-day), you don't want to be in it. Get out.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Margin is something you have to deserve, not something you're entitled to. Don't use margin if your account hasn't been performing.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When you own an extended stock that looks like a short setup (50-100% above 10-day MA), sell it. Don't necessarily short it, but sell it.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Entries are the easy part. Selling is the hard part. That's why you need specific rules for selling.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Tune out all politicians, financial media, CNBC. Follow price action only. There's always a reason to sell - ignore it.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Nothing else is gonna make you rich other than momentum. Not news, not Trump, not China, not the Fed. Only momentum.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "95% of my career profits are from swing trading. Swing trading is much easier than day trading with much more potential. Day trading is constantly fighting.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "I follow Dan Shapiro's 60-minute chart approach. Only 7 candles per day - best intraday chart to use if you're going to look at one.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Interactive Brokers increases margin requirements into election. Be aware of broker margin changes during volatility events.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Position sizing is not fixed. Every position is individually calculated based on setup strength, conviction level, existing exposure.",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If you really feel underinvested, it wouldn't be crazy to buy on day two on a dip. But rarely done.",
+      "category": "entry",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "flag_pattern",
+      "description": "Tight consolidation after a big move. Stock builds higher lows and gets tighter as 20-day MA catches up. Breakout occurs when MA reaches the consolidation.",
+      "entry_criteria": "Buy when the range breaks. Opening range highs on breakout day.",
+      "exit_criteria": "Sell partial 3-5 days out. Trail rest with 10 or 20-day MA.",
+      "keywords": [
+        "tightening",
+        "higher lows",
+        "20-day catch up",
+        "flag"
+      ]
+    },
+    {
+      "setup_type": "parabolic_short",
+      "description": "Very extended stock showing relative weakness. Either has parabolic move or backside action. Look for VWAP failures, first red candles.",
+      "entry_criteria": "Opening range lows, or VWAP reclaim then fail (first red candle), or build of lower highs.",
+      "exit_criteria": "Cover at 10-day MA or if setup fails.",
+      "keywords": [
+        "extended",
+        "relative weakness",
+        "VWAP fail",
+        "parabolic",
+        "backside"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "general",
+      "metric": "adr_percent",
+      "threshold": "5",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "FSLY",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Entry at 88.75 when it broke out of base. Up 35% in 2.5 weeks. Showed relative strength before market looked good. Selling pieces into strength."
+    },
+    {
+      "ticker": "SNOW",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Bought on breakout day, market tanked into close, took 60k loss. Next day it broke out again. That's trading - not easy."
+    },
+    {
+      "ticker": "WR",
+      "setup_type": "other",
+      "direction": "short",
+      "outcome": "still_holding",
+      "notes": "Shorted starter in pre-market. Got rejected at VWAP multiple times. Building higher lows on 60-min which is concerning."
+    },
+    {
+      "ticker": "DKNG",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Held through election uncertainty. Went up 60% from entry in ~3 weeks. Sold half when took out lows. Trail rest with 20-day."
+    }
+  ],
+  "market_regime_notes": "Market gapping up again. Flagging above the 10, 20, and 50-day. Some concern about election uncertainty but emphasizes it's irrelevant noise. Not many great setups today but several potential ones forming for later in the week. Heavily long, sizing down positions by selling into strength and trimming extended names.",
+  "key_quotes": [
+    "Nothing else is gonna make you rich other than momentum. Not news, not Trump, not China, not the Fed. Momentum is gonna make you rich.",
+    "Entries are the easy part. Selling is the hard part. That's why you need rules for selling.",
+    "95% of my career profits are from swing trading. I'm not a fan of day trading. Swing trading is much easier with much more potential.",
+    "Tune out all of these politicians, financial media, CNBC. Just ignore all of them. Focus on your setups, risk management and setups.",
+    "Just because markets are open doesn't mean there's an opportunity to make money. You need to wait for your spots.",
+    "If you hold losers, you're gonna be a loser. You don't want to hold losers."
+  ],
+  "video_date": "2020-10-06",
+  "video_title": "Strength into the elections",
+  "recap_num": 205
+}

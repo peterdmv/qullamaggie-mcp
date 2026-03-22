@@ -1,0 +1,295 @@
+{
+  "video_id": 124,
+  "youtube_url": "https://www.youtube.com/watch?v=BaOesIGPVUo",
+  "topics": [
+    "most short setups ever seen simultaneously",
+    "sector rotation - cyclicals vs growth",
+    "airline and cruise line short setups",
+    "NKLA high tight flag breakout",
+    "beyond meat breakout trade",
+    "mental stops vs hard stops",
+    "when to hold through earnings",
+    "market history - never seen this many setups",
+    "sizing down when things go bad vs going big when things go good",
+    "trading journey - blowups and compounding"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "TSLA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Half size left, 1300 shares. Been a laggard, didn't add."
+    },
+    {
+      "ticker": "SHOP",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Showing relative weakness, fading"
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Thinking about adding below Friday's lows, still in range"
+    },
+    {
+      "ticker": "DKNG",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "If loses 10-day, next stop 34 bucks"
+    },
+    {
+      "ticker": "AAL",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "loss",
+      "notes": "Added pre-market, shorted 90k then 110k shares. Stopped out on some adds, overall taking losses."
+    },
+    {
+      "ticker": "UAL",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "loss",
+      "notes": "Added pre-market, covered half from weekend. Airlines too strong."
+    },
+    {
+      "ticker": "SAVE",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Building lower highs on 60-min chart, weakest of airlines"
+    },
+    {
+      "ticker": "BA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Shorted pre-market"
+    },
+    {
+      "ticker": "NKLA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Small position, beast from 24.10 entry, up 70%"
+    },
+    {
+      "ticker": "BYND",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Bought 11,300 shares at 140.60, up 100k already. 5-star setup, thinks it could go to high hundreds."
+    },
+    {
+      "ticker": "BILI",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "loss",
+      "notes": "Bought 20-30k shares, took $40k loss with 58 cent slippage from algo stop hunt"
+    },
+    {
+      "ticker": "CAR",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Shorted 40k shares at 34.88, needs to go down 28% to rising 10-day. First target 27."
+    },
+    {
+      "ticker": "CCL",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "loss",
+      "notes": "Shorted 50k shares, stopped out twice. Cruise lines too strong."
+    },
+    {
+      "ticker": "DDOG",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Bought 25k shares, high tight flag breakout, went straight up"
+    },
+    {
+      "ticker": "NCLH",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "150% since rebuy at 14.50. Double on it. Amazing trading stock."
+    },
+    {
+      "ticker": "DFS",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Friday position still held"
+    },
+    {
+      "ticker": "FMCI",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "First target 20 bucks, thinks BYND and FMCI fueling each other"
+    },
+    {
+      "ticker": "ACB",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Waking up, taking out highs. First target 17, second 19."
+    },
+    {
+      "ticker": "SC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Up 52%, still half size. Selling some to size down."
+    },
+    {
+      "ticker": "ENPH",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Got stopped out from day buy on opening range"
+    },
+    {
+      "ticker": "NWAX",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Covered for loss, not breaking down"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "When things are going bad, size down. When things are going good, that's when you go insane size.",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "I only hold through earnings when I have a big profit cushion.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "I use mental stops most of the time. Only put hard stops if price is close to entry or exit.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Stick to stocks that have range and volume. There's no money in random stocks without range or volume.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If I'm short, 90% of the time my stop is high of the day. If long, 90% low of the day.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For super fast small/micro-cap stocks, even the 10-day MA may be too slow for trailing.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Generally don't use the 5-day MA. Main trailing MAs are the 10 and 20 day.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Making money is easy but it's the frustration you get daily - this is the reason most people wouldn't make it in trading.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Instead of adding to winners like FSLY, buy fresh breakouts like BYND and DDOG from high tight flags.",
+      "category": "entry",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "I generally don't use leverage more than 150-200% overnight. Don't use the full 300-400% intraday leverage.",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Sector rotation: when one overextended group pulls back, another takes the lead. This keeps bull markets going.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "high_tight_flag",
+      "description": "Momentum stock has a big move, then goes sideways in a tight range. When it breaks out on volume, buy.",
+      "entry_criteria": "Range breakout with above-average volume, stock surfing 10 or 20 day MA",
+      "exit_criteria": "Close below the 20-day moving average or lows of breakout day",
+      "keywords": [
+        "high tight flag",
+        "sideways",
+        "10-day",
+        "20-day",
+        "volume",
+        "range break"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "position_sizing",
+      "metric": "dollar_volume",
+      "threshold": "150-200%",
+      "operator": "max",
+      "direction": "maximum"
+    },
+    {
+      "setup_type": "earnings_pivot",
+      "metric": "daily_move_percent",
+      "threshold": "10%",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "BYND",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "5-star setup. Bought 11,300 shares at 140.60. Already up $100k. Risking $4 to make $50+. High tight flag breakout."
+    },
+    {
+      "ticker": "NCLH",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Initially bought at 14.50 in high tight flag, complained it was too thin. Rebought at 24. Now at 60 - 300% from initial entry. Should have just held."
+    },
+    {
+      "ticker": "BILI",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Took $40k loss with 58 cent slippage. Algo stop hunted - stock created the candle. Hate when that happens."
+    },
+    {
+      "ticker": "BA",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "Shorted airlines/BA but they gapped down then rallied to stop out. Gap downs on extended stocks are frustrating - they can go either way."
+    }
+  ],
+  "market_regime_notes": "Never seen this many short setups in entire career. Also incredible long setups simultaneously. Best market ever traded - doubled account in past two months. Classic sector rotation: cyclicals (airlines, cruise lines, oil) bouncing hard while growth names pull back, then vice versa. Being heavily short cyclicals and long growth - perfect scenario if rotation continues. Thinks million dollar day coming soon.",
+  "key_quotes": [
+    "When things are going bad you should size down otherwise you're gonna blow up. And when things are going good, that's when you go insane size.",
+    "Making money is easy but it's the frustration you get daily. This is the reason most people wouldn't make it in trading.",
+    "I've never seen this many short setups in my life. It's truly astounding.",
+    "Stick to stocks that have range and volume. That's where the money is.",
+    "I started trading in 2011. Blew up four times the first two years. 2013 first winning year +352%, 2014 +646%, 2015 +107%, 2016 +217%, 2017 +414%, 2018 +89%, 2019 +52%. This year up 150%+ and not even halfway."
+  ],
+  "video_date": "2020-06-08",
+  "video_title": "Never in 9 years of trading have I seen this many good lond AND short setups at the same time",
+  "recap_num": 131
+}

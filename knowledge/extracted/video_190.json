@@ -1,0 +1,231 @@
+{
+  "video_id": 190,
+  "youtube_url": "https://www.youtube.com/watch?v=JxOTlvGUSF0",
+  "topics": [
+    "NIO home run trade",
+    "chart database building",
+    "dividend investing criticism",
+    "ADR minimum criteria",
+    "setup patterns repetition",
+    "position management fully invested"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "NIO",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Home run from yesterday, up 12-13% from entry, sold a small piece, was very close to passing on it"
+    },
+    {
+      "ticker": "VVPR",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Looks decent, relentlessly building higher lows, preferred more tight"
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Trump mentioned Moderna in debate, intriguing setup"
+    },
+    {
+      "ticker": "JD",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Looks good, passed on it"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Setting up on long side, ideally goes sideways one more day"
+    },
+    {
+      "ticker": "MDB",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Was shaken out unfortunately, straight up since"
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Could have a really good setup if goes sideways a couple more days"
+    },
+    {
+      "ticker": "KIRK",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Setting up nicely, just needs to break out"
+    },
+    {
+      "ticker": "W",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Setting up, getting tight, building higher lows, surfing 50-day"
+    },
+    {
+      "ticker": "BLDP",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Looks like crap on daily but big flag on weekly, hot sector"
+    },
+    {
+      "ticker": "VSTO",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Getting tighter, had a failed breakout that pulled back - failed breakouts can be valuable as resets"
+    },
+    {
+      "ticker": "BABA",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Looks strong but ADR 2.5 - not worth time for smaller accounts"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Did small position 1500 shares, feels like wants to go to 600 next week"
+    },
+    {
+      "ticker": "BYND",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "still_holding",
+      "notes": "Still holding, not sold a share yet"
+    },
+    {
+      "ticker": "DOKU",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Setting up nicely, looks great on weekly"
+    },
+    {
+      "ticker": "CRM",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Slow mover but setup looks good, similar to AMD and JD setups"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Everyone needs to go through all US stocks, go back as far as you can on monthly/quarterly charts, and look at every stock that went up 100-200% or 500-1000% - same patterns over and over again",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "It doesn't matter what Biden does, what the Chinese do, what the Fed does - focus on setups, nothing else matters",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "None of you should have stocks with ADR less than 5-6% in your scans",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Dividend stocks are stocks that used to be great and now they're not - dividend investing has underperformed the market for a long time",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Failed breakouts can be very valuable - stock tries to break out, fails, pulls back, keeps building higher lows, and now the setup is even better",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Size matters - larger accounts sometimes forced to trade slower stocks for liquidity",
+      "category": "position_sizing",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Breakouts mostly happen in first 30 minutes or an hour, but many good ones happen midday or late day too",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Set alerts on key levels - you don't need to sit in front of computer, just bring laptop and check when alerts trigger",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Look at the weekly chart when daily looks bad - some stocks have better patterns on weekly timeframe",
+      "category": "screening",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "breakout",
+      "description": "Universal breakout pattern seen in all winning stocks - momentum leader surfing moving averages with higher lows breaking out of tightness",
+      "entry_criteria": "Strong stock obeying 10, 20, or 50-day MA, in strong uptrend, breaking out of tightness/range",
+      "exit_criteria": "Sell third to half after 3-5 days, trail with 10-day MA, close below 10-day = sell all",
+      "keywords": [
+        "breakout",
+        "higher lows",
+        "tightness",
+        "moving average",
+        "range break"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "breakout",
+      "metric": "adr_percent",
+      "threshold": "5-6%",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "NIO",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Was very close to passing because up 3 days in a row - would have preferred more sideways days but relative strength was too strong. Up 12-13% from entry"
+    },
+    {
+      "ticker": "VSTO",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "Failed breakout reset into even better setup - failed breakouts can be very valuable"
+    },
+    {
+      "ticker": "BABA",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "ADR 2.5% - not worth trading for most with smaller accounts, too slow"
+    }
+  ],
+  "market_regime_notes": "Heavily invested, fully long, can't really buy more. Autopilot market - trimming and trailing. Leading stocks mostly green. NASDAQ holding above rising 50-day. Grinding higher but hard to tell if bullish or bearish. Hovering around key levels.",
+  "key_quotes": [
+    "You need to go through all the stocks in the US markets and go back as far as you can and look for setups. Every winning stock - same patterns over and over again. Nothing new under the sun",
+    "It doesn't matter what Joe Biden does, it doesn't matter what the Chinese do, it doesn't matter what the Fed does. All you need to do is focus on setups",
+    "None of you should have stocks with ADR less than 5 or 6 percent in your scans",
+    "Failed breakouts can be very valuable - it tried to break out, it failed, pulled back, kept building higher lows, and now the setup is even better",
+    "Dividend stocks are stocks that used to be great and now they're not"
+  ],
+  "video_date": "2020-09-29",
+  "video_title": "Major indinces getting rejected at supply levels…",
+  "recap_num": 200
+}

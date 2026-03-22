@@ -1,0 +1,248 @@
+{
+  "video_id": 42,
+  "youtube_url": "https://www.youtube.com/watch?v=1QtMVbPrKUw&t=5s",
+  "topics": [
+    "SAVA traded both long and short - six figure trades both ways",
+    "PLUG 150K shares position management",
+    "semi names showing strength (MU breakout after selling)",
+    "beaten-down stock portfolio management",
+    "market keeps grinding higher without pullback",
+    "FPSB short on meaningless biotech news",
+    "LLEX volume analysis",
+    "scanning methodology - strongest stocks across timeframes",
+    "opening range breakout definition flexibility",
+    "VWAP usage for shorts"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "SAVA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Shorted even more after stream. Built lower highs, stopped out first, then re-added on lower highs. Short 50K shares, faded 20% rest of day into after-hours. Still half size short (25K shares). Target low 7s then lower. Six-figure trade on short side also."
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "still_holding",
+      "notes": "150K shares, 3.32 avg. If takes out lows of the day, will sell half. Looks explosive."
+    },
+    {
+      "ticker": "AXSM",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Covered some yesterday. Still thinks a lot of downside from these levels."
+    },
+    {
+      "ticker": "BABA",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Hasn't even touched 20-day MA. Amazing stock. Straight up from breakout. Thinks it goes to 300 this year."
+    },
+    {
+      "ticker": "HDHD",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "No changes. Still holding."
+    },
+    {
+      "ticker": "AMD",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Still long in one account, tiny. Showing relative weakness to semi sector."
+    },
+    {
+      "ticker": "MU",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "New highs. Sold last week in 54s. Shouldn't have sold - consensus estimates not great but market taking semis higher regardless."
+    },
+    {
+      "ticker": "FPSB",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Couldn't bounce off rising 20-day. First target is 35 (offering price). News was proof of concept data - totally meaningless. Stock up 600%. Lot of downside."
+    },
+    {
+      "ticker": "MTMV",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Gapping down. May close all today."
+    },
+    {
+      "ticker": "DT",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Only got 40% fill yesterday. Looks explosive. Sold something to close - 7-8% move from entry."
+    },
+    {
+      "ticker": "INSG",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "5G pure play. Had 20K shares, sized down to 10K when volume died. Now finally had breakout - building higher lows, coiled on 60-min, breakout. Should have added."
+    },
+    {
+      "ticker": "LLEX",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Loop circuit breaker. Got stopped out with slippage. Thought it would have more follow-through considering insane volume. Toxic financing issues."
+    },
+    {
+      "ticker": "RAD",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Needs to hit rising 20-day (low 12s) before bouncing. Similar to CLVS. No volume."
+    },
+    {
+      "ticker": "STING",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Looks great on weekly. Coming out of range. Target $100. Been in for almost 2 months from 1.42."
+    },
+    {
+      "ticker": "FB",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "No changes."
+    },
+    {
+      "ticker": "TEA",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Got stopped out, bought back smaller position. Went up 65% in couple hours. Could go to dollar+. No resistance until low ones."
+    },
+    {
+      "ticker": "ORCC",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Trying to buy starter position. Coming out of bottom range. Multi-year breakout at declining 50-day. Only got 100 shares."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "When a stock fails to bounce off the rising 20-day moving average and breaks below, that's a sign of weakness. Target the next support level (e.g., offering price).",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Opening range can be anything - first 1 minute, 3 minutes, 5 minutes, 10 minutes. Pick your own timeframe. Doesn't really matter.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Uses VWAP mostly for shorts, not for longs. On SAVA short, watched VWAP reclaim attempts and failures as entry signals.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When you get stopped out and the stock reverses, buy it back even if smaller size. Getting stopped out doesn't mean the thesis is wrong - TEA stopped out then went up 65%.",
+      "category": "entry",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "For beaten-down stocks, use logarithmic charts to properly visualize percentage moves. A 40% move looks proportional on log chart.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If a stock is sluggish and you have 33 positions, sell it. No patience for sluggish stocks when so many things are going straight up.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Sometimes what you already own is the best performing stock. Don't always look for new ideas - MU kept going after he sold it.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When volume on a stock dies out, size down your position. When volume comes back with a breakout, that's when to add back.",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "flag_pattern",
+      "description": "Stock builds higher lows on 60-minute chart, coils tightly, then breaks out with volume. Volume dying out during consolidation is normal - volume surge on breakout is key.",
+      "entry_criteria": "Higher lows on 60-min chart, coiled/tight consolidation, breakout with volume surge. Volume during consolidation should be declining.",
+      "exit_criteria": "Trail stops. Target based on prior resistance areas.",
+      "keywords": [
+        "60-min higher lows",
+        "coiled",
+        "volume surge",
+        "breakout",
+        "consolidation"
+      ]
+    },
+    {
+      "setup_type": "parabolic_short",
+      "description": "Watch for lower highs after the first day move. Stock gets stopped out first, then builds lower highs - re-add on the lower high pattern. Use VWAP for entries.",
+      "entry_criteria": "Lower highs forming. Failed VWAP reclaim. Add on lower highs pattern. Can get stopped out and re-enter.",
+      "exit_criteria": "Cover in stages. Target rising moving averages on daily chart.",
+      "keywords": [
+        "lower highs",
+        "VWAP",
+        "re-entry",
+        "cover in stages"
+      ]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "SAVA",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Built lower highs pattern after first day. Got stopped out, then re-added when it put in another lower high. Eventually faded 20% rest of day. Patience with the pattern pays off even if you get stopped once."
+    },
+    {
+      "ticker": "INSG",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "Had 20K shares but sized down to 10K when volume died. Now had breakout and should have added back. When volume dies in consolidation, keep your core position but size down. When volume returns with breakout, add aggressively."
+    },
+    {
+      "ticker": "LLEX",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Despite insane volume, got stopped out with slippage. Toxic financing can undermine even the strongest volume patterns. Be aware of capital structure."
+    },
+    {
+      "ticker": "TEA",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Got stopped out then bought back smaller position 2 hours later. Went up 65% in couple hours. Getting stopped out doesn't invalidate the thesis - be willing to re-enter."
+    }
+  ],
+  "market_regime_notes": "Second strongest market since 2011. Comparing late 2016-2017 pattern of leg higher, sideways, leg higher, sideways - now may be entering speed-up phase like late 2017/early 2018 where consolidations shorten. SPY rising 20-day is the key. Spiders green, Nasdaq slightly down, Russell lagging - when Russell starts leading that's when speculation gets really crazy. 33 positions. Cannabis, Tesla, oil all moving.",
+  "key_quotes": [
+    "Sometimes what you already own is the best performing stock. I shouldn't have sold MU.",
+    "I got stopped out then a couple hours later I had to buy it back. Unfortunately a smaller position. Then it went up 65% in a couple of hours. Can't complain.",
+    "No patience with sluggish stocks right now since there are so many things going straight up.",
+    "You know in the best shorting opportunities you see these kinds of markets - stuff like KRTX and CLVS and RAD and SAVA. These stocks go up straight up and then go straight down.",
+    "Proof of concept data in biotech is totally meaningless. The stock is still up almost 600% in the past couple of months."
+  ],
+  "video_date": "2020-01-08",
+  "video_title": "What is the price action telling us despite recent news",
+  "recap_num": 44
+}

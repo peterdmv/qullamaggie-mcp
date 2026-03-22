@@ -1,0 +1,206 @@
+{
+  "video_id": 19,
+  "youtube_url": "https://www.youtube.com/watch?v=fhH3wxpQxxE",
+  "topics": [
+    "earnings review",
+    "position management",
+    "momentum trading frustration",
+    "gold and silver trading",
+    "portfolio stops management"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "BYND",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Beyond Meat has 250% sales growth but gapping down because expectations too high; trading at ~20x sales"
+    },
+    {
+      "ticker": "SHOP",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Great earnings numbers but needs the 200-day to catch up; needs couple more months before another leg higher"
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Long fuel cell stock, ultra small position ~2% of portfolio, looking for potential multi-bagger move"
+    },
+    {
+      "ticker": "XNET",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Down 21% on the day; totally messed up this trade. Major missed opportunity"
+    },
+    {
+      "ticker": "MOMO",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "stopped_out",
+      "notes": "Bought a position, building higher lows in tight pattern; got stopped out"
+    },
+    {
+      "ticker": "SWM",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Got stopped out"
+    },
+    {
+      "ticker": "SDC",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Got stopped out near the open, then bought back in"
+    },
+    {
+      "ticker": "TIFF",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Took a small profit after being up much more"
+    },
+    {
+      "ticker": "SLV",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Gold fell back into range; gapping below stop, sold out. Small position so not a big deal"
+    },
+    {
+      "ticker": "ROKU",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "stopped_out",
+      "notes": "Got shaken out on a small dip; stock up 37% from where he bought it. Huge missed opportunity"
+    },
+    {
+      "ticker": "JD",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "stopped_out",
+      "notes": "Gapped up looking good then slammed back down into range"
+    },
+    {
+      "ticker": "ENDP",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Still thinks it could have another leg higher to $6/200-day but getting rejected; stop at 4.02"
+    },
+    {
+      "ticker": "BRCU",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Holding the yellow line (support); raising stops with moving averages"
+    },
+    {
+      "ticker": "INSG",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "5G stock, new position; could be big benefactor of 5G technology"
+    },
+    {
+      "ticker": "RDEA",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Hitting scans again for potential re-short; grinding up with institutional buying pattern"
+    },
+    {
+      "ticker": "TTM",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Tata Motors gapping up big with follow-through from breakout; may set up in nice flag in weeks"
+    },
+    {
+      "ticker": "GRUB",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Example of what happens to growth stocks when growth stops; down 75% in a year from 150 to 36"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "High-growth stocks can sell off even on big growth numbers when expectations are too high - it's about expectations vs reality",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Can't blindly look at growth estimates - have to put things in perspective by comparing to historical earnings levels",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Ultra small positions (~2% of portfolio) are used for speculative plays where looking for doubles or triples - potential multi-bagger moves",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Trail stops using moving averages - as the 10-day and 20-day move higher, raise stops together with them",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a stock loses support and closes below key level, sell at least a third or half of position",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "A pullback to the 20-day moving average after a breakout is totally expected and healthy",
+      "category": "market_regime",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "ROKU",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Got shaken out on a small dip and missed 37% move; tightened stops too aggressively on momentum stocks"
+    },
+    {
+      "ticker": "XNET",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Missed $100K+ opportunity; part of pattern of messing up momentum stock trades"
+    },
+    {
+      "ticker": "GRUB",
+      "setup_type": "other",
+      "direction": "watching",
+      "outcome": "unknown",
+      "lesson": "When growth stocks lose earnings momentum (4 quarters negative growth), massive declines follow - 75% in a year"
+    },
+    {
+      "ticker": "BYND",
+      "setup_type": "other",
+      "direction": "watching",
+      "outcome": "unknown",
+      "lesson": "Even 250% revenue growth can lead to selloff when expectations are impossibly high; similar to TLRY pattern"
+    }
+  ],
+  "market_regime_notes": "Markets pulling back slightly to 20-day moving average on SPY - expected retest of breakout area. Semiconductors very strong. Frustrating period - missed several $100K+ opportunities in momentum stocks over past few weeks. Biotechs strong and going sideways for years, potentially setting up for move.",
+  "key_quotes": [
+    "I've been so shitty at trading these momentum stocks - these used to be my bread and butter and I can't trade them anymore",
+    "There's been at least several hundred thousand dollar opportunities the past few weeks and I messed them all up",
+    "Can't blindly look at growth estimates - have to put things in perspective",
+    "These fast-growing low float type deals - there's a couple per year. This year we had BYND, last year we had TLRY"
+  ],
+  "video_date": "2019-10-29",
+  "video_title": "$XNET $100K+ fuck-up",
+  "recap_num": 19
+}

@@ -1,0 +1,271 @@
+{
+  "video_id": 215,
+  "youtube_url": "https://www.youtube.com/watch?v=N9n9_WUB5V0&t=162s",
+  "topics": [
+    "vaccine news catalyst",
+    "sector rotation",
+    "large drawdown management",
+    "stop loss execution",
+    "position liquidation",
+    "recovery trades"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "QDEL",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "COVID test stock; gapped down 30%+ pre-market on Pfizer vaccine news; sold at 220-210 for $460k loss; one of top 5 biggest losses; too thin to exit cleanly"
+    },
+    {
+      "ticker": "SLV",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "stopped_out",
+      "notes": "Silver ETF; sold in 85s pre-market on vaccine news gap down; broke out even with tight stop"
+    },
+    {
+      "ticker": "NUGT",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "stopped_out",
+      "notes": "Gold miners; stopped out pre-market on vaccine selloff"
+    },
+    {
+      "ticker": "APVO",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "10-bagger in 5 sessions; 23k shares short; failed vwap; borrowed expensive at $60k/day; targeting 20-30"
+    },
+    {
+      "ticker": "SC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Tanked out of the gate then recovered completely; smart not to panic sell it; back to green"
+    },
+    {
+      "ticker": "JD",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "stopped_out",
+      "notes": "Sold near lows; should have held; recovered completely"
+    },
+    {
+      "ticker": "CHUME",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Stopped out"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "10k shares long; EV beneficiary; bought as some positions freed up"
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Gapping up on vaccine news but risky - if another company reports they'd gap down 30%; gamble"
+    },
+    {
+      "ticker": "BNTX",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "BioNTech; gapping up on Pfizer vaccine; risky gamble"
+    },
+    {
+      "ticker": "NVTA",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Looks good but needs to tighten up"
+    },
+    {
+      "ticker": "SAVE",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Only airline not fading - showing relative strength while others fade"
+    },
+    {
+      "ticker": "ZM",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Fading from open; pandemic stay-at-home name selling off on vaccine news"
+    },
+    {
+      "ticker": "PTON",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Fading hard from open on vaccine news"
+    },
+    {
+      "ticker": "CHWY",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Undercut 50-day; built higher low; reclaiming - constructive"
+    },
+    {
+      "ticker": "FVRR",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Gapped down; washed out; building higher low above 50-day - constructive"
+    },
+    {
+      "ticker": "XPEV",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Still building higher lows like NIO; showing strength even on this day"
+    },
+    {
+      "ticker": "EMPH",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "win",
+      "notes": "Solar still holding strong on vaccine day"
+    },
+    {
+      "ticker": "SPWR",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "win",
+      "notes": "Solar still strong"
+    },
+    {
+      "ticker": "CSIQ",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Solar flagging strong"
+    },
+    {
+      "ticker": "SOXL",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Semiconductors going higher; potential short later if continues straight up"
+    },
+    {
+      "ticker": "CCL",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Cruise line - not trading; bounced into declining 200-day; don't trust recovery stocks"
+    },
+    {
+      "ticker": "AAL",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Airline announced offering; not touching recovery stocks"
+    },
+    {
+      "ticker": "ROKU",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Bounced off rising 20-day; constructive; potential setup later this week"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "When your position gaps down below your stop in pre-market, get out immediately regardless of how far it has fallen",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When things gap down below stop in pre-market, you have to get out asap - same as fastly that went down another 30% after exit",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Never go all-in on a single stock; position sizing is critical because events like this happen a couple times per year",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't trust recovery stocks (cruise lines, airlines) rallying into declining 200-day; these companies may go bankrupt",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If portfolio correlation is high (all positions same direction/theme) and an unexpected event hits, losses can be catastrophic - diversify themes",
+      "category": "risk_management",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Pay attention to which stocks hold up on a massive selloff - those are the real leaders",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Vaccine/recovery stocks like cruise lines and airlines - only if they break out of long bases after consolidation, not chasing gap ups",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a growth stock undercuts the 50-day but builds a higher low and reclaims it, that is very constructive action (CHWY, FVRR examples)",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Stocks that hold above prior day lows during a massive sector rotation selloff are showing exceptional relative strength",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't hold stocks with high borrow costs overnight - APVO had $60k/day borrow; cover more frequently",
+      "category": "risk_management",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "QDEL",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "COVID test stock gapped down 30%+ on Pfizer vaccine news. Sold in 210-220s for $460k loss - top 5 biggest losses ever. Key lesson: when stock gaps below stop pre-market, get out immediately. The loss hurts but it was only 6k shares - position sizing saved from catastrophic loss."
+    },
+    {
+      "ticker": "SC",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Tanked out of the gate on vaccine news day, was down $100-150k, then completely recovered and went green. Didn't panic sell. Strong stocks that gap below support on macro events often recover quickly - the key is not panicking."
+    },
+    {
+      "ticker": "JD",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Sold near lows when it was tanking; it then recovered completely. Contrast with SC where held and it recovered. Should have held JD too. Mistake of panic selling."
+    }
+  ],
+  "market_regime_notes": "Major sector rotation on Pfizer vaccine news. COVID/stay-at-home stocks (ZM, PTON, QDEL, SLV, NUGT) tanking. Recovery stocks (airlines, cruises) gapping up but fading throughout day. Software/growth stocks mixed but many holding up relatively well. Solar stocks showing exceptional relative strength. Net 2-3 million dollar drawdown in a matter of hours from pre-market levels. Key: the vaccine news was a once-in-a-while event; can't predict these; must have stops and position sizing to survive them.",
+  "key_quotes": [
+    "When something gaps down below your stop in pre-market, you have to get out asap - same thing happened on fastly, it went down another 30% from where I sold",
+    "This is why position sizing is so important - this happens a couple of times per year, events like this",
+    "Never put more than 20-25% of your account in any single stock - this is the exact reason why",
+    "161 stocks in my EP scan - never seen anything like that before",
+    "Pay attention to the stocks that hold up - solar stocks showing exceptional relative strength even on this day",
+    "The recovery stocks I don't trust - they're rallying into declining 200-day MAs; a lot of them may go bankrupt"
+  ],
+  "video_date": "2020-11-09",
+  "video_title": "$3M swing pre market! Never lost this much money so fast",
+  "recap_num": 225
+}

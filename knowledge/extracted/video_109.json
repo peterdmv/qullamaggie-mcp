@@ -1,0 +1,328 @@
+{
+  "video_id": 109,
+  "youtube_url": "https://www.youtube.com/watch?v=VTqwr9d1g0Y",
+  "topics": [
+    "portfolio review",
+    "earnings reactions",
+    "scanning methodology",
+    "position management",
+    "trailing stops",
+    "market regime analysis",
+    "speculation vs fundamentals"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "GH",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Coming out of a long base, very thin name"
+    },
+    {
+      "ticker": "TTD",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Gapping down, Citron had negative call at 88"
+    },
+    {
+      "ticker": "MARK",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "350k shares, pump stock building higher lows intraday, added 50k at 1.11"
+    },
+    {
+      "ticker": "FSLY",
+      "direction": "long",
+      "setup_type": "earnings_gap",
+      "outcome": "win",
+      "notes": "Was up 40% on earnings"
+    },
+    {
+      "ticker": "PDD",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Bought on a dip, shaping up near new highs"
+    },
+    {
+      "ticker": "CODX",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Small position from yesterday, range break, avg 14.87, sold 40% too early"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Bought 1400 shares, risking $11, watching $800 area, setting up big"
+    },
+    {
+      "ticker": "GSX",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Not going down despite fraud allegations, warns about extra risk with heavy short interest"
+    },
+    {
+      "ticker": "DXCM",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Extended, looks like wants to pull back to rising 10-day"
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Came back after pullback"
+    },
+    {
+      "ticker": "W",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Breaking higher, amazing stock, hopes for 300"
+    },
+    {
+      "ticker": "VTIQ",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Bought because hot theme (Nikola/EV), technicals lined up"
+    },
+    {
+      "ticker": "AAL",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "One of the weaker airlines, bear flag short"
+    },
+    {
+      "ticker": "DFS",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "About to get stopped out on short"
+    },
+    {
+      "ticker": "BCRX",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Had 100k shares earlier, sold before May 6 event, passed on re-entry"
+    },
+    {
+      "ticker": "AMD",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Laggard compared to NVDA, setting up but not today"
+    },
+    {
+      "ticker": "ZM",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Extreme momentum stock, building 60-min range at 162, could go to 200"
+    },
+    {
+      "ticker": "ETHE",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Bought ethereum ETF on breakout"
+    },
+    {
+      "ticker": "NCLH",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Covered in low 12s, bear flag intact, cruise line short"
+    },
+    {
+      "ticker": "BA",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Got rejected at declining 20-day"
+    },
+    {
+      "ticker": "CVNA",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Up 50% in 5 sessions, potential short candidate for Monday"
+    },
+    {
+      "ticker": "ROKU",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Starting to shape up"
+    },
+    {
+      "ticker": "SHOP",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "About to go green after secondary, very smart capital raise of $1.5B"
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Breaking higher but not buying due to too much long exposure"
+    },
+    {
+      "ticker": "RIOT",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Crypto stocks from yesterday moving more"
+    },
+    {
+      "ticker": "TAL",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "China name having strong day"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "When you see every stock gapping up 20-30% on earnings, stick to discipline because once that ends it's back to normal where things also gap down",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When heavily invested, get rid of everything that's not acting perfectly - anything that closes weak gets trimmed",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Use the rising 10-day or rising 20-day as trailing stops",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "In an autopilot market, just ride and trim your winners",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Capital intensive businesses get worse returns than software/low-capital businesses",
+      "category": "screening",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Sometimes the best trade is not selling something you own",
+      "category": "psychology",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Don't fight the market - if losing companies are going up, that's how it is, your job is to make money",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For swing trading, use lows of the day as initial stop, then trail with rising moving averages",
+      "category": "exit",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "flag_pattern",
+      "description": "60-minute chart bull flag for swing entry",
+      "entry_criteria": "Stock goes sideways, builds higher lows on 60-min chart, then breaks range",
+      "exit_criteria": "Trail with rising 10 or 20 day moving average",
+      "keywords": [
+        "60 minute chart",
+        "higher lows",
+        "range break",
+        "sideways"
+      ]
+    },
+    {
+      "setup_type": "base_breakout",
+      "description": "Stock coming out of long base",
+      "entry_criteria": "Long consolidation period, then breakout with volume",
+      "exit_criteria": "Trail with moving averages",
+      "keywords": [
+        "long base",
+        "breakout",
+        "volume"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "screening",
+      "metric": "daily_move_percent",
+      "threshold": "30%",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "screening",
+      "metric": "dollar_volume",
+      "threshold": "45 million",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "screening",
+      "metric": "adr_percent",
+      "threshold": "2.2%",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "screening",
+      "metric": "other",
+      "threshold": "94 percentile price growth rank",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "CODX",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Sold 40% of position too early because it didn't break out well enough the prior day - too cautious on a working trade"
+    },
+    {
+      "ticker": "VTIQ",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Bought into hot theme (EV/Nikola) when technicals lined up, ignoring fundamentals in a speculation market"
+    },
+    {
+      "ticker": "TSLA",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "Risk $10-15 to potentially make $200-300 - asymmetric risk/reward setup near big round number"
+    }
+  ],
+  "market_regime_notes": "Bullish long-term but expecting short-term rest. Seeing some weakness in software names for first time. Bear flags in airlines/cruise lines starting to resolve. Value indices starting to break higher which is a sign of strength. Vaccine stocks strong. Market environment where losing companies go up - speculation driven. Heavy long exposure ($9.2M) with very little short exposure.",
+  "key_quotes": [
+    "The more money a company loses the more it's worth - that's just how it is now. It's not always gonna be that way but right now that's how it is and it's not my job to fight it. My job is to make money.",
+    "When you're heavily invested you just have to get rid of everything that's not acting perfectly.",
+    "My scans - pretty much scan for everything that is up. Five day gainers up at least 30 percent in past five days. Biggest gainers over 3 months, 6 months, 12 months, 18 months, 24 months.",
+    "I'm sticking to my discipline. It's so hard to stick to discipline when you see every single stock gapping up 20-30 on earnings no matter what.",
+    "I'd rather own real estate - something that protects you from inflation but also generates cash flows."
+  ],
+  "video_date": "2020-05-08",
+  "video_title": "Over $9 million in long exposure. Something has to go before the weekend…",
+  "recap_num": 116
+}

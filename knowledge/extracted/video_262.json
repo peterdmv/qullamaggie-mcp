@@ -1,0 +1,291 @@
+{
+  "video_id": 262,
+  "youtube_url": "https://www.youtube.com/watch?v=jCvLY7F8g80",
+  "topics": [
+    "live trading session",
+    "Netflix episodic pivot",
+    "FANG ETF",
+    "mega cap setups",
+    "parabolic short PLUG MRNA",
+    "bitcoin weakness",
+    "episodic pivot analysis",
+    "setup quality criteria",
+    "EXPA trade analysis"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "NFLX",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "Gapping up 14% above 6-month consolidation with good earnings and guidance; 7M volume vs 5M average daily — almost 50% above average volume on day one; EP situation but historically NFLX rarely has clean follow-through on EPs"
+    },
+    {
+      "ticker": "FNGU",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Rebought late day; because of Netflix; initially bought at breakout but sold in 270s thinking it was extended; it surfed 20-day building higher lows and bounced several times"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Breaking out of a little flag pre-market; could go to 1000+ this time"
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Pulling back; partial size; watching MRNA also for backside short"
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Below all moving averages; looks like breaking down on backside; did partial size"
+    },
+    {
+      "ticker": "RIOT",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Bitcoin weakening — MARA could pull back to 20-day or lower; entered around opening range lows"
+    },
+    {
+      "ticker": "MARA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Bitcoin weakening — breaking uptrend; could pull back to 20-day easily if bitcoin weakens"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Trying to bounce off 20-day; if closes below 20-day will sell"
+    },
+    {
+      "ticker": "BLINK",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Bounced off 20-day perfectly — using MAs like cheating"
+    },
+    {
+      "ticker": "LAC",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Halted pre-market for offering"
+    },
+    {
+      "ticker": "TAN",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Short for two weeks; maybe getting stopped out today"
+    },
+    {
+      "ticker": "EXPA",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Triple digit EPS and revenue growth — going straight up; this is why you track high-growth stocks with momentum on your watchlist"
+    },
+    {
+      "ticker": "AIRBNB",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Looks good; skills also breaking out of long long base on volume"
+    },
+    {
+      "ticker": "SKILLS",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Breaking out of a long long base on volume"
+    },
+    {
+      "ticker": "AMAZON",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Also trying to break out of a long range"
+    },
+    {
+      "ticker": "NVIDIA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Starting to wake up — mega caps awakening"
+    },
+    {
+      "ticker": "BB",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Up 80% in four days — potential short setup when it fails VWAP and takes out opening range lows; preferred at least one more day up"
+    },
+    {
+      "ticker": "FUBO",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Had it at 32, but it undercut 50-day a bit too much; now getting extended, could potentially be a short if it has another up day and then fails"
+    },
+    {
+      "ticker": "TRXC",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Failed at VWAP a couple of times then took out opening range lows; small size"
+    },
+    {
+      "ticker": "MMDF",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Very good setup just needs to break out"
+    },
+    {
+      "ticker": "FTCH",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Bounced off 50-day — significant — decent setup"
+    },
+    {
+      "ticker": "SQUARE",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Pretty decent — 50-day needs to catch up"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "For an EP setup: volume must be significantly above average daily volume — Netflix trading almost 50% above average daily volume on day one is meaningful.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Mega cap EPs rarely have clean follow-through — Netflix historically almost never had clean EP follow-through except 2005.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Perfect EP behavior: stock does not trade below VWAP on day one — it just goes and never really trades below VWAP.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For parabolic shorts on backside: stock below all moving averages is a key criteria — MRNA is below all MAs.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Use the 20-day MA as the stop for GBTC — if closes below 20-day, sell.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Moving averages work like trampolines — BLINK bouncing off 20-day perfectly, again and again.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You must keep track of high-growth stocks with momentum on your watchlist — EXPA triple digit EPS and revenue growth going straight up; you need to own these before they make the big moves.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For a parabolic short: prefer at least one more day up before shorting (BB up 80% in 4 days — want one more up day first).",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Be cautious on the long side when setups are scarce — not many good setups is a signal to reduce aggression.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "episodic_pivot",
+      "description": "Netflix EP analysis: gapping up 14% above 6-month consolidation, good earnings/guidance, 7M volume vs 5M average daily (50% above average). This is an EP situation. However, NFLX mega cap EPs rarely have clean follow-through. Last successful EP follow-through was 2005 (+65% in 4 months). Perfect EP should not trade below VWAP on day one.",
+      "entry_criteria": "Gap above multi-month base on massive volume (50%+ above average), catalyst from earnings",
+      "exit_criteria": "Close below VWAP on day one is a warning; close below 20-day after EP is the stop",
+      "keywords": [
+        "EP",
+        "earnings",
+        "gap",
+        "volume",
+        "VWAP",
+        "mega cap",
+        "consolidation"
+      ]
+    },
+    {
+      "setup_type": "parabolic_short",
+      "description": "BB up 80% in 4 days — short setup when it starts failing VWAP and takes out opening range lows. Prefer one more day up to make it more extended. TRXC failed at VWAP couple times then took out range — short.",
+      "entry_criteria": "Stock fails at VWAP multiple times, builds lower highs, takes out opening range lows",
+      "exit_criteria": "Stock reclaims VWAP convincingly",
+      "keywords": [
+        "VWAP fail",
+        "lower highs",
+        "opening range lows",
+        "parabolic",
+        "4+ days up"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "relative_volume",
+      "threshold": "1.5",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "NFLX",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "Gapping up 14% on earnings, 50% above average volume. EP situation but NFLX mega cap EPs rarely follow through. Last follow through was 2005 (+65% in 4 months). Perfect EP should not trade below VWAP on day one — this one hanging below VWAP is a warning sign."
+    },
+    {
+      "ticker": "EXPA",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Triple digit EPS and revenue growth going straight up. This is why you keep a watchlist of high-growth momentum stocks. You need to track them before they make the big moves."
+    },
+    {
+      "ticker": "BB",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "unknown",
+      "lesson": "Up 80% in 4 days — potential short setup when it fails VWAP, but preferred one more up day. TRXC was the actual short taken: failed VWAP a couple times then took out range. Patience for the right moment in parabolic shorts."
+    }
+  ],
+  "market_regime_notes": "Bitcoin weakening — MARA and RIOT breaking uptrends. Crypto shorts developing. Mega caps (NVDA, AMZN, TSLA) starting to wake up. Software ETF breaking out of range but not many great individual setups. Market cautious phase — not ultra aggressive on longs. Very few good setups overall. Netflix EP as potential catalyst for FANG stocks.",
+  "key_quotes": [
+    "Netflix actually really rarely has follow-through on its episodic pivots — last time was 2005 where it went up 65% in 4 months.",
+    "The perfect EP is something that just goes and never really trades below VWAP on day one.",
+    "Moving averages — it's almost like cheating, I feel bad sometimes they work so well.",
+    "EXPA triple digit EPS and revenue growth going straight up — this is why you should keep track of all these high-growing stocks with momentum.",
+    "I'm a bit cautious on the market — not that many setups and that's usually a signal to not go ultra ultra aggressive buying stuff."
+  ],
+  "video_date": "2021-01-20",
+  "video_title": "Extended stocks breaking down! $MARA $RIOT $BNGO",
+  "recap_num": 270
+}

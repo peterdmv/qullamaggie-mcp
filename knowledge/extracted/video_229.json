@@ -1,0 +1,209 @@
+{
+  "video_id": 229,
+  "youtube_url": "https://www.youtube.com/watch?v=4axzuTTk0xA",
+  "topics": [
+    "parabolic shorts",
+    "euphoria market conditions",
+    "sizing down",
+    "patience in weak setups",
+    "market regime recognition"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "MRNA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "short 80k shares around 170s, added on breakdown, covered aggressively; also managed on long side"
+    },
+    {
+      "ticker": "NIO",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "reverse parabolic, no support until 50-day; opened short overnight, covered some at opening range lows"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "added pre-market, high-tight flag on weekly"
+    },
+    {
+      "ticker": "SQ",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "sizing down, watching 10-day; if closes below 10-day will exit"
+    },
+    {
+      "ticker": "AMD",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "showing big relative strength, powerful weekly flag breakout"
+    },
+    {
+      "ticker": "XPEV",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "on backside, no need to find the top - add on breakdowns"
+    },
+    {
+      "ticker": "LI",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "overvalued China EV, breakdowns after parabolic"
+    },
+    {
+      "ticker": "KODK",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "extended stock, gap up with lower highs, textbook parabolic short"
+    },
+    {
+      "ticker": "SPDR",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "bouncing off 10-day, if tightens up will be a good high-tight flag"
+    },
+    {
+      "ticker": "MELI",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "sold, good decision during euphoria pullback"
+    },
+    {
+      "ticker": "COIN",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "sold, euphoria pulling back"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "watching closely"
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "tiny shares remaining 15k, watching closely"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "You don't have to find the top on parabolic shorts - add on breakdowns after the parabolic",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "After a really good month, take a step back and size down",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When euphoria runs happen even if market indices are not extended, size down on longs because a pullback is usually around the corner",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If a stock closes below the 10-day, exit the position",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When there are not many good setups, that is the time for patience - do not look for breakouts",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Follow the price action - good news or bad news doesn't matter, it's all priced in",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The best time to buy breakouts is when there are a lot of stocks setting up",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Play defense first - risk giving back profits on longs when market is in euphoria unwind",
+      "category": "risk_management",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "parabolic_short",
+      "description": "Short stocks after a parabolic run on the backside; don't need to find the exact top - add on each breakdown",
+      "entry_criteria": "Breakdown levels after parabolic, no need to find the top, add on each break lower",
+      "exit_criteria": "Cover into weakness, use tight stops on adds",
+      "keywords": [
+        "parabolic",
+        "backside",
+        "breakdown",
+        "euphoria",
+        "reverse parabolic"
+      ]
+    },
+    {
+      "setup_type": "flag_pattern",
+      "description": "Weekly flags going sideways for 3-5 months building higher lows - very powerful when they break out",
+      "entry_criteria": "Break of tight range on high volume after consolidation period",
+      "exit_criteria": "Close below 10-day moving average",
+      "keywords": [
+        "high-tight flag",
+        "weekly flag",
+        "higher lows",
+        "consolidation"
+      ]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "MRNA",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Short 80k shares near 170s, added on breakdown intraday - textbook parabolic short with gap up and lower highs forming range; don't have to find exact top, add on breaks"
+    },
+    {
+      "ticker": "KODK",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Extended stock with gap up and lower highs - textbook setup; was scary with 80k shares but followed through; very stressful but correct trade"
+    },
+    {
+      "ticker": "AMD",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Weekly flag that had been going sideways 3-5 months building higher lows - very powerful breakout; these are rare setups that come a couple times per year"
+    }
+  ],
+  "market_regime_notes": "Euphoria phase unwinding (EV stocks, vaccine names pulling back). Not a breakout-buying market. Speculation money leaving. Need a few weeks to stabilize. Only AMD remotely setting up on the long side. Focus on short opportunities and patience.",
+  "key_quotes": [
+    "You don't have to try to do the parabolic shorts - there's so much opportunity on the backside",
+    "When you get something like MRNA you don't need to look at anything else",
+    "Setups like these that are this liquid - they don't come around often, maybe a couple of times per year",
+    "I've learned that when you get these euphoria runs it's best to size down on longs because usually you have a pullback around the corner",
+    "Don't look for breakouts in this - this is not a market to look for breakouts",
+    "Follow the price action - that's all that matters, it's all priced in"
+  ],
+  "video_date": "2020-12-02",
+  "video_title": "Euphoria fading hard. Newbies getting schooled again",
+  "recap_num": 239
+}

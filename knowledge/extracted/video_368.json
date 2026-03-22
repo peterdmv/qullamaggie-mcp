@@ -1,0 +1,69 @@
+{
+  "video_id": 368,
+  "video_date": "2020-01-10",
+  "video_title": "Lets finish the week big",
+  "recap_num": 46,
+  "source": "fewmoredays.io",
+  "youtube_url": null,
+  "topics": ["short_selling", "momo_stocks", "market_regime", "patience", "swing_trading"],
+  "tickers_discussed": [
+    {
+      "ticker": "TRIL",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "watching",
+      "notes": "Located 100k shares; waiting for proper setup rather than being too early; had a crack and is resting on rising vwap; looking for it to bounce and fail that bounce; decided not to swing since it's near the weekend; would daytrade only"
+    },
+    {
+      "ticker": "LMT",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Broke out of its flag at 401; described as a really nice flag breakout"
+    },
+    {
+      "ticker": "CEI",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "watching",
+      "notes": "Watching whether it can hold its rising MAs (10-day on daily)"
+    },
+    {
+      "ticker": "MBOT",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "watching",
+      "notes": "Intriguing on 60-min; building HLs surfing the MA; kind of flagging"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Rule number 1 of shorting momo stocks: do not be too early; wait for the proper setup",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On a momo short candidate: if it is near the weekend (Friday), do not swing the short overnight; only daytrade it unless there is a really nice setup",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "In a trending/hot market: trail stops, have some patience, keep an eye on price action on leading stocks — that is it; no need to be creative",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When looking for a short entry on a momo stock that has cracked: wait for it to bounce, see if it can reclaim vwap; if the bounce fails that is the entry point",
+      "category": "entry",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [],
+  "quantitative_criteria": [],
+  "trade_examples": [],
+  "market_regime_notes": "Early January 2020; markets trending. In this type of market there is no need to be creative — just trail stops, be patient, and watch price action on leading stocks.",
+  "key_quotes": [
+    "That's rule number 1 of shorting momo stocks — do not be too early.",
+    "No need to be creative in this type of market — just trail stops, have some patience, keep an eye on price action on leading stocks, that's it."
+  ]
+}

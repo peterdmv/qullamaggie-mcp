@@ -1,0 +1,260 @@
+{
+  "video_id": 206,
+  "youtube_url": "https://www.youtube.com/watch?v=7e8nS2rItYo",
+  "topics": [
+    "market regime",
+    "short positions",
+    "episodic pivots",
+    "earnings season",
+    "patience in bad markets",
+    "solar stocks"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "SPWR",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Very close to a 5-star setup; needs a few more days to tighten"
+    },
+    {
+      "ticker": "CSIQ",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Gapping up; needs to tighten a couple more days"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "stopped_out",
+      "notes": "Covered near break-even; reclaimed 50-day; needed more time to set up"
+    },
+    {
+      "ticker": "PTON",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Losing 20-day; next stop 50-day 17% lower"
+    },
+    {
+      "ticker": "NIO",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "200k shares short; holding strong but watching for breakdown"
+    },
+    {
+      "ticker": "PENN",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "stopped_out",
+      "notes": "Stopped out yesterday before close when it took out high of day"
+    },
+    {
+      "ticker": "ALGN",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "Episodic pivot still moving; straight up since earnings"
+    },
+    {
+      "ticker": "SNAP",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "Missed the episodic pivot; passed on it; similar to Pinterest setup months prior"
+    },
+    {
+      "ticker": "TTD",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Holding up well and flagging; potential breakout later in week"
+    },
+    {
+      "ticker": "ROKU",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Holding up well and flagging; potential for breakout"
+    },
+    {
+      "ticker": "SHOP",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Reports in 2 days; big flag building for 4 months; could run to 1500 on earnings break"
+    },
+    {
+      "ticker": "JD",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Building higher lows; potential setup"
+    },
+    {
+      "ticker": "BILI",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "China stock holding up; looking good"
+    },
+    {
+      "ticker": "SALE",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Holding up well"
+    },
+    {
+      "ticker": "DKNG",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Historical example of breakdown trade when it broke 20-day at 38 area"
+    },
+    {
+      "ticker": "SQ",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Mentioned may set up if it builds higher lows"
+    },
+    {
+      "ticker": "LVGO",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Merged with TDOC; was a strong setup"
+    },
+    {
+      "ticker": "AMRN",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "win",
+      "notes": "Historical example - broke out late day on data; up 125% in 1.5 months after trading huge volume"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "In a bad market, shut off your trading platform and study past setups instead of forcing trades",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When only one or two good setups exist and most leaders have broken down, that is never a good sign",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Be patient - times like this are when successful traders are built by not blowing up",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't prematurely override your cell rules out of fear - wait for actual stop to hit",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Episodic pivot scan: up at least 7.5% on day, above yesterday's highs, dollar volume 35M+ (or 10M for smaller accounts)",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Best time to find episodic pivots is in pre-market and after-hours gaps, not intraday scans",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Use the 10-day MA as trailing stop for episodic pivots on fast stocks",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Multiple tests of a resistance area increase the probability of eventually breaking through; same principle for breakdowns",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Earnings season brings significant opportunity through episodic pivots - prepare watchlist of stocks reporting",
+      "category": "screening",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "episodic_pivot",
+      "description": "Stock with big earnings beat or news that gaps up significantly on very high volume; often starts a multi-month move",
+      "entry_criteria": "Opening range highs after at least 1 minute to see volume and direction; never buy right at the open",
+      "exit_criteria": "10-day MA as trailing stop for fast stocks; sell strength as stock becomes overextended",
+      "keywords": [
+        "earnings beat",
+        "gap up",
+        "opening range highs",
+        "high volume",
+        "guidance beat",
+        "surprise"
+      ]
+    },
+    {
+      "setup_type": "parabolic_short",
+      "description": "Highly extended momentum stock starting to lose key moving averages or break trends",
+      "entry_criteria": "Opening range lows or first red 5-minute candle; vwap fail; lower high pattern",
+      "exit_criteria": "Cover when stock reclaims opening range highs or breaks trend to upside",
+      "keywords": [
+        "extended",
+        "lower highs",
+        "vwap fail",
+        "opening range lows",
+        "breakdown",
+        "first red candle"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "daily_move_percent",
+      "threshold": "7.5%",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "dollar_volume",
+      "threshold": "35 million (10M for smaller accounts)",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "AMRN",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Broke out late day on data after trading 100M shares; up 125% in 6 weeks. Illustrates that big volume on data/earnings is the key signal - stocks that barely traded and then boom with huge volume are great episodic pivots"
+    },
+    {
+      "ticker": "SNAP",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "Passed on the episodic pivot despite seeing huge volume at open - a mistake; missed the continuation move"
+    }
+  ],
+  "market_regime_notes": "Bearish/consolidating environment. No breakouts in market despite indices looking decent. Leading stocks have broken down and not recovered. Earnings season beginning which will bring episodic pivot opportunities. Best approach is patience: wait for leaders to rebuild bases, study setups, then capitalize when market turns. Short positions in TSLA, PTON, NIO still active.",
+  "key_quotes": [
+    "This is the time to catch up on some really good trading books and study past setups - this is where you hone your skills",
+    "If you want good trading books, my favorites are in the about page",
+    "A good breakout environment is when a lot of stocks are breaking out - right now that's not the case",
+    "Episodic pivots have made me at least 5 million, high tide flags have made me at least 5 million, shorting parabolics have also made me at least 5 million",
+    "Big moves start from strength - big gap up, big volume, that's how big moves start"
+  ],
+  "video_date": "2020-10-23",
+  "video_title": "Indices looking good but where are the setups",
+  "recap_num": 216
+}

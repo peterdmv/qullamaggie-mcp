@@ -1,0 +1,293 @@
+{
+  "video_id": 163,
+  "youtube_url": "https://www.youtube.com/watch?v=ZdXxuBIFTZ0",
+  "topics": [
+    "tesla short position management",
+    "overstock short trade",
+    "nvax short trade",
+    "scanning criteria (ADR and dollar volume)",
+    "fundamentals as fuel for big movers",
+    "mean reversion longs",
+    "bear flags",
+    "large cap trading constraints",
+    "importance of studying setups"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "TSLA",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Short 3000 shares, covered 2000 on stock split news, still short 1000. Watching for rejection at declining 20 EMA."
+    },
+    {
+      "ticker": "FVRR",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Short half position, expecting pullback to mid-low 80s over next few weeks."
+    },
+    {
+      "ticker": "OSTK",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "500k+ unrealized profit, 700-800k total trade over 3 days. Shorted after stock went up 2500-3400% and got parabolic."
+    },
+    {
+      "ticker": "NVAX",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Shorted opening range lows, added at declining 10 EMA rejection. Short 11,800 shares. Nearly 700k trade."
+    },
+    {
+      "ticker": "W",
+      "direction": "long",
+      "setup_type": "high_tight_flag",
+      "outcome": "win",
+      "notes": "Bought on stream, went up 42% in 7-9 sessions. Strongest stock in market, hit all-time highs."
+    },
+    {
+      "ticker": "PINS",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Long 20-30k shares, looking to add. Building higher lows, 10 and 20 day catching up."
+    },
+    {
+      "ticker": "SRPT",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "3.5-4 star setup. Biotech, low ADR but liquid. Surfing below moving average but building higher lows."
+    },
+    {
+      "ticker": "TQQ",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Shorted 10,000 shares expecting deeper pullback. Took 45k loss when markets were strong."
+    },
+    {
+      "ticker": "MXIM",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Buyout candidate, ADR 2.1 - too low."
+    },
+    {
+      "ticker": "CRSP",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Setting up for next week."
+    },
+    {
+      "ticker": "INO",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Watching as potential mean reversion long."
+    },
+    {
+      "ticker": "FSLY",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Mentioned as example of big revenue growth driving stock up 300% from entry."
+    },
+    {
+      "ticker": "LVGO",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Mentioned as example of big winner with earnings/revenue growth fuel."
+    },
+    {
+      "ticker": "GSX",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Bouncing off 20 day. Has big earnings and revenue growth even though called fraud."
+    },
+    {
+      "ticker": "SQ",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Needs a few weeks to set up."
+    },
+    {
+      "ticker": "SPOT",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Bounced off 50 day, building higher lows."
+    },
+    {
+      "ticker": "AMD",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Undercut the 10 day, trying to build a base."
+    },
+    {
+      "ticker": "VIVA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Can't get below 20 day, keeps reclaiming."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "The longer time frame you have on your trades, the more you need to focus on fundamentals and not just momentum.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Big movers are fueled by big earnings and revenue growth, primarily revenue growth. They don't need to have earnings but if they do that's a bonus.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Once parabolic stocks lose momentum and start getting really extended, look for weakness like lower highs and range breaks to the downside.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Shorting is much much harder than going long. You'll have much less success in shorting.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If you really put in the work and understand the nuances of the breakout setup, you're guaranteed to make millions. It takes years to get really good at it.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Most people won't make it because they won't put in the work, will give up when markets get tough, and won't be able to sit and do nothing for weeks/months.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Blowing up means losing most or all your money - doesn't matter if it happens in one trade or a hundred trades, in an hour or a couple of months.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Scalping is the lowest point of trading. You can make money but it's the hard way. You'll be brain dead after 3-5 years.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If you trade stocks with news or earnings, focus on the open - that's when they trigger. Good ones can be up 10-20-30% from opening range highs by end of day.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Stock splits don't fundamentally matter for mega-cap stocks. Even a million retail buyers won't move a $263B company more than a couple percent.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Your opinion doesn't matter. Trade setups, not opinions. The less money in your account, the more worthless your opinion is.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Put the stop on the current day's lows - the day you buy it, that's the loss you should use.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "I trade mostly large cap names nowadays - 10 billion market cap or higher due to account size constraints.",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "parabolic_short",
+      "description": "Short stocks that have gone up thousands of percent and become parabolic, once they show signs of weakness.",
+      "entry_criteria": "Stock has made extreme move (2000%+), starts showing lower highs, range breaks to downside",
+      "exit_criteria": "Cover into weakness, trail stops",
+      "keywords": [
+        "parabolic",
+        "lower highs",
+        "range break",
+        "extended"
+      ]
+    },
+    {
+      "setup_type": "breakout",
+      "description": "The simple breakout method - buy when stocks break out of tight consolidations near key moving averages.",
+      "entry_criteria": "Stock surfing 10/20/50 day MA, building higher lows, tight consolidation, then range breakout",
+      "exit_criteria": "Stop at low of breakout day, trail with 10 day MA",
+      "keywords": [
+        "higher lows",
+        "tightness",
+        "range breakout",
+        "surfing moving averages"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "breakout",
+      "metric": "adr_percent",
+      "threshold": "5",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "breakout",
+      "metric": "dollar_volume",
+      "threshold": "5000000",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "breakout",
+      "metric": "market_cap",
+      "threshold": "10000000000",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "OSTK",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Track big momentum movers. Once they lose momentum after going up 2500-3400%, look for weakness. $700-800k trade over 3 days."
+    },
+    {
+      "ticker": "NVAX",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Short opening range lows, add on declining 10 EMA rejection. One big home run trade pays for many small losses."
+    },
+    {
+      "ticker": "W",
+      "setup_type": "high_tight_flag",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "If there's a five-star setup on a stock, you have to buy it regardless of your opinion on the company. Went up 42% in 7-9 sessions."
+    }
+  ],
+  "market_regime_notes": "Choppy market with breakouts not having much follow-through for past 2 weeks. Near market highs. Lots of setups forming but need patience. Some shorts working very well (NVAX, OSTK) while long breakouts struggling. Tesla is a key indicator stock.",
+  "key_quotes": [
+    "It doesn't matter what your opinion is. Your opinion is shit. The less money you've made in the markets, the more shit your opinion is.",
+    "The simple breakout method - every single one of you in chat right now if you really put in the work, you're guaranteed to make millions, tens of millions.",
+    "Most of you won't because most of you won't put in the work and many of you will give up when the market gets tough.",
+    "Sitting there and doing very little or nothing for weeks and months on end is the hardest thing to do.",
+    "I blew up like three or four times in my first couple of years. It's not a great feeling."
+  ],
+  "video_date": "2020-08-12",
+  "video_title": "Time for patience! -Swing Trading School first hour or so",
+  "recap_num": 173
+}

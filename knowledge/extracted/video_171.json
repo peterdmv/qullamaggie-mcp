@@ -1,0 +1,318 @@
+{
+  "video_id": 171,
+  "youtube_url": "https://www.youtube.com/watch?v=gIJPs1a4cC8",
+  "topics": [
+    "adr_analysis",
+    "parabolic_short_opportunities",
+    "ipo_base",
+    "position_management",
+    "short_selling_criteria",
+    "market_strength"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "AAPL",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "ADR 4.8 which is insane for a $2T company. Usually trades around 2-2.5 ADR. More than doubled since March lows."
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Sold all adds on Friday. Still long core from low 1500s. Exciting short opportunity when it starts going lower - needs true parabolic or backside."
+    },
+    {
+      "ticker": "OSTK",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Another potential short that could fade 50% but needs true parabolic or backside first."
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Watching for good setup"
+    },
+    {
+      "ticker": "ISRG",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Insane looking, very clean flag but very low ADR"
+    },
+    {
+      "ticker": "STMP",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Looks great, 4.5-5 star setup but too thin - only trades couple hundred thousand shares average"
+    },
+    {
+      "ticker": "TW",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Tupperware - setting up, 20 day caught up, tight day on Friday. Really good setup but very thin."
+    },
+    {
+      "ticker": "FSLY",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Gapping up after Friday move. Went up after breakout."
+    },
+    {
+      "ticker": "RKT",
+      "direction": "long",
+      "setup_type": "ipo_breakout",
+      "outcome": "win",
+      "notes": "Up 50% in 4 sessions from high 19s entry. Traded on 60-min chart, IPO bases usually shorter."
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Selling tiny pieces into strength in case it goes to 3000"
+    },
+    {
+      "ticker": "RIOT",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Setting up, will double position if breaks out of flag"
+    },
+    {
+      "ticker": "FNGU",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Triple FANG ETF, stalking for potential short if goes to mid-high 200s"
+    },
+    {
+      "ticker": "NCLH",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Cruise line setting up, bought 100k shares 16.29"
+    },
+    {
+      "ticker": "CCL",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Another cruise line being stalked"
+    },
+    {
+      "ticker": "TQQ",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Shorted 26k shares for potential tech pullback but got stopped out. Lost 18k."
+    },
+    {
+      "ticker": "NIU",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "China smart scooter company, interesting but probably too illiquid"
+    },
+    {
+      "ticker": "HUYA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "China streaming name setting up"
+    },
+    {
+      "ticker": "NVX",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Short since Friday, covered some. Pretty big trade."
+    },
+    {
+      "ticker": "BILI",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Big move on breakout day. Bought 42.87."
+    },
+    {
+      "ticker": "LIE",
+      "direction": "watching",
+      "setup_type": "ipo_breakout",
+      "outcome": "unknown",
+      "notes": "Recent IPO with nice little IPO breakout setup, could go like RKT"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Building nice flag, surfing 10/20 day. 60k shares from 11s/12s. Could double/triple."
+    },
+    {
+      "ticker": "JD",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Straight up, fading a bit but still above Friday close"
+    },
+    {
+      "ticker": "VIR",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Kind of weak, tiny position over 1% of equity. Tired of it not moving."
+    },
+    {
+      "ticker": "AYX",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Starting to break a bear flag - exact opposite of bull flag setup"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "For parabolic shorts, need either a true parabolic move or stock showing backside where 10 and 20 EMA start acting as resistance instead of support",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "IPO bases are usually shorter than regular bases - trade them on 60-minute chart",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "After a stock triples in 2-3 weeks, the 10-day moving average may be too slow as a stop - need to move stop faster",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a stock is 25% above its 10-day, it gets scary when extended - but most extended stocks sometimes make the biggest moves",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Bear flag is exact opposite of bull flag - big move down, goes sideways, builds lower highs/higher lows, gets tighter, breaks below",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For swing trading aim at least 1:10 risk reward. 1:1, 1:3, 1:5 like day traders is not going to cut it",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You should sell a third to half of position on day 3-5 and trail the rest with 10-day moving average",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "AstraZeneca surfing the 50 is not a good setup because it lost all momentum - 10 going sideways, 20 going sideways, 50 going sideways. You want stocks with momentum.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "NIU flagging - it needs to get tighter. Want to see range break preferably with tightness. No tightness and no range break means no setup.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When you have a short entry, the 10 and 20 EMA shift from support to resistance on the 60-minute chart - combined with lower highs that signals a momentum shift",
+      "category": "entry",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "parabolic_short",
+      "description": "Stocks up thousands of percent showing signs of topping - either true parabolic or beginning of backside",
+      "entry_criteria": "Either true parabolic move OR 10/20 EMA on 60-min starting to act as resistance instead of support, combined with lower highs",
+      "exit_criteria": "Cover in tranches as stock declines",
+      "keywords": [
+        "parabolic",
+        "backside",
+        "resistance",
+        "lower_highs",
+        "momentum_shift"
+      ]
+    },
+    {
+      "setup_type": "ipo_breakout",
+      "description": "Recent IPO that builds a shorter base than normal and breaks out",
+      "entry_criteria": "IPO has initial move, pulls back, builds base (shorter than regular bases), breaks out of range",
+      "exit_criteria": "Trail with 10-day MA or faster if very extended",
+      "keywords": [
+        "ipo",
+        "shorter_base",
+        "60_minute_chart"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "breakout",
+      "metric": "adr_percent",
+      "threshold": "1.7",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "breakout",
+      "metric": "adr_percent",
+      "threshold": "4.8",
+      "operator": "max",
+      "direction": "maximum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "RKT",
+      "setup_type": "ipo_breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "IPO bases are shorter. Traded on 60-min chart. Up 50% in 4 sessions. Extended but most extended stocks sometimes make biggest moves."
+    },
+    {
+      "ticker": "TQQ",
+      "setup_type": "other",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "Quick 18k loss on opening range lows short. Market kept going higher."
+    },
+    {
+      "ticker": "OSTK",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "unknown",
+      "lesson": "Need true parabolic or backside before shorting. Could fade 50% but timing is everything."
+    },
+    {
+      "ticker": "NVX",
+      "setup_type": "other",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Shorted from Friday, pretty big trade. Vaccine names fading."
+    }
+  ],
+  "market_regime_notes": "Earnings season over, back to slower period. Post-earnings but market very strong. Multiple names gapping up, portfolio heavily long. Sector rotation attempts into cruise lines and airlines. China streaming names setting up. Market feels like everything gapping up.",
+  "key_quotes": [
+    "For parabolic shorts you need either a true parabolic move or backside - before those two scenarios there's no reason to short.",
+    "For swing trading you need small losers and big winners. Aim at least 1:10 risk reward.",
+    "What I helped what I learned from StockBee - focus on the top momentum stocks. That's the biggest takeaway.",
+    "You want stocks that have momentum. This thing has no momentum - 10 going sideways, 20 going sideways, 50 going sideways. Not a good setup.",
+    "Before a breakout we want to see a range break preferably with tightness. If there's no tightness before the range break we want a really good range break.",
+    "The higher these things go the better."
+  ],
+  "video_date": "2020-08-24",
+  "video_title": "Apple and Tesla starting to go parabolic",
+  "recap_num": 181
+}

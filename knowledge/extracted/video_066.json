@@ -1,0 +1,307 @@
+{
+  "video_id": 66,
+  "youtube_url": "https://www.youtube.com/watch?v=iuzNFGgMu_0",
+  "topics": [
+    "MNK settlement breakout",
+    "ANDP earnings play",
+    "NIO massive volume breakout",
+    "Tesla 65-period EMA breakdown",
+    "CODX coronavirus play management",
+    "market correction 200-day target",
+    "TVIX adding into selloff",
+    "ethereum selling into strength",
+    "opening range breakout entry for MNK",
+    "COCP high volume corona play",
+    "selling weaker positions during correction",
+    "choppy market regime entering"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "MNK",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Up 195% from yesterday's lows. Settlement news + earnings. Above declining 200-day, above 560 flag breakout area. Bought 55K shares on opening range highs. Down 85% over past 1.5 years before this bounce. Moving averages starting to turn up. Subsidiary went chapter 11 but settlement positive."
+    },
+    {
+      "ticker": "ANDP",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Gapping up with MNK. Above flag but has earnings tomorrow - won't buy into earnings."
+    },
+    {
+      "ticker": "NIO",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "52 million shares traded in first 4 minutes. Could be biggest volume day ever. Not chasing the gap up. Rocketship."
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Resting on rising 65-period EMA on 60-min chart. First time since early December - stock up 150% since last time below this line. If breaks and holds below, potential pullback to rising 50-day (high 700s). Added more shares short. Covered some into flush. Nice trade."
+    },
+    {
+      "ticker": "CODX",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Showing some weakness. Rejected off VWAP. Still thinks could double if breaks 350. 60K shares long from 335."
+    },
+    {
+      "ticker": "TVIX",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Sold some at opening, added more. Now 9000 shares. Selling in 100-share lots into strength. If goes to 80, that's another 50%. Made comparison to past corrections - 30-200%+ moves common."
+    },
+    {
+      "ticker": "APT",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "stopped_out",
+      "notes": "Stopped out of half on pre-market. Can't get traction, no follow-through. Still watching."
+    },
+    {
+      "ticker": "VXRT",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Got stopped out of most shares. No follow-through on breakout."
+    },
+    {
+      "ticker": "NMAX",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "loss",
+      "notes": "Took loss on it yesterday. Shook him out on close candle."
+    },
+    {
+      "ticker": "ETHE",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Up 60% in few sessions. $10 spread. Need to sell some. Ethereum resting on rising 20-day."
+    },
+    {
+      "ticker": "ZM",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "About to hit all-time highs. Incredible. On its own planet. Too bad sold bunch on Friday."
+    },
+    {
+      "ticker": "SC",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Sizing down heavily. Only third left. Not time to be aggressive."
+    },
+    {
+      "ticker": "AVLR",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Sizing down. Selling half of remaining."
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Setting stop at yesterday's lows. If triggered, selling all."
+    },
+    {
+      "ticker": "FCEL",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Setting stop at yesterday's lows. If triggered, selling all."
+    },
+    {
+      "ticker": "COCP",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Building higher lows intraday. Above VWAP. 78M shares yesterday, could trade 100M+ today. Incredibly liquid. If starts breaking above 239 later could be interesting. Below VWAP starting to look vulnerable. Low price ($2 range) not ideal."
+    },
+    {
+      "ticker": "SEDG",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Solar stock incredibly strong during selloff."
+    },
+    {
+      "ticker": "ENPH",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Solar stock incredibly strong during selloff."
+    },
+    {
+      "ticker": "SPCE",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Earnings after close. Not trading it. Wants it at 50-60."
+    },
+    {
+      "ticker": "DGAS",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Triple volatility short for natural gas. If nat gas gets downside acceleration, DGAS could have big move."
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Bitcoin breaking lower. Has trendline with higher lows. Fine as long as holds mid-tens."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Opening range highs = 1-minute + 5-minute + first hour candle highs. That's the opening range.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For stocks with too-big gap ups (over 30%), don't chase - wait for it to set up later in the day",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When correction hits, use it to identify relative strength - the ones holding up go the most when selling lifts",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Rising 200-day MA in major indices has been support for past two dips. Also the breakout area - double support zone.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "In choppy market regime, breakouts won't work for next few months. Strategic sector trades are the opportunity.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Prefer not to trade stocks under $4-5 - low price stocks not ideal",
+      "category": "screening",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Don't hold earnings for companies that could go bankrupt - get earnings out of the way first",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Moving averages turning up on beaten-down stocks above declining 200-day is bullish setup confirmation",
+      "category": "entry",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Multiple limit orders at different price levels (e.g., three 20K share lots at 328, 331, 338) ensures fills on fast-moving stocks",
+      "category": "entry",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "base_breakout",
+      "description": "Deeply beaten-down stock (down 85%) with settlement/catalyst news, reclaiming declining 200-day MA with all moving averages starting to turn up. Opening range highs entry.",
+      "entry_criteria": "Stock above declining 200-day MA for first time, above flag breakout level, all MAs turning up, entry on opening range highs (1-min + 5-min + first hour candle highs)",
+      "exit_criteria": "Trail stop, watch for follow-through",
+      "keywords": [
+        "200_day_reclaim",
+        "settlement",
+        "earnings",
+        "turnaround",
+        "opening_range"
+      ]
+    },
+    {
+      "setup_type": "parabolic_short",
+      "description": "Tesla breaking rising 65-period EMA on 60-minute chart for first time since stock went up 150%. Signals potential trend change to downside.",
+      "entry_criteria": "Stock breaks below rising 65-period EMA on 60-min chart for first time in months. Add on further weakness. Target rising 50-day MA.",
+      "exit_criteria": "Cover into flushes, target rising 50-day MA (high 700s)",
+      "keywords": [
+        "65_ema",
+        "60_minute",
+        "trend_change",
+        "first_break",
+        "parabolic"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "base_breakout",
+      "metric": "daily_move_percent",
+      "threshold": "195",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "breakout",
+      "metric": "dollar_volume",
+      "threshold": "high",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "breakout",
+      "metric": "relative_volume",
+      "threshold": "above_average",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "MNK",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "Beaten-down stock up 195% from lows on settlement + earnings. Above declining 200-day for first time. Entry on opening range highs with size (55K shares). Even deeply beaten stocks can be traded on momentum if the catalyst is strong enough."
+    },
+    {
+      "ticker": "TSLA",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Breaking 65-period EMA on 60-min chart for first time since 150% run signals trend change. Covered some into the flush - always take partial profits on shorts into flushes."
+    },
+    {
+      "ticker": "CODX",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "Set three buy orders at staggered levels (328, 331, 338) for 20K shares each. All filled at 335 average when corona news triggered. Staggered limit orders on fast-moving stocks ensure better fills."
+    },
+    {
+      "ticker": "ZM",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Sold a bunch on Friday right before it went to all-time highs. In a correction, the stocks with real business reasons to benefit (video conferencing during quarantine) show incredible relative strength."
+    }
+  ],
+  "market_regime_notes": "Market entering choppy regime. Due for pullback to rising 200-day MA in major indices. Breakouts won't work for next few months. Strategic sector trades (coronavirus plays, volatility instruments) are the opportunity. Solar stocks ENPH and SEDG showing incredible relative strength during selloff. Oil sector could present huge opportunity later this year similar to Q1 2016. This is day traders' heaven with the volatility. Pandemic shutting down countries - Italy, South Korea, Japan, Singapore. Streaming and video conferencing stocks benefit.",
+  "key_quotes": [
+    "Opening range highs for me is the 1-minute and 5-minute and the first hour candle - that's the opening range highs.",
+    "We have entered into a choppy market. I think breakouts are not gonna work over the next few months.",
+    "It always sucks to have long exposure on days like this but it's really helpful because you can clearly see the stocks that are holding up - a lot of valuable information.",
+    "I'm a momentum trader. I want to be in the fastest growing stocks. There's no need to complicate things.",
+    "I don't use any other tools beside Market Smith and COI thing. I don't do deep research on stocks.",
+    "I'd rather have 50 quality viewers on my stream than 500 idiots."
+  ],
+  "video_date": "2020-02-25",
+  "video_title": "Now is the time to stalk for RELATIVE STRENGTH in the markets",
+  "recap_num": 73
+}

@@ -1,0 +1,291 @@
+{
+  "video_id": 129,
+  "youtube_url": "https://www.youtube.com/watch?v=OsnRBJF0xr0",
+  "topics": [
+    "cruise lines and airlines setups",
+    "flag patterns",
+    "institutional quality stocks",
+    "biotech ETFs",
+    "moving averages",
+    "slow day management",
+    "startup project",
+    "sector rotation",
+    "ADR importance",
+    "best market conditions"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "WKHS",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "June 22 truck launch, autopilot stock, thinks could go to 5-6 bucks"
+    },
+    {
+      "ticker": "CES",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Weak candle then rebounded into base, few more days of sideways would make 5-star setup"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Bounced off rising 10-day like champion, target 1200"
+    },
+    {
+      "ticker": "SHOP",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "A bit slow but target 900-1000 before summer is over"
+    },
+    {
+      "ticker": "SC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "New all-time highs, autopilot stock, watch 10 and 20 day MAs"
+    },
+    {
+      "ticker": "DDOG",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Surfing 10-day"
+    },
+    {
+      "ticker": "TWLO",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Surfing 20-day, gapping higher pre-market"
+    },
+    {
+      "ticker": "BILL",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Surfing 20-day, broke out, about to hit new highs"
+    },
+    {
+      "ticker": "FSLY",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Riding 20-day, trailing stops"
+    },
+    {
+      "ticker": "NVAX",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "New highs, came out of flag in premarket"
+    },
+    {
+      "ticker": "PDD",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Surfing 10/20-day MAs"
+    },
+    {
+      "ticker": "MELI",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Surfing 10/20-day MAs"
+    },
+    {
+      "ticker": "LVGO",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Gapping up premarket"
+    },
+    {
+      "ticker": "NET",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Gapping up"
+    },
+    {
+      "ticker": "BYND",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Gapping up, pulled back and retested 10/20-day, about to break out again"
+    },
+    {
+      "ticker": "IDEX",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Chinese EV play, bought 200K shares at 1.22-1.23"
+    },
+    {
+      "ticker": "FMCI",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "So happy didn't get stopped out on shakeout, now at all-time highs"
+    },
+    {
+      "ticker": "OPTT",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Fake meat/SPAC theme, bought 20K shares when took out highs at 14.50"
+    },
+    {
+      "ticker": "NKLA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Both long and short watch, range-bound, potential high tight flag"
+    },
+    {
+      "ticker": "UONE",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Black-owned business theme, straight down and halted"
+    },
+    {
+      "ticker": "LABU",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Triple leveraged biotech ETF, if XBI breaks out could go to 60-70"
+    },
+    {
+      "ticker": "DKNG",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Looks good, few more days sideways would be 5-star long setup, potential to go to 70"
+    },
+    {
+      "ticker": "AMD",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Waiting for it to go to 80, deadly range for 3-4 months"
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Not holding, but if breaks 67 will reload, building higher lows 2-3 weeks"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Don't worry about macro news - only watch support levels on individual stocks. That's all that matters.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When you have a great portfolio in a great market, you just keep going up. Manage by selling some and trailing the rest.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Worst type of markets are slowly grinding lower ones - good setups trigger but fail, luring you into losses. Best markets go straight up for months.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "In bad/sideways markets, do less and use less size. Identify those environments as fast as possible.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Flag patterns typically need 3 weeks to 2 months of sideways action before breakout",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Wait for ranges to develop - both for shorting and going long, it's all about the ranges",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "19 longs and no shorts indicates maximum bullish positioning in strong bull market",
+      "category": "market_regime",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "EMA used on 60-minute chart, SMA used on daily chart (except financial 65-day which is EMA)",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "I never take a day off from watching - there are often opportunities mid or late day that weren't visible at open",
+      "category": "psychology",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "flag_pattern",
+      "description": "Stock makes big move, pulls back to rising 10 or 20 day MA, goes sideways getting tighter, builds higher lows, then breaks out of the range",
+      "entry_criteria": "Buy breakout from tight range near rising 10/20 day MAs. Opening range highs on breakout day.",
+      "exit_criteria": "Sell some every 3-5% gain. Trail rest with closes below 10 and 20 day MAs.",
+      "keywords": [
+        "higher lows",
+        "tight range",
+        "surfing moving averages",
+        "rising 10-day",
+        "rising 20-day"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "flag_pattern",
+      "metric": "days_in_base",
+      "threshold": "21-60",
+      "operator": "range",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "FMCI",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Almost got stopped out on shakeout - if it had gone 10 cents lower would have been stopped. Now at all-time highs, up 65% from shakeout lows. Shows importance of not panicking."
+    },
+    {
+      "ticker": "OPTT",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Midday opportunity - wasn't planning to trade it but saw it pop up with decent volume in hot theme (fake meat/SPAC), bought 20K shares on opening range highs"
+    },
+    {
+      "ticker": "IDEX",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "Bought 200K shares at 1.22-1.23 - hot EV theme, low price, high volume day"
+    }
+  ],
+  "market_regime_notes": "Best swing trading market ever seen. Everything going straight up. Best 3-month buying streak (second or third best in stock market history). 19 longs and 0 shorts. Autopilot market - just manage positions, sell some into strength, trail the rest. Market being driven by big institutions buying, not Robin Hood traders. Worst markets are slowly grinding lower - good setups trigger but fail.",
+  "key_quotes": [
+    "This is the best market ever. I keep saying it every day but today again I'm up like three 400k from yesterday's close and I haven't made a trade yet",
+    "The worst types of markets are when it slowly trends lower - you get lured into a lot of good setups that look good but they die",
+    "Don't worry about the macro news. You just have to watch the support levels on your stocks. That's all that matters",
+    "The money is not in the trading it's in the waiting",
+    "I'm in the best of the best stocks right now. There's really nothing better you could own"
+  ],
+  "video_date": "2020-06-17",
+  "video_title": "Is it even possible to lose in this market",
+  "recap_num": 138
+}

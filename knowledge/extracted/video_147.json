@@ -1,0 +1,280 @@
+{
+  "video_id": 147,
+  "youtube_url": "https://www.youtube.com/watch?v=SN9Rlh25xWs",
+  "topics": [
+    "live trading session",
+    "position sizing",
+    "stop losses",
+    "market narrowing",
+    "breakout failure rate increasing",
+    "ADR threshold",
+    "risk per trade percentage",
+    "chasing vs waiting",
+    "sector rotation into oils and commodities"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "INO",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "stopped_out",
+      "notes": "Bought late day yesterday when it broke low 26 area. Gapping down with China names."
+    },
+    {
+      "ticker": "BILI",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "stopped_out",
+      "notes": "Gapping down. Holding rising 20-day MA. Eventually stopped out for 64k loss."
+    },
+    {
+      "ticker": "CODX",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Had nice rip yesterday. Accidentally overbought 12,244 shares, wished he'd kept them."
+    },
+    {
+      "ticker": "TWTR",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Gapping down on Snapchat earnings. Has earnings tomorrow pre-market. Decision to hold depends on close."
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Gapping up. Has earnings after close. Will hold if closes strong, size down if closes weak."
+    },
+    {
+      "ticker": "DDOG",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Looks about breakeven."
+    },
+    {
+      "ticker": "SPXL",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Gapping down a bit."
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Bought 100k shares. Using wider stop at retracement lows from yesterday (low 8.80s). Stopped out for 40k loss."
+    },
+    {
+      "ticker": "NVX",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Took starter short 14k shares. Adding on weakness."
+    },
+    {
+      "ticker": "SNAP",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Taking out lows of the day. Good short entry for swing trade."
+    },
+    {
+      "ticker": "HTZ",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Bought 121k shares as total pump stock. No institutional support, just retail driving it."
+    },
+    {
+      "ticker": "BLNK",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "stopped_out",
+      "notes": "Got filled 50k shares at 7.60. Missed initial entry due to hesitation. Stopped out for 40k loss."
+    },
+    {
+      "ticker": "AMD",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Broke out yesterday - massive miss. Textbook higher lows flat base, high tight flag on weekly. Thinks it goes to 70-80."
+    },
+    {
+      "ticker": "AHPI",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Bought 14k shares starter. Mask stock on weekly chart breakout."
+    },
+    {
+      "ticker": "WKHS",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Could be insane short if it breaks out. Setting up more. Could go up 50%."
+    },
+    {
+      "ticker": "SPOT",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "One of the very few stocks hitting new all-time highs. Beast."
+    },
+    {
+      "ticker": "RCLS",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Tight range building higher lows. Could be good long setup as soon as tomorrow."
+    },
+    {
+      "ticker": "AUPH",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Received FDA approval. Long opening range highs was the entry."
+    },
+    {
+      "ticker": "FVAC",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Old Molycorp - rare earth producer. Getting pumped. Made big move in 2010-2011 from 12 to 80."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Risk per trade is usually around 0.3-0.5% of account size, rarely more than 1%",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Risk percentage gets smaller and smaller every year as account grows",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "ADR threshold is 3.5% - won't trade stocks with lower ADR",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When breakout failure rate increases, the market is telling you to be more cautious",
+      "category": "market_regime",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Don't take bad entries - sheet entries lead to getting stopped out",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When you can't get a good read on the market, don't force trades",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Market narrowing (fewer stocks working) means be more selective",
+      "category": "market_regime",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "You miss one opportunity, there's five others in a bull market",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When things are not obviously working well, size down",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "high_tight_flag",
+      "description": "Higher lows with flat top on weekly chart",
+      "entry_criteria": "AMD example - textbook higher lows flat base on weekly. Buy on breakout from the flat top.",
+      "exit_criteria": "Low of day",
+      "keywords": [
+        "high tight flag",
+        "weekly chart",
+        "higher lows",
+        "flat base"
+      ]
+    },
+    {
+      "setup_type": "pump_stock",
+      "description": "Retail-driven stocks with no institutional support",
+      "entry_criteria": "Buy with awareness that someone needs to buy after you. Pure momentum play.",
+      "exit_criteria": "Quick exit needed",
+      "keywords": [
+        "pump stock",
+        "retail",
+        "robin hood",
+        "no institutional support"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "general",
+      "metric": "adr_percent",
+      "threshold": "3.5%",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "general",
+      "metric": "risk_per_trade_percent",
+      "threshold": "0.3-0.5%",
+      "operator": "range",
+      "direction": "maximum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "AMD",
+      "setup_type": "high_tight_flag",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "Textbook setup he had on watch list but didn't buy. Higher lows flat base on weekly chart. Hesitation cost a massive move."
+    },
+    {
+      "ticker": "PLUG",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Bad entry timing. When entry is not ideal, stops get hit more frequently. Wait for proper setup."
+    },
+    {
+      "ticker": "BLNK",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Missed initial entry due to hesitation. Chasing led to getting stopped out for 40k loss."
+    },
+    {
+      "ticker": "FVAC",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "Historical parallel - Molycorp went from 12 to 80 in 2010-2011 as rare earth play. Sectors can have massive moves."
+    }
+  ],
+  "market_regime_notes": "Market definitely more narrow than previously. More breakout failures than seen in a while. Select breakouts working but many failing. Easy money appears to be over. Character change visible - getting stopped out of things, taking losses. Multiple stop-outs in one session (PLUG -40k, BLNK -40k, BILI -64k, NVX -56k). Need to be cautious.",
+  "key_quotes": [
+    "Usually around 0.3 to 0.5 percent of my account size. Rarely do I risk more than 1 percent of my accounts nowadays.",
+    "My ADR threshold I think it's 3.5%. Yeah, 3.5 percent.",
+    "When things are not obviously working very well right now, I don't like what the market is doing... gotta be cautious.",
+    "You miss one, there's like five others. That's the great thing about the bull market.",
+    "The market is definitely more narrow than it has been previously."
+  ],
+  "video_date": "2020-07-20",
+  "video_title": "Looks like I got shaken out of some of the momentum leaders last week…",
+  "recap_num": 157
+}

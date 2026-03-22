@@ -1,0 +1,240 @@
+{
+  "video_id": 17,
+  "youtube_url": "https://www.youtube.com/watch?v=vLuChJ0B6mU",
+  "topics": [
+    "earnings season screening",
+    "portfolio position updates",
+    "semiconductor strength",
+    "gold and silver positions",
+    "small account day trading strategy",
+    "infinity squeeze concept",
+    "emotional management in trading"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "TAB",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "Really good growth, good estimates, coming out of nice chart pattern on big volume. Exactly what he looks for but didn't buy due to existing exposure."
+    },
+    {
+      "ticker": "ENDP",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Nearing first stop, will close a quarter at 4.29 area"
+    },
+    {
+      "ticker": "MNK",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Holding up well, 50-day now acting as support (was resistance for over a year) - character change"
+    },
+    {
+      "ticker": "BRCU",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Vacuum yesterday, stepping up, holding well. Brazil theme continues."
+    },
+    {
+      "ticker": "PBR",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Even stronger than BRCU, taking out yesterday's highs"
+    },
+    {
+      "ticker": "ORLGY",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Grinding up every day, up 20-30% since bought"
+    },
+    {
+      "ticker": "RDTR",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Closed half for small loss, still has 1500 shares. Didn't get decisive breakdown."
+    },
+    {
+      "ticker": "USLV",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Got stopped out once, rebought on opening range highs, gapping up 8% today. Sold some pre-market. Great call."
+    },
+    {
+      "ticker": "KL",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Gold stock bought yesterday, silver and gold both broke out of bull flags"
+    },
+    {
+      "ticker": "MU",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Bought yesterday, sold some pre-market up 3-5%"
+    },
+    {
+      "ticker": "NUGT",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Sold some pre-market. Gold and silver broke out of multi-week bull flags. Thinks NUGT easily goes to 40."
+    },
+    {
+      "ticker": "DVS",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Infinity squeeze candidate - 45% short interest, company buying back stock reducing tradable float. Found support on rising 20-day, breaking out of flag pattern. Bought 2,500 shares."
+    },
+    {
+      "ticker": "LRCX",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "One of strongest stocks in market, turnaround growth starting next quarter"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "loss",
+      "notes": "Full transparency: lost $20K total. $9K pre-market and another $11K intraday. Two failed attempts shorting below VWAP."
+    },
+    {
+      "ticker": "SMH",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Semiconductor ETF at all-time highs, whole group very strong"
+    },
+    {
+      "ticker": "CRWD",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Example of day trade short setup: up 3 days in a row running into declining resistance, showed lower highs, faded"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "When growing a small account, go for singles. Don't try to go for home runs. Be as consistent as you can. Try to avoid drawdowns.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The more bored you are the better. When you start getting excited, take a step back. That's when things get dangerous.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For day trading small accounts, find stocks with big daily range that are liquid, then find areas to go long or short",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Favorite mean reversion trades: stocks up 3-4 days in a row to short, stocks down 3-4 days in a row to go long",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You can't manage your emotions. People who think you should manage your emotions are full of it. You should just accept the emotions.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "I do small stupid things on purpose to avoid doing big stupid things later. I need my trading fix.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Focus on stocks that have great charts and great earnings or some kind of news. You need an edge to make money in the markets.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If a stock is going to be an infinity squeeze, it really shouldn't go red on the day",
+      "category": "entry",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "other",
+      "description": "Infinity squeeze: extremely high short interest combined with company buybacks reducing tradable float creates conditions for explosive short squeeze move",
+      "entry_criteria": "Stock surfing rising 20-day, breaking out of flag pattern on daily chart, high short interest (45%+)",
+      "exit_criteria": "Sell if it goes red on the day (shouldn't happen in a real squeeze)",
+      "keywords": [
+        "short interest",
+        "buyback",
+        "float",
+        "squeeze",
+        "flag pattern"
+      ]
+    },
+    {
+      "setup_type": "other",
+      "description": "Day trading with small account: find liquid stocks with big intraday range, trade mean reversion setups",
+      "entry_criteria": "Stocks up 3-4 days for shorts, down 3-4 days for longs. Look for intraday patterns like bear flags with lower highs.",
+      "exit_criteria": "Take singles - risk $1 to make $3-5. Cover into weakness/strength.",
+      "keywords": [
+        "mean reversion",
+        "day trade",
+        "small account",
+        "singles",
+        "range"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "other",
+      "metric": "float",
+      "threshold": "45",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "ORLGY",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Took 2-3 small 20-25 cent stop losses trying to anticipate breakout, finally nailed it on 3rd/4th attempt, now up $2.20. One winner pays for many small losses."
+    },
+    {
+      "ticker": "TSLA",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "Full transparency - lost $20K. Shorted below VWAP twice, both times it recovered. Day traders could have profited but swing holding was wrong."
+    },
+    {
+      "ticker": "APOP",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "unknown",
+      "lesson": "Example for small accounts: stock up from 160 to 400 in 2 sessions, flat pattern near open, short on failure. Bear flag into below VWAP with lower highs."
+    }
+  ],
+  "market_regime_notes": "Lost ~$150K first couple weeks of streaming, now made ~$200-250K back. Swing trades gaining traction as markets break out. Markets haven't broken out yet but hovering near highs. Believes next 3-6 months will be very good. Sentiment extremely negative but technicals strong. Semiconductors at all-time highs. Gold and silver broke out of bull flags.",
+  "key_quotes": [
+    "When you start getting excited, that's when you take a step back. That's when things get dangerous. You should be bored out of your mind. That's how you trade a small account.",
+    "You can't manage your emotions. People who think you should manage your emotions are full of it. You should just accept the emotions.",
+    "I do small stupid things on purpose to avoid doing big stupid things later. I need my fix, my trading fix.",
+    "One winner can pay for so many small losses and that's what trading is all about. Small losses, big wins.",
+    "Focus on stocks that have great charts and great earnings. You need an edge to make money in the markets."
+  ],
+  "video_date": "2019-10-25",
+  "video_title": "Gold and silver breaking out! Nailed it perfectly",
+  "recap_num": 17
+}

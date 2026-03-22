@@ -1,0 +1,276 @@
+{
+  "video_id": 61,
+  "youtube_url": "https://www.youtube.com/watch?v=GRjU7SZMfD8",
+  "topics": [
+    "morning watchlist review",
+    "fuel cell stocks momentum",
+    "Tesla opening range breakout",
+    "SPCE short setup",
+    "portfolio management with heavy long exposure",
+    "selling into strength",
+    "INMD earnings play loss",
+    "slippage on stop orders",
+    "scalping criticism",
+    "blow-off top market scenario"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "SPCE",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "stopped_out",
+      "notes": "Shorted opening range lows. Lost money, got stopped out. Later reshorted with starter position. Wanted it at $35+ for short entry. Looking for lower highs and range break to downside."
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "loss",
+      "notes": "Bought small 1000 shares on opening range breakout. Got stopped out on opening range lows. Loss taken. Rebought later when it started putting in a candle - 15,000 shares total."
+    },
+    {
+      "ticker": "INMD",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "loss",
+      "notes": "Great earnings with great flag pattern. Bought starter on open, went full size. Got stopped out with 90 cents slippage on sell order. $22,000 loss. $10,000 just on slippage."
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Higher lows for a month, every dip buyers come in. Thinks 50% upside from current levels. Going parabolic like 2014."
+    },
+    {
+      "ticker": "BLDP",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Bought 7000 shares at 11.71. Added small position. Higher lows for a month, straight up. Thinks mid-high teens over next few weeks. Should have bought twice the amount."
+    },
+    {
+      "ticker": "FCEL",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Up 10-12% on the day. Sold tiny bit into strength. Part of fuel cell portfolio with $1.1M exposure."
+    },
+    {
+      "ticker": "PALL",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Palladium ETF. Bought 1000 shares opening range highs. Target $400. Compares to silver ETF that went up 500% in 6 months in 2010-2011."
+    },
+    {
+      "ticker": "ZM",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "5000 shares position. Sold 10% into strength. Acting well."
+    },
+    {
+      "ticker": "GMPX",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Near Friday's highs. Stalking but needs 30% higher. Not trading today."
+    },
+    {
+      "ticker": "PTAI",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Stalking but needs 30% higher."
+    },
+    {
+      "ticker": "CODX",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Not going away. Tried to break down Friday, came back into range late day. Stalking 340-350 range break for potential 50% run. Finally broke down later - taken off watchlist."
+    },
+    {
+      "ticker": "LK",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Watching for breakout. Fell back into range which is not great. Wanted 40+ move."
+    },
+    {
+      "ticker": "BABA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Flagging nicely on daily and weekly charts. Been long since 180s in November. Thinks another leg higher to high hundreds."
+    },
+    {
+      "ticker": "AYX",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "still_holding",
+      "notes": "Nice follow-through yesterday but still only one day. Wants it to go to low-mid hundreds or 200."
+    },
+    {
+      "ticker": "BYND",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Earnings February 27th. Watching."
+    },
+    {
+      "ticker": "ETHE",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Ethereum ETF. Bounced off rising 10-day. Great action."
+    },
+    {
+      "ticker": "AVLR",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Bounced off rising 20-day, put in another higher low since earnings."
+    },
+    {
+      "ticker": "SC",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Been in since December. Looking good. Found support on rising 10-day."
+    },
+    {
+      "ticker": "DXCM",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Been in since November."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "There's no money in scalping - it's a loser's game",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When you have too much long exposure (almost $6M), sell down before the close to reach sleeping point",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Sell 5-10% of position every 5% move higher to build defense and lock in profits",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "I'm not a day trader or scalper - give stocks plenty of room. Some positions held for months",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Never check the markets on phone, never trade off phone - only from stationary computer or laptop",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Check in every 30-60 minutes with alerts and stops set so you don't have to micromanage",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Haven't been great with earnings this season while last season was one of the best - that's what happens when markets are extended",
+      "category": "market_regime",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "For short setups: need stock to go higher, retest VWAP, fail on the retest - that's when to reshort",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When stocks can gap a lot overnight (both up or down), only keep full size if it closes very strong",
+      "category": "risk_management",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "fuel_cell_momentum",
+      "description": "Group of fuel cell / green energy stocks (PLUG, BLDP, FCEL) all showing higher lows for a month with parabolic potential similar to 2014",
+      "entry_criteria": "Higher lows pattern for a month, rising support, buy dips to support or breakouts",
+      "exit_criteria": "Sell 5-10% of position every 5% move higher",
+      "keywords": [
+        "fuel_cell",
+        "green_energy",
+        "higher_lows",
+        "parabolic",
+        "sector_momentum"
+      ]
+    },
+    {
+      "setup_type": "parabolic_short_retest",
+      "description": "Short setup on extended stock: wait for stock to lose VWAP, then retest VWAP and fail",
+      "entry_criteria": "Stock loses VWAP, then retests and puts in lower high - short the failure",
+      "exit_criteria": "Cover on breakdown, stop above the lower high",
+      "keywords": [
+        "vwap",
+        "lower_highs",
+        "retest",
+        "failure",
+        "short"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "flag_pattern",
+      "metric": "days_in_base",
+      "threshold": "30",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "parabolic_short",
+      "metric": "daily_move_percent",
+      "threshold": "50",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "INMD",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Slippage on stop orders can be massive ($10K on single exit) - factor slippage into risk calculations especially on volatile earnings plays"
+    },
+    {
+      "ticker": "TSLA",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "mixed",
+      "lesson": "Annoying shakeouts happen - if the thesis is intact (risk $20 to potentially make $200+), rebuy. First entry stopped out, second entry on higher lows pattern worked."
+    },
+    {
+      "ticker": "SPCE",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "stopped_out",
+      "lesson": "Wait for proper setup on shorts - need lower highs and VWAP failure, not just anticipation"
+    }
+  ],
+  "market_regime_notes": "Very strong momentum market - no stopping the market. Extended stocks could become even more extended. Throw a dart and make money. Portfolio up significantly from gap-ups. Considering possibility of blow-off top to 11,000 on Nasdaq. Already 100% long, don't want to add more exposure. Mixed earnings season because markets are extended.",
+  "key_quotes": [
+    "There's no money in scalping, it's a loser's game.",
+    "I'm not a day trader or scalper so I give my stocks plenty of room - some of the names I've been in them for months and months.",
+    "I never check the markets on my phone. I never trade off my phone.",
+    "There are pretty much two types of markets - one where you always underestimate how far to the upside stocks can go, and the other where you always underestimate how low they go. The art of trading is trying to figure those things out ahead of time.",
+    "I think both of these BLDP and PLUG have like 50 percent upside from these levels. I think they're gonna go parabolic."
+  ],
+  "video_date": "2020-02-18",
+  "video_title": "Great earnints reports and a short candidate",
+  "recap_num": 68
+}

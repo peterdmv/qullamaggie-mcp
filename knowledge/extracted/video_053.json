@@ -1,0 +1,303 @@
+{
+  "video_id": 53,
+  "youtube_url": "https://www.youtube.com/watch?v=qmhLHCHRBnM",
+  "topics": [
+    "position review",
+    "coronavirus plays continuation",
+    "VWAP trading on Tesla",
+    "fat finger errors",
+    "sector theme durability",
+    "NNVC short management",
+    "weekend holding decisions",
+    "choppy market psychology"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "SC",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Almost $20 premarket, amazing"
+    },
+    {
+      "ticker": "LLIT",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Having a nice cup, corona plays gapping up"
+    },
+    {
+      "ticker": "APT",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Bought some yesterday, had 30k shares sold 20k before close, still has 10k"
+    },
+    {
+      "ticker": "VXRT",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Got stopped out yesterday, now gapping up on coronavirus PR - always PRs after selling"
+    },
+    {
+      "ticker": "VSTM",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Still flagging, 20-day has caught up, should go soon"
+    },
+    {
+      "ticker": "FB",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Held rising 50-day well, will sell if closes below yesterday's lows. Estimates grew 42% - good for mega cap"
+    },
+    {
+      "ticker": "AAPL",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Another leg lower, holding rising 20 on weekly, support in high fives"
+    },
+    {
+      "ticker": "BABA",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Holding up fairly well considering China situation, managing on weekly chart with 200 and 192 stop levels"
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Flagging"
+    },
+    {
+      "ticker": "EXSM",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Flagging really nicely"
+    },
+    {
+      "ticker": "TDOC",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "At new highs"
+    },
+    {
+      "ticker": "AVLR",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Very strong"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Shorted some yesterday when it broke range, added on red premarket, short 4000 shares, 640.27 avg"
+    },
+    {
+      "ticker": "NNVC",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Very close watch, 36k shares located, very expensive borrow, fat-fingered $12k unnecessary loss, watching VWAP for adds"
+    },
+    {
+      "ticker": "INO",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Small position"
+    },
+    {
+      "ticker": "LK",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Weak, China fell back into range"
+    },
+    {
+      "ticker": "GSX",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Enormous fade yesterday, wants pullback to mid-30s for short re-entry"
+    },
+    {
+      "ticker": "TLRY",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Looks clean on weekly, could have 50-70% move, holding rising 20-day"
+    },
+    {
+      "ticker": "CGC",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Holding up rising 20-day"
+    },
+    {
+      "ticker": "LAKE",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Got stopped out of core from way lower"
+    },
+    {
+      "ticker": "TWXS",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Got stopped out yesterday after hours at 45.40, now almost 51"
+    },
+    {
+      "ticker": "CODX",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Bought 50k shares on opening range highs, 60-min chart shows higher lows similar to SAVA pattern"
+    },
+    {
+      "ticker": "VXRT",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "75k shares with 105 stop, put buy order for 100k more at 114, enormous volume (100M shares today), very thick stock"
+    },
+    {
+      "ticker": "TENCENT",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Sick breakout from big base on weekly, similar pattern to Amazon"
+    },
+    {
+      "ticker": "RDTR",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Takeover rumors from Amgen, back near highs"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Fat-finger trading errors have cost at least $30k+ in a week - need to address this systematically",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Not aggressive enough on backside trades - always trying to nail the top costs hundreds of thousands. Need to learn to get aggressive on backside.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't hold expensive-to-borrow short positions over weekends - borrow cost can exceed potential profit",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Sector theme stocks take turns - when one fades another starts going, pulling up the others",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "In a strong bull market with speculation money pouring in, prepare for the dumbest things to happen",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "VWAP bounce/rejection is very reliable on momentum stocks - works almost to the penny on stocks like Tesla",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a stock is gapping on coronavirus PR, if you already sold it's frustrating but PRs on these stocks always come after you sell",
+      "category": "psychology",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Managing longer-term positions on weekly chart - if closes below 200 sell half, below 192 sell rest",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Anticipating breakouts and buying dips are two things I'm not very good at - I always buy breakouts",
+      "category": "entry",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "vwap_rejection_short",
+      "description": "Short momentum stock when it fails to reclaim VWAP after breaking below it",
+      "entry_criteria": "Stock breaks below VWAP, bounces back to retest VWAP, gets rejected",
+      "exit_criteria": "If stock reclaims VWAP and holds above it",
+      "keywords": [
+        "vwap",
+        "rejection",
+        "momentum",
+        "short",
+        "backside"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "parabolic_short",
+      "metric": "relative_volume",
+      "threshold": "100000000",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "NNVC",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "still_holding",
+      "lesson": "Very expensive borrow ($17k just to hold over weekend on 15k shares). Fat-fingered $12k loss. Need to weigh borrow costs against potential profit."
+    },
+    {
+      "ticker": "TSLA",
+      "setup_type": "other",
+      "direction": "short",
+      "outcome": "still_holding",
+      "lesson": "VWAP bounces almost to the penny - reliable indicator for momentum stocks. 115% above 200-day, 45% above 50-day - mega cap doing this is unprecedented since 1999-2000."
+    },
+    {
+      "ticker": "CODX",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "60-min chart higher lows pattern similar to SAVA which squeezed 48%. Bought 50k shares on opening range highs - if it builds more range could go to $4+."
+    },
+    {
+      "ticker": "APT",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Choppiest stocks ever traded - stopped out so many times. Initially long at 422 and managed to lose money. These coronavirus plays are extremely frustrating."
+    }
+  ],
+  "market_regime_notes": "Strong bull market with lots of speculation money. Coronavirus theme still alive but very choppy. Tesla short is stressful at 4000 shares but VWAP bounces are reliable. Market could face more choppiness going forward. Coronavirus could still be a Black Swan if it keeps spreading - not about mortality but economic disruption from shutdowns.",
+  "key_quotes": [
+    "I'm usually very defensive on backside but I really need to learn how to get aggressive on backside because that's where the big money is",
+    "Tesla is 115 percent above its 200-day moving average - I've never seen anything like it, I don't think there's been anything like it since 99-2000 for a mega cap stock",
+    "In a market like this you have to prepare for the dumbest thing to happen",
+    "These things take turns - when one fades another starts going and pulls up the others",
+    "It's not even about the mortality it's just the fear - if everyone just sits at home all day like they do in Wuhan of course it has consequences"
+  ],
+  "video_date": "2020-02-03",
+  "video_title": "Coronavirus stocks choppiest theme pumps I’ve ever seen",
+  "recap_num": 59
+}

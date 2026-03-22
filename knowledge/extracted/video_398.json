@@ -1,0 +1,124 @@
+{
+  "video_id": 398,
+  "video_date": "2021-09-20",
+  "video_title": "Some red in premarket. What happens next",
+  "recap_num": 381,
+  "source": "fewmoredays.io",
+  "youtube_url": null,
+  "topics": [
+    "market_regime_analysis",
+    "short_selling",
+    "market_breadth",
+    "relative_weakness",
+    "position_management",
+    "triple_etf_trading"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "TQQQ",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Got stopped out on Thursday, reshorted SPXL on Friday. Bit annoyed about the stop."
+    },
+    {
+      "ticker": "SPXL",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Reshorted SPXL on Friday after getting stopped out of TQQQ and SPXL on Thursday."
+    },
+    {
+      "ticker": "SPY",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "Just sitting right on the 20-weekly moving average."
+    },
+    {
+      "ticker": "IWM",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "Shorting relative weakness compared to the other indices. Has been weaker for many many months."
+    },
+    {
+      "ticker": "TNA",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Shorting ORLs."
+    },
+    {
+      "ticker": "NET",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "stopped_out",
+      "notes": "Gapping below stop. Not a big position, just half size. Stop now at lods."
+    },
+    {
+      "ticker": "UPST",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "No short setup - not extended. Described as the strongest stock in the market. Short the weak stuff, not the strongest stock."
+    },
+    {
+      "ticker": "NIO",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "Breaking down from a bear flag, building lower highs forever, breaking the range to the downside. Example of good individual stock to short."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Extremely low breadth cannot support market gains indefinitely - eventually leads to either a breadth thrust (more stocks going up) or a correction",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Short the weak stocks, not the strongest stocks in the market - UPST with no short setup should not be shorted just because the market is pulling back",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For individual stock shorts, look for stocks breaking down from a bear flag that have been building lower highs and break their range to the downside",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Short relatively weak indices or sectors - IWM has been weaker than QQQ and SPY for many months, making it a better short candidate",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If stopped out of a short position on Thursday, reshorting on Friday at better levels is valid - accept the initial stop and look for re-entry",
+      "category": "entry",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "When a long position is gapping below your stop, the stop is now the lows of the day - cut it",
+      "category": "exit",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "bear_flag_short",
+      "description": "Stock has been building lower highs for an extended period, forms a bear flag, then breaks down from the range to the downside.",
+      "entry_criteria": "Short when the stock breaks the range to the downside on the bear flag breakdown.",
+      "exit_criteria": "Cover when the breakdown move appears exhausted or at a target level.",
+      "keywords": ["bear_flag", "lower_highs", "breakdown", "relative_weakness", "short"]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [],
+  "market_regime_notes": "SPY sitting right on the 20-weekly moving average. Extremely low breadth leading to correction. IWM showing relative weakness vs other indices. Market cannot go up forever on extremely low breadth. Either needs a breadth thrust or a correction.",
+  "key_quotes": [
+    "This is what extremely low breadth leads to - the market cannot go up forever on extremely low breadth.",
+    "UPST - there's no short setup, it's not even extended, this is the strongest stock in the market guys - short the weak stuff.",
+    "NIO - if you wanna short individual stocks short something like this, breaking down from a bear flag, building lower highs forever, breaking this range to the downside.",
+    "IWM has been weaker for many many months."
+  ]
+}

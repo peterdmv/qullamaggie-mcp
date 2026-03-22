@@ -1,0 +1,126 @@
+{
+  "video_id": 388,
+  "video_date": "2021-06-07",
+  "video_title": "Lots of setups emerging",
+  "recap_num": 357,
+  "source": "fewmoredays.io",
+  "youtube_url": null,
+  "topics": [
+    "market_regime",
+    "short_selling",
+    "meme_stocks",
+    "flag_pattern",
+    "moving_average_support_resistance",
+    "base_building"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "GNK",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "watching",
+      "notes": "Made a big move, now building a base with higher lows getting tighter — good setup"
+    },
+    {
+      "ticker": "ETHE",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "watching",
+      "notes": "Below 50-day but kinda flagging; watching for break of 2900 area on ETH; needs more sideways time"
+    },
+    {
+      "ticker": "ETCG",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "watching",
+      "notes": "Watching alongside ETHE in case ETH breaks out above 2900"
+    },
+    {
+      "ticker": "UONE",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Now a double from where it broke out — small account edge stock"
+    },
+    {
+      "ticker": "VEEV",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "watching",
+      "notes": "Not for small accounts; for bigger accounts as a multi-month play; at higher end of base; needs 10-day to catch up"
+    },
+    {
+      "ticker": "BB",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Building higher lows on daily but had a nice fade; covered most short AH; now all out"
+    },
+    {
+      "ticker": "AMC",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Nice fade; still has a tiny position left; still in uptrend on 60min, 10/20 EMAs both rising; reclaimed EMAs on 60min"
+    },
+    {
+      "ticker": "LEDS",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "Looks like he missed it — too focused on AMC/BB short"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "A healthy market for momentum trading shows setups breaking out with follow-through AND new setups emerging simultaneously",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a stock is still in an uptrend on the 60-min (10/20 EMA rising and price reclaiming them), do not hold a large short position",
+      "category": "exit",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "For large-cap multi-month plays, wait for the 10-day moving average to catch up to price before entering",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Stocks that make a big move then build a base with higher lows getting tighter are good setups for the next leg",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Wishing you had covered more into AH weakness is a reminder to take profits into strength",
+      "category": "exit",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "BB",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Nice fade on meme stock short; wished had covered more AH — take profits into extended weakness"
+    },
+    {
+      "ticker": "AMC",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Nice fade but stock still in uptrend on 60min; keep only tiny position when trend not fully broken"
+    }
+  ],
+  "market_regime_notes": "June 2021: Lots of setups emerging — a positive sign. Market showing healthy breadth for momentum trading with follow-through on breakouts and new setups forming. Meme stocks (BB, AMC) fading from peaks.",
+  "key_quotes": [
+    "There's things to do, things are setting up, that's what you wanna see, you want to see things break out and have follow through and you want new things to set up, that's the sign of a healthy and strong market, for our type of trading.",
+    "UONE just keeps going, now a double from where it broke out, small account edge.",
+    "VEEV you kinda have to zoom out on this one, this is nothing for small accounts but for bigger accounts for a multi month play, these types of things can be really good.",
+    "There's a lot of things setting up, really are, that's a good sign."
+  ]
+}

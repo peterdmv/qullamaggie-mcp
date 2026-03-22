@@ -1,0 +1,89 @@
+{
+  "video_id": 353,
+  "youtube_url": "https://www.youtube.com/watch?v=BrxylKH0YlE&t=559s",
+  "topics": [
+    "live trading session",
+    "AMC meme dynamics",
+    "FED meeting",
+    "price action vs fundamentals",
+    "retail vs institutional"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "CLF",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Overweight, consistent high volume since breakout"
+    },
+    {
+      "ticker": "AMC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Reclaimed 20 EMA on 60-min, key area in 60s low-mid; watching"
+    },
+    {
+      "ticker": "TESLA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Showing constant relative weakness for 3-5 weeks"
+    },
+    {
+      "ticker": "BNTX",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Gapping down"
+    },
+    {
+      "ticker": "WISH",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Holding up well"
+    },
+    {
+      "ticker": "OIL/GAS",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Leading sector but fading one by one"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "99% of the time ignore what the Fed says - what pays is following price action, the reaction to Fed",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't need to know what Fed is saying - focus on setups and where money flows",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "AMC 20 EMA reclaim on 60-min is important - if loses this it's not going to be great",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Institutions managing $50B can run over all small retail traders - but there are still opportunities",
+      "category": "risk_management",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [],
+  "quantitative_criteria": [],
+  "trade_examples": [],
+  "market_regime_notes": "Note: This appears to be a near-duplicate of video 352 content. Same FED meeting day, same stocks, same key quotes. Minor variations in dialogue but substantially the same stream or very similar day.",
+  "key_quotes": [
+    "99% of the time I ignore what the Fed says - what pays is the reaction",
+    "AMC: if it loses the 20 EMA on the 60-min it's not going to be great",
+    "The thing about CLF - consistently high volume since breakout, not just one day spike"
+  ],
+  "video_date": "2021-06-16",
+  "video_title": "Meme stocks dying, semis and oil strong. TESLA weak",
+  "recap_num": 364
+}

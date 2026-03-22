@@ -1,0 +1,274 @@
+{
+  "video_id": 52,
+  "youtube_url": "https://www.youtube.com/watch?v=WG7fUB04aaM",
+  "topics": [
+    "Gilead coronavirus news killing pump stocks",
+    "Tesla short continuation",
+    "market regime and breakout trading in choppy markets",
+    "position management",
+    "VWAP trading",
+    "historical watchlist backtesting",
+    "sector rotation"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "GILD",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Has only effective drug against coronavirus, up 5% premarket ($4B market cap gain), killed all small cap coronavirus plays"
+    },
+    {
+      "ticker": "NNVC",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Was excited for $200-300k shorting opportunity but gap down killed the setup"
+    },
+    {
+      "ticker": "LLIT",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Could have gone to 4-5 bucks if Gilead news came later"
+    },
+    {
+      "ticker": "APT",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "stopped_out",
+      "notes": "Holding up well unlike drug-related corona plays, has range at 690, long 30k shares then added 15k at 690 break, eventually stopped out multiple times"
+    },
+    {
+      "ticker": "CODX",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "stopped_out",
+      "notes": "Long since Friday, 50k shares in 3-teens, sold 2/3 premarket on Gilead gap down, eventually stopped out"
+    },
+    {
+      "ticker": "VXRT",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Long 200k shares since late Friday, had perfect breakout, sold some but still 170k shares, stop at 105"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Lost about $80k on multiple attempts shorting front side, too aggressive, not ideal setup - only day one out of range"
+    },
+    {
+      "ticker": "SAVA",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Bought 20k shares at 874 average, teeny tiny position, 150-day bounce"
+    },
+    {
+      "ticker": "SC",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Looks amazing, wants new highs"
+    },
+    {
+      "ticker": "BABA",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Super strong, bouncing off rising 50-day"
+    },
+    {
+      "ticker": "TILE",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Incredible stock, biggest miss from last earnings season"
+    },
+    {
+      "ticker": "IQ",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Looks great, Chinese stocks opened (market reopened)"
+    },
+    {
+      "ticker": "LK",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Hit piece from Muddy Waters, Citron defended, tested breakout area at 27"
+    },
+    {
+      "ticker": "PLS",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Looked at buying but passed due to market uncertainty and thin stock"
+    },
+    {
+      "ticker": "TNDM",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Higher lows for over a year, starting to speed up"
+    },
+    {
+      "ticker": "ACB",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Not his type of setup, earnings Friday, passed"
+    },
+    {
+      "ticker": "BYND",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Finally broke lower"
+    },
+    {
+      "ticker": "SXDC",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Bought 90k shares, unknown why going up, sold some into strength"
+    },
+    {
+      "ticker": "EXSM",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Amazingly good looking stock, flagging nicely"
+    },
+    {
+      "ticker": "PILI",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Setting up nicely if China stabilizes"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Don't need index above certain MAs to look for long positions - best buying opportunity ever was late Dec 2018/early Jan 2019 when indices were below every moving average",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "In down or sideways markets, trade fewer breakouts - they get chopped around",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Day one coming out of a range is not a great short setup - was too aggressive on front side of Tesla",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Coronavirus plays: protective gear companies (APT, LAKE) hold up when drug-related plays get killed by big pharma news",
+      "category": "screening",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "When sector theme stocks keep coming back after appearing to fade, the theme is not over",
+      "category": "screening",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Higher lows on 60-minute chart building range is a powerful pattern - compare to SAVA which squeezed 48% in 2-3 hours from similar pattern",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "I never short day one - day one is where accounts are broken, learned it the hard way",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Even stocks that have doubled or gone up 50-100% on sector themes can double or triple again",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Getting tempted to trade in choppy markets despite knowing better is a recurring psychological challenge",
+      "category": "psychology",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "60_minute_range_breakout",
+      "description": "Higher lows building on 60-minute chart creating a range, then breakout with volume",
+      "entry_criteria": "3-4+ candles on 60-min chart with higher lows, range formation, volume increasing",
+      "exit_criteria": "Stop below range lows or recent support",
+      "keywords": [
+        "60_minute",
+        "higher_lows",
+        "range",
+        "breakout",
+        "volume"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "parabolic_short",
+      "metric": "daily_move_percent",
+      "threshold": "200",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "base_breakout",
+      "metric": "days_in_base",
+      "threshold": "365",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "TSLA",
+      "setup_type": "other",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "Lost ~$80k being too aggressive shorting front side. Day one out of range is not a great setup. Need to wait for stock to violate rising moving averages on 60-min chart."
+    },
+    {
+      "ticker": "APT",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Coronavirus plays are the choppiest stocks ever - stopped out so many times. Initially long at 422 and still managed to lose money overall due to repeated stop-outs."
+    },
+    {
+      "ticker": "SAVA",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Referenced as example of 60-min higher lows range break that squeezed 48% in 2-3 hours - made $100k on it."
+    },
+    {
+      "ticker": "VXRT",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "Perfect late-day breakout, 200k shares, enormous volume (going to trade 100M shares) - with this volume, stock should go higher."
+    }
+  ],
+  "market_regime_notes": "Not a believer in the current rally - indices rolling into resistance. Expects choppy market going forward similar to Aug-Oct 2019. In these environments, trades fewer breakouts but still gets tempted. Chinese markets reopened adding volatility to China-related stocks. Coronavirus theme still alive in protective gear names (APT, LAKE) even as drug-related pumps got killed by Gilead news.",
+  "key_quotes": [
+    "I never short day one - day one is where accounts are broken I learned it the hard way trust me on that one",
+    "In down or sideways markets I trade less breakouts - this is what I think will happen over the next few months",
+    "My best buying opportunity ever was back here late December early January last year - the indices were below every moving average so no I really don't have a rule for that",
+    "Even though some of them have already doubled or gone up fifty hundred percent they can go up another fifty hundred percent that's the thing",
+    "The ones I pass on those are the ones that go and the ones I do those are the ones that just stop me out over and over again"
+  ],
+  "video_date": "2020-01-31",
+  "video_title": "Corona plays and Tesla",
+  "recap_num": 58
+}

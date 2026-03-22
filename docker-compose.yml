@@ -1,0 +1,7 @@
+services:
+  qullamaggie-mcp:
+    build: .
+    image: qullamaggie-mcp:latest
+    stdin_open: true
+    volumes:
+      - ./knowledge:/app/knowledge:ro

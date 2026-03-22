@@ -1,0 +1,336 @@
+{
+  "video_id": 119,
+  "youtube_url": "https://www.youtube.com/watch?v=HsXadHE5hd4",
+  "topics": [
+    "live trading session",
+    "rebuilding positions after shakeouts",
+    "COVID-19 pump stocks",
+    "growth stock strength",
+    "earnings plays on recent IPOs",
+    "hot sectors (sports betting, growth software)",
+    "volume analysis on earnings day",
+    "opening range highs entries",
+    "scalping vs swing trading critique",
+    "patience in base building markets",
+    "follow-up methodology video planning"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "BA",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "loss",
+      "notes": "At 157 pre-market after buying at 139 and getting shaken out. Super annoying."
+    },
+    {
+      "ticker": "FAS",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Rebuilt midday when growth stocks had violent bounces showing strength"
+    },
+    {
+      "ticker": "LVGO",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Shook out below 20-day MA then closed above it - incredible strength"
+    },
+    {
+      "ticker": "SHAK",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Quick shakeout below 20-day then closed above - 12% move"
+    },
+    {
+      "ticker": "IMPX",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Rebought yesterday on volume and price action, keeps luring in and stopping out"
+    },
+    {
+      "ticker": "FSLY",
+      "direction": "long",
+      "setup_type": "earnings_gap",
+      "outcome": "unknown",
+      "notes": "Quick shakeout below 10-day closed in range, incredible strength"
+    },
+    {
+      "ticker": "NCLH",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Close to highs, potential nice short next week if gets to 20-25"
+    },
+    {
+      "ticker": "MARK",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Rebought 250k shares late day yesterday on bounce, still thinks could go to 4 bucks, reports after hours"
+    },
+    {
+      "ticker": "PEN",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "loss",
+      "notes": "Got stopped out, took small loss. Incredibly strong bounced right back."
+    },
+    {
+      "ticker": "CODX",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "COVID-19 PR, up 50% overnight, but has halt risk. Stay away."
+    },
+    {
+      "ticker": "APIO",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Halted on COVID-19 news, random pump"
+    },
+    {
+      "ticker": "HX",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Halted on COVID-19 PR"
+    },
+    {
+      "ticker": "ABIO",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "COVID-19 PR halted"
+    },
+    {
+      "ticker": "DKNG",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Had perfect setup at 20-21 that he passed on, now almost doubled. Missed it."
+    },
+    {
+      "ticker": "GAN",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Bought 20k shares opening range highs at 19.95, recent IPO, hot sector (sports betting), super tight on 60min, above average volume already. Thinks 20-22 next."
+    },
+    {
+      "ticker": "ACB",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Bought 35-50k shares, tight range 4 sessions building higher lows, breaking out of 15-16.50 area, hot sector cannabis"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Bitcoin ETF breaking out of range, intriguing"
+    },
+    {
+      "ticker": "MDB",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "If can go sideways 3-5 more days, epic setup potential"
+    },
+    {
+      "ticker": "DDOG",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Base building, if goes sideways few more days incredible setup"
+    },
+    {
+      "ticker": "PTON",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Base building period, hold rising 20-day"
+    },
+    {
+      "ticker": "BILL",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Another great looking growth name in base building"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Short looking less explosive, lower highs past few days"
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Wanted it lower but bounce may have already started, shaping up again"
+    },
+    {
+      "ticker": "ETSY",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Nice setup, shook out below 20-day yesterday then breaking out of range today"
+    },
+    {
+      "ticker": "STLR",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Setting up in big way, getting excited for next week"
+    },
+    {
+      "ticker": "FMCI",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Should have bought more, going higher, either a double or bust"
+    },
+    {
+      "ticker": "FVRR",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Had secondary offering at 60, stock tripled in 2 months, demand insane. Website decent for graphic work."
+    },
+    {
+      "ticker": "SPOT",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Growth stocks bouncing - MDB, DOKU, ZM, EVBG all strong"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Scalpers would make so much more money if they waited for big setups and went big only on best opportunities",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On earnings plays, if the stock trades average daily volume in the first few minutes, it's going to be a big volume day - that's when you buy",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Patience is required during base-building phases - the setups come when ranges resolve, not during the building",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "COVID-19 PR stocks with halt risk should be avoided - too many random stocks gapping up and impossible to know which will work",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Recent IPOs in hot sectors with above-average volume on breakout can be powerful trades",
+      "category": "entry",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "When growth stocks have violent bounces midday after morning weakness, it shows tremendous underlying strength in the market",
+      "category": "market_regime",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "If a stock sits in a tight range for 4 sessions and can't break down, it could try to break higher instead",
+      "category": "entry",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Miss one opportunity, there's another around the corner - that's the beautiful part of the markets",
+      "category": "psychology",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "breakout",
+      "description": "Recent IPO in hot sector breaking out of tight range on above-average volume",
+      "entry_criteria": "Recent IPO, hot sector, tight range for multiple sessions, opening range highs, above average volume early in session",
+      "exit_criteria": "Trail stop at lows of day initially, then use moving averages",
+      "keywords": [
+        "recent IPO",
+        "hot sector",
+        "tight range",
+        "opening range highs",
+        "above average volume"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "earnings_gap",
+      "metric": "relative_volume",
+      "threshold": "average daily volume in first 3-5 minutes",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "breakout",
+      "metric": "days_in_base",
+      "threshold": "4",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "DKNG",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "Had perfect setup at $20-21 and passed on it. Now almost doubled. Missing trades happens all the time - there's always another opportunity."
+    },
+    {
+      "ticker": "GAN",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "Recent IPO in hot sports betting sector, tight on 60min, already trading above average volume 25 min in. Bought opening range highs."
+    },
+    {
+      "ticker": "ACB",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "4 sessions of tight range with higher lows. Couldn't break down - if stock can't go down, it often goes up. Cannabis sector momentum."
+    },
+    {
+      "ticker": "BA",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Bought at 139, got shaken out, now at 157. Super annoying when shakeouts happen on stocks that then run."
+    },
+    {
+      "ticker": "PEN",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "Thought extended stock would fade, but it bounced right back. Incredibly strong names can keep going."
+    }
+  ],
+  "market_regime_notes": "Growth stocks showing violent midday bounces indicating underlying strength. Many growth names (DDOG, MDB, PTON, BILL) in base-building mode - epic setups potentially forming for next week. Market somewhat slow today, a patience day. Cannabis and sports betting as hot sectors. COVID-19 pump stocks still active but mostly untradeable with halt risk.",
+  "key_quotes": [
+    "He would make so much more money if he stopped scalping and waited for the big opportunities and only went big.",
+    "Miss one thing, there's ten others. That's what's great about the markets - there's just so much opportunity. You miss one, there's another around the corner.",
+    "I'm gonna do another video. I didn't cover enough stuff. I didn't talk about placing stops, risk management, position sizing.",
+    "If these growth names can just go sideways for another three to five days, there's gonna be some pretty epic setups.",
+    "I always hit my stops. That's why I'm making millions."
+  ],
+  "video_date": "2020-05-28",
+  "video_title": "Million dollar setups starting to develop in growth land",
+  "recap_num": 126
+}

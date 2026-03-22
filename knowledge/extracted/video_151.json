@@ -1,0 +1,358 @@
+{
+  "video_id": 151,
+  "youtube_url": "https://www.youtube.com/watch?v=pFyOTs6xXRs",
+  "topics": [
+    "live_trading",
+    "shorting_breakdowns",
+    "relative_weakness",
+    "bitcoin_breakout",
+    "crypto_stocks",
+    "bear_flags",
+    "choppy_market",
+    "drawdowns",
+    "netflix_drawdown_example",
+    "watchlist_management",
+    "A_B_C_watchlists"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "GBTC",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "stopped_out",
+      "notes": "Bitcoin ETF, bought 45000 shares on bitcoin multi-year breakout, stopped out later"
+    },
+    {
+      "ticker": "BNTX",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Hot vaccine sector, bought starter then lost $150k between BNTX and KODK"
+    },
+    {
+      "ticker": "AAPL",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Shorted, up over 200k. Got rejected on 20-day MA acting as resistance. Home run trade entered at 383.80s"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Shorted when lost 10-day MA, average 1523, bounced off 20-day. Got stopped out multiple times"
+    },
+    {
+      "ticker": "ABUS",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Shorted 150k+ shares, up 350k on it. Clear liquidation pattern with lower highs on 1-min chart. Stock couldn't reclaim declining moving averages"
+    },
+    {
+      "ticker": "NVAX",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Lost 96k due to $1.50 slippage. Bounced off rising 10-day and 65 EMA"
+    },
+    {
+      "ticker": "LVGO",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Lost 41k. One of the strongest stocks, reclaimed without touching 20-day"
+    },
+    {
+      "ticker": "MU",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "loss",
+      "notes": "Gapped down, lost 70k on starter. Lesson about buying breakouts in choppy market"
+    },
+    {
+      "ticker": "TWTR",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "loss",
+      "notes": "Lost 119k on 100k share position. Marginally stopped out then bounced"
+    },
+    {
+      "ticker": "TTD",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Tiny 602 share partial fill, covered near open"
+    },
+    {
+      "ticker": "VXRT",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Lost 10-day MA, showing weakness"
+    },
+    {
+      "ticker": "INO",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Shorted 100k shares, target was 50-day (26% lower), got stopped out for 40k loss"
+    },
+    {
+      "ticker": "DKNG",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Building a base, needs at least a week more to set up"
+    },
+    {
+      "ticker": "ROKU",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "stopped_out",
+      "notes": "Coming out of year-long consolidation, building higher lows. Stopped out 18k shares, but looks like future leader"
+    },
+    {
+      "ticker": "AMD",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Missed the trade, lamenting. Up to near 100. Multiple failed breakouts then finally went"
+    },
+    {
+      "ticker": "DOKU",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Shorted 10k shares, lost 40k. Clean trend break candidate but bounced"
+    },
+    {
+      "ticker": "NIO",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "30% to 50-day target, got stopped out"
+    },
+    {
+      "ticker": "KODK",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Lost 93k. Gapped up 270%, was actually very small market cap (90M not billion)"
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "High tide flag pattern forming, undercut and reclaim of range - sign of strength"
+    },
+    {
+      "ticker": "MARA",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Crypto name, bought 150k shares, highest volume day ever"
+    },
+    {
+      "ticker": "RIOT",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Crypto name, bought 60k shares, highest volume day ever"
+    },
+    {
+      "ticker": "NFLX",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Used as example of drawdown patterns - even biggest winners spend most time in drawdown"
+    },
+    {
+      "ticker": "BA",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Shorted 15k shares, multi-month bear flag, losing 50-day MA, constant bad news flow"
+    },
+    {
+      "ticker": "CCL",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Shorted 115k shares, cruise lines building lower highs"
+    },
+    {
+      "ticker": "RUN",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Preferred over VSLR for short - same sector but more liquid and higher price"
+    },
+    {
+      "ticker": "AHPI",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "stopped_out",
+      "notes": "Got stopped out, will re-buy if re-breaks. More failed breakouts with higher lows = bigger chance of eventual go"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "In a choppy market, for every win you have like four losers - just treading water. This is what Minervini calls a hard penny market versus an easy dollar market.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The money is not made trading, the money is made waiting. The one who can wait the longest is the one who's going to win at this game.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Ignore the news, ignore the macro - China, Fed, Trump don't matter. Sometimes good news is bad news, sometimes bad news is good news. Just follow price action.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Focus on setups - that's what you can control. You can't control what Trump/Fed/China says or does.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When you have one nice winner and three-four losers, that's how choppy markets work. Past four months it was two winners for every one loser.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The more failed breakouts you have combined with higher lows and a longer base, the bigger the chance it's going to go.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When slippage on a stop is very low (like a penny), it means there are strong bidders - sign you're going against the flow.",
+      "category": "exit",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "As a swing and position trader, you spend most of your time in a drawdown. Even Netflix (up 21,000% from 2008 lows) spent half the time in drawdown.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "A-list watchlist: best growth stocks with best momentum, recent IPOs. B-list: a bit more liquid, slower moving, more speculative. C-list: slow moving, thin names you rarely trade.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't short things that aren't extended enough - they can keep going. Be careful shorting unless they've had several up days in a row.",
+      "category": "entry",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Look at relative momentum: stocks up the most in past 1, 3, 6, 12, 18 months. Top couple percent of strongest names.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When you see no slippage getting stopped out of a short, it means strong buyers are present - bad sign for the short.",
+      "category": "exit",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "If you can't trade it, there's no reason to track it (re: gold, USD, Fed).",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Weekly charts are great on institutional stocks, not on random small cap pumps.",
+      "category": "screening",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "high_tide_flag",
+      "description": "Big move followed by tighter and tighter consolidation, surfing the 20-day MA. Examples: PRTS, TSLA, LVGO, TDOC",
+      "entry_criteria": "Buy when the tight flag breaks out on volume after the consolidation. Stock must be a momentum leader.",
+      "exit_criteria": "Use 10-day moving average close as trailing stop",
+      "keywords": [
+        "high_tide_flag",
+        "tighter_and_tighter",
+        "surfing_20_day",
+        "momentum_leader"
+      ]
+    },
+    {
+      "setup_type": "undercut_and_reclaim",
+      "description": "Stock undercuts a support level or moving average but quickly reclaims - sign of strength",
+      "entry_criteria": "Buy when stock reclaims the level after the undercut",
+      "exit_criteria": "Standard stops",
+      "keywords": [
+        "undercut",
+        "reclaim",
+        "sign_of_strength",
+        "shakeout"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "general",
+      "metric": "adr_percent",
+      "threshold": "4-6%",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "ABUS",
+      "setup_type": "other",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Clear liquidation pattern with lower highs on 1-min chart. Stock couldn't reclaim declining MAs. Risked 40 cents to make 3 bucks. Should have done twice the size."
+    },
+    {
+      "ticker": "AAPL",
+      "setup_type": "other",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "20-day MA transitioned from support to resistance. Home run short on a mega cap - easy to borrow, any size."
+    },
+    {
+      "ticker": "NVAX",
+      "setup_type": "other",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "Lost 96k with $1.50 slippage costing extra 30k. Bounced off 10-day and 65 EMA. Re-shorted and got stopped again for 13k in 30 seconds."
+    },
+    {
+      "ticker": "KODK",
+      "setup_type": "other",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "Didn't realize it was only a $90M company not $1B. Stock up 270% on essentially no news, just momentum pump."
+    },
+    {
+      "ticker": "PRTS",
+      "setup_type": "high_tide_flag",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Perfect high tide flag on micro cap. Big move, tighter and tighter, surfs 20-day, breaks out. Up 53% from breakout. If you need to learn one setup, this is it."
+    }
+  ],
+  "market_regime_notes": "Very choppy/whipsaw market. Past 4 months were easy, now grinding it out. For every winner, 3-4 losers. Breakouts not following through, breakdowns not following through. Some sectors showing strength (growth/software) while others breaking down (airlines, cruise lines). Doing both longs and shorts to adapt. Down 2-3% from equity highs around $18M, was trying to get to $20M.",
+  "key_quotes": [
+    "The money is not made trading, the money is made waiting. That's where the big money is.",
+    "The one who can wait the longest is the one who's gonna win at this game.",
+    "If you need to learn one setup, that's it. That is it. Nothing else required.",
+    "Focus on setups. That's what you need to focus on. You can't control what Trump says or does.",
+    "Most people don't make it in trading because they can't take the mind f***. They think about things logically. You can't think about things logically, just have to follow price.",
+    "The less you think about China and the Fed and this and that, the more money you're gonna make.",
+    "Don't forget to spend at least five ten hours studying charts. Look at every big mover over the past three to five years."
+  ],
+  "video_date": "2020-07-24",
+  "video_title": "Damn its choppy out there",
+  "recap_num": 161
+}

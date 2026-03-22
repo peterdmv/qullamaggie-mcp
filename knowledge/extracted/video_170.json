@@ -1,0 +1,381 @@
+{
+  "video_id": 170,
+  "youtube_url": "https://www.youtube.com/watch?v=WczOCnD0f5w",
+  "topics": [
+    "position_management",
+    "breakout_entries",
+    "earnings_risk",
+    "moving_average_support",
+    "risk_management",
+    "short_selling_overstock",
+    "momentum_leaders",
+    "study_habits"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "FSLY",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Bought at highs of the day after stream, half size because felt like chasing. Went up 7-8% after buying. Strong stocks go straight up when you feel like chasing."
+    },
+    {
+      "ticker": "AMD",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Bounced perfectly off 20-day moving average. Bought on 60-minute chart range breakout. Stop at low 80s. Average 82.06."
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Added 1500 shares at 1910 when it took out trend line flag. Sold half into close, more pre-market. Very technical stock."
+    },
+    {
+      "ticker": "PDD",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Forgot they had earnings. Held almost full size into earnings. Gapped down below stop. Took 173k loss. Broke own rules by being sloppy."
+    },
+    {
+      "ticker": "SOHU",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Beautiful setup, 200% in 3-4 months, ADR 10.2. Should be in scans."
+    },
+    {
+      "ticker": "TWTR",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Slower stock, ADR below 3-4. Good for large accounts. Risk 50 cents to make 10-15."
+    },
+    {
+      "ticker": "SHLL",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Ideal trade example: big momentum stock, pulls back, finds support on key MA, builds higher lows, tight range before breakout, clean breakout, goes straight up."
+    },
+    {
+      "ticker": "BE",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Similar to SHLL. Bought at 13.60s, 50k shares. Big move, pullback, higher lows above 50 day, got tighter, breakout."
+    },
+    {
+      "ticker": "OSTK",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "loss",
+      "notes": "Shorted 20k shares when breaking below rising 20 EMA on 60-min. Reclaimed violently - sign of strength. Took 67k loss."
+    },
+    {
+      "ticker": "RKT",
+      "direction": "long",
+      "setup_type": "ipo_breakout",
+      "outcome": "win",
+      "notes": "Up 50% in 4 sessions. 25% above 10-day, getting scary when extended. Traded on 60-min chart."
+    },
+    {
+      "ticker": "PINS",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Sold due to weak price action, wanted to keep only profitable positions."
+    },
+    {
+      "ticker": "RIOT",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Setting up nice flag, will add if breaks out next week"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Surfing 10/20 day, 20 day almost caught up. Bought high 11s/12s. 60k shares, only sold 2500. Could double/triple."
+    },
+    {
+      "ticker": "VIR",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Sold after 2 months of no movement. 1-1.5% of equity, totally meaningless position. Tired of seeing it."
+    },
+    {
+      "ticker": "NCLH",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "stopped_out",
+      "notes": "Bought 100k shares at 16.29, chased a bit. Should have paid 16.10. NYSE slippage on exit."
+    },
+    {
+      "ticker": "NVX",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Shorted Friday, covered some. Vaccine name pulling back."
+    },
+    {
+      "ticker": "TQQ",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Shorted 26k shares as opening range lows trade. Got stopped out, took 18k loss. Re-entered later."
+    },
+    {
+      "ticker": "BILI",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Bought at 42.87 on 60-min breakout. Correct entry. 35-40k shares. Big move on breakout day."
+    },
+    {
+      "ticker": "SHOP",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Looks like a mini bear flag or big bull flag that may fail"
+    },
+    {
+      "ticker": "CRSP",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "If bought on breakout day should still be holding since never took out lows of breakout day"
+    },
+    {
+      "ticker": "HEQ",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Silver ETF, good setup surfing 10/20 day. Bought some despite low buying power."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Strong stocks make you feel like you're chasing and then go straight up - that's a sign of strength",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The only indicators you need are the 10, 20, and 50 day moving averages",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Pay attention to momentum leaders who find support on key moving averages, build higher lows, then break out of a tight range - tens of millions if you master this",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Always combine fundamentals with technicals - earnings and revenue growth is fuel for leading stocks",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If you're swing trading, never risk more than 1% of your account on any trade",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Position sizes should be around 10-20% of account, but risk on each trade around 0.25-2.5% of account",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When 20 EMA is reclaimed violently after a breakdown, that's a sign of strength - get out of short",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Sell a third or half on day 3-5 then trail with 10-day moving average",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Trim and trail is the name of the game in a bull market - sell small partials into strength",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You compound money by being in stuff that moves, not stuff that doesn't move",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On the long side aim for at least 10x risk reward, preferably 20-30x. On short side at least 1:5, preferably 1:10",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Sometimes the most extended stocks make the biggest moves - don't always sell too early",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For shorting, cover in tranches every 5-10% down since shorts unlikely to go down more than 40-50-60% in a few weeks",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If you aim for swing trading, you need at least 1:10 risk reward. 1:1 to 1:5 won't cut it for swing trading",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The fewer things you worry about the better your trading is going to be - stick to your method and setups",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Win rate of about 25% is fine for swing trading if average winner is much bigger than average loser",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Build a database of thousands of past stock leaders - spend 8-12 hours studying them to ingrain patterns in your brain",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Focus on the top momentum stocks - biggest takeaway from StockBee",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Linear stocks that trade smoothly and surf major moving averages are better than choppy stocks",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "10 losing trades in a row at 1% risk = 10% account loss. 10 winning trades at 10-20x risk = double account. That's why 1% risk works.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Breadth indicators are hit or miss - just focus on price action and setups",
+      "category": "screening",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "breakout",
+      "description": "Momentum leader pulls back to key moving average, builds higher lows, gets tight, then breaks out of range",
+      "entry_criteria": "Stock must be momentum leader, find support on 10/20/50 day MA, build higher lows, have tightness before breakout, clean range break",
+      "exit_criteria": "Sell third to half on day 3-5, trail rest with 10-day moving average",
+      "keywords": [
+        "momentum_leader",
+        "higher_lows",
+        "tightness",
+        "range_break",
+        "surfing_moving_averages"
+      ]
+    },
+    {
+      "setup_type": "parabolic_short",
+      "description": "Overextended stock showing backside where 10/20 EMA start acting as resistance instead of support",
+      "entry_criteria": "Stock up thousands of percent, 10 and 20 EMA on 60-min start sloping down and acting as resistance, lower highs forming",
+      "exit_criteria": "Cover in tranches every 5-10% down",
+      "keywords": [
+        "overextended",
+        "backside",
+        "resistance",
+        "lower_highs",
+        "60_minute"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "breakout",
+      "metric": "adr_percent",
+      "threshold": "3",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "breakout",
+      "metric": "dollar_volume",
+      "threshold": "10000000",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "breakout",
+      "metric": "adr_percent",
+      "threshold": "5",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "SHLL",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Ideal breakout trade: big momentum, pullback to key MA, higher lows, tight range day before breakout, clean breakout goes straight up."
+    },
+    {
+      "ticker": "FSLY",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Strong stocks make you feel like you're chasing then go straight up. Half size because of chasing feeling, then it went up 7-8% more."
+    },
+    {
+      "ticker": "PDD",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Forgot they had earnings, held almost full size into report. Broke own rules by being sloppy. Should have sold half before close."
+    },
+    {
+      "ticker": "OSTK",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "When 20 EMA is violently reclaimed after breakdown, that's a sign of strength - exit immediately. Took 67k loss."
+    },
+    {
+      "ticker": "TSLA",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Tesla is very technical - takes out flags repeatedly. 1500 shares at 1910, sold half into close. Very clean pattern recognition."
+    },
+    {
+      "ticker": "AMD",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Perfect bounce off 20-day MA, bought on 60-min chart range breakout. Stop at low 80s, very tight. Anticipating daily breakout using intraday chart."
+    }
+  ],
+  "market_regime_notes": "Strong bull market with many breakouts following through. Some sector rotation attempts into cruise lines and airlines but software/internet names keep prevailing. Market straight up since March lows. Many stocks gapping up, portfolio heavily long. Breadth deteriorating with more failed breakouts but leaders making huge moves.",
+  "key_quotes": [
+    "Strong stocks - you buy them, you feel like you're chasing, and then they go straight up. That's a sign of strength.",
+    "The only indicators you need are the 10, 20, and 50 day moving averages.",
+    "There's tens of millions if you master that kind of setup.",
+    "You compound your money by being in stuff that moves.",
+    "Trim and trail is the name of the game now.",
+    "The money is not in the trading, it's in the waiting.",
+    "The fewer things you worry about the better your trading is gonna be. Stick to your method, stick to your setups.",
+    "You need to spend a few thousand hours studying stocks, studying past moves.",
+    "Focus on the top momentum stocks - that's the biggest takeaway from StockBee.",
+    "Sometimes the most extended stocks are the ones that make the biggest moves."
+  ],
+  "video_date": "2020-08-21",
+  "video_title": "Lots of setups triggered this week but will they have good follow through",
+  "recap_num": 180
+}

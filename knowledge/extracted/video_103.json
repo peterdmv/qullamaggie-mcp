@@ -1,0 +1,332 @@
+{
+  "video_id": 103,
+  "youtube_url": "https://www.youtube.com/watch?v=RnyU_0eq5ac",
+  "topics": [
+    "portfolio management",
+    "cruise line and airline trades",
+    "bottom bouncer strategy",
+    "short selling setups",
+    "mean reversion shorts",
+    "market regime assessment",
+    "position sizing",
+    "trailing stops"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "MARK",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Thermal camera/scanner play, bought previous day on volume, selling into strength"
+    },
+    {
+      "ticker": "CCL",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "win",
+      "notes": "Cruise line bottom bounce, incredible trade, trailing stops"
+    },
+    {
+      "ticker": "RCL",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "win",
+      "notes": "Cruise line at declining 50-day, target $58"
+    },
+    {
+      "ticker": "NCLH",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "win",
+      "notes": "Strongest cruise line, keeps going higher"
+    },
+    {
+      "ticker": "AAL",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Airline bottom bouncer, bought a couple days ago"
+    },
+    {
+      "ticker": "UAL",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Airline holding"
+    },
+    {
+      "ticker": "W",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "60-minute chart short, up almost 500%, lost $36K on add due to math error, eventually stopped out"
+    },
+    {
+      "ticker": "SYF",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Credit company mean reversion short, stopped out for $16K loss"
+    },
+    {
+      "ticker": "COF",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Credit company short, starter position, decent setup"
+    },
+    {
+      "ticker": "DFS",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "watching",
+      "notes": "Credit company, watching but didn't short due to enough sector exposure"
+    },
+    {
+      "ticker": "INO",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Got stopped out after hours, gave back $150K in profits"
+    },
+    {
+      "ticker": "SPOT",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Taking out long range but volume underwhelming, only 20% revenue growth"
+    },
+    {
+      "ticker": "UAVS",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "still_holding",
+      "notes": "Drone delivery company, speculation about major e-commerce retailer partnership, conference call tomorrow, bought in case it runs to $10"
+    },
+    {
+      "ticker": "CAPR",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Missed the breakout by 30 seconds, couple hundred K missed opportunity"
+    },
+    {
+      "ticker": "BA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Huge laggard, CEO said bleeding cash, bullish sign stock went up on bad headline"
+    },
+    {
+      "ticker": "TLRY",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Found support on rising 20 EMA on 60-minute, hoping for over $10"
+    },
+    {
+      "ticker": "KWEB",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "China internet ETF setting up nicely for later this week"
+    },
+    {
+      "ticker": "BABA",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Setting up nicely again, caught big trade late last year up 25-30%"
+    },
+    {
+      "ticker": "LSCC",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Having a nice breakout"
+    },
+    {
+      "ticker": "MGM",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Right at 50-day, potential swing short on opening range lows"
+    },
+    {
+      "ticker": "HTZ",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Prepping for bankruptcy, big down candle"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Hope it goes to 1500, one of the best trading vehicles ever"
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Surfing the rising 10-day moving average"
+    },
+    {
+      "ticker": "BLDP",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Surfing the rising 10-day moving average"
+    },
+    {
+      "ticker": "SPG",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Same trade as COF/DFS sector, all correlated"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "You never know when the music stops - sell into pops and trail stops",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When bottom bouncers are up 30-50% in a few days and hitting declining 50-day moving averages, expect resistance and potential rug pull",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Size down on opening range lows if your positions are extended bottom bouncers",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If one correlated sector trade works, they all work; if one doesn't, none will",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a stock goes up on terrible headlines (like CEO saying company is bleeding cash), that is a bullish sign",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The ability to change your mind is a superpower in trading - don't be stubborn about market direction",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Find setups where you can risk 30-40 cents to potentially make 2-3 dollars",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Trail stops, sell into strength, cover into weakness",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Sell all bottom bouncer exposure into a gap up day, then potentially flip short",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Most trades come from watch list built during after-hours or pre-market scanning",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When stocks start going straight up with 3-500% moves in a few days, that is a sign the rally may be near peak euphoria short-term",
+      "category": "market_regime",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "mean_reversion_short",
+      "description": "Shorting bottom bouncers that have rallied hard into declining moving averages",
+      "entry_criteria": "Stock rallied 30-50% in days, hitting declining 50-day MA, opening range low break",
+      "exit_criteria": "Cover into weakness, stop above highs",
+      "keywords": [
+        "mean reversion",
+        "declining 50-day",
+        "bottom bouncer",
+        "opening range lows"
+      ]
+    },
+    {
+      "setup_type": "sixty_minute_range_short",
+      "description": "Using 60-minute chart to identify range breaks for short entries",
+      "entry_criteria": "Stock below resistance on 60-minute chart, break of lower range",
+      "exit_criteria": "Stop above range highs",
+      "keywords": [
+        "60-minute chart",
+        "range break",
+        "short"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "opening_range_breakout",
+      "metric": "daily_move_percent",
+      "threshold": "30-50%",
+      "operator": "range",
+      "direction": "maximum"
+    },
+    {
+      "setup_type": "bottom_bouncer",
+      "metric": "days_in_base",
+      "threshold": "declining 50-day moving average",
+      "operator": "max",
+      "direction": "maximum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "W",
+      "setup_type": "other",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "Did the math wrong on position size for the add, intended $20K risk but actually risked $36K - always double-check sizing math"
+    },
+    {
+      "ticker": "SYF",
+      "setup_type": "mean_reversion_short",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "$16K loss, stock bounced off declining 50-day instead of breaking through"
+    },
+    {
+      "ticker": "CAPR",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "Missed the breakout by hesitating 30 seconds, couple hundred K missed - sometimes you have to chase"
+    },
+    {
+      "ticker": "INO",
+      "setup_type": "other",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "Gave back $150K in profits after getting stopped out in after-hours"
+    }
+  ],
+  "market_regime_notes": "Euphoric phase in bottom bouncers - cruise lines, airlines, bankrupt names all rallying 30-50% in days. Hitting declining 50-day MAs which is major resistance. Expects short-term top soon. Growth names relatively weak while bottom names rally. Trading is very cyclical - two weeks of everything turning to gold after two weeks of everything turning to shit. SPY approaching 200-day MA area which will be huge resistance.",
+  "key_quotes": [
+    "You never know when the music stops",
+    "If I knew these things I'd be a billionaire. I'm not, so I have no idea",
+    "If this one superpower I have, it's the ability to change my mind. That really is it. It helps so much in trading. It's the only reason I'm still trading",
+    "Sometimes you just gotta start chasing together with everyone else",
+    "I was on the wrong side and too cautious for a couple of weeks and then I switched and it's like an ATM, like I'm printing money",
+    "I see some people they just can't change their mind once they get convinced of something",
+    "Who says you can't make money in turds - my golden turds are all going higher"
+  ],
+  "video_date": "2020-04-29",
+  "video_title": "Earnings in growth stocks starting to come in",
+  "recap_num": 110
+}

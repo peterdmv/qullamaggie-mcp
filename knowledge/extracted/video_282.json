@@ -1,0 +1,347 @@
+{
+  "video_id": 282,
+  "youtube_url": "https://www.youtube.com/watch?v=XFPV6n-kBnk&t=2s",
+  "topics": [
+    "market correction continuation",
+    "correction warning signs identification",
+    "crypto trust positions",
+    "short bias",
+    "market cycle recognition",
+    "position management in downturn",
+    "pattern of market tops"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "RIOT",
+      "direction": "short",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Short from when it started losing VWAP after bounce to 20 EMA; covered third before close; still short; very strong relative to MARA"
+    },
+    {
+      "ticker": "MARA",
+      "direction": "short",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Closed near lows of day; weaker than RIOT; target 10-day moving average"
+    },
+    {
+      "ticker": "SOS",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Covered around mid-$7 area; vision clearing firm issues forced covering"
+    },
+    {
+      "ticker": "ETHG",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Ethereum trust; only long with substance; selling due to losing 10-day"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Sizing down; final stop is close below 20-day or $43 area; bitcoin trust"
+    },
+    {
+      "ticker": "AMC",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Bought on late day/midday breakout; broke rules selling before stop; regrets - it went higher"
+    },
+    {
+      "ticker": "TESLA",
+      "direction": "short",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Lost 50-day and straight down; still short; potential big move lower; forgot to set stop at one point"
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "short",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Lost 50-day and straight down; still short"
+    },
+    {
+      "ticker": "QSP",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Finally lost rising 20-day; potential big pullback; buying dips no longer working"
+    },
+    {
+      "ticker": "FUBO",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Shorted at opening range lows; small position; only half size chased a bit"
+    },
+    {
+      "ticker": "HEQ",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "stopped_out",
+      "notes": "Stopped out again; only remaining long for a while; silver play"
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Potential short if it stalls after bounce"
+    },
+    {
+      "ticker": "ROKU",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Undercut 50-day then bouncing; showing some strength"
+    },
+    {
+      "ticker": "TDOG",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Closed below 20-day so sold; gapping down next day - rules saved money"
+    },
+    {
+      "ticker": "BILLY",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Sold yesterday when it closed below 20-day; good exit; now building a new base"
+    },
+    {
+      "ticker": "CME",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Expects big bounce at some point - could go up 100% from current levels to declining 20-day; highly shorted"
+    },
+    {
+      "ticker": "TRXC",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "High tight flag that broke out and doubled in a week - too thin to trade at his size"
+    },
+    {
+      "ticker": "SENS",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "High tight flag that doubled in a week - too thin to trade at his size"
+    },
+    {
+      "ticker": "ZOM",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Three high tight flags in Jan/Feb that all worked - incredible setups; too thin"
+    },
+    {
+      "ticker": "SNDL",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "High tight flag on 60-min; had it on watchlist; tripled or so in a few days; missed it"
+    },
+    {
+      "ticker": "ISAIAH",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "5-star high tight flag example: big momentum, orderly pullback, surfing 10-day, very tight, broke out on high volume; quadrupled in 10-14 days"
+    },
+    {
+      "ticker": "UVXY",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Stalking for potential long if markets continue to sell off; looking for washout signal"
+    },
+    {
+      "ticker": "NIO",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Breaking 20-day; likely lower"
+    },
+    {
+      "ticker": "SQUARE",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Showed weakness with reversal candle on big volume; shorted on break of 20-day"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "The market has been warning about this for 2-3 weeks - all you had to do was listen. Warning signs stack up before corrections.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Warning sign #1: A lot of extended stocks with no new long setups",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Warning sign #2: Multiple breakouts from prior weeks failing quickly",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Warning sign #3: Leading stocks breaking their 10-day moving averages for the first time in weeks/months",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Sentiment indicators are consistently wrong - they were flashing warnings for all of 2020 which was the best year; focus on price action not sentiment",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Focus on the leading indicator: what are stocks doing, what is working, are there setups, are setups following through",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Never be a fanatic about any stock or sector - have an open mind and listen to the market",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When stocks that have surfed 20-day for months break that moving average, study what happened historically - usually bad things follow",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "To short RIOT: wait for bounce to declining 20 EMA on 60-min, then build lower highs, then short when losing VWAP",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Cover short positions before close if the stock closed too strong for the day - reduces overnight gap-up risk",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Rules saved you: TDOG and BILLY closed below 20-day so sold; both gapped down next day - rules work",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "High tight flags in small/micro caps: January-February 2021 had an extraordinary number; many doubled or tripled in a week",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Do not trade parabolic shorts if you have a small account or are new to trading - most will blow up",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Getting kicked out of clearing firm (vision): be prepared with backup brokers; large short positions in low-priced securities create volatility issues",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "This is not a time to be aggressive on long or short side - choppy; wait for clear signals",
+      "category": "market_regime",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "flag_pattern",
+      "description": "High tight flag: stock up 1000%+ in a few months, then digests in tight consolidation building higher lows. January-February 2021 had extraordinary number of these in small/micro caps.",
+      "entry_criteria": "Breakout of the tight flag on volume",
+      "exit_criteria": "Close below 10-day or 20-day moving average",
+      "keywords": [
+        "high tight flag",
+        "small cap",
+        "micro cap",
+        "tight consolidation",
+        "higher lows",
+        "volume breakout"
+      ]
+    },
+    {
+      "setup_type": "parabolic_short",
+      "description": "Short on bounce to declining 20 EMA after initial breakdown. Wait for lower highs to form, then short when stock loses VWAP.",
+      "entry_criteria": "Bounce to declining 20 EMA on 60-min, build lower highs, lose VWAP",
+      "exit_criteria": "Reclaims VWAP or declining 20 EMA",
+      "keywords": [
+        "declining 20 EMA",
+        "lower highs",
+        "VWAP loss",
+        "60-minute",
+        "bounce short"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "high_tight_flag",
+      "metric": "daily_move_percent",
+      "threshold": "100%+ in 1-3 months",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "any",
+      "metric": "dollar_volume",
+      "threshold": "150M",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "TRXC",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "5-star high tight flag that doubled in a week - too thin for large account. These were the setups of Jan/Feb 2021 for those with smaller accounts."
+    },
+    {
+      "ticker": "TESLA",
+      "setup_type": "flag_pattern",
+      "direction": "short",
+      "outcome": "still_holding",
+      "lesson": "High tight flag failure → big move lower. Lost 50-day and straight down. Near peak profit for the year."
+    },
+    {
+      "ticker": "TDOG",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Rules worked perfectly: closed below 20-day, sold per rules, gapped down next day. Always follow your sell rules."
+    },
+    {
+      "ticker": "AMC",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Broke own rules by selling before stop - stock went higher. Never override trailing stops with opinion."
+    }
+  ],
+  "market_regime_notes": "Full market correction in progress (late Feb/early March 2021). Qullamaggie is nearly 100% short: TSLA, PLUG, RIOT, MARA, FUBO, and others. Only GBTC/ETHG as tiny longs. He notes this year is on track for ~100% gains (was near 100% YTD). The high tight flags in small/micro caps have been the key setups of Jan/Feb 2021 - many doubled/tripled within a week.",
+  "key_quotes": [
+    "If you learn the skill of listening to the market it's a very valuable skill to have as a trader as an investor",
+    "All these things have happened over the past 12 months and the past 12 months have been the best 12 month period since 99-2000",
+    "Sentiment indicators have been constantly flashing warning signs and the past 12 months have been the best markets ever to trade",
+    "January was the month of high tight flag breakouts in small/micro cap names - I've never seen so many",
+    "Two stocks that keep bugging me: TRXC and SENS - two high tight flags that broke out and doubled in a week",
+    "The market has been warning about this for 2-3 weeks - all you had to do was listen"
+  ],
+  "video_date": "2021-02-22",
+  "video_title": "Easy money over for now in the markets",
+  "recap_num": 291
+}

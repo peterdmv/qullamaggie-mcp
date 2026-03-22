@@ -1,0 +1,237 @@
+{
+  "video_id": 214,
+  "youtube_url": "https://www.youtube.com/watch?v=q1qcQVp3UAw",
+  "topics": [
+    "earnings momentum",
+    "parabolic short watching",
+    "position management overextension",
+    "IPO breakouts",
+    "flipping long to short",
+    "day trading extended stocks"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "NIO",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Watching for short; 100k shares short; still front-sided; monitoring for vwap fail and lower highs"
+    },
+    {
+      "ticker": "XPEV",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "win",
+      "notes": "Up almost 60% from entry in a few days; selling to strength aggressively; hard to flip to short after such a good long"
+    },
+    {
+      "ticker": "ARIE",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Solar IPO up big; shorted when lost first red 5-min candle and lost vwap simultaneously; 100k shares"
+    },
+    {
+      "ticker": "SQ",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "still_holding",
+      "notes": "20k shares; bought opening range highs on earnings EP; building higher lows on 1-minute chart"
+    },
+    {
+      "ticker": "TTD",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "win",
+      "notes": "Very strong EP move; wish had it; missed"
+    },
+    {
+      "ticker": "NET",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "win",
+      "notes": "Strong EP; should have held"
+    },
+    {
+      "ticker": "FTCH",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Up 50% from breakout 4 days ago; potential short setup here - taking out lows of day"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Looking great for next week; if breaks 438-440 area could run to 600"
+    },
+    {
+      "ticker": "CRSR",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Recent IPO; Corsair gaming; no setup here"
+    },
+    {
+      "ticker": "SNOW",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Building higher lows in base; potential breakout"
+    },
+    {
+      "ticker": "APPS",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Straight up from breakout"
+    },
+    {
+      "ticker": "PLTR",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "win",
+      "notes": "Up 40% from entry area; still building"
+    },
+    {
+      "ticker": "IIPR",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Leading cannabis/REIT stock building up"
+    },
+    {
+      "ticker": "VSTO",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Ammo/hunting; random piece of crap stock"
+    },
+    {
+      "ticker": "LTHM",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Lithium; reported today; very thin"
+    },
+    {
+      "ticker": "SILO",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Building higher lows intraday; potential"
+    },
+    {
+      "ticker": "ACBI",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "ACB yesterday was one of the best 5-star setups missed"
+    },
+    {
+      "ticker": "GOPRO",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "Gapping up on earnings; spotty earnings history; entry now long gone"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "When a stock is up almost 60% from entry in a few days, sell aggressively and do not wait for trailing stop",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For parabolic shorts: stop is the highest of day, or a lower high, or reclaim of vwap - dynamic based on situation",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Flipping from long to short (or vice versa) is very hard psychologically - a common weakness",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When stock shows first red 5-min candle AND loses vwap simultaneously on an extended stock - that's a strong short entry",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Day trading extended stocks: opening range lows, first red 5-min candle, vwap fails are the setups",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If too many stocks happening simultaneously, you'll miss 5-star opportunities - manage watchlist carefully",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Never put more than 20-25% of account into any single position - position sizing protects from catastrophic events",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Stocks that close weak after being up big on earnings day can be day-traded short",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For extended stocks that are 3-4 days up: day trade short via opening range lows or first red 5-min; these made first half million",
+      "category": "entry",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "parabolic_short",
+      "description": "Extended stock losing first red 5-minute candle while also losing vwap simultaneously - double confirmation of weakness",
+      "entry_criteria": "First red 5-minute candle + vwap loss at same time on extended stock; or opening range lows",
+      "exit_criteria": "Dynamic: high of day, lower high pattern, or reclaim of vwap",
+      "keywords": [
+        "first red 5-minute",
+        "vwap loss",
+        "extended",
+        "lower highs",
+        "opening range lows"
+      ]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "XPEV",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Up almost 60% from entry - sold aggressively. When a stock is up 60% in just a few days you must sell into strength. Couldn't flip to short after being so bullish on it long."
+    },
+    {
+      "ticker": "ARIE",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "still_holding",
+      "lesson": "Solar IPO went up big; shorted when first red 5-minute candle AND vwap loss happened simultaneously. 100k shares with tight stop."
+    },
+    {
+      "ticker": "FTCH",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "unknown",
+      "lesson": "Up 50% in 4 days - classic parabolic short opportunity now at taking out lows of day. Great day trade. Too thin for large account but great setup."
+    }
+  ],
+  "market_regime_notes": "Strongly bullish environment. 140% net long. Most growth stocks following through from election catalyst breakout. Multiple sectors strong. However, overextended stocks (XPEV, NIO, ARIE) becoming short candidates as they get too extended. Day was peak earnings day for growth stocks - many EPs happening simultaneously making it hard to focus. Key lesson: when up 60% in a few days, sell aggressively.",
+  "key_quotes": [
+    "It's very hard to flip from long to short - I've always struggled with that",
+    "When a stock shows the first red 5-minute candle AND loses vwap at the same time on an extended stock - that's a strong entry for a short",
+    "Day trading extended stocks: opening range lows, first red 5-minute candle, vwap fails - this is how I made my first couple million",
+    "Never put more than 20-25% of your account into any single position - this is why position sizing is so important",
+    "The problem with days like this is there are too many things going on and you miss five-star opportunities"
+  ],
+  "video_date": "2020-11-06",
+  "video_title": "Super earnings reactions in $TTD $NET $SQ $Z $ROKU",
+  "recap_num": 224
+}

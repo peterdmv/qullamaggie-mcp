@@ -1,0 +1,185 @@
+{
+  "video_id": 411,
+  "video_date": "2021-10-22",
+  "video_title": "Epic opportunities $DWAC $PHUN etc",
+  "recap_num": 394,
+  "source": "fewmoredays.io",
+  "youtube_url": null,
+  "topics": [
+    "parabolic_short",
+    "mean_reversion",
+    "momentum_stocks",
+    "swing_trading_vs_daytrading",
+    "market_opportunity",
+    "position_sizing",
+    "imagination_in_trading"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "DWAC",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Up 1600% in two sessions; shorted after halts, covered in tranches. Noted this was a top-5 asymmetric opportunity of his career. Also held long from prior days and sold in high 40s/70s. The magnitude of the run on a double/triple-digit stock made shorting extremely high probability."
+    },
+    {
+      "ticker": "PHUN",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "watching",
+      "notes": "DWAC sympathy play, also halted repeatedly. Tried to short low/mid 19s but technical issues prevented fill. Even from -50% off highs at ~12, still considered a good short entry. Noted could have been instant $2M trade."
+    },
+    {
+      "ticker": "CRTD",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "watching",
+      "notes": "Trump pump sympathy play like DWAC/PHUN. Was never halted so breakdown was easier to play. Missed it due to focus on DWAC/PHUN."
+    },
+    {
+      "ticker": "HX",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Had imagination that it would go to $10, actually went to $7 in after-hours. Regret for not adding on breakdowns / 5-min ORLs."
+    },
+    {
+      "ticker": "NRGU",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Bought breakout."
+    },
+    {
+      "ticker": "HUDI",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "watching",
+      "notes": "Up many days in a row, good exhaustion setup. Wait for momo to break, wait for weakness, can have big mean reversions."
+    },
+    {
+      "ticker": "AFRM",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "watching",
+      "notes": "Very explosive, kept going higher. Noted that stocks you feel like you're chasing are often the ones that work out."
+    },
+    {
+      "ticker": "EDU",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "watching",
+      "notes": "Building higher lows, surfing the 10-day. Waiting for 2.55 breakout."
+    },
+    {
+      "ticker": "GLD",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "watching",
+      "notes": "Flag on monthly, building HLs for ~2 years, getting tighter. Surfing 10-monthly. Could make multi-year move on breakout."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "When a stock is up 1600%+ in two sessions on a double/triple-digit stock, the odds strongly favor a short — stack the odds in your favor on extreme parabolic moves.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On parabolic shorts, after a failed halted-up open, wait for vwap retests to add to the short position; use the previous pivot as your stop rather than the HOD.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For mean reversion shorts: wait for the 5-minute first green candle as entry signal — the stock can easily bounce back to vwap from there.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Even after a -50% drop from highs, an extended parabolic stock can still be a good short entry — do not underestimate how far these things fall.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On extreme momo days, the asymmetric r/r is in the trade — having imagination about the magnitude of the move is what separates big winners from small ones.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On breakdowns, add on 5-minute ORLs — do not be too conservative with adds on confirmed breaks.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Most annual trading profits can come from just a few months, and most monthly profits from just a few days — capitalize when extreme opportunities arise.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When competing with unsophisticated retail investors (momo/sympathy plays), the edge is larger than trading futures where you face institutional competition.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Swing trading leads to profitability faster and allows bigger scaling than daytrading — avoid daytrading unless your personality requires action.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Do not randomly sell into strength — trail some position and let big winners run; randomly selling into strength is a loser strategy for building spectacular returns.",
+      "category": "exit",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "parabolic_short",
+      "description": "A stock up 1600%+ in extremely few sessions, typically halting repeatedly, with sympathy plays following the primary mover. Primary setup for mean reversion short.",
+      "entry_criteria": "Short after halt-halt sequence pauses; look for vwap retests for adds. Even -50% from highs can be a valid entry. Wait for 5-min first green candle for re-entries.",
+      "exit_criteria": "Cover in tranches; use previous pivot as stop; target moves toward 10-day MA (50%+ lower) or further.",
+      "keywords": ["parabolic", "halts", "sympathy", "momo", "mean_reversion", "vwap", "1600_percent"]
+    },
+    {
+      "setup_type": "exhaustion_short",
+      "description": "Stock up many consecutive days in a row (like HUDI) — exhaustion setup for mean reversion.",
+      "entry_criteria": "Wait for momentum to break, wait for weakness signal. These can have very big mean reversions.",
+      "exit_criteria": "Not specified explicitly.",
+      "keywords": ["exhaustion", "consecutive_up_days", "mean_reversion", "extended"]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "DWAC",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Imagination limits profits — ended imagination at 70 on the long side earlier, and could have managed the short far more aggressively. Always underestimate extreme momo moves. Should have added more on breakdowns and 5-min ORLs."
+    },
+    {
+      "ticker": "PHUN",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "stopped_out",
+      "lesson": "Technical issues (broker not filling the short) cost a potential $2M trade. Having a backup broker is critical. Even after missing the top entry, reshort at -50% from highs is still a valid entry."
+    },
+    {
+      "ticker": "HX",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Needed imagination that it would go to $10 — went to $7 after-hours. Should have added on 5-min ORL breakdowns more aggressively."
+    }
+  ],
+  "market_regime_notes": "Extreme momentum environment in late October 2021. DWAC/PHUN/CRTD Trump-related pump creating massive momo. Described as one of the most epic opportunity days ever — asymmetric day with some of the biggest money made in a single session. Sympathy plays cascading from primary to secondary to tertiary names.",
+  "key_quotes": [
+    "Unfortunately my imagination ended in the low 70s.",
+    "The ones with the biggest imagination are the ones that win at this game.",
+    "DWAC up 1600% in two sessions — on double or triple digit stocks it's ultra rare, you're just stacking the odds in your favour.",
+    "Most of your profits can come from just a few months per year especially swing trading, and most in a month may just come from a few days.",
+    "Trading — get your sh*t together, the sky is the limit, no one is gonna limit you.",
+    "If you're not comfortable trading something it means you haven't studied those types of setups.",
+    "Competing against idiots or unsophisticated investors — that's where you have the competitive edge.",
+    "It's amazing how many questions can be answered if you simply put in some effort and find it out yourself."
+  ]
+}

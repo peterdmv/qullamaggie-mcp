@@ -1,0 +1,386 @@
+{
+  "video_id": 249,
+  "youtube_url": "https://www.youtube.com/watch?v=MiEYFeBV8jM",
+  "topics": [
+    "new year 2021",
+    "bitcoin bull run",
+    "oil and gas rotation",
+    "gold breakout",
+    "mean reversion setups",
+    "VWAP trading",
+    "sector scanning",
+    "QS parabolic trade resolution",
+    "growth stocks weakness"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "GBTC",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "bitcoin trust; held 3 months; trading around it; 5-star flag breakout from 20K range; on way to 50K; potential 3M+ trade"
+    },
+    {
+      "ticker": "QS",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "down 47% from short entry; covered all as can't reborrow; also considering as mean reversion long if goes to 50-day"
+    },
+    {
+      "ticker": "RIOT",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "sold when closed below 10-day"
+    },
+    {
+      "ticker": "MARA",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "stopped_out",
+      "notes": "ugly high-volume candle - they had offering; closed below 10-day; sold"
+    },
+    {
+      "ticker": "CAN",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "win",
+      "notes": "bitcoin related mining; bought when took out highs late day; gapping up now"
+    },
+    {
+      "ticker": "NIO",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "second biggest position; good entry yesterday; China EV leader"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "biggest position; grinding up; market barometer"
+    },
+    {
+      "ticker": "TTD",
+      "direction": "short",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "still working; losing 50-day now"
+    },
+    {
+      "ticker": "CRWD",
+      "direction": "short",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "still working"
+    },
+    {
+      "ticker": "TNA",
+      "direction": "short",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "covered pre-market when big gap up came"
+    },
+    {
+      "ticker": "ARKK",
+      "direction": "short",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "ARK Innovation; stopped out as held 20-day"
+    },
+    {
+      "ticker": "ARKG",
+      "direction": "short",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "ARK Genomics; stopped out; both held 20-day support"
+    },
+    {
+      "ticker": "NUGGET",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "triple gold miner ETF; gold breaking out of 6-month base on weekly"
+    },
+    {
+      "ticker": "CHAIN",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "gold related ETF; entering on opening range highs"
+    },
+    {
+      "ticker": "XOP",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "oil and gas exploration ETF; sector showing strength"
+    },
+    {
+      "ticker": "BINGO",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "going parabolic; wait for it to get to 6-6.50 then short if fails; day two or three"
+    },
+    {
+      "ticker": "BTBT",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "bitcoin mining; parabolic; prefer it to go to 40 before shorting; too early today"
+    },
+    {
+      "ticker": "CGC",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "cannabis; setting up; weed sector perking"
+    },
+    {
+      "ticker": "TLRY",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Tilray cannabis; looks decent on weekly; potential setup"
+    },
+    {
+      "ticker": "SNDL",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "cannabis; perking higher"
+    },
+    {
+      "ticker": "AIRBNB",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "weak; wait for right time for short"
+    },
+    {
+      "ticker": "MGNI",
+      "direction": "short",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Magnite; breakdown from 30; started building lower highs; 20-day resistance"
+    },
+    {
+      "ticker": "FUBO",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "potential bounce from 50-day; ideal: closes weak, gaps down Monday; then opens range high = mean reversion long"
+    },
+    {
+      "ticker": "QS",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "mean reversion long candidate for tomorrow; if gaps down, then opening range high is entry"
+    },
+    {
+      "ticker": "EXCEL",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "mean reversion long candidate after big drop"
+    },
+    {
+      "ticker": "ROKU",
+      "direction": "short",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "vulnerable below 20-day; adding if takes out lows of day; target 50-day or 100-day"
+    },
+    {
+      "ticker": "LASER",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "looks really good; could tighten up for big opportunity"
+    },
+    {
+      "ticker": "FCX",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Freeport; copper; good setup yesterday; follow-through"
+    },
+    {
+      "ticker": "CLN",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "clean energy; setting up; few more days sideways would be ideal"
+    },
+    {
+      "ticker": "XLNX",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "broke out of 50-day; good setup"
+    },
+    {
+      "ticker": "UAL",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "United Airlines; very tight; setting up for next week"
+    },
+    {
+      "ticker": "AAL",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "American Airlines; tight; airlines starting to look good"
+    },
+    {
+      "ticker": "SPR",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "thin but seasonal; airlines adjacent"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Flag setups work across all asset classes - stocks, crypto, commodities - same patterns, same supply and demand",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Bitcoin parabolic rules: don't short on day 1-2; wait for the backside; prefer stock to reach 35-40 before shorting",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For mean reversion longs after big drops: look for gap down then opening range highs - QS, FUBO, EXCEL are candidates",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Moving averages act as support on the way up and resistance on the way down for momentum stocks",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When sector gets hot, laggard names in that sector start getting chased - buy the leaders first",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Metals and oil are leading right now, growth and recent IPOs are weak - adjust exposure accordingly",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a name closes below 10-day with ugly high-volume candle (like MARA offering), sell it",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "After covering parabolic short, consider if the same name can be a mean reversion long",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "JD ADR is too slow to trade even with a decent setup - never trade slow stocks",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You can't get an edge trading a stock that's choppy all over the place - you need orderly structures",
+      "category": "entry",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "other",
+      "description": "Mean reversion long after parabolic collapse: QS, FUBO, EXCEL as candidates; ideally closes weak today, gaps down Monday, then opening range highs as entry; big moves required first",
+      "entry_criteria": "After 50%+ decline from high; gap down on the day; then takes out opening range highs",
+      "exit_criteria": "Trail with 10 EMA on 60-minute",
+      "keywords": [
+        "mean reversion",
+        "gap down",
+        "opening range highs",
+        "bounce",
+        "parabolic reversal"
+      ]
+    },
+    {
+      "setup_type": "base_breakout",
+      "description": "Gold breaking out of 6-month base on weekly chart; GDX miners ETF also reacting; entering via NUGGET and CHAIN (triple gold miner ETFs)",
+      "entry_criteria": "Gold breaking 6-month weekly base; ETF opening range highs",
+      "exit_criteria": "Trail with 20-day on ETF",
+      "keywords": [
+        "gold breakout",
+        "6-month base",
+        "weekly chart",
+        "miners",
+        "ETF"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "other",
+      "metric": "daily_move_percent",
+      "threshold": "50",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "base_breakout",
+      "metric": "adr_percent",
+      "threshold": "10+",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "QS",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Down 47% from short entry; nailed it 3 times on long AND short side; the language of setups works in all directions"
+    },
+    {
+      "ticker": "MARA",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Ugly high-volume candle from offering = closed below 10-day = sell; don't hold through ugly candles"
+    },
+    {
+      "ticker": "CAN",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Bitcoin mining; late-day entry when took out highs of day; hot sector chasing bitcoin move"
+    },
+    {
+      "ticker": "FCX",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Copper/Freeport - sector where most good setups are right now; oil/gold/copper leading"
+    }
+  ],
+  "market_regime_notes": "January 4, 2021 - Happy New Year. Bitcoin surging toward 50K. Gold breaking out of 6-month weekly base. Oil and gas exploration names showing setups. Growth/tech names (MARA, RIOT, TTD, CRWD) showing weakness. Cannabis names perking. Biotech vaccine names (BNTX, MRNA) pulling back to key support levels. Market clearly in rotation away from growth toward real assets (oil, gold) and bitcoin. Sectors with good setups: oil/gas exploration, gold miners, bitcoin/crypto, some cannabis.",
+  "key_quotes": [
+    "Learn these setups - you're gonna make a lot of money in many different asset classes - doesn't just work on stocks; works on anything with momentum",
+    "Bitcoin - when it broke out from the 20K range I said it goes to 50K easily - 5-star flag; learn these setups",
+    "Moving averages act as support on the way up and resistance on the way down - these things work so well on momentum stocks",
+    "It's almost like cheating - as close to legally cheating in the stock market as you can get",
+    "You can't have an edge on something choppy and random - you need orderly structures",
+    "After covering a parabolic short, that same name can become a mean reversion long candidate"
+  ],
+  "video_date": "2021-01-04",
+  "video_title": "870% returns in 2020",
+  "recap_num": 258
+}

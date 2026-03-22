@@ -1,0 +1,315 @@
+{
+  "video_id": 315,
+  "youtube_url": "https://www.youtube.com/watch?v=b8EW_SdaMwQ&t=6739s",
+  "topics": [
+    "live trading",
+    "biotech episodic pivot",
+    "bitcoin flag setup",
+    "position management",
+    "inactivity as edge",
+    "trading rule education",
+    "account building advice"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "W",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "great setup; getting very tight; building higher lows; needs to break out"
+    },
+    {
+      "ticker": "CARVANA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "similar setup to Wayfair; very similar; just needs to break out"
+    },
+    {
+      "ticker": "TESLA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "potentially setting up; triangle on weekly; undercut 150-day then reclaimed; building higher lows"
+    },
+    {
+      "ticker": "BTC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Bitcoin flagging around 58-59k; beautiful flag; if breaks 60k goes to 80-90-100k"
+    },
+    {
+      "ticker": "AFMD",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "potential EP; phase one data; only 4 patients so very uncertain; too thin for real size"
+    },
+    {
+      "ticker": "SHOPIFY",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "bought when took out highs of day; may fail at 50-day"
+    },
+    {
+      "ticker": "LRCX",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "building higher lows; incredibly tight; target 750+; trailing with 20-day"
+    },
+    {
+      "ticker": "AMAT",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "trailing with 20-day; semiconductor leader"
+    },
+    {
+      "ticker": "TIGR",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "bought last week; strong from rising 100-day bounce"
+    },
+    {
+      "ticker": "RBLX",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "entry day mentioned; building higher lows; 50-80k shares originally, now 50k"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "keeping third size; if closes really weak will sell; Bitcoin could make big move"
+    },
+    {
+      "ticker": "RIOT",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "bitcoin miner; volatile intraday; tiny daily candle"
+    },
+    {
+      "ticker": "HOFV",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "NFT name; fading; probably getting stopped out"
+    },
+    {
+      "ticker": "GMBL",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "gaming stock setting up nicely; on watch"
+    },
+    {
+      "ticker": "MU",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "incredibly tight; building higher lows since earnings day; should make big move once gets going"
+    },
+    {
+      "ticker": "FIVERR",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "interesting; likes company and stock setup; but so-so"
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "building higher lows; could have setup in few weeks"
+    },
+    {
+      "ticker": "SAVE",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "airline; already have airline exposure so passed"
+    },
+    {
+      "ticker": "DVN",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "oil name; looks decent"
+    },
+    {
+      "ticker": "PLTR",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "setting up soon is a stretch; needs a lot of work"
+    },
+    {
+      "ticker": "UBER",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "doesn't look bad; still building big flag"
+    },
+    {
+      "ticker": "CHEWY",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "surfing rising 150-day; really tight; not bad; but below 50 and 100-day"
+    },
+    {
+      "ticker": "DVAX",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "surfing 50-day; building higher lows; getting tighter; vaccine play sector"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Breakouts can happen at any time of day - it doesn't matter when it breaks, it breaks. Most breakouts happen early because that's how markets work but it's irrelevant",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The only remedy for ignorance is education - if you study thousands of breakouts of leading stocks going back decades, you'll see they can break out any time of day",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Inactivity is the key - made only 3-4 trades this week; never been this inactive in trading career",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Build on strength not weakness: if you have 30k left after losses, take 70k and put in bank, trade with 30k, once you double it take another 30k from bank",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Phase one biotech EPs are super tricky - only 4 patients is basically random data; pass unless there's more data to be confident",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For early stage biotech EPs, earnings/revenue don't matter - it's the clinical data that drives the move",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When you have 200+ active alerts, you need to be organized about watchlist management",
+      "category": "screening",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "If the setup looks like a barcode (very tight candles all the same), it's about to make a big move",
+      "category": "entry",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Winning in trading is all about being the best loser - if you're the better loser than the next guy, you're going to win",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Trail faster movers with 10-day; use both 10 and 20-day moving averages depending on experience level",
+      "category": "exit",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "episodic_pivot",
+      "description": "Biotech EP on phase one data - stock gaps up on clinical trial results with big volume out of a tight range",
+      "entry_criteria": "Big volume immediately at open (average volume in first minutes), significant gap up 10%+, news is genuinely positive",
+      "exit_criteria": "Trail with moving averages; take partial on day 3-5",
+      "keywords": [
+        "biotech",
+        "phase one",
+        "clinical data",
+        "gap up",
+        "volume"
+      ]
+    },
+    {
+      "setup_type": "flag_pattern",
+      "description": "Bitcoin flag - powerful flag below all-time highs after big run; extremely tight range building higher lows",
+      "entry_criteria": "Buy when breaks above 60k resistance; looks like 2017 setup before parabolic move",
+      "exit_criteria": "Trail with 10-day",
+      "keywords": [
+        "bitcoin",
+        "flag",
+        "tight range",
+        "parabolic mode",
+        "60k"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "general",
+      "metric": "adr_percent",
+      "threshold": "5-6%",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "relative_volume",
+      "threshold": "average volume in first few minutes",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "SHOPIFY",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "Bought when took out highs of day; should have done FCX instead which had cleaner setup"
+    },
+    {
+      "ticker": "AFMD",
+      "setup_type": "episodic_pivot",
+      "direction": "watching",
+      "outcome": "unknown",
+      "lesson": "Phase one biotech EP with only 4 patients - too uncertain and too thin; passed on it correctly"
+    },
+    {
+      "ticker": "RBLX",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "Recent IPO building higher lows; less liquid so couldn't do full size; 50k shares; these can make big moves"
+    },
+    {
+      "ticker": "HOFV",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "NFT name fading along with whole sector; these names lost momentum after the NFT hype cooled"
+    }
+  ],
+  "market_regime_notes": "Very cautious market environment. Inactivity at record high for Kristjan - only 3-4 trades in a week, unprecedented in career. Semiconductors still strong. Reopening trades all dead. Bitcoin building beautiful flag around 58-59k area; potential parabolic move if breaks 60k. Credit Suisse and Nomura blow-ups from Archegos leverage event discussed. Waiting for earnings season to start for bigger opportunities. NFT names fading. Overall: wait for earnings season for next big moves.",
+  "key_quotes": [
+    "Inactivity is the key - I've never been this inactive in my trading career",
+    "It doesn't matter when a breakout happens - if it's a good setup you buy it when it breaks out",
+    "The only remedy for ignorance is education",
+    "Winning in the game of trading it's all about being the best loser you can be",
+    "Build on strength not weakness - take 70k put it in the bank and trade with 30k",
+    "I made like three trades this week - I've never been this inactive in my trading career",
+    "Bitcoin breaks sixty thousand it's gonna go to eighty ninety a hundred thousand"
+  ],
+  "video_date": "2021-04-09",
+  "video_title": "Long bases forming in tech and software names",
+  "recap_num": 321
+}

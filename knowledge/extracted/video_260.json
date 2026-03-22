@@ -1,0 +1,250 @@
+{
+  "video_id": 260,
+  "youtube_url": "https://www.youtube.com/watch?v=rhn_USs7vWA",
+  "topics": [
+    "live trading session",
+    "weed stock euphoria",
+    "plug power short",
+    "tilray and aphria trades",
+    "following cell rules",
+    "episodic pivots",
+    "lock-up expiration",
+    "blackberry historical trade",
+    "market leaders"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "PLUG",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Short from low 70s; frustrating gap downs; tried multiple times intraday with losses; covered some; VWAP key level; lockup expiring tomorrow"
+    },
+    {
+      "ticker": "CHRA",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "12-year contract with Dominion Energy; good setup catalyzed by news"
+    },
+    {
+      "ticker": "TILRAY",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Up 150% from entry in two weeks; bought when it reclaimed declining 50-day on weekly; had 3.3 million shares at good entry; sold most shares"
+    },
+    {
+      "ticker": "APHA",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Up 60-65%; sold most shares; weed sector euphoria"
+    },
+    {
+      "ticker": "CROWDSTRIKE",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "win",
+      "notes": "EP worked perfectly — surfing the 10 and 20 day since EP; straight up since; didn't take the EP trade"
+    },
+    {
+      "ticker": "ESTC",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "win",
+      "notes": "Also from the EP — same story"
+    },
+    {
+      "ticker": "BINGO",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Passed on it yesterday; too many things to do"
+    },
+    {
+      "ticker": "PLTR",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Actually looks like a pretty decent setup; 38M shares on PLUG is 15% of float — not that big for lock-up"
+    },
+    {
+      "ticker": "TESLA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Super super tight on 60-minute, big move either way; leading indicator for speculation money in this cycle"
+    },
+    {
+      "ticker": "RIOT",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Watching — if PLUG fails here could easily fade back to 20 and maybe 50 day"
+    },
+    {
+      "ticker": "LAC",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Relentless — hasn't even touched the 10-day since move started"
+    },
+    {
+      "ticker": "LEMONADE",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Had a good setup yesterday — tried to break down, rallied into declining resistance, started fading, then Citron hit it"
+    },
+    {
+      "ticker": "FUBO",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Surfing the 50-day; may need more time"
+    },
+    {
+      "ticker": "ENPH",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Looks a bit better but ideally more sideways"
+    },
+    {
+      "ticker": "BLACKBERRY",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Historical trade discussed — massive EP in 2004 followed by 300% move in a year; another big move 2006-2007"
+    },
+    {
+      "ticker": "HEXO",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Small weed name — still can't sell because IB account locked"
+    },
+    {
+      "ticker": "MSTR",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Watching bitcoin for guidance; lockup not that significant at 15% of float"
+    },
+    {
+      "ticker": "SOCKS_CLEAN",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Watching clean energy ETFs/names for potential short setups"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "When a stock is up 150% in two weeks you have to sell it — cannot hold incredibly extended stocks even if the market keeps going.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If things close strong, hold; if things close weak, sell — use the close as a key decision point.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Look at the weekly chart for major setups, not just the daily — TILRAY was a huge trade identified from the weekly setup reclaiming the declining 50-day.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Tesla is the leading indicator for speculation money in the current market cycle — watch Tesla's 10-day for overall market health.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If Tesla loses the 10-day it is not a good thing for the broader market.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Episode pivots (EPs) from market leaders like CRWD and ESTC should be tracked — even if you miss the EP, the stock will surf the 10 and 20 day in clean moves afterward.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Lock-up expirations matter only if they are very large relative to float — 15% of float is not particularly meaningful.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Being short on a stock when a lock-up expires adds downside pressure — a valid catalyst for short thesis.",
+      "category": "entry",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "episodic_pivot",
+      "description": "CRWD and ESTC both had EP entries which led to surfing the 10 and 20 day MAs cleanly since the EP. This is the ideal EP behavior — stock goes right away and never looks back.",
+      "entry_criteria": "Earnings gap above multi-month consolidation on massive volume",
+      "exit_criteria": "Close below 10 or 20 day MA",
+      "keywords": [
+        "EP",
+        "earnings",
+        "10-day",
+        "20-day",
+        "surfing",
+        "market leader"
+      ]
+    },
+    {
+      "setup_type": "base_breakout",
+      "description": "TILRAY on the weekly: reclaimed the declining 50-day on the weekly, was very tight, had massive potential. Entry on weekly reclaim is a valid setup for larger moves.",
+      "entry_criteria": "Weekly chart shows reclaim of declining 50-day MA with tight consolidation",
+      "exit_criteria": "Weekly close below 50-day",
+      "keywords": [
+        "weekly",
+        "50-day",
+        "reclaim",
+        "declining",
+        "tight"
+      ]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "TILRAY",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Looked at the weekly — holy, it was tight and reclaiming the declining 50-day. Bought 3.3 million shares at a great entry. Up 150% in two weeks. Sold most because being up 150% in two weeks in 2020-21 is basically value investing in this market."
+    },
+    {
+      "ticker": "CROWDSTRIKE",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "EP worked perfectly — straight up from the EP, surfing 10 and 20 day cleanly since. Didn't take the trade but this is what a perfect EP follow-through looks like."
+    },
+    {
+      "ticker": "BLACKBERRY",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Historical: BB had a massive EP in 2004 — EP combined with a high tight flag — then went up 300% in a year with enormous volume. Classic example of EP + high tight flag for huge gains."
+    }
+  ],
+  "market_regime_notes": "Weed sector in full euphoria mode — TILRAY +150%, APHA +65% in two weeks. Being up 150% in two weeks is now called 'value investing' given the market environment. Crypto and clean energy extended. Tesla is the leading indicator for speculative money. Market getting exhausted — few good setups forming (weed names, crypto, dept stores getting extended), need for new sector/leaders.",
+  "key_quotes": [
+    "I sold all my apha and tilray — up 150% in two weeks I just can't I can't hold extended stocks it's impossible, it's brain damage.",
+    "Tesla is the leading indicator for speculation money in this market cycle right now.",
+    "If Tesla breaks I think the market is going to be in trouble.",
+    "I didn't follow my own cell rules — that's the main issue I have.",
+    "Blackberry had an EP combined with a high tight flag and went up 300% — enormous volume. That's the classic setup.",
+    "Look at how nicely CRWD and ESTC are surfing the 10 and 20 day since the EP — that's what market leaders do."
+  ],
+  "video_date": "2021-01-15",
+  "video_title": "stonks olny gö up",
+  "recap_num": 268
+}

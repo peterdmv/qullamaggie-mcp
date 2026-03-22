@@ -1,0 +1,258 @@
+{
+  "video_id": 220,
+  "youtube_url": "https://www.youtube.com/watch?v=XkCH6vs8cgk&t=4629s",
+  "topics": [
+    "Tesla SP500 inclusion",
+    "crypto stocks",
+    "solar sector breakouts",
+    "stop management",
+    "market regime",
+    "EV sector",
+    "position sizing",
+    "year-end rally"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "TSLA",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "stopped_out",
+      "notes": "S&P 500 inclusion news; bought pre-market and again after stop; stopped out twice ('got f**ked twice')"
+    },
+    {
+      "ticker": "SC",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "stopped_out",
+      "notes": "Sold half before close fearing stop; sold rest pre-market at loss; then bounced - extremely frustrating"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Up 63-64%; would like sideways for add spot; crypto run continuing"
+    },
+    {
+      "ticker": "CELH",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Looks great; building higher lows on 60-min"
+    },
+    {
+      "ticker": "MARA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Bought yesterday; finally starting to join RIOT in crypto run"
+    },
+    {
+      "ticker": "RIOT",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "win",
+      "notes": "Up significantly; crypto momentum"
+    },
+    {
+      "ticker": "TAN",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Bought 20000 shares; about to break out over 75 area; solar ETF high tight flag; target 100"
+    },
+    {
+      "ticker": "SQUARE",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "22000 shares at 184.67 avg; breaking out; crypto exposure too"
+    },
+    {
+      "ticker": "SNAP",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Broke out of tight range; could go 50-60"
+    },
+    {
+      "ticker": "FUTU",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Up 40%; sold some; trailing with 20-day"
+    },
+    {
+      "ticker": "NIO",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "stopped_out",
+      "notes": "Reports after close; hoping gap up tomorrow for short re-entry"
+    },
+    {
+      "ticker": "AMD",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Small position since low buying power; building higher lows relentlessly"
+    },
+    {
+      "ticker": "GRWG",
+      "direction": "long",
+      "setup_type": "earnings_gap",
+      "outcome": "win",
+      "notes": "Bought opening range highs on earnings; pulled back to 20-day then broke out"
+    },
+    {
+      "ticker": "SPWR",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Still building high tight flag"
+    },
+    {
+      "ticker": "IGV",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Bought 5000 shares starter of software ETF; 2.3 ADR, very slow"
+    },
+    {
+      "ticker": "BLDP",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Grinding higher; solar/fuel cell sector"
+    },
+    {
+      "ticker": "KOOPA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Sneaky breakout; starting to break 4-5 month range"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Success in trading is all about how you handle being stopped out - you have to act like it didn't happen",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When you use margin you need to deserve it - other positions must be deep in the green before adding margin",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "In a bull market: buy breakouts, sell overextended ones or trailing stop ones, sell the non-performers and move capital to what's moving",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "In a running market with many sectors going up, you don't want to sit in stocks that aren't performing - move to the mountains that are moving",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Price targets are useless - stocks either go much higher or don't get there at all; it's all about getting direction right at the right time",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Risk 1% of account on most trades; rarely more than 1%",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Sell half after 3-5 days, trail the rest with 10-day moving average as basic sell rule",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The best breakouts are when a LOT of stocks are breaking out, not just one or two",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Maximum stop size equals the average daily range of the stock (ADR); if can't get a stop tighter than ADR, skip the trade",
+      "category": "risk_management",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "high_tight_flag",
+      "description": "Stock that has made a big move builds a very tight multi-day or multi-week consolidation before breaking out again",
+      "entry_criteria": "Opening range highs when stock breaks out of tight flag with volume",
+      "exit_criteria": "Trail with 10 and 20 day moving averages",
+      "keywords": [
+        "high tight flag",
+        "tight consolidation",
+        "volume",
+        "breakout"
+      ]
+    },
+    {
+      "setup_type": "base_breakout",
+      "description": "Multiple stocks from same sector all flagging simultaneously - sector breakout setup",
+      "entry_criteria": "Buy sector leaders when they break out on above average volume",
+      "exit_criteria": "Trail with 10-day moving average",
+      "keywords": [
+        "sector",
+        "simultaneous breakouts",
+        "solar",
+        "EV"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "screening",
+      "metric": "adr_percent",
+      "threshold": "stocks with ADR that allows tight stop entry for acceptable risk-reward",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "position_sizing",
+      "metric": "dollar_volume",
+      "threshold": "position should not exceed 20% of account overnight in most cases",
+      "operator": "max",
+      "direction": "maximum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "TSLA",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Sell the news event (SP500 inclusion) can fail; got stopped out twice same day; shook out and then stock recovered"
+    },
+    {
+      "ticker": "SC",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Sold in fear of stop then it bounced; trust the process and wait for stop to actually hit"
+    },
+    {
+      "ticker": "GRWG",
+      "setup_type": "earnings_gap",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Alternative setup: pulled back to rising 20-day before earnings; gapped up slightly on earnings; broke out above average volume on opening range highs"
+    }
+  ],
+  "market_regime_notes": "Tesla S&P 500 inclusion creating big gap up and sell the news dynamics. Crypto sector (MARA, RIOT, GBTC) on fire. Solar sector heating up (TAN, SPWR, EMPH). Software/internet stocks (KOOPA, DOKU, SNAP, SQUARE) mostly breaking out of multi-month bases. Many things setting up for year-end rally. Market mixed - some breakouts working, some failing. 'Mass breakouts' starting to appear which is bullish sign.",
+  "key_quotes": [
+    "Success in trading is all about being f**ked or how you handle it - if you can't handle being f**ked sometimes twice you're not gonna make it",
+    "When you use margin you kind of need to deserve it - your other stuff has to be deep in the green",
+    "In a bull market you buy breakouts, sell the overextended, sell the non-performers - most efficient use of money",
+    "The best breakouts are when a lot of stocks are breaking out, not when only one or two are breaking out",
+    "Price targets are totally useless - stocks either go much higher than any price target or they don't get there at all"
+  ],
+  "video_date": "2020-11-17",
+  "video_title": "I think growth stocks will start breaking out soon en masse",
+  "recap_num": 230
+}

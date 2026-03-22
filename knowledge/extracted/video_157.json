@@ -1,0 +1,322 @@
+{
+  "video_id": 157,
+  "youtube_url": "https://www.youtube.com/watch?v=WfpvTnScSE8",
+  "topics": [
+    "swing_trading_school",
+    "breakout_setups",
+    "market_regime",
+    "moving_averages",
+    "position_management",
+    "sell_rules",
+    "pattern_recognition",
+    "momentum_trading"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "DPHC",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Lordstown Motors SPAC, bought midday, sold some pre-market and at close, big move from entry"
+    },
+    {
+      "ticker": "WKHS",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Workhorse broke out, owns part of Lordstown, gapping up"
+    },
+    {
+      "ticker": "SRNE",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "win",
+      "notes": "Gapping up, only third size left, huge runner"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Bitcoin related, gapping down with crypto"
+    },
+    {
+      "ticker": "JMIA",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Absolute home run, up 170% from entry, more than doubled, half million dollar trade, sold all"
+    },
+    {
+      "ticker": "TDOC",
+      "direction": "long",
+      "setup_type": "earnings_gap",
+      "outcome": "win",
+      "notes": "Gapping up on earnings day"
+    },
+    {
+      "ticker": "FSLY",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Nice breakout yesterday continuing, nice reversal"
+    },
+    {
+      "ticker": "W",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "win",
+      "notes": "Biggest trade in a while, up half million, bought when it held 20-day during market correction, 10000 shares"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "loss",
+      "notes": "Five-star setup, bought 2600 shares, tight range surfing 20-day, got stopped out, lost $58k"
+    },
+    {
+      "ticker": "KODK",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Bounce play, bought 50k shares chasing, added 32k more, took $14k loss on add"
+    },
+    {
+      "ticker": "ZM",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Sold tiny 5-10% position, thinks it goes to 300+"
+    },
+    {
+      "ticker": "SHOP",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Used as example of five-star breakout setup, surfing 20-day with higher lows"
+    },
+    {
+      "ticker": "LAKE",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Broke tight range, mask stock, raising stop to mid 23s"
+    },
+    {
+      "ticker": "APT",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Mask stock, sold a bit since broke out weeks earlier"
+    },
+    {
+      "ticker": "LVGO",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Interesting short setup coming up, very extended"
+    },
+    {
+      "ticker": "NKLA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Reverse surfing concept, finding resistance on 65 EMA"
+    },
+    {
+      "ticker": "MU",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Coming out of tight range, building higher lows for a year"
+    },
+    {
+      "ticker": "CRNC",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Good looking chart"
+    },
+    {
+      "ticker": "NET",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Building higher lows, previously traded from perfect setup at $30"
+    },
+    {
+      "ticker": "TTD",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Bought same day as big loss recovery"
+    },
+    {
+      "ticker": "UAVS",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Five-star setup, big move then pullback to 20-day, tight range, too thin for him"
+    },
+    {
+      "ticker": "OSTK",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Up 3200% from March lows, watching for pullback setup"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Stop is always at the lows of the day on breakout entries",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Wait for the first close below the 10-day moving average to sell remaining shares",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The best setups are ones that show relative strength - stocks that can't break lower even when the overall market shows weakness",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Entry is on opening range highs - can be the first 1-minute candle, 5-minute candle, or 60-minute candle high",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The 60-minute opening range candle is actually a 30-minute candle since there are 6.5 trading hours in a day",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The momentum market is when the 10-day is rising, the 20-day is rising, and the 10-day is above the 20-day on the Nasdaq",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When 10-day is sloping down, 20-day is sloping down, and 10-day is below 20-day, there's a high fail rate on breakouts - you shouldn't swing trade on the long side",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For the parabolic short setup, you can't be too early - that's the main thing",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Build a chart pattern database - preferably in Evernote or a folder of screenshots you can scroll through",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Use the 10-day moving average as your trailing stop - sell on the first close below the 10-day",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Strong stocks surf the 10-day first, then the 20-day on pullbacks, sometimes the 50-day",
+      "category": "screening",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "For Nasdaq, when 10-day and 20-day are sloping higher, that's when big money is made in breakouts",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "William O'Neill's 'How to Make Money in Stocks' is probably one of the five best trading books ever written",
+      "category": "psychology",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "base_breakout",
+      "description": "Strong stock makes a big move, pulls back to moving average, builds higher lows in a tight range, then breaks out",
+      "entry_criteria": "Buy on opening range highs (1-min, 5-min, or 60-min candle breakout) when stock breaks out of tight range while surfing 10, 20, or 50-day moving average",
+      "exit_criteria": "Stop at lows of the day. Use 10-day moving average as trailing stop. First close below 10-day = exit",
+      "keywords": [
+        "higher_lows",
+        "tight_range",
+        "surfing_moving_average",
+        "breakout",
+        "opening_range_highs"
+      ]
+    },
+    {
+      "setup_type": "parabolic_short",
+      "description": "Stock gets really extended, up 3-5 days in a row, can't even pull back, starts putting in big candles far from 10 and 20-day MAs",
+      "entry_criteria": "Wait for confirmation of reversal, don't be too early. Look for first close below 10-day or first red candle after extreme extension",
+      "exit_criteria": "Cover into weakness",
+      "keywords": [
+        "extended",
+        "parabolic",
+        "big_candles",
+        "far_from_moving_averages"
+      ]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "JMIA",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Half million dollar trade, more than doubled. Shows the power of holding winners in a bull market"
+    },
+    {
+      "ticker": "W",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Barely went down during Nasdaq correction, found support on 20-day, bought 10000 shares at all-time highs. Over half million profit. When strong stocks refuse to go down during corrections, pay attention"
+    },
+    {
+      "ticker": "TSLA",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Five-star setup surfing 20-day, bought 2600 shares, stopped out for $58k loss. Good setups don't always work immediately, may stop you out then break out the next day"
+    },
+    {
+      "ticker": "KODK",
+      "setup_type": "other",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "Lost $1.5 million shorting Kodak accidentally - dumbest trade ever. Made it all back in less than a week in the bull market. A good market forgives mistakes quickly"
+    },
+    {
+      "ticker": "JMIA",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Sold too early because stock looked extended - biggest weakness is not holding extended stocks. Broke own sell rules"
+    },
+    {
+      "ticker": "LVGO",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Sold in low hundreds thinking stock was extended, then it went up another 40-50%. Hard to wait for first close below 10-day MA"
+    }
+  ],
+  "market_regime_notes": "Currently in an extremely good momentum market - best swing trading environment. Up over 200% in past four months. Made back $1.5M Kodak loss in less than a week. When 10-day and 20-day on Nasdaq are sloping higher and 10-day is above 20-day, this is when big money is made. Every year has 3-6 month good periods and challenging periods.",
+  "key_quotes": [
+    "When you have a very extended stock that refuses to go down, it builds higher lows, you got to pay attention",
+    "That's what a bull market does, it's very forgiving to mistakes",
+    "You need to build a chart pattern database in your head, and preferably in some kind of real database too",
+    "It's all about pattern recognition",
+    "This is a timeless setup, it's not gonna go away. That's how stocks are gonna move for the next hundred years",
+    "Just simple moving averages are good enough, and there's no reason why you can't make 100, 200, 500 per year over a long period of time",
+    "My biggest weakness is just holding like a stock that looks very extended - waiting for that first close below the 10-day moving average"
+  ],
+  "video_date": "2020-08-04",
+  "video_title": "Made back my $1.5M loss from last week! Swing trading school last 40 minutes",
+  "recap_num": 168
+}

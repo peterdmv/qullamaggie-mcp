@@ -1,0 +1,322 @@
+{
+  "video_id": 89,
+  "youtube_url": "https://www.youtube.com/watch?v=0uqM3whoWB4",
+  "topics": [
+    "bear_market_rally",
+    "short_selling",
+    "china_stocks",
+    "relative_strength",
+    "relative_weakness",
+    "heat_pieces",
+    "short_seller_reports",
+    "dave_portnoy_trading",
+    "blog_launch",
+    "peter_lynch",
+    "position_management",
+    "conviction"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "W",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "loss",
+      "notes": "Short 14,000 shares, stopped out of half. 260% move from lows. Tried to short on rejection at VWAP/75-76 area but kept showing relative strength. Extremely frustrated."
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Had big down candle losing 100k in one candle, but bounced right off rising 10-day. Moved stop to lows of today. Very good bounce signal."
+    },
+    {
+      "ticker": "TDOC",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Inverse market stock showing big weakness - gapping down while market gaps up. May want to pull back to rising 50-day. Short entry."
+    },
+    {
+      "ticker": "SHAK",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Bought yesterday, China name. Closed better than Tencent, held position."
+    },
+    {
+      "ticker": "TCEHY",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "stopped_out",
+      "notes": "Sold because of weak close. Was down on the day while SHAK was up."
+    },
+    {
+      "ticker": "JD",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Holding but will sell if closes below certain level"
+    },
+    {
+      "ticker": "TQQ",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Bought 10,000 shares yesterday, up almost 100k on partial position. Raised stop."
+    },
+    {
+      "ticker": "PEN",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Gapping up over stop, annoying. Entry in mid-14s."
+    },
+    {
+      "ticker": "CACC",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Gapping up above stop, entry at 266"
+    },
+    {
+      "ticker": "NVAX",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Had PR, working well but only bought 20,000 shares - wished he bought more"
+    },
+    {
+      "ticker": "SE",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "stopped_out",
+      "notes": "Got stopped out on opening range low break, but gapping up today"
+    },
+    {
+      "ticker": "LVGO",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "still_holding",
+      "notes": "IPO base breakout, guidance higher. Bought small starter/third position. Preventive medicine - big field for next decade."
+    },
+    {
+      "ticker": "AYTU",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Read that 17 of 20 million warrants exercised. If breaks over $1.70 could double. Warrant selling has been holding it down."
+    },
+    {
+      "ticker": "AKER",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Located 50,000 shares for potential short. Wanted it to go to $10 for a short. Showing weakness but hated the halts."
+    },
+    {
+      "ticker": "ZM",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Bounced off rising 50-day a few sessions ago. Security issues headlines."
+    },
+    {
+      "ticker": "GSX",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Fading - frustrated he didn't short at mid-30s. Thinks it could fade to mid-low 20s."
+    },
+    {
+      "ticker": "CAKE",
+      "direction": "watching",
+      "setup_type": "bear_flag",
+      "outcome": "unknown",
+      "notes": "Bear flag on watchlist. Could go sub-$10 if breaks $16 area. CEO wrote open letter not paying rent April 1."
+    },
+    {
+      "ticker": "PDD",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "China name, little range break yesterday, showing strength"
+    },
+    {
+      "ticker": "BILI",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Mini breakout, China name showing strength"
+    },
+    {
+      "ticker": "DXCM",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Nice mini flag but probably not sustainable breakout"
+    },
+    {
+      "ticker": "BA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Watching for potential short entry"
+    },
+    {
+      "ticker": "UBER",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Watching for potential short entry"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Watching for potential short entry"
+    },
+    {
+      "ticker": "ETH",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Right at 200-day moving average, bounce or break"
+    },
+    {
+      "ticker": "TAL",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "China name looking incredibly strong, been talking about for months. Biggest miss last earnings season."
+    },
+    {
+      "ticker": "LK",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Muddy Waters hit piece back in 2018, stock dropped 55% then tripled. Now company admitted accounting issues."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "SPY up 10% in two sessions is trading like a small cap - classic bear market rally, don't chase on the long side",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Bear market rallies are the strongest types of rallies - classic bear market rally pattern",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Heat pieces (short seller reports) work best in fearful, uncertain markets - in bull markets people ignore bad news",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When you have no conviction, keep position sizes small and stops tight",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "In volatile markets, your entry sometimes has to be down to the minute exactly right for swing trades",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If longs gap down below stops, that's the problem with volatile markets - keep partial sizes to manage this risk",
+      "category": "risk_management",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Need at least a few months for market to stabilize and tighten up even after corona goes away",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Wide and loose price action (10-12% moves in 2 sessions in SPY) is not tight - need tightening before good setups emerge",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a stock bounces right off the rising 10-day on a big down candle, that's exactly what you want to see - very bullish signal",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Relative strength and relative weakness are core concepts - trade accordingly",
+      "category": "screening",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "parabolic_short",
+      "description": "Shorting stocks up 200%+ in bear market rally into declining MAs or VWAP rejection",
+      "entry_criteria": "Stock up 200%+ from lows, rejected at VWAP or declining MAs, showing relative weakness to market, building lower highs",
+      "exit_criteria": "Stop at highs of day",
+      "keywords": [
+        "parabolic",
+        "bear_market_rally",
+        "vwap_rejection",
+        "relative_weakness"
+      ]
+    },
+    {
+      "setup_type": "bear_flag",
+      "description": "Bear flag breakdown in beaten-down stocks",
+      "entry_criteria": "Stock building bear flag below key level, breaks range to downside, market pulling back",
+      "exit_criteria": "Target lower support levels",
+      "keywords": [
+        "bear_flag",
+        "range_break",
+        "downside"
+      ]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "W",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "Stock showing relative strength kept squeezing higher despite being up 260% from lows. Sometimes relative strength overrides the short thesis."
+    },
+    {
+      "ticker": "MRNA",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "Big down candle that bounced right off rising 10-day is a very bullish signal. Raised stop to lows of day after bounce."
+    },
+    {
+      "ticker": "TCEHY",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Sold because of weak close even though in right sector - discipline on closing action"
+    },
+    {
+      "ticker": "LVGO",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "IPO base breakout with guidance higher in right sector (preventive medicine/telehealth). Small starter size due to no conviction in overall market."
+    }
+  ],
+  "market_regime_notes": "Classic bear market rally with SPY up 25% from lows. Approaching serious resistance at declining 50-day on QQQ and SPY. Market will be choppy going forward. No conviction on either side. Both long and short at same time. Need market to tighten up - wide and loose price action (10-12% in 2 days) is not conducive to good setups. Heat piece season with Citron, Muddy Waters, etc. working well in fearful environment. Still mostly a waiting game.",
+  "key_quotes": [
+    "The bear market rallies are the strongest types of rallies and this is a classic classic bear market rally.",
+    "I just don't have the conviction. Not long, not short. Everything could go either way - that's just how I feel about things right now.",
+    "This is the exact right market for heat pieces because people and funds sell first and ask questions later.",
+    "In volatile markets your entry has to sometimes be down to the minute exactly right.",
+    "SPY up 10-12% in two sessions - that's not really tight, that's wide and loose price action.",
+    "It's gonna take a few months at least for the market to stabilize and to tighten up."
+  ],
+  "video_date": "2020-04-07",
+  "video_title": "Markets starting to hit resistance areas. What’s next",
+  "recap_num": 96
+}

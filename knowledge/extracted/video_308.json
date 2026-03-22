@@ -1,0 +1,336 @@
+{
+  "video_id": 308,
+  "youtube_url": "https://www.youtube.com/watch?v=jLXXUdYYYnM&t=4021s",
+  "topics": [
+    "live trading stream",
+    "base building period patience",
+    "airline sector strength",
+    "biotech ETF analysis",
+    "MU earnings preview",
+    "zoom short",
+    "semiconductor accumulation",
+    "how to study setups",
+    "margin usage rules",
+    "reminiscences of a stock operator"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "AAL",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Airline; went long; one of strongest sectors showing most strength"
+    },
+    {
+      "ticker": "JETS",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Airline ETF; went long; strong sector"
+    },
+    {
+      "ticker": "BA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Boeing, needs more time"
+    },
+    {
+      "ticker": "MU",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Reports earnings after close; hoping for gap-up EP; mega cap, great trading stock; technically very friendly"
+    },
+    {
+      "ticker": "ZOOM",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Relentlessly building lower highs; can't come up for air; bear flag type — relative weakness; covered all later"
+    },
+    {
+      "ticker": "AMAT",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Semiconductor; showing relative strength; full size"
+    },
+    {
+      "ticker": "LRCX",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Semiconductor; full size"
+    },
+    {
+      "ticker": "TSM",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Bear flag potential OR bull flag; chip maker; chip shortage beneficiary"
+    },
+    {
+      "ticker": "AMAZON",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Big tight range; flag; building higher lows for 2 weeks; above 3100-3200 would be breakout"
+    },
+    {
+      "ticker": "FACEBOOK",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Already broke out of flag a few weeks ago"
+    },
+    {
+      "ticker": "NVIDIA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Similar to Amazon; building higher lows; needs to break 530-540 area"
+    },
+    {
+      "ticker": "JD",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Undercut 200-day and reclaimed; no setup yet but worth watching"
+    },
+    {
+      "ticker": "ROKU",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Holding rising 150, building higher lows"
+    },
+    {
+      "ticker": "PINTEREST",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Building higher lows, getting tighter"
+    },
+    {
+      "ticker": "PDD",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Bounced off 200-day; in 37% drawdown but still in uptrend; leading Asia stock"
+    },
+    {
+      "ticker": "MELEE",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Riding 200-day building higher lows; breakout potential"
+    },
+    {
+      "ticker": "SQUARE",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Riding major MA building higher lows; could go to $400 later this year but needs range"
+    },
+    {
+      "ticker": "XBI",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Biotech ETF; bear flagging on 200-day; clean series of lower highs"
+    },
+    {
+      "ticker": "DLA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Gene editing stock; big flag; small position; trying to break out"
+    },
+    {
+      "ticker": "BEAM",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Gene editing; undercut and reclaim 100-day twice; small position; potential double from here"
+    },
+    {
+      "ticker": "MARA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Crypto miner; strong candle; looks ready"
+    },
+    {
+      "ticker": "KRE",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Bank ETF; sector setting up"
+    },
+    {
+      "ticker": "KBE",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Bank ETF; sector setting up"
+    },
+    {
+      "ticker": "KWEB",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "China tech ETF; pulled back to 50-weekly; watching"
+    },
+    {
+      "ticker": "SOXL",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Triple semiconductor ETF; planning to buy on breakout"
+    },
+    {
+      "ticker": "SAVE",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Airline; good setup"
+    },
+    {
+      "ticker": "ARKK",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "ARK ETF short; added to short"
+    },
+    {
+      "ticker": "TDOC",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Below 200-day, all MAs sideways/down — range bound, nothing to trade"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Only use margin if things are going well — margin is to be EARNED; don't touch it if things are not going well",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Just because you have a margin account doesn't mean you have to use the margin",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't look at decade-long chart bases — they're irrelevant for short-term swing trading; focus on what's happened in the past 3-6-12 months",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For volume on breakouts: I really don't give a f*** about volume UNLESS it's an EP — just buy if it's a good setup",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The only thing I really care about for volume is episodic pivots — if big volume doesn't come in first few minutes, not interested",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For breakouts of major MAs on leading stocks in drawdown: look for undercut-and-reclaim then range breakout — can be as powerful as high tide flags",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "To study setups properly: go through all 6000 US stocks alphabetically on monthly chart, put everything that made big moves in a separate list, study the setups and news context — that's how you build a setup database",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "What I do is irrelevant — I trade a 200M account very differently than a retail trader should. Study what works, not what I do.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Best trading book ever: 'Reminiscences of a Stock Operator' (annotated version) — not even close; both positive and negative lessons",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Blow-ups always have one or two things in common: no exit rules OR too much leverage (plus sometimes being a big player in a small market)",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Stocks that make big moves up will also have big drawdowns — that's not a certain sign the stock won't come back. Pay attention to whether it's still holding its uptrend.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "PFMT South Korea ETF — when low ADR ETF breaks out of a flag, it can still go 40% in two months; don't dismiss low ADR ETFs completely",
+      "category": "screening",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "base_breakout",
+      "description": "Leading stocks in 30-40% drawdown from highs but still holding major MAs (100, 150, 200-day), undercut-and-reclaim pattern, building higher lows, then breaking out of range above the MA. PDD/MELEE/SQUARE examples. Can be as powerful as high tight flags.",
+      "entry_criteria": "Stock undercuts major MA, reclaims it, builds higher lows above that MA, then breaks out of a range",
+      "exit_criteria": "Trail with 10 or 20-day MA; these can go on for months",
+      "keywords": [
+        "undercut reclaim",
+        "leading stock in drawdown",
+        "holding uptrend",
+        "building higher lows",
+        "range breakout above major MA"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "general",
+      "metric": "adr_percent",
+      "threshold": "choose the stock with highest ADR when picking between two stocks in same sector with same quality setup",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "VIAC",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Down 32% in 3 sessions — parabolic long setup. Entry: break of first green 60-minute candle. Same principle as parabolic short but inverted. Missed it but would have been 5-star parabolic long."
+    },
+    {
+      "ticker": "MU",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "Great trading stock; very liquid; technically friendly; studied 2013, 2016-2018 runs. Earnings tomorrow — hoping for EP setup."
+    },
+    {
+      "ticker": "TDOC",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Bought 3 years ago on 2-week base EP breakout — went up 45% in a month. Same principle: EP coming out of a base, not from an extended position."
+    }
+  ],
+  "market_regime_notes": "Base building period — no good setups on long or short side; patience required. Airlines showing most strength. Semiconductors strong but mostly in bases. Former leaders (tech/software/ARK names) all pulling back to major MAs and either holding (good) or breaking down (bad). Market not giving clear direction. Being ~40% long, ~40% short, rest cash. Stock picking is super important in these types of markets — can't use blanket approach of buying every breakout.",
+  "key_quotes": [
+    "Margin is to be EARNED — you have to deserve margin. Just because it's there doesn't mean you deserve using it.",
+    "The only thing I really care about for volume is episodic pivots — if big volume doesn't come in in the first few minutes, I'm not interested.",
+    "All blow-ups have one or two things in common: no exit rules, or too much leverage.",
+    "Stop looking at decade-long bases — they're irrelevant. Focus on what's happened in the past 3-6-12 months.",
+    "What I do is irrelevant — I trade a 200M account very differently than you guys should be trading.",
+    "The best trading book ever is Reminiscences of a Stock Operator annotated version — it's not even close.",
+    "Stock picking is super important in these types of markets — you can't go with a blanket approach of buying every random mediocre breakout."
+  ],
+  "video_date": "2021-03-30",
+  "video_title": "Bullish signs emerging",
+  "recap_num": 315
+}

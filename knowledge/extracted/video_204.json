@@ -1,0 +1,360 @@
+{
+  "video_id": 204,
+  "youtube_url": "https://www.youtube.com/watch?v=WqhNtwlAP8s",
+  "topics": [
+    "live trading session",
+    "earnings risk management",
+    "snapchat earnings setup",
+    "gold and silver breakouts",
+    "entries are easy selling is hard",
+    "market choppy action",
+    "crypto stocks running",
+    "livongo add",
+    "position management late cycle",
+    "cell rules simplicity"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "SNAP",
+      "direction": "long",
+      "setup_type": "earnings_gap",
+      "outcome": "unknown",
+      "notes": "sold yesterday because too slow but should have held; looked fine; should have sold because earnings coming and no profit padding; opened on ORH; potential trade"
+    },
+    {
+      "ticker": "LVGO",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "5-star setup; took 82k loss on add due to news gap down; re-bought after bounce on VWAP fail potential; very powerful stock"
+    },
+    {
+      "ticker": "TDOC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "sub 229; setup nicely; added to it"
+    },
+    {
+      "ticker": "CELH",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "getting tighter and tighter; could go to 30; good long base"
+    },
+    {
+      "ticker": "JKS",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "stopped_out",
+      "notes": "potential short near 95; took 82k loss on starter; shook out again; too fast"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "earnings tonight; very tight setup; hard choice whether to hold over earnings"
+    },
+    {
+      "ticker": "NUGT",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "3x gold miners; bought; got stopped out then gold rejected at 50 day"
+    },
+    {
+      "ticker": "JNUG",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "3x junior gold miners; bought; stopped out"
+    },
+    {
+      "ticker": "MARA",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "still_holding",
+      "notes": "crypto running; bought for longer term; sector going mainstream with PayPal"
+    },
+    {
+      "ticker": "RIOT",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "still_holding",
+      "notes": "crypto running; sector hot"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "still_holding",
+      "notes": "crypto ETF; still holding"
+    },
+    {
+      "ticker": "BYON",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "beyond meat; sizing down if takes out yesterday lows; trailing with 20 day"
+    },
+    {
+      "ticker": "SC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "biggest full position; strong"
+    },
+    {
+      "ticker": "CRWD",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "sold half on way up; on half position; watching close below 20 day"
+    },
+    {
+      "ticker": "ESTC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "ADR 2.9 now - gotten slow; questioning"
+    },
+    {
+      "ticker": "DDOG",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "still holding"
+    },
+    {
+      "ticker": "NIO",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "80% of position remaining; trailing with 10 day since fast mover"
+    },
+    {
+      "ticker": "ZI",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Zoom Info; great numbers; recent IPO; setting up from base; a few more days needed"
+    },
+    {
+      "ticker": "PDD",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "setting up; China hitting highs"
+    },
+    {
+      "ticker": "TWTR",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "showing relative strength; social media names going up"
+    },
+    {
+      "ticker": "PINS",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "second breakout setting up; holding up well"
+    },
+    {
+      "ticker": "LAC",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "stopped_out",
+      "notes": "lac breaking down; looking for 50 day support"
+    },
+    {
+      "ticker": "WEI",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "shorted in pre-market after halt; located 200k shares; 37k locate cost; no news pump; expects it goes back below 2; will cover Friday"
+    },
+    {
+      "ticker": "PTON",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "watching for potential short; not there yet"
+    },
+    {
+      "ticker": "ZM",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "trailing with 10 day; total home run"
+    },
+    {
+      "ticker": "ROKU",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "showing relative strength but no setup; entry was much earlier"
+    },
+    {
+      "ticker": "PELOTON",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "watching for potential short; want to see more extension"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "If you have no profit padding going into earnings, sell before earnings; do not hold extended stocks into earnings without profit padding",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Entries are easy; selling is always the hard part; entries can be nearly perfect but sells will always be imperfect",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Sell rules are simple: keep them simple; the simpler the sell rules the better; do not tinker",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If stock closes below 20-day it's a sell signal for slower ADR stocks; if ADR was 3.6 (ESTC) - that's too slow and probably getting out soon",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Use market orders most of the time; buy stop orders also used for entries",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For entries on earnings gap-up day: opening range highs is the entry; buy as soon as it breaks out; use lows of day as stop (or VWAP level)",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For illiquid or halted stocks: if shorted and no news catalyst (pure pump), size is small; cover when it comes back to fair value",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For entries: buy stop orders set before open; market orders near open; rarely limit orders for entries",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Do not hold a stock showing relative weakness vs its sector; sell it and consider buying the stronger one in sector",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Showing relative strength on a down day = institutional demand; this is the signal to keep/buy a stock",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Maximum 1% of average daily volume in any one position to avoid slippage issues (1% of shares traded that day)",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "20 positions in a portfolio requires account size of many millions; small account should have fewer positions",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If you haven't made millions trading stocks, do not trade options; success rate in day-trading options is less than 1%",
+      "category": "risk_management",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "earnings_gap",
+      "description": "Stock gaps up on earnings with big volume. If you have profit padding, hold through earnings. If you don't have profit padding on an extended stock, sell before earnings. On gap-up day, buy at opening range highs if you want to enter.",
+      "entry_criteria": "Opening range highs on earnings gap-up day if you want to enter; already in = hold if profit padding exists",
+      "exit_criteria": "Lows of day as initial stop; VWAP as key level",
+      "keywords": [
+        "earnings",
+        "gap up",
+        "opening range highs",
+        "profit padding",
+        "volume"
+      ]
+    },
+    {
+      "setup_type": "parabolic_short",
+      "description": "No-news pump in small/micro cap stock: stock halted after hours, resumes far above fair value with no news. Locate shares to short. Cover when it comes back to fair value. High risk but high reward.",
+      "entry_criteria": "After halt resumes at extreme premium with no news catalyst; short in pre-market",
+      "exit_criteria": "Cover at fair value / original price; use today's highs as hard stop",
+      "keywords": [
+        "halt",
+        "no news",
+        "pump",
+        "locate",
+        "short pre-market"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "general",
+      "metric": "adr_percent",
+      "threshold": "5%+ for 10-day trailing stop stocks; 3.6% is becoming too slow (ESTC example)",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "position_sizing",
+      "metric": "relative_volume",
+      "threshold": "Never be more than 1% of average daily share volume in any one stock",
+      "operator": "max",
+      "direction": "maximum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "LVGO",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "loss_on_add",
+      "lesson": "5-star setup; gap down on news; took 82k loss on add; then watched for VWAP bounce fail for potential re-entry; even the best setups can gap against you"
+    },
+    {
+      "ticker": "JKS",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "stopped_out",
+      "lesson": "82k loss on starter that got shaken out; would have been massive short if held; shorting fast momentum stocks is extremely difficult - need to be SO fast"
+    },
+    {
+      "ticker": "WEI",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "still_holding",
+      "lesson": "Shorted halted pump stock with no news; spent 37k on locate fees for 200k shares; confident it goes back to sub-2 (was at ~8); covers Friday"
+    },
+    {
+      "ticker": "SNAP",
+      "setup_type": "earnings_gap",
+      "direction": "long",
+      "outcome": "missed",
+      "lesson": "Should have sold before earnings because no profit padding; the reason to sell before earnings is lack of profit padding, not because stock was too slow"
+    }
+  ],
+  "market_regime_notes": "Mixed market; social media names (TWTR, PINS, SNAP) going up; software/internet mixed; crypto (MARA, RIOT, GBTC) very strong with PayPal news. Gold sector rejected at 50 day for now. Solar consolidating. TSLA earnings tonight. Market choppy - some things up, some down. Best setups: LVGO/TDOC, ZM, crypto stocks. Sizing down on weakest: ESTC slow, CRWD half position.",
+  "key_quotes": [
+    "Entries are easy; selling is always the hard part; you can get perfect entries on almost all stocks but cells are always hard",
+    "If you have no profit padding going into earnings on an extended stock: sell it",
+    "The simpler you keep your sell rules the better; do not tinker with them",
+    "You should never trade options if you haven't made millions trading stocks; success rate in day-trading options is less than 1%",
+    "You are your own worst enemy - not the stock market",
+    "Never be more than 1% of average daily volume in any single position"
+  ],
+  "video_date": "2020-10-21",
+  "video_title": "Snapchat great report! Earnings season is here",
+  "recap_num": 214
+}

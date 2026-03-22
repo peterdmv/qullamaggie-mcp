@@ -1,0 +1,252 @@
+{
+  "video_id": 56,
+  "youtube_url": "https://www.youtube.com/watch?v=RH2PtfGq-Qo",
+  "topics": [
+    "Tesla short management",
+    "fuel cell sector momentum",
+    "Shopify earnings anticipation",
+    "position sizing on illiquid stocks",
+    "natural gas speculative trade",
+    "market regime analysis bull vs blow-off",
+    "macro irrelevance",
+    "technical analysis vs fundamentals"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "TSLA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Swinging 3200 shares. Sized down on flag breakout pre-market, added back at 811-812. Added on opening range lows with tight stop. Got stopped out of most size on bounce. Still thinks sub-600 this month. Covered about half of gains from peak."
+    },
+    {
+      "ticker": "BLDP",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "loss",
+      "notes": "Had position Thursday, sold Friday for small loss. Still thinks it looks great with higher lows pattern."
+    },
+    {
+      "ticker": "SHOP",
+      "direction": "watching",
+      "setup_type": "earnings_gap",
+      "outcome": "unknown",
+      "notes": "Reports Wednesday. Up 40%+ since November breakout. Last time similarly extended before earnings, ran 75% over next 4 months. Looking for risk $5 to make $50-100 setup. One of best growth stories in market."
+    },
+    {
+      "ticker": "FCEL",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Bought 100k shares at $1.83 avg across sessions. Declining 20-day overhead but thinks could go to $3-4. Weekly chart looks good. Fuel cell sector very strong."
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "At new highs, very strong group."
+    },
+    {
+      "ticker": "DGAS",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "loss",
+      "notes": "Bought, took loss first then rebought smaller size. Very speculative triple ETF on natural gas. Risking $3 to potentially make $500 if 2015-2016 type move happens. Low probability but can't resist."
+    },
+    {
+      "ticker": "STNG",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Bought half size, very speculative. Had big move 2015-2016. Tight range, room to $4 on weekly."
+    },
+    {
+      "ticker": "SAVA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Not going away. Getting tired of illiquid stocks."
+    },
+    {
+      "ticker": "NK",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Looks good, super illiquid. Could go to $10. Good for smaller accounts."
+    },
+    {
+      "ticker": "AMD",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Long since last earnings, reports Thursday. Hopes for $300."
+    },
+    {
+      "ticker": "LK",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Holding higher lows since late last year, 39 range break is big. Fading back, wants retest of 36 then rebound."
+    },
+    {
+      "ticker": "LACC",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Bought in smallest account as potential 10-bagger investment over next few years. More investment than trade."
+    },
+    {
+      "ticker": "BEES",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Another fuel cell name, looking strong."
+    },
+    {
+      "ticker": "ACMR",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Bought recently, near stop level."
+    },
+    {
+      "ticker": "CODX",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Had offering, intriguing. Little bit intrigued."
+    },
+    {
+      "ticker": "RAD",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Having follow-through from Friday."
+    },
+    {
+      "ticker": "TME",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Flagging nicely, maybe later this week breakout."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "You don't need to trade 50 things - one two three stocks per day, there's really no need to trade more than that",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Low probability trades are acceptable when risk/reward is extreme - risking $3 to potentially make $500",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Use first red 5-minute candle as entry signal for short adds on parabolic stocks - has been working well",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For fuel cell and speculative sectors, starter positions of 50-100k shares allow adding more if thesis plays out",
+      "category": "position_sizing",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Getting tired of illiquid stocks - big money is in big liquid stocks. Illiquid names good for smaller accounts.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When anticipating earnings catalyst, look for stock to go sideways beforehand rather than run up - sideways consolidation creates better risk/reward",
+      "category": "entry",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "earnings_continuation",
+      "description": "Stock already extended 40%+ from base but approaching earnings with strong growth story - can run significantly further on good report",
+      "entry_criteria": "Stock holding rising 20-day, strong growth company, risk $5 to make $50-100, ideally goes sideways before report",
+      "exit_criteria": "Trail using rising 20-day moving average",
+      "keywords": [
+        "earnings",
+        "continuation",
+        "extended",
+        "growth_story",
+        "rising_20day"
+      ]
+    },
+    {
+      "setup_type": "speculative_commodity_etf",
+      "description": "Triple leveraged natural gas ETF building flag pattern, extreme risk/reward if commodity makes big move",
+      "entry_criteria": "Opening range highs breakout, UNG at new all-time lows (inverse correlation), flag pattern on ETF",
+      "exit_criteria": "Tight stop near entry, target 100-200% move",
+      "keywords": [
+        "natural_gas",
+        "triple_etf",
+        "flag",
+        "speculative",
+        "commodity"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "earnings_continuation",
+      "metric": "daily_move_percent",
+      "threshold": "40",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "fuel_cell_starter",
+      "metric": "dollar_volume",
+      "threshold": "high",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "TSLA",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "still_holding",
+      "lesson": "Was up 650k at one point, gave back about half. Got stopped out of most intraday size. First red 5-minute candle pattern worked for entries. Stock too strong to fade consistently."
+    },
+    {
+      "ticker": "SHOP",
+      "setup_type": "earnings_continuation",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "Historical precedent: SHOP was similarly extended 40-45% before last earnings and ran 75% over next 4 months. Trying to find risk $5 to make $50-100 setup. Best growth story in market."
+    },
+    {
+      "ticker": "DGAS",
+      "setup_type": "speculative_commodity_etf",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "First attempt stopped out, rebought smaller. Risking $3 to potentially make $500 on repeat of 2015-2016 move (200%+). Low probability but extreme reward."
+    },
+    {
+      "ticker": "FCEL",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "Building position in 50k share increments. Declining 20-day overhead but stock reclaiming it. Fuel cell sector strong with PLUG, BLDP all acting well."
+    }
+  ],
+  "market_regime_notes": "Markets very extended, every overbought indicator flashing, but could be entering blow-off move like late 90s Nasdaq. No reason to be bearish until strong price action changes in indices and positions. Fuel cell sector very strong. Coronavirus stocks appearing but choppy. If Nasdaq speeds up could go to 11-12k. One foot out the door due to extended conditions but heavily invested both long and short.",
+  "key_quotes": [
+    "You don't need to trade 50 things - one two three stocks per day, there's really no need to trade more than that",
+    "If we go into blow-off move - what if we start speeding up and go to like eleven twelve thousand just like in the late 90s",
+    "I don't think there's any reason to be bearish or cautious - until the strong price action in the indices change",
+    "Risking 3 bucks to possibly make 500 bucks - again low probability of that happening but I just can't resist",
+    "The big money is in them - in the biggest big stocks really - these stocks are great for smaller accounts but I'm increasingly starting to pass on these things"
+  ],
+  "video_date": "2020-02-10",
+  "video_title": "Tesla gap up and fade",
+  "recap_num": 63
+}

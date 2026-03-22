@@ -1,0 +1,239 @@
+{
+  "video_id": 224,
+  "youtube_url": "https://www.youtube.com/watch?v=AXgAZwbMscQ&t=3147s",
+  "topics": [
+    "SNAP episodic pivot",
+    "EV parabolic short setup",
+    "BLINK short watching",
+    "XPEV short",
+    "short timing rules",
+    "cannabis sector",
+    "melt-up warning signs"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "SNAP",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Big gap up; breaking out; strong price action"
+    },
+    {
+      "ticker": "XPEV",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Day 3 of second/third leg; could have mean reversion soon; watching"
+    },
+    {
+      "ticker": "BLINK",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Day 6 in a row up; potential short setup; did tiny starter but stopped out"
+    },
+    {
+      "ticker": "CSIQ",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Fairly decent setup; laggard solar"
+    },
+    {
+      "ticker": "SPG",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Reopening play; sold off on earnings but found support on 50-day; higher low; potential trade"
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "High tight flagging on 60-min; sector ripping"
+    },
+    {
+      "ticker": "AMD",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Small position; 100 target; building higher lows; weekly high tight flag"
+    },
+    {
+      "ticker": "SBE",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Thin; watching but too thin"
+    },
+    {
+      "ticker": "CRSR",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Corsair; parabolic setup approaching"
+    },
+    {
+      "ticker": "JKS",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Earnings tomorrow; problem is earnings timing"
+    },
+    {
+      "ticker": "IIPR",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "win",
+      "notes": "Cannabis REIT; breaking out; went long"
+    },
+    {
+      "ticker": "TXT",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Clean setup; building higher lows above 50-day"
+    },
+    {
+      "ticker": "APPLE",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Flagging nicely; building higher lows; mega cap could have one more big run"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Bitcoin strong; crypto run"
+    },
+    {
+      "ticker": "MARA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Crypto momentum"
+    },
+    {
+      "ticker": "RIOT",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Crypto momentum"
+    },
+    {
+      "ticker": "FSRK",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Fiskar EV; flagging; watching; up 100%+ in few weeks"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Don't short parabolic EVs until they start failing at vwap - let them do their thing first; key to shorting momentum stocks is NOT being too early, especially on size",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When tertiary names in a hot sector start moving, the primary names are getting extended - top is near",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For short setups: starter only until price confirms direction; add on vwap fail confirmation",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Everything in portfolio that hasn't moved in the past week is probably a piece of s**t",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Sell half/third to half after 3-5 days, trail the rest with 10-day moving average",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On a day where only 1-2 stocks are breaking out vs many - that's a sign the market is not truly running",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The best breakouts happen when lots of stocks are breaking out, not just a couple",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Risk on indicators: coins going up, EV stocks at new highs, speculative money flowing in",
+      "category": "market_regime",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "parabolic_short",
+      "description": "Stock up 6+ days in a row in hot sector; approaching exhaustion; watching for vwap fail and lower highs",
+      "entry_criteria": "Wait for vwap fail; build lower highs; opening range lows; NOT being early",
+      "exit_criteria": "Cover into waterfall decline; target 10 and 20 day EMAs",
+      "keywords": [
+        "6 days up",
+        "vwap fail",
+        "lower highs",
+        "opening range lows",
+        "not too early"
+      ]
+    },
+    {
+      "setup_type": "flag_pattern",
+      "description": "Stock like SPG: sold off on earnings (bad catalyst reaction), but found support on 50-day, built higher low, now back in range",
+      "entry_criteria": "Buy when breaks out of range above prior resistance; hot sector helps",
+      "exit_criteria": "Trail with 10-day moving average",
+      "keywords": [
+        "earnings selloff recovery",
+        "50-day support",
+        "higher low",
+        "range breakout"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "parabolic_short",
+      "metric": "daily_move_percent",
+      "threshold": "6+ consecutive up days; extended from 20-day by significant margin",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "BLINK",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "stopped_out",
+      "lesson": "Day 6 up; tiny starter; got stopped out on vwap reclaim; correct to use small size until confirmed"
+    },
+    {
+      "ticker": "AMD",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "Weekly high tight flag; target 100 (30% move is reasonable for large cap breaking flag); price target straight from gut but logical for this pattern type"
+    }
+  ],
+  "market_regime_notes": "Tertiary EV names now moving - sign of approaching peak in EV sector speculation. Risk-on environment: coins, EVs, everything going up. SNAP had big gap up EP. Year-end rally continuing. Multiple sectors participating (EVs, solar, crypto, software). Crypto especially strong. Watch for parabolic setups in EV names as they extend. Cannabis sector starting to set up (IIPR, ACB, CGC).",
+  "key_quotes": [
+    "The key to short momentum stocks is not being too early - at least not too early on size",
+    "When tertiary names in the EV sector start moving, we're really starting to top - I don't know, could be",
+    "After EV and COVID we're gonna get a hangover just like after all big themes; then something new - that's what's exciting about markets",
+    "Everything in your portfolio that hasn't moved in the past week is probably a piece of s**t",
+    "Don't short these EV names too early - don't get run over, obey your stops"
+  ],
+  "video_date": "2020-11-23",
+  "video_title": "Everything going straight up",
+  "recap_num": 234
+}

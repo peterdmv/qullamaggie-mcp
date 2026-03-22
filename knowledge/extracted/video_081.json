@@ -1,0 +1,220 @@
+{
+  "video_id": 81,
+  "youtube_url": "https://www.youtube.com/watch?v=lZNUaBx_H98",
+  "topics": [
+    "TVIX relative weakness continuation",
+    "toxic financing and warrant sellers",
+    "indicator philosophy",
+    "leading stocks in crash",
+    "China internet strength",
+    "bottoming signals",
+    "exponential vs simple moving averages"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "TVIX",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Continued showing relative weakness vs SPY. SPY hitting new lows but TVIX not hitting new highs. Made near half million in profits on the day. Every time market had little optimism, TVIX tanked. Held pre-market shares and added through lows of day"
+    },
+    {
+      "ticker": "AYTU",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Lost $40K on it - got into starter size 3-4 times and got stopped out all four times. Warrant holders selling into every spike creating toxic volume pattern. Built higher lows all day but warrant sellers kept holding it down. Eventually bought starter again but got stopped when it broke below VWAP, $20K loss"
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Building range with higher lows, needs to break mid-high 29s. Not ready yet. Bill Gates foundation owns 80% which means they probably won't sell into strength"
+    },
+    {
+      "ticker": "CODX",
+      "direction": "short",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Definitely breaking down, both daily and intraday 60-min charts taking out opening range lows, could go to $6"
+    },
+    {
+      "ticker": "ZM",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Going straight up, short watchlist for later this week. 152 area is key level. Living in its own universe"
+    },
+    {
+      "ticker": "TDOC",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Near all-time highs, keeping new highs. Incredible stock and company. Telehealth theme just starting, could go to 500 over 3-5 years"
+    },
+    {
+      "ticker": "HTBX",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Still looked good initially with more volume than Friday, but eventually taken off screen"
+    },
+    {
+      "ticker": "AMD",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Bouncing off 200-day perfectly every time, holding uptrend. One of his favorite stocks technically and fundamentally. Could see $100 later this year unless depression"
+    },
+    {
+      "ticker": "DOKU",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "China internet name, gonna have big moves once market stops going down"
+    },
+    {
+      "ticker": "JD",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "China stock, strong relative strength"
+    },
+    {
+      "ticker": "SE",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Asian internet/gaming/cloud stock, recapped rising 200-day and bounced back into range. Could go to 100+ this year"
+    },
+    {
+      "ticker": "BEKE",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "China internet name, building higher lows for about a year and a half"
+    },
+    {
+      "ticker": "SPY",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "First monthly support at 217, then 210-212 area. In range between support and declining 20-period on 60-min"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "When a stock has toxic financing or warrants, you see enormous volume but no price movement because warrant holders sell into every spike as soon as they get liquidity",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Use as few indicators as possible - price and volume are the main indicators, everything else is derived from them. Only use moving averages and VWAP to avoid confusion from contradicting signals",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Use exponential moving averages on 60-minute charts and simple moving averages on daily and weekly charts",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Never use Bollinger Bands, RSI, MACD, or Fibonacci - not because they don't work but because too many indicators create confusion, especially with contradicting signals",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Watch HYG and JNK (high yield bond ETFs) as market health indicators - as long as these hit new lows, there won't be a sustainable bounce in equities",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Track relative weakness/strength between TVIX and SPY - if SPY hits new lows but TVIX doesn't hit new highs, premium is leaving and TVIX is weak",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Look for companies that will benefit long-term (cloud, telehealth, work-from-home themes) rather than short-term beneficiaries (toilet paper, hand sanitizer)",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Once a stock gets stopped out, wait for it to reclaim VWAP before considering re-entry",
+      "category": "entry",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "parabolic_short",
+      "description": "TVIX relative weakness short - premium unwinding as fear leaves",
+      "entry_criteria": "SPY near/at lows but TVIX not near highs. Add through lows of the day when relative weakness is confirmed",
+      "exit_criteria": "Cover when relative strength returns to TVIX",
+      "keywords": [
+        "relative weakness",
+        "premium unwinding",
+        "TVIX",
+        "SPY comparison"
+      ]
+    },
+    {
+      "setup_type": "base_breakout",
+      "description": "Bottoming leaders - strong growth stocks holding above rising 200-day during market crash",
+      "entry_criteria": "Stock holds above rising 200-day moving average, builds higher lows during crash, shows relative strength to market",
+      "exit_criteria": "Long-term swing hold for months",
+      "keywords": [
+        "200-day",
+        "bottoming",
+        "leader",
+        "relative strength",
+        "growth stock"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "parabolic_short",
+      "metric": "daily_move_percent",
+      "threshold": "45%",
+      "operator": "min",
+      "direction": "minimum",
+      "notes": "TVIX down 45% from peak at 1000 while SPY hitting new lows"
+    },
+    {
+      "setup_type": "base_breakout",
+      "metric": "daily_move_percent",
+      "threshold": "3000%",
+      "operator": "min",
+      "direction": "minimum",
+      "notes": "AMD up almost 3000% over a few years and still holding above 200-day - extreme relative strength"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "AYTU",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Lost $40K getting stopped out 4 times on starter positions. Toxic financing/warrants created invisible selling pressure - enormous volume but stock couldn't move because warrant holders sold into every spike. Key lesson: recognize toxic financing patterns (huge volume, no price movement) and avoid."
+    },
+    {
+      "ticker": "TVIX",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Continued profiting from relative weakness pattern. SPY hitting new lows but TVIX nowhere near highs - premium leaving the product. Near half million profit on the day."
+    }
+  ],
+  "market_regime_notes": "COVID crash continuing. SPY down to new lows but TVIX showing persistent relative weakness - premium unwinding. HYG and JNK hitting new lows indicating no sustainable bounce yet. Many triple-leveraged ETFs being discontinued (GASX, GASL, UFJL, TPVK, ROSE, WDRW). China internet stocks very strong group. Software and semiconductors identified as strongest sectors going forward. Telehealth and cloud/work-from-home identified as long-term winning themes.",
+  "key_quotes": [
+    "I choose to use moving averages and VWAP only just so I won't get confused by too many indicators on my screen",
+    "Price and volume are the main indicators and pretty much everything is calculated from price and volume",
+    "As long as HYG and JNK hit new lows, we will not be having a sustainable bounce in the markets",
+    "This telehealth theme is just starting - I wouldn't be surprised if TDOC goes to 500 over the next three to five years",
+    "You can clearly see the relative weakness on TVIX - every time there is a little bit of optimism coming into the market, TVIX tanks"
+  ],
+  "video_date": "2020-03-23",
+  "video_title": "$TVIX on its way to sub $300",
+  "recap_num": 88
+}

@@ -1,0 +1,391 @@
+{
+  "video_id": 120,
+  "youtube_url": "https://www.youtube.com/watch?v=QaTaHNR_FkI",
+  "topics": [
+    "live trading session",
+    "pump stock exit (MARK dilution)",
+    "earnings plays on recent IPOs",
+    "opening range highs entries",
+    "short setups on extended names",
+    "volume analysis",
+    "NVAX short management",
+    "scanning methodology (episodic pivot)",
+    "position sizing with hard vs mental stops",
+    "financial sector trades",
+    "growth stock base building",
+    "Chuck Norris trading jokes",
+    "Cameo endorsement plans"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "MARK",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "loss",
+      "notes": "Sold yesterday on big flush, pump phase over, dilution machine. Sold at 2.80-ish, thinks going lower."
+    },
+    {
+      "ticker": "GAN",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "loss",
+      "notes": "Stopped out late day yesterday, rebought opening range highs with higher average (19.95 vs 18.80). Stopped out again for 18k loss."
+    },
+    {
+      "ticker": "NCLH",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Less than half size, trailing stop"
+    },
+    {
+      "ticker": "UAL",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Added some late day yesterday"
+    },
+    {
+      "ticker": "SC",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Just trailing, thinks it goes to 100"
+    },
+    {
+      "ticker": "VTIQ",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Trailing stop"
+    },
+    {
+      "ticker": "W",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Thinking maybe stopped out, not gapping down like others showing relative strength"
+    },
+    {
+      "ticker": "FMCI",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Bought 30k shares late day, oddly liquid, gapping higher"
+    },
+    {
+      "ticker": "NVAX",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Day 4 on second push, up 70% again. Watching for re-short potential after stopping out yesterday."
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Wants low 60s push to short, insiders cashing out big time, CMO owns no shares"
+    },
+    {
+      "ticker": "DKNG",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Could be a short but not sure yet, wants it higher first"
+    },
+    {
+      "ticker": "ACB",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "loss",
+      "notes": "Took 50k loss yesterday on fade back"
+    },
+    {
+      "ticker": "PEN",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "loss",
+      "notes": "Quick 30-32k loss, shorted right at bottom of range under support, big mistake"
+    },
+    {
+      "ticker": "ZS",
+      "direction": "long",
+      "setup_type": "earnings_gap",
+      "outcome": "unknown",
+      "notes": "Bought 13k shares at 84.50 average, already up 5%, thinks could go to 120. Recent IPO potential."
+    },
+    {
+      "ticker": "OKTA",
+      "direction": "watching",
+      "setup_type": "earnings_gap",
+      "outcome": "unknown",
+      "notes": "Earnings overnight, coming out of base, potentially nice but extended"
+    },
+    {
+      "ticker": "CZR",
+      "direction": "long",
+      "setup_type": "earnings_gap",
+      "outcome": "unknown",
+      "notes": "Bought 11-13k shares opening range highs, already trading at average volume early, highest volume green day. Hot sector."
+    },
+    {
+      "ticker": "ROKU",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Huge laggard despite great product, shitty price action for months. Avoid."
+    },
+    {
+      "ticker": "DDOG",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Not for short, one of best long setups if can go sideways few more days, next stop $100"
+    },
+    {
+      "ticker": "SHOP",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Epic setup potential along with DDOG, TWLO, PTON"
+    },
+    {
+      "ticker": "TWLO",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Epic short setup potential for next week"
+    },
+    {
+      "ticker": "PTON",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Base building, as long as holds rising 20-day fine"
+    },
+    {
+      "ticker": "BYND",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Finding support on rising 20-day, few more days sideways could be long setup"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Most bullish setup seen in a while, higher lows for 2 months, if breaks out buying, if breaks down shorting"
+    },
+    {
+      "ticker": "HTZ",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Going straight up after bankruptcy, LK-like bounce"
+    },
+    {
+      "ticker": "FVRR",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Secondary at 60, stock tripled in 2 months, demand insane"
+    },
+    {
+      "ticker": "ETSY",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Looks exactly like what W did yesterday, shakeout below 20-day then reclaim"
+    },
+    {
+      "ticker": "DFS",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Watching on short side along with SYF and COF credit card companies"
+    },
+    {
+      "ticker": "SYF",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Watching for potential short"
+    },
+    {
+      "ticker": "COF",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Credit card company watching for short side"
+    },
+    {
+      "ticker": "SNAP",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Not bullish long term - can't compete with Facebook/Instagram copying features, TikTok now dominant"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "On close stops (within a few percent), use hard stops. On distant stops (10-15% away), use mental stops.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "There has to be a lot of potential - that's the only rule for position sizing. It has to make sense.",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If shaken out of a stock and it triggers again, re-buy at the new setup even if average is higher",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On earnings plays, if the stock trades average daily volume in the first couple of minutes, you know it's gonna be a big volume day - that's when you buy",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Never short and trade on the same platform - if one goes down you can't do anything. Keep them on separate computers.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't short earnings winners on day 1 - makes no sense when there are so many better things to short",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Laggard stocks (like ROKU with great product but bad price action) should be avoided - if the market knows something, stay away",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a stock can't even go green on good news and is losing the 10-day, it's going lower",
+      "category": "entry",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Wait for pump stocks to get to 5-6x before shorting - that's where you get the real short setup, not earlier",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Use moving averages as trailing stops - they are one of the few indicators worth using, 90% of indicators are total bullshit",
+      "category": "exit",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "earnings_gap",
+      "description": "Recent IPO or growth stock gaps up on earnings with huge volume, breaking out of base. Volume indicator: trades average daily volume in first 1-5 minutes.",
+      "entry_criteria": "1) Earnings beat 2) Big volume early (average daily volume in first minutes) 3) Breaking out of range/base 4) Hot sector 5) Opening range highs entry",
+      "exit_criteria": "Trail with moving averages, initial risk is about $3 (distance to opening range lows)",
+      "keywords": [
+        "earnings beat",
+        "opening range highs",
+        "average daily volume",
+        "recent IPO",
+        "hot sector"
+      ]
+    },
+    {
+      "setup_type": "flag_pattern",
+      "description": "Growth stocks in base building period - after big move, going sideways for several days/weeks. When range resolves to upside on volume, enter long.",
+      "entry_criteria": "Growth stock holding above key moving averages (10-day, 20-day), tight range for multiple days, wait for breakout with volume",
+      "exit_criteria": "Trail with 10-day or 20-day moving average",
+      "keywords": [
+        "base building",
+        "tight range",
+        "growth stock",
+        "moving average support",
+        "volume breakout"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "earnings_gap",
+      "metric": "relative_volume",
+      "threshold": "average daily volume in first 1-5 minutes",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "daily_move_percent",
+      "threshold": "7.5",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "dollar_volume",
+      "threshold": "15000000",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "ZS",
+      "setup_type": "earnings_gap",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Bought 13k shares at 84.50, already up 5% same day. Target 120. Volume confirmed early - already at average daily volume within minutes."
+    },
+    {
+      "ticker": "CZR",
+      "setup_type": "earnings_gap",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "Hot sector (sports betting/gaming), bought opening range highs, already trading at average volume early. Highest volume green day ever."
+    },
+    {
+      "ticker": "PEN",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "Shorted right at bottom of range under support - big mistake. Lost 30-32k. Don't short at the bottom of a range."
+    },
+    {
+      "ticker": "GAN",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Stopped out yesterday, rebought today at higher average. Stopped out again for 18k loss. Sometimes setups just don't work - take the loss and move on."
+    },
+    {
+      "ticker": "MARK",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "Pump phase over, dilution machine. Sold on flush. Don't underestimate dilution risk in pump stocks."
+    },
+    {
+      "ticker": "TSLA",
+      "setup_type": "flag_pattern",
+      "direction": "watching",
+      "outcome": "unknown",
+      "lesson": "Most bullish setup in a while - higher lows 2 months. Done with valuation game, just following price action. If breaks out buying, if breaks down shorting."
+    }
+  ],
+  "market_regime_notes": "Slow base-building day. Growth software names (DDOG, SHOP, TWLO, PTON) potentially setting up epic setups for next week if they continue going sideways. Airlines fading. MARK pump phase ending with dilution. Sports betting / gaming sector hot (DKNG, GAN, CZR). Fed Powell speaking but markets not reacting. Some beaten-down names still rallying (HTZ post-bankruptcy).",
+  "key_quotes": [
+    "I always hit my stops. That's why I'm making millions. The only way to make millions in the market is to hit your stops. That's the big secret.",
+    "The Fed doesn't move the markets. Chuck Norris does.",
+    "I'm done with the Tesla valuation game. I've been skeptical of the stock for years and been wrong. I'm just following price action.",
+    "Don't underestimate the Dave Portnoy crowd. We are in a market right now where logic, valuations, fundamentals - they are secondary to momentum.",
+    "There has to be a lot of potential. That's the only rule. It has to make sense.",
+    "I think 90% of all indicators are total bullshit. Moving averages are one of the few I can recommend.",
+    "Don't short earnings winners on day 1. What's the point? There's so many other better things to short."
+  ],
+  "video_date": "2020-05-29",
+  "video_title": "$ZS new earnings trade. Can it double from here",
+  "recap_num": 127
+}

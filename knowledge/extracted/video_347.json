@@ -1,0 +1,130 @@
+{
+  "video_id": 347,
+  "youtube_url": "https://www.youtube.com/watch?v=gwoJzKevjeY&t=97s",
+  "topics": [
+    "live trading session",
+    "late stage meme stock",
+    "position sizing discipline",
+    "FOMO management",
+    "AMC dynamics"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "AMC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "In later phases of meme stock move, still think could go to 2 million; watching 57 area for breakout"
+    },
+    {
+      "ticker": "CLOV",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Short some in case it fails, but could double from here easily"
+    },
+    {
+      "ticker": "SC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Got stopped out when it took out lows of day, didn't get back in"
+    },
+    {
+      "ticker": "RVLV",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Not four stars - needs way more sideways, way more sideways"
+    },
+    {
+      "ticker": "SLX",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Steel ETF needs more sideways, 50-day needs to catch up before steel stocks can go"
+    },
+    {
+      "ticker": "BB",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Watching"
+    },
+    {
+      "ticker": "CLF",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Steel name fading fast"
+    },
+    {
+      "ticker": "TLRY",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Weed name on watch list, now going without"
+    },
+    {
+      "ticker": "CGC",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Weed name"
+    },
+    {
+      "ticker": "WWE",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "Potential earnings breakout EP"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "In late phases of meme stock mania when random stocks start doubling overnight - be careful, don't chase everything",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Stick to your setups, methods, position sizing - don't do stupid things because of FOMO",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "In this type of market you can make a lot of money OR lose a lot of money fast if you lose perspective",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When stock takes out lows of day and you don't get back in - there's a chance to re-enter but must take it",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Setup quality: needs way more sideways - 2 stars not 4 stars just because there's a line drawn on chart",
+      "category": "entry",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "SC",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Took out lows of day - there was a chance to get back in but didn't take it - now going without me; must re-enter when setup re-emerges after stop"
+    }
+  ],
+  "market_regime_notes": "Meme stock mania in later stages - random stocks doubling overnight. Critical time to maintain discipline. AMC and GME still the leaders. Spies looking very coiled.",
+  "key_quotes": [
+    "Be careful - don't start chasing stuff left and right because of FOMO - stick to your setups, methods, position sizing",
+    "This is the type of market environment you can make a lot of money or lose a lot of money really fast if you lose perspective",
+    "I think AMC could easily double from here - super easily"
+  ],
+  "video_date": "2021-06-09",
+  "video_title": "Yuuuge opportunities",
+  "recap_num": 359
+}

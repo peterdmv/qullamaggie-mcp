@@ -1,0 +1,346 @@
+{
+  "video_id": 183,
+  "youtube_url": "https://www.youtube.com/watch?v=ftJpNQmD478&t=26s",
+  "topics": [
+    "market correction second leg",
+    "gap down management",
+    "stop loss execution",
+    "support level analysis",
+    "relative strength during selloffs",
+    "gold/silver correlation",
+    "position management",
+    "ideal correction scenarios"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "SC",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Gapping down below stop. Got stopped out during session."
+    },
+    {
+      "ticker": "NUGGET",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Gapping down, sold pre-market a few minutes into session."
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Got stopped out. Looks like a good shakeout in hindsight. Building a nice flag with higher lows, will watch for rebuy."
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Showing relative weakness to QQQ. Watching for potential short mid/late day if keeps showing weakness. Right below 20-day MA. Battery day on 22nd."
+    },
+    {
+      "ticker": "NIO",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Using today's lows as stop. Strong stock went green on the day - exactly what you want to see. Really clean bounce off rising 20-day."
+    },
+    {
+      "ticker": "ROKU",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Trying to fade but bouncing"
+    },
+    {
+      "ticker": "APPS",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Bouncing off rising 20 EMA on 60-minute chart"
+    },
+    {
+      "ticker": "SPOT",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Undercut and bounced off rising 100-day yesterday, went green. Looked like death in low 230s then reversed. Misleading investors allegations."
+    },
+    {
+      "ticker": "DKNG",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Almost green on the day, on its own planet"
+    },
+    {
+      "ticker": "SILO",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "On its own planet, barely down"
+    },
+    {
+      "ticker": "LVGO",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Shorted 15k shares showing relative weakness, losing 50-day first time since March. Next support at rising 100-day ~20-23% lower. Took $38k loss when it reclaimed 50-day."
+    },
+    {
+      "ticker": "ESTC",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Tiny starter position stopped out"
+    },
+    {
+      "ticker": "TWTR",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Sold before close yesterday due to ugly candle - good decision"
+    },
+    {
+      "ticker": "CHAIN",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Sold gold position, too correlated with markets, trade didn't work out"
+    },
+    {
+      "ticker": "SLV",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "High tight flag building higher lows even with today's gap down - really good sign. Planning 200-300k shares on breakout. Took 10 cent loss on previous position."
+    },
+    {
+      "ticker": "PINS",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Bounced off rising 20-day, showing peak relative strength"
+    },
+    {
+      "ticker": "CRWD",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "One of best acting stocks, building high tight flag"
+    },
+    {
+      "ticker": "AMD",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Just below 50-day, bullish if reclaims"
+    },
+    {
+      "ticker": "MELI",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Right on 100-day"
+    },
+    {
+      "ticker": "PTON",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "On 20-day"
+    },
+    {
+      "ticker": "ZM",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "On 10-day, super champion"
+    },
+    {
+      "ticker": "SNOW",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "IPO had serious mania yesterday. Not necessarily a market top sign - could be beginning of market bubble."
+    },
+    {
+      "ticker": "AYX",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Trying to break below bear flag type complex"
+    },
+    {
+      "ticker": "PEN",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "On its own planet, defying gravity"
+    },
+    {
+      "ticker": "ETH",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Building higher lows, undercut rising 50-day but not going away. Potential setup."
+    },
+    {
+      "ticker": "HUYA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Chinese stock showing good relative strength"
+    },
+    {
+      "ticker": "DOYU",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Chinese stock showing good relative strength"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "If your stock triggers your stop pre-market and it's liquid enough, sell as fast as possible. Don't wait for market open.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You can only have mental stops in pre-market/post-market. No automatic stops available at most brokers.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If a stop gets triggered and you can't have an automatic stop, get out manually as soon as possible. No rocket science involved.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "QQQ 255 area (mid-low 250s) could be a nice bounce spot. Being 2-3 days of selling away from nice support levels.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If you're thinking about aggressively shorting near support levels, that's not a great idea.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Best case scenario for corrections: market goes straight down, undercuts 100-day, maybe tests 200-day, then gets a clean move and decent bounce back to 50 or 20-day.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The best corrections are when the market goes straight down. Slow meltdowns (down a bit, bounce a bit, down more) are the worst.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When markets are in free fall, there are literally no setups. You can take days off. Then get excited about upside eventually.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "This is not a breakout-buying market. Some breakouts from past 5-6 days are holding but it's not ideal conditions.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Snowflake IPO mania is not necessarily a market top signal - could be beginning of a bubble. Just a sign of froth in certain parts.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Silver and gold are sometimes correlated with markets, sometimes not. The correlation shifts. Currently they are correlated.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Use the fewer indicators possible. Don't use a relative strength indicator - just eyeball it.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On days with market weakness, watch what goes green or barely dips - those show true relative strength and are the ones to own.",
+      "category": "screening",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "VIX/UVXY is a waste of time most of the time. You need a big market decline to get VIX moving.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "ADR of 2.6 or below is too slow - fix your scans to exclude these.",
+      "category": "screening",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "high_tight_flag",
+      "description": "SLV building higher lows even on gap down days. Stock had big move, consolidating tightly. Planning massive size on breakout.",
+      "entry_criteria": "Breakout above flag highs with volume",
+      "exit_criteria": "Below flag lows",
+      "keywords": [
+        "higher lows",
+        "gap down holds",
+        "tight",
+        "large size",
+        "200-300k shares"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "general",
+      "metric": "adr_percent",
+      "threshold": "2.6",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "LVGO",
+      "setup_type": "other",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "Shorted 15k shares at relative weakness, losing 50-day. Took $38k loss on starter when it bounced back. Short starters on volatile stocks can be expensive."
+    },
+    {
+      "ticker": "NIO",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "Strong stock went green on a down day. Clean bounce off rising 20-day. This is exactly what you want from your longs during corrections."
+    },
+    {
+      "ticker": "CHAIN",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Gold too correlated with markets. Trade didn't work as hoped. Sold near lows."
+    },
+    {
+      "ticker": "SNOW",
+      "setup_type": "episodic_pivot",
+      "direction": "watching",
+      "outcome": "unknown",
+      "lesson": "IPO mania not necessarily a market top signal. Could be beginning of a bubble. Just shows froth in certain areas."
+    }
+  ],
+  "market_regime_notes": "Second leg down in market correction. Dropped ~$300-500k on gap down. SPY right on 50-day. QQQ approaching 255 support area. Ideal scenario: 2-3 more selling days, undercut 100-day, go to ~250, then clean bounce to 50 or 20-day. Many leaders still intact on major MAs. SNOW IPO mania shows froth but not necessarily top. Airlines breaking down (bear flags). Best stocks going green on red days (NIO, DKNG, SILO). Not a breakout-buying market but not aggressively shorting near support either.",
+  "key_quotes": [
+    "If a stop gets triggered and you can't have an automatic stop, you should get out manually as soon as possible. No need to rocket science it.",
+    "The best corrections are when the market goes straight down. Those are the best and they're so easy because you literally have no setups unless you're a day trader.",
+    "VIX is a waste of time most of the time. You need a big big market decline to get VIX moving.",
+    "Best case scenario if we get two or three more days of selling, we go straight down, undercut the 100-day, maybe go to like 250, and then get a clean move and a decent bounce back to the 50-day or even the 20-day."
+  ],
+  "video_date": "2020-09-17",
+  "video_title": "Chop chop chop",
+  "recap_num": 193
+}

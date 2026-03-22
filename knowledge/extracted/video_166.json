@@ -1,0 +1,420 @@
+{
+  "video_id": 166,
+  "youtube_url": "https://www.youtube.com/watch?v=0TtPc372p1Q",
+  "topics": [
+    "JD earnings trade",
+    "CVAC short trade",
+    "multiple positions management",
+    "breakout follow-through analysis",
+    "NYC vs NASDAQ exchange slippage",
+    "episodic pivots from long bases",
+    "failed breakouts can strengthen setups",
+    "jesse livermore trading rules detailed review",
+    "fastly bounce setup"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "JD",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "still_holding",
+      "notes": "Bought 50k shares on earnings breakout. Initially 40k shares stopped out for 83k loss, rebought higher. Biggest position."
+    },
+    {
+      "ticker": "CVAC",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Almost 300k profit. Covered about 25%. Priced at 15-16, went to 86 - insane. Target sub-65."
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Third size, not selling single share unless 2000. Would have been 1.5M trade with full size."
+    },
+    {
+      "ticker": "W",
+      "direction": "long",
+      "setup_type": "high_tight_flag",
+      "outcome": "still_holding",
+      "notes": "Up 1100% from March lows, relentless. Still long quarter size."
+    },
+    {
+      "ticker": "PINS",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Got stopped out of half-size add. 40 cent slippage on NYSE stock."
+    },
+    {
+      "ticker": "SPG",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "NYSE stock. Got filled at 64.85 vs 65.25 stop - 40 cent slippage. Hates NYSE stocks."
+    },
+    {
+      "ticker": "AMZN",
+      "direction": "watching",
+      "setup_type": "high_tight_flag",
+      "outcome": "unknown",
+      "notes": "5-star setup. ADR 3.1% too slow but looks like wants to go to 4000."
+    },
+    {
+      "ticker": "TWTR",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Setting up. Lower ADR but surfing 20 day."
+    },
+    {
+      "ticker": "CWH",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Good setup. Surfing 20 day for months, now surfing above 50, building higher lows."
+    },
+    {
+      "ticker": "SVM",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Really good setup. Linear, surfing 20 day, tight range with higher lows while silver pulled back."
+    },
+    {
+      "ticker": "SHLL",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Relentlessly building higher lows between 20 and 10 day, breaking out. EV sector."
+    },
+    {
+      "ticker": "FSLY",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Bought 30k shares anticipating intraday breakout. Undercut 50 day then built higher lows for 2 days."
+    },
+    {
+      "ticker": "OSTK",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Covered some, still short. Fading at declining 20 EMA on 60-min."
+    },
+    {
+      "ticker": "SQ",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Had 5-star setup earlier. Relentlessly going higher. Not ready yet."
+    },
+    {
+      "ticker": "SPOT",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Found support on rising 50, building higher lows. Getting tighter."
+    },
+    {
+      "ticker": "AMD",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Found support on rising 65 EMA. Buyers coming in on every dip, getting tighter. Clues to pay attention to."
+    },
+    {
+      "ticker": "BE",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Bought 38,700 shares. Fuel cell sector, Samsung contract. Up 9% from entry."
+    },
+    {
+      "ticker": "ETSY",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Starting to look intriguing. Tight. Up 300% from March lows, can't pull back."
+    },
+    {
+      "ticker": "CALX",
+      "direction": "watching",
+      "setup_type": "episodic_pivot",
+      "outcome": "unknown",
+      "notes": "5+ star setup. Huge earnings beat. Could go to 30 on breakout."
+    },
+    {
+      "ticker": "BLDP",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Had 5-star setup in June. 60k shares, position trade. Example of mastering one setup to make millions."
+    },
+    {
+      "ticker": "SDNE",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Setting up with 20 day catching up. 4.5 star breakout previously."
+    },
+    {
+      "ticker": "BTN",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "4.5 star setup. ADR too low but very clean - surfing 10 and 20, getting tighter."
+    },
+    {
+      "ticker": "UAVS",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Really tight, surfing 20 day. Clean setup but pump stock."
+    },
+    {
+      "ticker": "PE",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Hot sector, huge contract. Bought some, sold some - keeps going up."
+    },
+    {
+      "ticker": "INO",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Bought midday in low 13s. Reverse mean reversion. Bounced off rising 105 day."
+    },
+    {
+      "ticker": "TDOC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Bought 11k shares. Tends to bounce at 50-100 day MA. Position trade, target mid-200s to 300+."
+    },
+    {
+      "ticker": "LVGO",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Example of failed breakouts making setup stronger. Building higher lows and tighter base after each failed breakout."
+    },
+    {
+      "ticker": "IGC",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "stopped_out",
+      "notes": "Random pump. FDA approval to initiate study. Tiny size, no conviction."
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "57.5k shares. Looking to double up on breakout if 20 day catches up."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "After 3 to 5 days you sell at least a third or half, then trail the rest with 10-day moving average.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Jesse Livermore: Money cannot consistently be made by trading every day. You gotta wait for setups.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Jesse Livermore: Don't trust your own opinion until the market confirms it. Opinions are worthless.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Jesse Livermore: The real money is in commitments showing profit right from the start.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Jesse Livermore: As long as stock is acting right and market is right, don't be in hurry to take profits. Use trailing stops.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Jesse Livermore: Never average losses. Only add to winners.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Jesse Livermore: The human side is the greatest enemy. You need a specific rule set because emotions will always be there.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Jesse Livermore: Big movements take time to develop. This is why swing/position trading beats day trading.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Jesse Livermore: It's much easier to watch a few than many. Focus on best setups.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Jesse Livermore: If you can't make money on the leading active issues, you're not going to make money at all.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Jesse Livermore: Few people make money on tips. Beware of inside information.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Failed breakouts can strengthen the setup - if stock builds higher lows and sets up again, odds are even better.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "One setup mastered can make you tens of millions. You don't need a new shiny thing.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For 10% ADR stock, a 10% move in one day is normal - don't sell just because it's up 10% on day one.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "NYSE stocks have terrible slippage compared to NASDAQ. Specialists can see orders.",
+      "category": "risk_management",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Two types of stocks: institutional (funds buying dips, creating higher lows like SHOP) vs retail pumps (need PR/pump to move, like ISAIAH). Prefer institutional stocks.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You never know how high a stock can go. Use trailing stops instead of price targets.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Never put stock on a blacklist after failed breakouts. Failed breakouts with higher lows make the setup stronger.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For overnight risk: never put more than 25% of account in one stock.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If you have a profit cushion and already sold some, you can trade over earnings.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Need to be there pre-market and at least 30 minutes after close to check for gap downs on existing positions.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "high_tight_flag",
+      "description": "The primary setup taught. Big momentum stock makes a move, goes sideways surfing 10/20/50 day MAs, builds higher lows getting tighter, breaks out of range.",
+      "entry_criteria": "As soon as stock starts breaking out of the range. Use opening range highs if gaps up slightly above range.",
+      "exit_criteria": "Stop at low of breakout day. Sell 1/3 to 1/2 after 3-5 days. Move stop to breakeven. Trail rest with 10-day MA.",
+      "keywords": [
+        "high tight flag",
+        "higher lows",
+        "tightness",
+        "range breakout",
+        "surfing moving averages"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "breakout",
+      "metric": "adr_percent",
+      "threshold": "5",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "breakout",
+      "metric": "dollar_volume",
+      "threshold": "5000000",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "sell_rule",
+      "metric": "days_in_base",
+      "threshold": "3-5",
+      "operator": "range",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "JD",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "Earnings breakout from flag. Got stopped out 40k shares for 83k loss, rebought 50k shares. Must be able to rebuy good setups after shakeouts."
+    },
+    {
+      "ticker": "CVAC",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Almost 300k profit. IPO priced at 15-16, went to 86 in days - pure insanity. Shorted the fade."
+    },
+    {
+      "ticker": "PINS",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "40 cent slippage on NYSE stock. NYSE specialists are worse than NASDAQ for fills."
+    },
+    {
+      "ticker": "LVGO",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Had 6-star setup, failed, got stopped out. Stock kept building higher lows, got tighter, then had real breakout. Never blacklist a stock after failed breakout."
+    },
+    {
+      "ticker": "BLDP",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "5-star setup in June. If you master this one setup you're gonna make many millions. Only you decide the limit."
+    },
+    {
+      "ticker": "SE",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Bought in early May on breakout. Over 100% move. Trailed with 20-day MA. Now and then you catch a monster - those make you the real money."
+    }
+  ],
+  "market_regime_notes": "Mixed market with rotation between growth and value names. Airlines/cruise lines showing brief strength then fading. Growth names showing some weakness. Markets near highs. Some breakouts working (W, BE) but many fading. Short trades still profitable.",
+  "key_quotes": [
+    "If you master this one setup you're gonna make many many millions. Only you decide what the limit is.",
+    "The great traders will make tens or hundreds of millions, the good traders will make millions, and the shit traders will make no money because they haven't studied.",
+    "Jesse Livermore: Markets are never wrong, opinions often are.",
+    "Jesse Livermore: Never average losses. Only add to winners.",
+    "Big movements take time to develop. Why am I day trading for tiny moves when you can hold for longer and get big moves?"
+  ],
+  "video_date": "2020-08-17",
+  "video_title": "If you trade random stocks and random setups, you wll have shit results",
+  "recap_num": 176
+}

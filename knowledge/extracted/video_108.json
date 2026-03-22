@@ -1,0 +1,336 @@
+{
+  "video_id": 108,
+  "youtube_url": "https://www.youtube.com/watch?v=-NtTGFhV268",
+  "topics": [
+    "heaviest earnings day of year",
+    "revenue growth deceleration",
+    "position trades",
+    "IPO base breakouts",
+    "SPAC sympathy trades",
+    "Elon Musk livestream trading",
+    "market digestion needed"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "RCL",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Some kind of CNBC news, gapping big"
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Gapped up on CNBC appearance, straight down from open, keeps getting rejected at VWAP, eventually goes off watchlist - not acting well"
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "watching",
+      "setup_type": "earnings_gap",
+      "outcome": "unknown",
+      "notes": "Reported, beat earnings, fuel cell theme"
+    },
+    {
+      "ticker": "BLDP",
+      "direction": "watching",
+      "setup_type": "earnings_gap",
+      "outcome": "unknown",
+      "notes": "Reported with PLUG, fuel cell theme"
+    },
+    {
+      "ticker": "FSLY",
+      "direction": "long",
+      "setup_type": "earnings_gap",
+      "outcome": "still_holding",
+      "notes": "Big beat, breaking IPO base. Bought half-size, added on breakout. Position trade - willing to hold to next earnings and beyond. Clean intraday accumulation. Could go to mid-high double digits."
+    },
+    {
+      "ticker": "PTON",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Should have bought the breakout - could have been half million dollar trade. Double in 6 weeks for large cap too extended to buy."
+    },
+    {
+      "ticker": "ENVI",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Gapping lower, stop at 84-85 cents. Was up $200K, sold bunch into strength, now down $20K on remaining shares. Raised stop to 88, then 90 cents."
+    },
+    {
+      "ticker": "LVGO",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Monster trade, small position from beginning, almost $200K profit sitting on near a double, sold about a third into gap. Hard to add when nearing triple from lows."
+    },
+    {
+      "ticker": "MELI",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "loss",
+      "notes": "Lost $75K total yesterday, rebought 1300 shares on 60-min base, can't let it go"
+    },
+    {
+      "ticker": "MARK",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Taking out opening range highs, added back 50K shares to 250K total. Thermal camera theme pump, believes could go to $1.50-$2+. Volume not going away, riding 20 EMA on 60-min."
+    },
+    {
+      "ticker": "VTIQ",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Tesla sympathy SPAC trade, super thin stock, bought on breakout. Could go to $25-30 over weeks/months. Similar to SPCE and DKNG post-merger doubles."
+    },
+    {
+      "ticker": "SHAK",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Nearly at all-time highs"
+    },
+    {
+      "ticker": "GDX",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "loss",
+      "notes": "Bought back nugget, crapped right after buying, stopped out for $24K loss"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Starting to break higher, thinking about buying. Either $2000 or $200 within next year or two. Elon going on Joe Rogan - if he says something crazy bad, the dip is probably a buy."
+    },
+    {
+      "ticker": "DKNG",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Big shorting opportunity eventually but needs to go higher first, maybe $50+"
+    },
+    {
+      "ticker": "SPCE",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "CEO on CNBC, should have bought but passed. Tripled/quadrupled after merger - reference for VTIQ thesis."
+    },
+    {
+      "ticker": "NET",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Reports after hours, would buy but can't with earnings"
+    },
+    {
+      "ticker": "WORK",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Moving nicely but not the type of stock to trade - choppy"
+    },
+    {
+      "ticker": "ZM",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Potential buy trigger today, up 30% from buy point, thinks it wants to go to $200. Missed earlier entry at $155."
+    },
+    {
+      "ticker": "AAL",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Still short, below rising 20-day which is not good for bulls"
+    },
+    {
+      "ticker": "DAL",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Keep getting stopped out of airline/cruise line shorts"
+    },
+    {
+      "ticker": "FTNT",
+      "direction": "watching",
+      "setup_type": "earnings_gap",
+      "outcome": "unknown",
+      "notes": "Historically moves very well on earnings, good buy on opening range highs but missed it"
+    },
+    {
+      "ticker": "SIX",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Interesting stock for investing portfolio, could become enormous big growth stock"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Position trades in stocks breaking IPO bases with big beats - willing to hold 6 months or more to next earnings",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When seeing serious revenue growth deceleration across many high-growth stocks, that's a warning sign",
+      "category": "market_regime",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "SPAC stocks can double into and after merger completion - sympathy trades work (SPCE, DKNG, VTIQ pattern)",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Markets need a few weeks of digestion after going straight up - can't go much longer without at least some rest",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "With Tesla, if Elon says something crazy bad the dip is probably a buy - that's how Tesla works historically",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On heaviest earnings days, too many stocks move simultaneously making it impossible to watch everything - you'll miss good trades",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Every year looking back, could have easily made 2-3x more money by doing a few trades differently - but that's normal",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a stock breaks an IPO base on biggest volume ever with an earnings beat, that's a position trade to hold for months",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Sub-dollar stocks in a bull market are probably a fraud or close to bankrupt",
+      "category": "screening",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "ipo_base_breakout",
+      "description": "Stock breaking out of its IPO base on a big earnings beat with record volume",
+      "entry_criteria": "Breaking IPO base, biggest volume day possibly exceeding IPO day, big EPS/revenue beat, clean intraday accumulation on 1-min chart",
+      "exit_criteria": "Hold as position trade to next earnings or longer, trail stop",
+      "keywords": [
+        "IPO base",
+        "breakout",
+        "earnings beat",
+        "position trade",
+        "record volume"
+      ]
+    },
+    {
+      "setup_type": "spac_sympathy",
+      "description": "Buying a SPAC before merger completion as sympathy play to successful SPACs that doubled post-merger",
+      "entry_criteria": "SPAC with upcoming merger, sympathy to SPCE/DKNG pattern, starting to get volume",
+      "exit_criteria": "Hold into and past merger, could double",
+      "keywords": [
+        "SPAC",
+        "merger",
+        "sympathy",
+        "VTIQ",
+        "SPCE",
+        "DKNG"
+      ]
+    },
+    {
+      "setup_type": "earnings_gap_and_fade",
+      "description": "Stock gaps up on earnings/news but fades from open - avoid or short",
+      "entry_criteria": "Stock gaps up but volume underwhelming or extended, starts fading immediately from open",
+      "exit_criteria": "Avoid or use tight stop",
+      "keywords": [
+        "gap and fade",
+        "earnings",
+        "extended",
+        "sell the news"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "ipo_base_breakout",
+      "metric": "relative_volume",
+      "threshold": "biggest volume day since IPO or close to it",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "revenue_deceleration_warning",
+      "metric": "daily_move_percent",
+      "threshold": "revenue growth decelerating from 100%+ to 23%",
+      "operator": "max",
+      "direction": "maximum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "FSLY",
+      "setup_type": "ipo_base_breakout",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "Breaking IPO base on big beat with clean accumulation. Position trade willing to hold 6+ months. This is the type of trade that can make a year."
+    },
+    {
+      "ticker": "LVGO",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Monster trade nearing triple from lows, ~$200K profit on small position. Selling third into gap ups. Hard to add to a stock that's already tripled."
+    },
+    {
+      "ticker": "MELI",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Lost $75K total, rebought anyway. Can't let go of conviction trade. Sometimes you have to accept the market isn't ready for your thesis yet."
+    },
+    {
+      "ticker": "GDX",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "$24K loss - bought back after getting stopped out yesterday, immediately stopped out again. Sometimes you need to give a trade more time to set up."
+    },
+    {
+      "ticker": "VTIQ",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "Tesla sympathy SPAC play. After missing SPCE and DKNG, buying the next SPAC with similar characteristics. Could double into/after merger."
+    },
+    {
+      "ticker": "PTON",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "Could have been $500K trade but couldn't buy due to earnings. The frustration of perfect setups aligning with earnings dates."
+    }
+  ],
+  "market_regime_notes": "Heaviest earnings day of the year. Seeing serious revenue growth deceleration in many high-growth stocks (Lyft from 100%+ to 23%). Markets need weeks of digestion after big rally. So-called value stocks rallying hard while some growth names weak. AMD weaker than NVDA which is not a great sign. More bearish on overall market direction but finding individual opportunities. Could easily have made 2-3x more money with better execution this year.",
+  "key_quotes": [
+    "I could have easily made three times as much money. Easily. But with no effort. And this year too.",
+    "Sometimes I think I'm like the worst trader ever. It really feels like that.",
+    "Sub-dollar stocks in a bull market are probably a fraud or close to being bankrupt",
+    "I do think within the next year or two this Tesla stock is either gonna be $2000 or $200. There's no middle ground.",
+    "Markets really know how to frustrate everyone",
+    "I think we need a few weeks of digestion in the markets. I don't think we can go straight up for much longer without at least some kind of rest."
+  ],
+  "video_date": "2020-05-07",
+  "video_title": "Earnings season opportunities",
+  "recap_num": 115
+}

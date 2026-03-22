@@ -1,0 +1,264 @@
+{
+  "video_id": 227,
+  "youtube_url": "https://www.youtube.com/watch?v=Vn-EBl95hes",
+  "topics": [
+    "QS battery stock",
+    "PALANTIR short",
+    "JUMIA short",
+    "APPIAN short",
+    "melt-up market",
+    "parabolic shorts week",
+    "EV sector",
+    "year-end rally peak"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "QS",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Was KCAC; bought Wednesday 22s; merger closed; up 63%+ same day; chase setup in hot sector; 'next gen batteries could be 100B company'"
+    },
+    {
+      "ticker": "PLTR",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Short 100000 shares; lower highs at vwap; added 50k more; took out lows of day; covered into weakness; made 900k+"
+    },
+    {
+      "ticker": "JUMIA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Short from vwap fade; still holding 20000 shares; building lower highs; target 34 then 20 day"
+    },
+    {
+      "ticker": "APPIAN",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Short 4.1M position; building lower highs; vwap fail setup; waiting for red day"
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Had high tight flag on 60-min entry; passed; regret; 'next PLTR' opportunity"
+    },
+    {
+      "ticker": "NIO",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Still can't get below 10-day; holding above 65 EMA; extraordinary stock"
+    },
+    {
+      "ticker": "XPEV",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "stopped_out",
+      "notes": "Fading from perfect entry opportunity but stopped out; missed home run"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Sold when broke below 20-day; sold third pre-emptively"
+    },
+    {
+      "ticker": "MARA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Fading; sold"
+    },
+    {
+      "ticker": "CRON",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Cannabis reclaiming 200-day; sector brewing"
+    },
+    {
+      "ticker": "SC",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Building base on base; relentlessly building higher lows; could go to 200-210"
+    },
+    {
+      "ticker": "SNOW",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Could be next PLTR parabolic short; liquid IPO straight up"
+    },
+    {
+      "ticker": "MRTX",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Thin; high tight flag"
+    },
+    {
+      "ticker": "TAN",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Up 16% from entry; slow but steady; trailing"
+    },
+    {
+      "ticker": "AMD",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Sized down when closed weak Wednesday; sold rest"
+    },
+    {
+      "ticker": "LAC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Had 100000 shares; good entry; pulled back to 20 EMA; sold"
+    },
+    {
+      "ticker": "PLL",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Lithium; opening range highs entry; stopped out; sold half at least"
+    },
+    {
+      "ticker": "FLGT",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Triple digit EPS and revenue growth; stock from $3-4 to 40s; studying setup"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "You don't have to be a genius to make it in trading",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Parabolic short sequence: stock up large% -> gets rejected at vwap -> builds lower highs -> stays below vwap -> eventually cracks; same setup over and over",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Rules will set you free - without rules you do random things based on emotions and won't make it",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "5 trades: take small losses on 4, hit home run on 1 = profitable strategy",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Day trades on shorts because of buying power constraints; swing on longs because they have time to develop",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Keep track of all theme/sector stocks with notes; research what each company does",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Most speculative stocks will go bankrupt eventually but that doesn't matter - trade the momentum while it's there",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When something has triple digit EPS and revenue growth with stock going from $3-40 - that's where 10-baggers come from",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Cover parabolic shorts into weakness; scale out; don't try to pick the bottom - just keep taking profits on the way down",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When in a melt-up market: every day like this makes you feel like a genius; you are not a genius, it's the market",
+      "category": "psychology",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "parabolic_short",
+      "description": "PLTR/APPIAN pattern: stock goes straight up, builds lower highs below vwap, eventually cracks; same setup as NIO/XPEV earlier",
+      "entry_criteria": "Short at lower high below vwap; add on vwap fail confirmation; use opening range lows",
+      "exit_criteria": "Cover into waterfall; target 10 and 20 day EMA",
+      "keywords": [
+        "lower highs",
+        "vwap fail",
+        "waterfall",
+        "straight up then reverse"
+      ]
+    },
+    {
+      "setup_type": "other",
+      "description": "Chase setup in hot emerging sector: buy story stock when sector gets hot even without perfect technical setup; use 10% stop",
+      "entry_criteria": "Chase when sector getting major attention; buy on pullback to EMA or range break",
+      "exit_criteria": "Trail with 10-day; sell if closes below 20-day",
+      "keywords": [
+        "chase setup",
+        "story stock",
+        "hot sector",
+        "speculative"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "parabolic_short",
+      "metric": "daily_move_percent",
+      "threshold": "stock up many multiples from lows; large cap needs less % than micro cap",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "PLTR",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Perfect setup: went straight up, building lower highs at vwap, took out lows; made 900k+; should have done 200k shares not 100k"
+    },
+    {
+      "ticker": "QS",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Chase setup - bought Wednesday at 22; merger closed next day; up 63% in one day; reading Dantes tweets about sector thesis; 'price action was so good'"
+    },
+    {
+      "ticker": "FLGT",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "Triple digit EPS+revenue growth; stock from 3-40; this is where 10-baggers come from; identify early and position trade them"
+    }
+  ],
+  "market_regime_notes": "Melt-up phase - everything going straight up. Multiple parabolic opportunities simultaneously (PLTR, APPIAN, MRNA, SNOW setting up). QS/KCAC story huge (next-gen batteries). Crypto names cooling. Cannabis sector (CRON, TILRAY) starting to set up. EV sector still elevated but had crack. Many stocks at parabolic levels giving short setups. 'If every day were like this I'd retire'.",
+  "key_quotes": [
+    "You don't have to be a genius to make it in trading",
+    "The rules will set you free",
+    "Most of my money has come from periods when the market is really good; align your trading with when the market is really good",
+    "You are not a genius - none of you; it's the market, not you",
+    "5 trades: small losses on 4, home run on 1 - that's how it works",
+    "When in a melt-up market making easy money, be very careful - you are not a genius it's the market"
+  ],
+  "video_date": "2020-11-27",
+  "video_title": "Insane markets",
+  "recap_num": 237
+}

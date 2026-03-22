@@ -1,0 +1,306 @@
+{
+  "video_id": 181,
+  "youtube_url": "https://www.youtube.com/watch?v=Gyx4ONHsPOw",
+  "topics": [
+    "live trading session",
+    "market correction",
+    "relative strength",
+    "short selling",
+    "position management",
+    "gap downs",
+    "stop losses in pre-market",
+    "moving average support levels"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "TSLA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Showing relative weakness vs QQQ, watching for potential short if it can't reclaim 20-day MA. Battery day coming on the 22nd. Went from short to watching."
+    },
+    {
+      "ticker": "TQQ",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Covered short yesterday at opening range highs"
+    },
+    {
+      "ticker": "DOKU",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Covered yesterday, ADR only 2.3% - too slow, shouldn't be in scans"
+    },
+    {
+      "ticker": "PDD",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Looks great on daily and weekly, nice flag on weekly chart"
+    },
+    {
+      "ticker": "NIO",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Bouncing off rising 20-day, showing strong relative strength, went green on the day. Using today's lows as stop."
+    },
+    {
+      "ticker": "ROKU",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Bouncing nicely, showing strength"
+    },
+    {
+      "ticker": "SC",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Got stopped out during the session"
+    },
+    {
+      "ticker": "APPS",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Bouncing off rising 20 EMA on 60-minute chart"
+    },
+    {
+      "ticker": "SPOT",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Bounced off rising 100-day yesterday, undercut and bounced. Misleading investors allegations."
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Got stopped out, but building a nice flag with higher lows. Would rebuy on good setup."
+    },
+    {
+      "ticker": "LVGO",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Shorted 15000 shares showing relative weakness, losing 50-day for first time since March. Took $38k loss on starter position."
+    },
+    {
+      "ticker": "NUGGET",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Sold pre-market after gap down"
+    },
+    {
+      "ticker": "ESTC",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Tiny starter position, stopped out"
+    },
+    {
+      "ticker": "TWTR",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Sold before close yesterday due to ugly close"
+    },
+    {
+      "ticker": "DKNG",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Almost green, on its own planet, defying gravity"
+    },
+    {
+      "ticker": "SILO",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "On its own planet, holding up very well"
+    },
+    {
+      "ticker": "SLV",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "High tight flag building higher lows. Planning 200-300k shares on breakout. Got excited about setup."
+    },
+    {
+      "ticker": "PINS",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Bounced off rising 20-day, showing peak relative strength"
+    },
+    {
+      "ticker": "HUYA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Chinese stock showing good relative strength"
+    },
+    {
+      "ticker": "DOYU",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Chinese stock showing good relative strength"
+    },
+    {
+      "ticker": "CRWD",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "One of the best acting stocks, building a high tight flag"
+    },
+    {
+      "ticker": "AMD",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Just below 50-day, would be bullish if it reclaims it"
+    },
+    {
+      "ticker": "PTON",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "On the 20-day, strong"
+    },
+    {
+      "ticker": "ZM",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "On the 10-day, super champion"
+    },
+    {
+      "ticker": "ETH",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Building higher lows, undercut rising 50-day but holding, potential setup"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "If a stock has an ADR of 2.3% or less, it shouldn't even be in your scans. Don't waste time on slow stocks.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If your stock gaps down and triggers your stop pre-market, sell as fast as possible if there is enough liquidity.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You can only have mental stops in pre-market/post-market, not automatic stops (except possibly TD which has synthetic stop limits).",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't aggressively short near support levels - if only 2-3 days of selling from support, it's not the time to initiate new shorts.",
+      "category": "entry",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "The best corrections are when the market goes straight down - easy to navigate because there are no setups and you can just wait.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Slow meltdowns (down a little, bounce a little, down more) are the worst type of corrections for swing traders.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The fewer indicators you use the better. Use eyeballing for relative strength rather than a specific RS indicator.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On longs, buy full position size rather than starters. Only use starters on shorts.",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For position trades, either it goes to target (30-40) or it stops you out. Don't scale out much - hold 98% of position.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When strong stocks gap down on a market correction day, watch which ones go green - those are showing true relative strength and are the ones you want to own.",
+      "category": "screening",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Patience is key in choppy markets - don't force trades when you don't see good setups.",
+      "category": "psychology",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "high_tight_flag",
+      "description": "Stock that has had a big move up, then consolidates sideways building higher lows. SLV example - planning large size (200-300k shares) on breakout.",
+      "entry_criteria": "Breakout from the flag pattern with volume",
+      "exit_criteria": "Stop below the flag lows",
+      "keywords": [
+        "higher lows",
+        "tight",
+        "sideways",
+        "flag",
+        "breakout"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "general",
+      "metric": "adr_percent",
+      "threshold": "2.3",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "LVGO",
+      "setup_type": "other",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "Shorted showing relative weakness near 50-day loss. Took $38k loss on starter. Short starters can still be expensive."
+    },
+    {
+      "ticker": "SLV",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Took a 10 cent loss when it broke previous day's low. Small loss, disciplined exit."
+    },
+    {
+      "ticker": "CHAIN",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Sold gold position because too correlated with markets. Sold near the lows and it bounced - sometimes that happens."
+    }
+  ],
+  "market_regime_notes": "Market in correction mode. QQQ approaching 255 area (mid-low 250s) which could be a nice bounce spot. Ideal scenario: 2-3 more days of selling, undercut 100-day, maybe go to 250, then get a clean bounce back to 50 or 20-day. SPY right on the 50-day. Many leading stocks still intact on major moving averages (AMD on 50-day, CRWD on 20-day, PTON on 20-day, ZM on 10-day). Not an ideal time to short aggressively near support, but also not confident in buying breakouts.",
+  "key_quotes": [
+    "The best corrections are when the market goes straight down. Those are the best and they're so easy because you literally have no setups unless you're a day trader.",
+    "The fewer indicators you can use the better.",
+    "I usually don't do starters on my longs. I usually buy my full position. I only do starters on shorts.",
+    "It either goes to 30, 40 or it stops me out. I'm not scaling out of it very much.",
+    "I'm holding like 98% of my position. It's a position trade."
+  ],
+  "video_date": "2020-09-15",
+  "video_title": "Dead cat bounce or next leg in bull market? – Some really good setups triggered",
+  "recap_num": 191
+}

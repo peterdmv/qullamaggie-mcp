@@ -1,0 +1,324 @@
+{
+  "video_id": 287,
+  "youtube_url": "https://www.youtube.com/watch?v=83-MQ0DIW34",
+  "topics": [
+    "limbo market period",
+    "patience in slow markets",
+    "setups need more time",
+    "draft kings follow through",
+    "RKT IPO base",
+    "position monitoring",
+    "market regime identification",
+    "SOS mean reversion"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "SOS",
+      "direction": "short",
+      "setup_type": "mean_reversion",
+      "outcome": "unknown",
+      "notes": "Was hoping for gap down for 5-star mean reversion short setup; instead gapped up - edge is gone"
+    },
+    {
+      "ticker": "PEN",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Holding up very nicely; 50-day needs to catch up; a few more days would be ideal; one of better setups available"
+    },
+    {
+      "ticker": "DRAFTKINGS",
+      "direction": "long",
+      "setup_type": "earnings_gap",
+      "outcome": "win",
+      "notes": "Following through nicely; got stopped out first time at open; re-bought when it took out highs of day midday; held over weekend; makes think PEN should break soon"
+    },
+    {
+      "ticker": "RKT",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Intriguing IPO base; 38% short float; shitty earnings outlook but very high short interest; decent volume on Friday; half size; about 1/3 size now"
+    },
+    {
+      "ticker": "VIXX",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "One of strongest stocks; broke out of nice flag a month ago; needs to tighten up; thinks could go from 300 to 500 in a month"
+    },
+    {
+      "ticker": "W",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Going to be a big one; 300 to 500 in a month potential; like WIX flag was six months ago; 6-7 month consolidation; needs more tightness"
+    },
+    {
+      "ticker": "DT",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Flagging really nicely; good looking setup"
+    },
+    {
+      "ticker": "CELSIUS",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Very strong; still building higher lows; wants this NOT to go to 100"
+    },
+    {
+      "ticker": "DQ",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Keeps going higher; sold it 100 ago; so annoying; showing continued relative strength"
+    },
+    {
+      "ticker": "SAVA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Problem: many viewers piled in when mentioned as 5-star; caused artificial pop; will be careful about mentioning thin stocks"
+    },
+    {
+      "ticker": "FISKAR",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "still_holding",
+      "notes": "Bought on EP here; also re-bought on another breakout; EP bought when big volume told the story"
+    },
+    {
+      "ticker": "SSYS",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Bounced off 50-day; building higher lows; had earnings; could work but not his type of setup"
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Showing strength; bounced above 100-day; still building higher lows"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Bitcoin holding above 50-day; potential re-entry if setup develops"
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "short",
+      "setup_type": "breakdown",
+      "outcome": "stopped_out",
+      "notes": "Stop lowered; now on highs of day after good revenue growth numbers (already known from contracts)"
+    },
+    {
+      "ticker": "SCPG",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Solar stock; good setup; needs a few more days"
+    },
+    {
+      "ticker": "SCDG",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Pretty much gone sideways for 5 months; could be very good setup"
+    },
+    {
+      "ticker": "VFF",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Cannabis name; watching"
+    },
+    {
+      "ticker": "APHA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Cannabis/weed name; watching alongside TILRAY"
+    },
+    {
+      "ticker": "BLDP",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Hydrogen/fuel cell; needs a few more days"
+    },
+    {
+      "ticker": "AMRS",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "5-star breakout on one day; good setup; needs more time now"
+    },
+    {
+      "ticker": "HTHD",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "China name; building higher lows; looks good"
+    },
+    {
+      "ticker": "PDD",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "China name; building higher lows; strong"
+    },
+    {
+      "ticker": "NMM",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "High tight flag; good looking setup"
+    },
+    {
+      "ticker": "UVXY",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "loss",
+      "lesson": "Bought top at 1070s; stopped out when lost VWAP in high 900s; was a good trade (losing) because had protective stop"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Good setups should scream at you - they should be obvious; if you're looking too hard there are no good setups",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Money is made in waiting for the big pitches, not trading random stuff in choppy markets",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "A good trade can be a losing trade if you had protective stops and proper risk management - losing trade does not mean bad trade",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a stock gaps up over your stop pre-market, try to cover at least some of it pre-market before it rises further",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Always hide your order size when entering/exiting large positions - show only 100 shares; algos will walk up offers if they see full size",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Always try to hide size: put only 100 shares visible in order box even when placing 200k share order",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For breakout entry: any range break on the daily chart - don't overthink intraday; most would be more profitable looking at daily only",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Draftkings entry: gapped up, went to opening range highs, bought; stopped out; re-bought when it took out highs of day midday; held over weekend = pocket pivot type setup",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When a stock that is not in a correction holds up better on a market down day than the market itself, that is relative strength - watch those",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On EP type trades: ideal entry is opening range highs or pre-market/after-hours at the start; late day entries lower quality",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Adding ADR to TC2000 watchlist is done by writing code: ADR formula, add to toolbar via right-click",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Win rate of 25% two years ago; 33% last year - getting stopped out frequently is normal; certainty is for losers",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "After 10-11 years of trading, still struggle with: knowing when to trade a setup aggressively vs step back; and adapting quickly to changing conditions",
+      "category": "psychology",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "earnings_gap",
+      "description": "Draftkings-type pocket pivot: Stock doesn't have a huge gap but has strong volume and holds well after earnings. Tried to break out on open (bought on OR highs), got stopped out. Re-bought midday when it took out highs of day. Held over weekend. This is a pocket pivot/earnings continuation.",
+      "entry_criteria": "Opening range highs on earnings day; if stopped out, re-buy when it takes out highs of day midday on sustained volume",
+      "exit_criteria": "Close below 10-day or 20-day moving average",
+      "keywords": [
+        "pocket pivot",
+        "earnings",
+        "opening range highs",
+        "re-entry",
+        "holding strength"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "any",
+      "metric": "adr_percent",
+      "threshold": "added to TC2000 toolbar for quick reference",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "base_breakout",
+      "metric": "float",
+      "threshold": "38% short float (RKT) as notable high short interest",
+      "operator": "range",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "DRAFTKINGS",
+      "setup_type": "earnings_gap",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Got stopped out first try at open; re-bought midday when it took out highs of day; held over weekend; now following through. Persistence in re-entering a strong setup after initial stop-out is valid if the setup still looks good."
+    },
+    {
+      "ticker": "UVXY",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Bought near 1070s; stopped out in high 900s at VWAP loss. Good trade because had protective stop. A losing trade can be a good trade if risk was properly managed."
+    },
+    {
+      "ticker": "SOS",
+      "setup_type": "mean_reversion",
+      "direction": "short",
+      "outcome": "unknown",
+      "lesson": "5-star mean reversion short setup required gap DOWN; instead gapped up - edge is completely gone. Never fight the gap; if setup requires gap down and it gaps up, the edge is gone."
+    }
+  ],
+  "market_regime_notes": "Market in limbo/transition (mid-March 2021). Still no clear direction. Some stocks setting up (PEN, W, VIXX) but not ready yet - 'few more days' is the constant theme. Draftkings working is a positive sign. RKT with high short interest is intriguing. This is not the time to be aggressive - wait for setups to scream at you.",
+  "key_quotes": [
+    "Money is made in waiting for the big pitches, not trading random stuff in choppy markets",
+    "A good setup should scream at you - if you're looking too hard there are no good setups",
+    "A losing trade can be a good trade if you had proper protective stops and risk management",
+    "Win rate: 25% two years ago, 33% last year - certainty is for losers; stops are what protect you",
+    "Always hide your order size - show only 100 shares; algos walk up their offers if they see your full size",
+    "It shouldn't be hard to find setups - don't try to find them, they will come to you"
+  ],
+  "video_date": "2021-03-01",
+  "video_title": "Basebuilding period. Less is more",
+  "recap_num": 296
+}

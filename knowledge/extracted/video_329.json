@@ -1,0 +1,130 @@
+{
+  "video_id": 329,
+  "youtube_url": "https://www.youtube.com/watch?v=__STgywM-AQ",
+  "topics": [
+    "live trading session",
+    "parabolic shorts",
+    "day trading setups",
+    "focus and mastery",
+    "mean reversion"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "PTX",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Parabolic stock gapping down, had small short position; tricky because could rally back"
+    },
+    {
+      "ticker": "BMTX",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Most profitable day trading setup - described as playing out in real time (opening range lows type)"
+    },
+    {
+      "ticker": "TQQQ",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Got rid of position losing the 20-day"
+    },
+    {
+      "ticker": "X",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Thinking of shorting but wanted it to tighten first"
+    },
+    {
+      "ticker": "CLF",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Decent setup but wants it to be tighter"
+    },
+    {
+      "ticker": "NUE",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Had breakout last week, scans don't pick it up due to lower ADR"
+    },
+    {
+      "ticker": "SPX",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Shorted spxl, indices starting to roll over, hope for pullback to 50 or 100-day"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "When a parabolic setup gaps down instead of up, it becomes tricky - could rally back easily",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Most profitable day trading setup involves playing opening range lows on parabolic stocks that gap down",
+      "category": "entry",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Focus on one thing to master it - most people don't master anything, they're all over the place",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Scanners must include ADR filter - low ADR stocks won't be picked up which means missing some setups",
+      "category": "screening",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "When market feels tired for weeks, a real washout/pullback to 50-100 day would be healthy",
+      "category": "market_regime",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "parabolic_short",
+      "description": "Parabolic stock that gaps down after huge run, then continues lower through opening range lows",
+      "entry_criteria": "Short at opening range lows after stock fails to hold gap level",
+      "exit_criteria": "Cover when stock finds support or shows reversal signs",
+      "keywords": [
+        "opening range lows",
+        "gap down",
+        "parabolic",
+        "day one",
+        "mean reversion"
+      ]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "BMTX",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Opening range lows on parabolic stock - this is the most profitable day trading setup; was playing out in real time"
+    },
+    {
+      "ticker": "ITG",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "Historical 2017/2018 - insane parabolic setup had late day rally, up in after hours, then faded pre-market then continued lower but much bigger move (3000%)"
+    }
+  ],
+  "market_regime_notes": "Markets feeling very tired. Indices starting to roll over. Hoping for real washout to reset charts and create better setups. Growth stocks dying for months.",
+  "key_quotes": [
+    "If you really focus on one thing you can be the best in your city or your company",
+    "Most people don't master anything - they kind of go with the flow",
+    "The most profitable day trading setup is playing out in real time"
+  ],
+  "video_date": "2021-05-04",
+  "video_title": "Very cautious here. BUT Russell is holding up well",
+  "recap_num": 337
+}

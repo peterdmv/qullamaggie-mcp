@@ -1,0 +1,320 @@
+{
+  "video_id": 95,
+  "youtube_url": "https://www.youtube.com/watch?v=SvTWDAao4pI",
+  "topics": [
+    "peak euphoria",
+    "micro cap mania as top signal",
+    "sell the news",
+    "buy the rumor",
+    "fuel cell stocks",
+    "position management",
+    "frustration with shakeouts",
+    "chasing vs discipline",
+    "Gilead vaccine news",
+    "reopening plan",
+    "conviction trading",
+    "TC2000 features"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "FCEL",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "4-month base with 1.5 months of higher lows on weekly. Could double/triple once breaks 1.70 area. Laggard to BLDP and PLUG"
+    },
+    {
+      "ticker": "BLDP",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Fuel cell leader, gapping up"
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Fuel cell leader, gapping up"
+    },
+    {
+      "ticker": "TQQQ",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Held half from Friday, gapping down. Added 15k shares when showing relative weakness. Close to getting stopped out on ads"
+    },
+    {
+      "ticker": "SPXL",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Covered late day Friday when it took out intraday high 30 min before close"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "Small premarket short, stopped out. Below moving averages on 60-min, looking for mid-600s target"
+    },
+    {
+      "ticker": "LVGO",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Still long"
+    },
+    {
+      "ticker": "NWAX",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "In wax at 24 bucks, huge winner. Selling some into strength, target 30"
+    },
+    {
+      "ticker": "ANET",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "stopped_out",
+      "notes": "Bought opening range highs, broke lower, took slippage on NYSE stock stop"
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Up 50% from his entry. Bought at 31.10-31.20, got stopped out break even. Could have been half million dollar trade. Frustrating miss"
+    },
+    {
+      "ticker": "SHDY",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Had it at mid 40s, stopped out, up 15% since"
+    },
+    {
+      "ticker": "SC",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Had it at 45-50, shook out, up 20% since"
+    },
+    {
+      "ticker": "XLCL",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "still_holding",
+      "notes": "Bought 20k shares on opening range highs at 23.13, good cancer news taking out multi-year range"
+    },
+    {
+      "ticker": "SHOP",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Showing relative weakness vs market, below VWAP. Added on weakness. Potential target mid 500s"
+    },
+    {
+      "ticker": "TLRY",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Bought 50k shares, big bull flag bouncing off rising 20-day. Previously tripled in a week"
+    },
+    {
+      "ticker": "STR",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Bull flag on recent IPO, razor-thin stock"
+    },
+    {
+      "ticker": "APRN",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Bought, got filled 2/3 size, thin name but good risk reward"
+    },
+    {
+      "ticker": "CCL",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Building higher lows, could go up 50% before hitting resistance. Saudi stake and did financing so less bankruptcy risk"
+    },
+    {
+      "ticker": "RCL",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Cruise line building higher lows, potential long setup later this week"
+    },
+    {
+      "ticker": "ROKU",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Near new highs, strong"
+    },
+    {
+      "ticker": "WKHS",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Conference call not going well, fading"
+    },
+    {
+      "ticker": "W",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Up 300% from lows, near declining 200-day could be near-term short candidate"
+    },
+    {
+      "ticker": "CODX",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Going to new highs, missed opening range highs yesterday which went up 40-50%"
+    },
+    {
+      "ticker": "DAL",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Covered yesterday, would have been stopped out on gap up today"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Every time you get micro cap euphoria (100%+ runners almost daily), you are usually near a short-term top - happens 2-3 times per year like clockwork",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Buy 1% of average daily volume as a sizing guideline",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Chasing leads to blowups - same as why you cut losses: 9 times out of 10 cutting feels wrong but the 10th time protects from blowup. Same logic applies to not chasing",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Wider stops don't help if overall market direction is against you - the stop location must be based on chart structure",
+      "category": "risk_management",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Market pullback and consolidation is good because it creates tight setups in the best stocks",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Use late rally highs from prior day as stop level on swing short positions",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "NYSE stocks have worse slippage than Nasdaq stocks on stop orders",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Never be an early adopter of software - wait for bugs to be worked out",
+      "category": "psychology",
+      "confidence": "implicit"
+    },
+    {
+      "rule_text": "Past 3-4 week rally has been one of biggest misses of trading career - not going to sugarcoat it",
+      "category": "psychology",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "base_breakout",
+      "description": "Multi-month base with higher lows on weekly chart, breakout above resistance for double or more",
+      "entry_criteria": "4-month base with 1.5 months of higher lows, breaks above resistance level (e.g., 1.70 on FCEL), preferably with volume",
+      "exit_criteria": "Below base support or key moving average",
+      "keywords": [
+        "base",
+        "higher lows",
+        "weekly chart",
+        "double",
+        "fuel cell",
+        "resistance"
+      ]
+    },
+    {
+      "setup_type": "bull_flag",
+      "description": "Strong stock pulls back to rising 20-day moving average and bounces",
+      "entry_criteria": "Stock in uptrend, pulls back to rising 20-day, bounces off it with volume",
+      "exit_criteria": "Below 20-day moving average",
+      "keywords": [
+        "bull flag",
+        "20-day",
+        "bounce",
+        "uptrend"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "position_sizing",
+      "metric": "dollar_volume",
+      "threshold": "1% of average daily volume",
+      "operator": "max",
+      "direction": "maximum"
+    },
+    {
+      "setup_type": "bear_market_rally",
+      "metric": "daily_move_percent",
+      "threshold": "SPY up 30% in 3.5 weeks, QQQ up 31%",
+      "operator": "max",
+      "direction": "maximum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "MRNA",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Bought tight breakout on 60-min at 31, sold before stop because market reversed sharply intraday. Missed 50% move. Being too cautious cost a potential half million dollar trade"
+    },
+    {
+      "ticker": "NWAX",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Holding winners and selling into strength works - at 24 from much lower entry, selling thousand shares here and there"
+    },
+    {
+      "ticker": "CODX",
+      "setup_type": "opening_range_breakout",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "Missed opening range highs which went up 40-50% - underinvested during FOMO markets hurts psychologically"
+    },
+    {
+      "ticker": "TLRY",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "Bull flag bouncing off rising 20-day is a quality setup. Previously tripled in a week showing the potential of the pattern"
+    }
+  ],
+  "market_regime_notes": "Peak euphoria approaching. Micro cap mania with sub-dollar stocks running (AKRX, TRNX, RTWP, DLTA, JARI). Reopening plan and Gilead vaccine news could trigger classic 'buy the rumor sell the news'. SPY at declining 50-day, Nasdaq at 100-day - last resistance levels. If can't reject here, market will never pull back. Historically overbought readings appearing again. Every stock missed or got shaken out of is going straight up.",
+  "key_quotes": [
+    "Every time you get micro cap euphoria there are these 100% runners in micro cap space almost every single day - that happens 2-3 times per year and usually means we are near a short-term top.",
+    "I'm a firm believer that if you keep chasing you're gonna blow up. It's the same thing as loss cutting - 9 times out of 10 it feels wrong but the 10th time protects you from a blowup.",
+    "The past 3-4 week rally has been one of my biggest misses of my trading career. I'm not even gonna sugarcoat it.",
+    "I usually buy 1% of the average daily volume.",
+    "This is really the first time in three weeks that I actually have some conviction about the market."
+  ],
+  "video_date": "2020-04-17",
+  "video_title": "Sell the news coming in the markets",
+  "recap_num": 102
+}

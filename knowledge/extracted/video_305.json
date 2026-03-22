@@ -1,0 +1,273 @@
+{
+  "video_id": 305,
+  "youtube_url": "https://www.youtube.com/watch?v=7kxZUobYxpg",
+  "topics": [
+    "live trading stream",
+    "market breakdown",
+    "semiconductor sector thesis",
+    "lithium stocks",
+    "crypto breakdown",
+    "weed names breakdown",
+    "tax implications",
+    "parabolic short tcat",
+    "concentration risk"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "AMAT",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Global leader semiconductor; relentlessly building higher lows; chip shortage thesis drives fundamental story"
+    },
+    {
+      "ticker": "LRCX",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Semiconductor equipment; bought alongside AMAT"
+    },
+    {
+      "ticker": "MU",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Wanted to buy 250k shares; chip shortage beneficiary"
+    },
+    {
+      "ticker": "ALB",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Lithium name, flagging nicely; earnings breakout in Nov went up 93%"
+    },
+    {
+      "ticker": "SQM",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Lithium name, flagging nicely; slower name"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Stopped out; down 42% from highs; shouldn't have used 10-day vs 20-day indecision"
+    },
+    {
+      "ticker": "MSTR",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Stopped out; breakdown setup was building"
+    },
+    {
+      "ticker": "CAN",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Stopped out; crypto miner"
+    },
+    {
+      "ticker": "TCAT",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Quarter size short; relentlessly building lower highs, can't get above declining 20-day; target sub-40"
+    },
+    {
+      "ticker": "ZKIN",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "stopped_out",
+      "notes": "NFT play stopped out, got filled on partial after stop"
+    },
+    {
+      "ticker": "PEN",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Pulled back to 50-day; building higher lows relentlessly"
+    },
+    {
+      "ticker": "WEED NAMES (APHA, TILRAY, MJX)",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "All breaking down from potential flag — bearish signal sector-wide"
+    },
+    {
+      "ticker": "ARK ETFs",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Getting rejected at declining 20-day; looking weak"
+    },
+    {
+      "ticker": "TESLA",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Relentlessly building lower highs; can't get above declining 20-day"
+    },
+    {
+      "ticker": "NIO",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Building lower highs; can't clear declining 20-day"
+    },
+    {
+      "ticker": "SOS",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Tightening up, potential setup"
+    },
+    {
+      "ticker": "EBON",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Crypto name, potential setup"
+    },
+    {
+      "ticker": "APPS",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Fifth size only, one-fifth position"
+    },
+    {
+      "ticker": "NVIDIA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Setting up in weekly, big flag"
+    },
+    {
+      "ticker": "IMT",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "stopped_out",
+      "notes": "NFT micro cap; stopped out yesterday, did intraday offering"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "The second you start using 10-day as your trailing stop it'll stop you out and then go straight up; the second you use 20-day you wish you had used 10-day — trading is a mind f***",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When sectors break down one by one (weed, crypto, ARK stocks) with no new sectors breaking out — that's the opposite of what you want to see in a good market",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You want to see breakouts in one sector, then another, then another — not breakdowns sector after sector",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Things can look like shit one day and two days later have massive breakouts — you can never really leave the market",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Be aware that making big profits in one year and then losing in the following year leaves you with a tax bill from the good year that you may not have money to pay",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If you are a new trader and still barely standing on your own legs, if you make money, take some off the table — it's mostly due to luck in the early days",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Global leaders and hype stocks — those are the two types of stocks that make the biggest moves",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "ARK ETFs, Tesla, NIO being rejected at declining 20-day is a bearish indicator — former leaders showing this pattern is dangerous for the market",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Going to all cash occasionally is like a spa treatment for a trader — reduces stress during choppy periods",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Altering your trading style in a choppy market will mess you up — when good markets return you'll regret it. Better to just develop patience.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Small caps are the weakest sector when they've been leading — when they start breaking down, it's a warning sign",
+      "category": "market_regime",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "parabolic_short",
+      "description": "Stock up 2300% in two weeks on nothing but hype. Setup: first leg higher, sideways, second leg higher. Short on day 2 of second leg with specific timing. Like the TCAT setup — relentlessly building lower highs, can't get above declining 20-day moving average.",
+      "entry_criteria": "Wait for multiple legs, enter short on day 2 of the second (or third) leg higher when stock fails at VWAP; target below VWAP",
+      "exit_criteria": "Target 35-40 area from much higher levels; cover into weakness",
+      "keywords": [
+        "lower highs",
+        "declining 20-day",
+        "second leg",
+        "vwap failure",
+        "hype with no news"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "parabolic_short",
+      "metric": "daily_move_percent",
+      "threshold": "stock up 2000%+ in 2 weeks with no fundamental news — high probability short candidate",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "ALB",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Earnings breakout in early November was one of the first stocks to break out to multi-year highs; went up 93% — showed value of identifying sector leaders early"
+    },
+    {
+      "ticker": "GBTC",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Down 42% from highs when stopped out; indecision between 10-day and 20-day trailing stop caused premature exit at lows — this is the mind game of trading"
+    },
+    {
+      "ticker": "TCAT",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "still_holding",
+      "lesson": "Parabolic stock on pure hype, no news, company said they have no idea where the stock is; relentlessly building lower highs = short setup"
+    }
+  ],
+  "market_regime_notes": "Market in significant deterioration. Three oldest holdings (GBTC, CAN, MSTR) stopped out one after another. Weed names breaking down. Small caps are the weakest sector — they had been leading for the whole bull run from November. Russell showing ugly candle. Multiple sectors failing simultaneously: crypto, cannabis, ARK stocks, former tech leaders. Only pockets of strength: semiconductors (AMAT, LRCX) and some NFT micro caps. 'I don't think this is the market to be aggressive — at least not on the long side if you're a swing trader.'",
+  "key_quotes": [
+    "Trading is the biggest mind f*** you will ever encounter in your lives — the best traders are the ones who handle getting f***ed the best.",
+    "Global leaders and hype stocks — those are the two types of stocks that make the biggest moves in the stock market.",
+    "Going to all cash occasionally is like a spa treatment for a trader.",
+    "You want to see breakouts in one sector and then another sector and then another — right now we're seeing the opposite.",
+    "Altering your trading style is gonna make things harder — better to just develop patience.",
+    "Things can look like shit one day and then two days later have massive breakouts — you can never really leave the market."
+  ],
+  "video_date": "2021-03-23",
+  "video_title": "Not great action beneath the hood right now",
+  "recap_num": 311
+}

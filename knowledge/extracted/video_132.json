@@ -1,0 +1,294 @@
+{
+  "video_id": 132,
+  "youtube_url": "https://www.youtube.com/watch?v=tnHw5CKxcH4",
+  "topics": [
+    "fastly short trade",
+    "parabolic short setups",
+    "overtrading lesson",
+    "ADR formula in TC2000",
+    "Dan Shapiro mentorship",
+    "60-minute chart importance",
+    "ACB halt",
+    "workhorse selling",
+    "cannabis stocks",
+    "mini version short setup",
+    "three main setups"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "FSLY",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "loss",
+      "notes": "Sold long pre-market, went short 20K shares, got stopped out for 29K loss in 30 seconds. Reshorted 25K shares, took 135K total loss. Up 600% from March lows. Classic mini version short."
+    },
+    {
+      "ticker": "NKLA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Added shares, got stopped out on opening range lows. Still has core 29K shares. High tight flag could go to 100."
+    },
+    {
+      "ticker": "FMCI",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Watching for add above 60-min range around low 18 area"
+    },
+    {
+      "ticker": "ACB",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Bought 50K shares on breakout, then got halted. News: cutting workforce 25%. Other cannabis names went higher on news."
+    },
+    {
+      "ticker": "IMPX",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Bought 100K shares after Lenovo tweeted about their product, legitimizing the company. Frustrating stock, multiple failed trades."
+    },
+    {
+      "ticker": "WKHS",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "win",
+      "notes": "Double from entry 1-2 weeks ago, selling some into strength. Trim and trail."
+    },
+    {
+      "ticker": "LVGO",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Building higher lows on 60-min, could go to 80 bucks"
+    },
+    {
+      "ticker": "BILL",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Straight up from where he got stopped out"
+    },
+    {
+      "ticker": "PEN",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Going strong, liquid, should have bought opening range highs instead of shorting FSLY"
+    },
+    {
+      "ticker": "SC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Raising stops, potential epic short opportunity if goes to 130-150"
+    },
+    {
+      "ticker": "BYND",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Weakening, watching 65 EMA on 60-min. Close below 10-day sell half, close below 20-day sell all."
+    },
+    {
+      "ticker": "CRSP",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "CRISPR stocks going - exciting area, may trade in few weeks if they set up"
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Super tight, getting super tight. If closes tight today and breaks out tomorrow would be nice."
+    },
+    {
+      "ticker": "AMD",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Super tight range, looks great on weekly chart"
+    },
+    {
+      "ticker": "IDEX",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "About 1/3 size left, sold some"
+    },
+    {
+      "ticker": "BLDP",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Fuel cell name, was high tight flagging, broke out with opening range highs at 6-12 area"
+    },
+    {
+      "ticker": "DDOG",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Selling some into strength"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "There are pretty much only three setups I trade and variations of those setups - three main setups traded over and over again",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For parabolic shorts: wait for first close below 10-day before shorting - you never know how high they can go",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Close below 10-day MA: sell half. Close below 20-day MA: sell the other half.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On short positions, stop is highs of the day. Definite stop is highs of today. Size down if VWAP is reclaimed.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Entry on workhorse was when it started coming out of long range in mid threes. Everything higher than that is a chase. Trim and trail.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Higher lows and tight ranges for longs. Lower highs and tight ranges for shorts.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The simpler your trading is, the more money you're gonna make",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Stick to growth stocks with no resistance. Avoid slow troubled industries.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When you start seeing a lot of stocks reverse at the same time, that's a sign of danger. One or two reversals is normal, a multitude is warning.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't use too many indicators - too many is for suckers. Use few, mainly moving averages.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Dan Shapiro taught the importance of the 60-minute chart and waiting for ranges to develop. Previously used 30-min but 60-min has less noise and is better.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Amazing when traders with 10-15 years experience still use 1-minute charts. Use 60-minute 99% of the time.",
+      "category": "entry",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "parabolic_short",
+      "description": "Stock up hundreds of percent in weeks, far above all moving averages. Wait for it to develop a range on the 60-minute chart, get rejected at VWAP, then short the breakdown.",
+      "entry_criteria": "Opening range lows or breakdown from 60-minute range. Wait for first close below 10-day. VWAP rejection confirms. Size down if VWAP is reclaimed. Highs of the day as stop.",
+      "exit_criteria": "Cover into weakness. First support is rising 10-day (could be 20-28% below highs).",
+      "keywords": [
+        "mini version short",
+        "parabolic",
+        "VWAP rejection",
+        "60-minute range",
+        "extended"
+      ]
+    },
+    {
+      "setup_type": "flag_pattern",
+      "description": "High tight flag - big move, surfing 10/20-day MAs, building higher lows in tight range, then breakout",
+      "entry_criteria": "Opening range highs on breakout from tight range near rising MAs",
+      "exit_criteria": "Close below 10-day sell half, close below 20-day sell rest",
+      "keywords": [
+        "high tight flag",
+        "higher lows",
+        "tight range",
+        "surfing MAs"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "parabolic_short",
+      "metric": "daily_move_percent",
+      "threshold": "600% from lows in weeks",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "parabolic_short",
+      "metric": "adr_percent",
+      "threshold": "high",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "FSLY",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "Sold long in premarket, went short. Got stopped out twice with 70-cent slippage. Total loss 135K. Should have waited for first close below 10-day. Never know how high they can go. Classic overtrading mistake - should have kept the long."
+    },
+    {
+      "ticker": "WKHS",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Entry was coming out of long range in mid-threes. Now doubled. Simple trim and trail, no rocket science. Selling into strength."
+    },
+    {
+      "ticker": "IMPX",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "Seventh time buying this stock, only made money once. Some stocks just keep humbling you. Lenovo tweet gives legitimacy but stock won't move."
+    },
+    {
+      "ticker": "PEN",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "Missed this entry while focusing on shorting FSLY and adding to NKLA - both didn't work. Should have focused on the best setup instead."
+    },
+    {
+      "ticker": "ACB",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "Got halted after buying breakout. Risk of halts on speculative names. News was cutting workforce 25%."
+    }
+  ],
+  "market_regime_notes": "Runaway momentum market. Things going straight up with minimal volume. Everything is extended but keeps going. Past few weeks were insanely profitable trading only 1-2 names per day. Overtrading today with 3 losers in a row (FSLY, NKLA add, IMPX) - first bad day in a long time. Shoppy market behavior on some names.",
+  "key_quotes": [
+    "There are pretty much three setups I trade and variations of those setups. Three main setups I trade over and over again",
+    "This is why I always wait for the first close below the 10-day. You never know how high they can go",
+    "The simpler it is the more money you're gonna make. Trust me on that one",
+    "Higher lows and tight ranges if I want to go long and lower highs and tight ranges if I want to go short. That's pretty much it. No rocket science involved",
+    "The less noise you have the better. That's why it's amazing to me when I still see people that been trading 10-15 years and they use the 1-minute chart",
+    "Dan Shapiro always kept saying wait for the ranges, wait for the candle to develop. That's something that stuck",
+    "Stick to the growth names. The ones that don't have any resistance",
+    "Don't try to catch the falling knife of Genius. This thing is so bloated they've issued millions of new shares"
+  ],
+  "video_date": "2020-06-23",
+  "video_title": "Biggest short opportunity in months setting up",
+  "recap_num": 142
+}

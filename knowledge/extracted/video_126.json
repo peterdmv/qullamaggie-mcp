@@ -1,0 +1,348 @@
+{
+  "video_id": 126,
+  "youtube_url": "https://www.youtube.com/watch?v=0oyd5iYY4GU",
+  "topics": [
+    "sector rotation - shorts on cyclicals and longs on growth all working simultaneously",
+    "IMPX frustration - 8 losses and 1 tiny gain",
+    "high tight flag setup mastery",
+    "short selling importance to overall returns",
+    "scalping vs swing trading scaling debate",
+    "warrior trading front-running followers critique",
+    "day trading to swing trading transition process",
+    "SPAC mania explanation",
+    "annual returns history shared",
+    "hedging with short positions"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "NVDA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Broke out of high tight flag yesterday"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Only 1/3 left, about 1000 shares. Hit 998 pre-market. Moving too slow."
+    },
+    {
+      "ticker": "FMCI",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Been long for a month, SPAC speculation"
+    },
+    {
+      "ticker": "WKHS",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Gained traction yesterday, found support at rising 10 EMA on 60-min"
+    },
+    {
+      "ticker": "ACB",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Showing consistent weakness, will size down if closes weak"
+    },
+    {
+      "ticker": "FSLY",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Riding 20-day MA"
+    },
+    {
+      "ticker": "DKNG",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Surfing 10-day, could be long setup if 20-day catches up"
+    },
+    {
+      "ticker": "AMD",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Sold 10k shares, 20k left, freeing buying power"
+    },
+    {
+      "ticker": "SC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Riding 10-day MA"
+    },
+    {
+      "ticker": "LVGO",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Riding 20-day, nice flag. Sold 1k shares into push. Should have added more."
+    },
+    {
+      "ticker": "PDD",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Riding 10 and 20-day MAs"
+    },
+    {
+      "ticker": "PTON",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Sold quarter before close, taking out highs"
+    },
+    {
+      "ticker": "BYND",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Sold some before close to free buying power"
+    },
+    {
+      "ticker": "DDOG",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Sold some, same setup as LVGO and BYND"
+    },
+    {
+      "ticker": "CAR",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Covered about third, next target 23 bucks. Working well."
+    },
+    {
+      "ticker": "BA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Airline-related short, fading nicely"
+    },
+    {
+      "ticker": "DFS",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Covering some into weakness"
+    },
+    {
+      "ticker": "CCL",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Added on opening range lows. First target hit at rising 10-day MA. Covered some."
+    },
+    {
+      "ticker": "NCLH",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "First target rising 10-day at ~$20. Covering some."
+    },
+    {
+      "ticker": "NKLA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Added more on first red 5-min candle, covered pre-market shorts into flush. Locked in ~$100k."
+    },
+    {
+      "ticker": "IMPX",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Bought 200k shares at 196 average. Sold at 177 for $27k loss. 8 losses and 1 tiny gain on this stock. Buying highs and selling dips like an amateur. Banned from trading."
+    },
+    {
+      "ticker": "MARA",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Bought bunch, chased a bit. Bitcoin play."
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Rebought 50k shares. Last time got crushed with sudden drop."
+    },
+    {
+      "ticker": "ETSY",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "loss",
+      "notes": "Bought 15k shares, took $30k loss with slippage"
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "still_holding",
+      "notes": "Covered short, went long 20k shares on range break setup"
+    },
+    {
+      "ticker": "LAKE",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "watching",
+      "notes": "Big earnings gap, 13M volume vs 60k normal. Question is follow-through."
+    },
+    {
+      "ticker": "OPUS",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "SPAC, bought bunch, fake meat merger speculation"
+    },
+    {
+      "ticker": "BILI",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "watching",
+      "notes": "Looks exactly like SC before breakout, surfing rising 20-day"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Memorize the high tight flag setup: momentum stock surfing rising 20-day, goes sideways, then breaks out. This one setup can make millions per year.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "There's always that one trade that messes up your day. Never have a perfect day.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Eliminate randomness from trading. Stop trading random stocks. Focus on stocks with range, volume, and momentum.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Just because you see a setup doesn't mean it's a good one. Need the right setup in the right stocks.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Short selling is very important - about half the money made overall. When day trading, it was 2/3 to 3/4.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Easier to find really good short setups than long setups. When you see something like NKLA, you just know it's gonna pull back.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When heavily long (120% long), adding 30-40-50% shorts helps hedge. Today: 10M long, 5M short, everything working.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Big money is in swing trading not day trading. Day trading is beginners game.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Scalping for 13 years makes no sense. No money in scalping. Can't make $100k in a day scalping.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When you start getting rewarded for being sloppy for an extended time, it creates bad habits that will end badly.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Day traded unsuccessfully for couple years, successfully for 1-2 years, then took 6 months to a year transitioning to swing trading.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "First close below the 10 and 20 day MA is a sell signal on swing trades.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "SSR (short sale restriction) is the worst idea ever. Causes bad slippage on shorts.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "high_tight_flag",
+      "description": "Momentum stock surfing rising 20-day MA, goes sideways for a period, then breaks out. DDOG, BYND, AMD, LVGO all the exact same setup. One setup can make millions per year.",
+      "entry_criteria": "Breakout from tight consolidation above rising 20-day MA with volume",
+      "exit_criteria": "First close below 10 and 20 day MA",
+      "keywords": [
+        "high tight flag",
+        "20-day",
+        "surfing",
+        "sideways",
+        "breakout",
+        "momentum"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "episodic_pivot",
+      "metric": "relative_volume",
+      "threshold": "13M vs 60k normal (200x)",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "IMPX",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "8 losses and 1 tiny gain. Bought 200k shares at 196, sold at 177 for $27k loss. Trading it like an amateur - buying highs and selling dips. Sold into technical support on the 60-min chart. Banned from trading this stock."
+    },
+    {
+      "ticker": "CCL",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Added on opening range lows with 10 cent slippage. First target at rising 10-day MA hit. Covered some. Had slippage from ICE order issues."
+    },
+    {
+      "ticker": "NKLA",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Added on first red 5-min candle break, covered pre-market shorts into flush. ~$100k quick trade on this session. Target is 10-day MA around $47-48."
+    },
+    {
+      "ticker": "LVGO",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "Should have added 5-10k more shares. Memorize this setup: momentum stock surfing 20-day, goes sideways, breaks out. Same setup on DDOG, BYND, AMD."
+    }
+  ],
+  "market_regime_notes": "One of those rare days when all longs go up and all shorts go down. All about sector rotation - short cyclicals, long growth names. 10M long, 5M short. Airlines and cruise lines hitting first targets at rising 10-day MA. When SPACs and junk stocks get massive speculation, it's a sign of mania but it can continue much longer than expected. A lot of people creating bad habits by being rewarded for sloppiness.",
+  "key_quotes": [
+    "Memorize these charts. There's literally millions per year trading these kinds of setups - one setup: a momentum stock surfing the rising 20-day that goes sideways and then breaks out.",
+    "Short selling is very important. About half the money I made is from shorting. When I was a day trader, two thirds to three quarters was from short selling.",
+    "The big money is in swing trading, not in day trading. Day trading is beginners game.",
+    "A lot of people are creating a lot of bad habits right now. This chase at any price... it's gonna end badly for a lot of people.",
+    "Eliminate randomness from trading. Stop trading random stocks. Focus on stocks with range, volume, and momentum.",
+    "There's always that one trade that gets you. I never have a perfect day."
+  ],
+  "video_date": "2020-06-10",
+  "video_title": "Best. Trading. Market. Ever",
+  "recap_num": 133
+}

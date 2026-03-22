@@ -1,0 +1,98 @@
+{
+  "video_id": 294,
+  "youtube_url": "https://www.youtube.com/watch?v=ytWg3aGNc10",
+  "topics": [
+    "triple digit growers watchlist",
+    "position trading growth stocks",
+    "recurring revenue vs one-time earnings",
+    "market regime identification",
+    "when to do nothing",
+    "elite growth stock identification"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "GMBL",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Only meaningful long; high tide flagging; building higher lows; tiny position"
+    },
+    {
+      "ticker": "FLGT",
+      "direction": "watching",
+      "setup_type": "earnings_gap",
+      "outcome": "unknown",
+      "notes": "Quadruple digit EPS and revenue; COVID genetic testing; went from single digit millions to 300M quarterly"
+    },
+    {
+      "ticker": "APPS",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Perfect example of consistently accelerating growth; made enormous move"
+    },
+    {
+      "ticker": "FUTU",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "China retail brokerage; easy to understand; still in uptrend"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "When you have no edge, do nothing. Trail your short positions and wait.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Build a watchlist of triple digit EPS and revenue growers regardless of market cap for position trading in next bull run.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You want consistently accelerating growth, not one-time revenue spikes.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Elite growth stocks with easy-to-understand business models are where the big money is.",
+      "category": "screening",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "position_trade_growth",
+      "description": "Triple digit EPS and revenue growth stocks in clear uptrends for position trades of 3-12 months",
+      "entry_criteria": "Consistently accelerating growth; easy to understand business; stock in uptrend surfing moving averages",
+      "exit_criteria": "Trail with 20-day or 50-day moving average",
+      "keywords": [
+        "triple digit growth",
+        "accelerating revenue",
+        "position trade",
+        "uptrend"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "position_trade_growth",
+      "metric": "daily_move_percent",
+      "threshold": "100%+ EPS and revenue growth",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [],
+  "market_regime_notes": "Duplicate content of video 291/292/293. Hard penny market with no long setups. Majority short. Preparing triple digit growers watchlist for next bull run.",
+  "key_quotes": [
+    "I know exactly what I'm looking for in the markets and I just don't see any setups where I have an edge.",
+    "If you focus on triple digit or quadruple digit growth stocks you can find a very big edge.",
+    "You want the holy-shit moment when you look at earnings and revenue.",
+    "These elite stocks are powered by rocket fuel in the right market condition."
+  ],
+  "video_date": "2021-03-08",
+  "video_title": "Late upload – Friday March 5th",
+  "recap_num": 300
+}

@@ -1,0 +1,239 @@
+{
+  "video_id": 50,
+  "youtube_url": "https://www.youtube.com/watch?v=qRoYBAiZys4",
+  "topics": [
+    "position review",
+    "fat finger trading errors",
+    "coronavirus plays fading",
+    "earnings season",
+    "back-testing historical watchlists",
+    "choppy market trading"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "VXRT",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Bought yesterday in smallest account, gapped up 100%, sold quarter at 84 cents"
+    },
+    {
+      "ticker": "APT",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Bought late day, took a nice loss in premarket"
+    },
+    {
+      "ticker": "LAKE",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Bought late day, took loss on those shares premarket, but still has core"
+    },
+    {
+      "ticker": "TWXS",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Still holding, not adding more exposure"
+    },
+    {
+      "ticker": "GSX",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Insane 20% reversal from lows to highs, using yesterday's highs as stop, incredibly strong"
+    },
+    {
+      "ticker": "EXSM",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Still flagging, looks great on all timeframes"
+    },
+    {
+      "ticker": "AVLR",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Looks good"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Short 3000 shares, earnings tomorrow after close, covered half"
+    },
+    {
+      "ticker": "FB",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Had pullback yesterday, gapping up today"
+    },
+    {
+      "ticker": "SC",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Acting great"
+    },
+    {
+      "ticker": "TDOC",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Most longs acting pretty damn good"
+    },
+    {
+      "ticker": "BABA",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Short pullback, gapping up"
+    },
+    {
+      "ticker": "EPCM",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Still 3000 shares, mostly covered"
+    },
+    {
+      "ticker": "MNK",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "still_holding",
+      "notes": "Almost sized down but bouncing"
+    },
+    {
+      "ticker": "NNVC",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Shorted 25k shares total, covered 15k on flush, up almost $90k, gave back on last 10k shares, overall ~$45k trade"
+    },
+    {
+      "ticker": "INO",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Fat-fingered covered everything, would have been a $50k trade, made only $5k"
+    },
+    {
+      "ticker": "XLRN",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "loss",
+      "notes": "Bought 4000 shares at 81.50, lost ~$9k, stopped out quickly"
+    },
+    {
+      "ticker": "LK",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Upgrade to $40, needs more sideways for new setup, wants pullback to rising 50-day"
+    },
+    {
+      "ticker": "BYND",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Wants sideways for a few more days for clearer picture"
+    },
+    {
+      "ticker": "MDB",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Needs more handle building, showing relative strength but was laggard"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Fat-finger errors can cost tens of thousands - need to be extremely careful with order entry, especially during lag",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Coronavirus/sector theme plays have been overall very annoying - stop outs on long side and choppy on short side",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "In choppy markets, false signals are dangerous - stocks show strength one day and weakness the next",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Only keep fundamentally sound names that have reason to go up other than speculation",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Expects next few months to be slow compared to past couple months - more like sideways/range-bound",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "In choppy market regime, adapt to day trading and short-term swing trading over swing position trading",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "A stock showing relative strength vs market during pullback is constructive but doesn't mean it's ready to buy yet",
+      "category": "screening",
+      "confidence": "implicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "opening_range_breakdown",
+      "description": "Shorting below opening range lows on parabolic stocks",
+      "entry_criteria": "Stock opens, builds initial range, then breaks below opening range lows",
+      "exit_criteria": "Cover on flush or predefined target",
+      "keywords": [
+        "opening_range",
+        "breakdown",
+        "parabolic",
+        "short"
+      ]
+    }
+  ],
+  "quantitative_criteria": [],
+  "trade_examples": [
+    {
+      "ticker": "NNVC",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Shorted 25k shares, covered 15k on flush for ~$90k profit, but gave back most gains on remaining 10k shares by not covering. Still a $45k trade overall."
+    },
+    {
+      "ticker": "INO",
+      "setup_type": "other",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "Fat-fingered covered everything due to broker lag, missed what would have been a $50k trade. Double-clicking orders during lag is extremely costly."
+    },
+    {
+      "ticker": "GSX",
+      "setup_type": "other",
+      "direction": "short",
+      "outcome": "still_holding",
+      "lesson": "Incredibly strong stock - 20% reversal from lows to highs of day. Some stocks just refuse to break down."
+    }
+  ],
+  "market_regime_notes": "Entering a period expected to be slow - more like August-October 2019 choppy/sideways action versus the strong trending November-January period. Choppy markets produce many false signals. Coronavirus plays have been frustrating with no clean moves. Planning to be cautious and stock setups rather than aggressively trading.",
+  "key_quotes": [
+    "That's how choppy markets work that's why choppy markets are so dangerous to trade you get so many false signals",
+    "I expect the next couple of months to be very slow compared to the past couple of months",
+    "I'm only gonna keep the fundamentally sound names that actually have some reason to go up other than speculation",
+    "It's so frustrating when you have those opportunities in front of you and you just either mess them up or miss them or pass on them"
+  ],
+  "video_date": "2020-01-28",
+  "video_title": "My coronavirus plays gapping lower",
+  "recap_num": 56
+}

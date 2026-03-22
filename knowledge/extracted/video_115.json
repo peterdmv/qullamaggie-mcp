@@ -1,0 +1,340 @@
+{
+  "video_id": 115,
+  "youtube_url": "https://www.youtube.com/watch?v=foGdZubGoGA",
+  "topics": [
+    "live trading session",
+    "China stocks sentiment",
+    "parabolic short setups",
+    "portfolio management",
+    "trailing stops",
+    "mean reversion trades",
+    "extended stock reversals",
+    "position sizing decisions",
+    "earnings plays",
+    "pump stock management"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "HUYA",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "China stock gapping down on great earnings, bad China sentiment overall, would need uptrend to trade"
+    },
+    {
+      "ticker": "BA",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "win",
+      "notes": "Beaten-down stock reclaiming 50-day, bought small, went straight up almost 4%, first target 170"
+    },
+    {
+      "ticker": "IBIO",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Got stopped out after hours on news, gave back 120k in profits"
+    },
+    {
+      "ticker": "EMPH",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Textbook 3rd day reversal on extended stock, 67 break on 60min chart, dollar risk for 8-9 dollar move already"
+    },
+    {
+      "ticker": "NVAX",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "loss",
+      "notes": "Shorted 19k shares over weekend, covered at 56 for 200k loss on a random pre-market pop, then re-watching"
+    },
+    {
+      "ticker": "MRNA",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Added on 71-70 area, looking for mid-60s push, insiders cashing out including CMO selling all shares"
+    },
+    {
+      "ticker": "NCLH",
+      "direction": "long",
+      "setup_type": "base_breakout",
+      "outcome": "win",
+      "notes": "Biggest position at 110k shares, strongest cruise line, first target 17.50 then 20"
+    },
+    {
+      "ticker": "MARK",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "400k-500k shares, pump stock but holding higher lows on 60min, looking for 4-5 bucks, sizing down aggressively"
+    },
+    {
+      "ticker": "PDD",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "loss",
+      "notes": "Gave back almost 150k on 3-session fade, finding support at 10-day"
+    },
+    {
+      "ticker": "IMPX",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "loss",
+      "notes": "Most annoying stock, stopped out 4-6 times in 3 days, took 35k loss on final exit"
+    },
+    {
+      "ticker": "PEN",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "loss",
+      "notes": "Stock up 600% in 2 months, shorted 35k shares, got stopped out as it bounced back"
+    },
+    {
+      "ticker": "ACB",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "100k shares short, stock up 200-250% move, failed VWAP, waiting for breakdown to 13-14"
+    },
+    {
+      "ticker": "DXCM",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Large cap up over 100% in 2 months, started fading, risking 5 to potentially make 50"
+    },
+    {
+      "ticker": "SC",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "win",
+      "notes": "Trailing with 20-day, sold some in low 80s anticipating pullback, one of fastest growing stocks"
+    },
+    {
+      "ticker": "CODX",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Breaking below 10-day, considered short but too scared of SEC fraud risk and no buying power"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Bull flag developing, amazing setup with higher lows for 2 months, could risk 10 to make 300"
+    },
+    {
+      "ticker": "LVGO",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Oldest position from April 7, shakeout below 20-day and closed above it"
+    },
+    {
+      "ticker": "SHAK",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Shakeout below 20-day then closed above, example of why wait for close below MA"
+    },
+    {
+      "ticker": "FSLY",
+      "direction": "long",
+      "setup_type": "earnings_gap",
+      "outcome": "unknown",
+      "notes": "Quick shakeout below 10-day closed in range, incredible strength"
+    },
+    {
+      "ticker": "LK",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Thinks it will have big bounce, lower it goes the better, super liquid"
+    },
+    {
+      "ticker": "W",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Shorted yesterday when closing below rising 20-day, gapping down with markets up showing relative weakness"
+    },
+    {
+      "ticker": "TTD",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Building a high tide flag"
+    },
+    {
+      "ticker": "BCRX",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Got stopped out, took 19k loss"
+    },
+    {
+      "ticker": "MELI",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Quick shakeout to 10-day, closed strong"
+    },
+    {
+      "ticker": "VTIQ",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Trailing stop, about to hit new highs, thinks it goes to 35-40"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Don't trade China stocks unless you can find an uptrend, regardless of how good the earnings are",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On extended stocks, the 3rd day reversal pattern is textbook - memorize these patterns, there are millions in them",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Wait for a stock to close below a moving average before selling, don't sell on intraday shakeouts",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When stocks that are almost bankrupt (airlines, cruise lines) start rallying while leaders pull back, it's a warning sign of market euphoria",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The only way to make millions in the market is to hit your stops - that is the big secret",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Trade stocks that have volume and range - don't trade stocks with no volume in the middle of a range",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You manage your risk, everything else will fall into place",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If shaken out of a stock, wait for a new setup before re-entering rather than immediately buying back",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When the market gets euphoric and you get euphoric, have one foot out the door",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Sell longs into strength and cover shorts into weakness - always lock in profits at favorable prices",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Count the number of up-days on extended stocks - best reversals happen on day 3 or day 4 of the extended move",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "A stock 70% above its 50-day moving average is very extended and ripe for a reversal",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For a stock up 600% in 2 months, a 10-20% pullback is just healthy price action",
+      "category": "psychology",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "parabolic_short",
+      "description": "Extended stock with 3rd day reversal - stock triples or more in 2 months, then on the 3rd day of further extension you get a reversal",
+      "entry_criteria": "Wait for 3rd day reversal on extended stock, use 60-minute chart breakdown of range, VWAP fail",
+      "exit_criteria": "Trail stop, look for moves back to key support levels or moving averages",
+      "keywords": [
+        "extended",
+        "3rd day reversal",
+        "VWAP fail",
+        "60-minute range breakdown"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "parabolic_short",
+      "metric": "daily_move_percent",
+      "threshold": "70%",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "parabolic_short",
+      "metric": "days_in_base",
+      "threshold": "3",
+      "operator": "min",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "EMPH",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "win",
+      "lesson": "Textbook 3rd day reversal on extended stock - the $67 break on 60-minute chart with $1 risk has already moved $8-9. Memorize these patterns."
+    },
+    {
+      "ticker": "IBIO",
+      "setup_type": "other",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "After-hours news can destroy profits - gave back 120k on after-hours stop out"
+    },
+    {
+      "ticker": "IMPX",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "Some stocks will stop you out repeatedly - got stopped 4-6 times in 3 days. The pump kept failing."
+    },
+    {
+      "ticker": "BA",
+      "setup_type": "base_breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Beaten-down stocks reclaiming the 50-day with no resistance until 170 offer good risk/reward on beaten-down names"
+    },
+    {
+      "ticker": "NVAX",
+      "setup_type": "parabolic_short",
+      "direction": "short",
+      "outcome": "loss",
+      "lesson": "Pre-market random pops can stop out short positions - took 200k loss on a random pre-market spike"
+    }
+  ],
+  "market_regime_notes": "Seeing signs of market euphoria - beaten-down names (airlines, cruise lines) rallying while growth leaders pulling back. Leadership getting narrower. Starting to build short book aggressively. Many extended software/growth names need 10-15% pullback. Hedging portfolio to be roughly 50/50 long/short. S&P 500 getting rejected at 150-day moving average.",
+  "key_quotes": [
+    "The only way to make millions in the market is to hit your stops. That's the big secret. Trust me on that one.",
+    "You manage your risk, everything else will fall into place.",
+    "Memorize these patterns guys, there's millions in them. This is the most profitable trading strategy there is in the stock market.",
+    "When the market gets euphoric and I'm getting euphoric, that means having one foot out the door.",
+    "I'm starting to see some dangerous signs with the biggest leaders pulling back hard and the shittiest stocks like airlines and cruise lines starting to rally - that's usually a warning sign.",
+    "It's so nice just giving the link to the video and not having to explain things every single day.",
+    "I think 90% of traders would be better off if they used weekly charts."
+  ],
+  "video_date": "2020-05-21",
+  "video_title": "Will my value investments make me a million or should I stick to momentum trading",
+  "recap_num": 122
+}

@@ -1,0 +1,293 @@
+{
+  "video_id": 275,
+  "youtube_url": "https://www.youtube.com/watch?v=H0j5PtnK814",
+  "topics": [
+    "TILRAY parabolic sale",
+    "risk/reward flip on parabolics",
+    "MSTR parabolic",
+    "playing defense when extended",
+    "warning signs market top",
+    "when to sell parabolic longs",
+    "position sizing in extended market",
+    "margin management",
+    "stop entry size rules"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "TILRAY",
+      "direction": "long",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Biggest long trade ever; sold 2/3 size pre-market; sold rest at $66-67; ~$5-6M+ profit; now on backside, watching for short entry on VWAP fail"
+    },
+    {
+      "ticker": "APHA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Weed merger target; sold partial; watching for bounce then short"
+    },
+    {
+      "ticker": "MSTR",
+      "direction": "long",
+      "setup_type": "parabolic_short",
+      "outcome": "loss",
+      "notes": "Should have sold opening range lows on first day went parabolic; gave back ~$1.4M by not selling; held too long; eventually short"
+    },
+    {
+      "ticker": "PLUG",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Stopped out; 200K shares; lost $200K+ on position; will rebuy when breaks out above $70"
+    },
+    {
+      "ticker": "EMPH",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "stopped_out",
+      "notes": "Biotech; EP on earnings; hyper growth stock; stopped out on reversal"
+    },
+    {
+      "ticker": "LASER",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "stopped_out",
+      "notes": "Got stopped out 3x; choppy; would not break out cleanly"
+    },
+    {
+      "ticker": "SPACE",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "stopped_out",
+      "notes": "SPAC; broke own rules buying too extended; stopped out"
+    },
+    {
+      "ticker": "SI",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Crypto stock; up 66% from entry straight up"
+    },
+    {
+      "ticker": "BILLY",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Up 20% in few days"
+    },
+    {
+      "ticker": "MARA",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Crypto stock; still holding"
+    },
+    {
+      "ticker": "RIOT",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Crypto; still holding"
+    },
+    {
+      "ticker": "GBTC",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Bitcoin trust; still holding; sizing down somewhat"
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "win",
+      "notes": "Watching as barometer; below 10 and 20-day; shorted half size"
+    },
+    {
+      "ticker": "GME",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "win",
+      "notes": "Declining; can't bounce; continuing down"
+    },
+    {
+      "ticker": "FUTU",
+      "direction": "short",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Took $400K loss on a starter; gapped wrong way; then bounced"
+    },
+    {
+      "ticker": "SCDG",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "win",
+      "notes": "Solar; working"
+    },
+    {
+      "ticker": "IDEX",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Three legs higher, not a good setup now; needs to digest"
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "When risk/reward flips from strongly in favor of longs to strongly in favor of shorts, that is when you exit parabolic longs.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "The hardest decision: when a parabolic stock has already made you huge money and is going further up, do you sell or hold? Risk/reward is key.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You should always have bought the stock early in the trend - first leg high tight flag is ideal entry.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When multiple stocks in your portfolio go parabolic at once, that is a strong signal to size down and reduce margin.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Playing defense first: when things are not acting right, get rid of margin positions immediately.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You don't ever have to use margin or short to have triple-digit return years. Long-only with good setups is enough.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Warning signs: multiple leaders reversing, parabolic moves in many small/micro caps, tesla showing weakness.",
+      "category": "market_regime",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "When things are not acting right and you feel not in control, that is the time to cut positions and clear your head.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Sell opening range lows on parabolic stocks that are going parabolic upward (to get out of longs near the top).",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Use wider percent stops on higher ADR stocks; can't use 1% stop on a 15% ADR stock.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Try to keep stop to one-third or half of average daily range for most setups.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Position size: 10-20% of account in any single stock is normal; sometimes 5% for smaller setups.",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "On SPACs: there are only about 10 liquid enough to trade for very large accounts; rest are too illiquid.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Don't buy breakouts that have already moved 90% of their average daily range on that day.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Try to buy breakouts as soon as they start breaking out, not after they've already run.",
+      "category": "entry",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "flag_pattern",
+      "description": "Early high tight flag: stock in first leg of a new trend, pulls back to 10 or 20-day, forms tight flag, then breaks out. This is where the best risk/reward is.",
+      "entry_criteria": "Near 10 or 20-day MA with higher lows; range break with some volume",
+      "exit_criteria": "Trail 10-day for fast stocks; 20-day for slower. When stock goes parabolic consider selling.",
+      "keywords": [
+        "first leg",
+        "early trend",
+        "surfing 10 or 20-day",
+        "high tight flag",
+        "risk/reward"
+      ]
+    },
+    {
+      "setup_type": "parabolic_short",
+      "description": "Reverse of high tight flag: parabolic stock with multiple legs that is now going exponential. Risk/reward flips to short side.",
+      "entry_criteria": "Opening range lows on parabolic day; or VWAP fail with lower highs forming bear flag",
+      "exit_criteria": "Cover on each 10% decline; target is 10 or 20-day MA",
+      "keywords": [
+        "parabolic",
+        "risk/reward flip",
+        "opening range lows",
+        "multiple legs",
+        "day 3"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "general",
+      "metric": "adr_percent",
+      "threshold": "stop = 1/3 to 1/2 of ADR",
+      "operator": "range",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "position_sizing",
+      "metric": "market_cap",
+      "threshold": "10-20% of account per position normally",
+      "operator": "range",
+      "direction": "minimum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "TILRAY",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Sold at $66-67 near the high. Sometimes luck - could have gone to $80-90. But risk/reward had flipped. The risk of holding a parabolic greatly outweighs potential additional gains when it's on day 3 of 3rd leg."
+    },
+    {
+      "ticker": "MSTR",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "win_but_gave_back",
+      "lesson": "Should have sold opening range lows on the day it went parabolic. Gave back ~$1.4M by not doing that. Always sell opening range lows on your parabolic longs when the move is exhausted."
+    },
+    {
+      "ticker": "EMPH",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "stopped_out",
+      "lesson": "Hyper growth stock with triple-digit EPS. Up 21,000% in 3 years. But after this much gain the expected move on the next EP is much smaller. Stopped out on reversal."
+    }
+  ],
+  "market_regime_notes": "Mid February 2021. Market showing warning signs: multiple parabolics at once, leaders reversing, tesla weakening (barometer for speculation). Best strategy is to reduce margin, sell extended names, wait for new setups. Don't be a victim of the market. The past 13 months have been the greatest bull market in 20 years - like eating the power mushroom in Mario. But even great markets have corrections.",
+  "key_quotes": [
+    "When risk/reward flips from strongly in favor of longs to strongly in favor of shorts, that is when you exit parabolic longs.",
+    "You don't ever have to use margin or short to have triple-digit return years. Long-only with good setups is enough.",
+    "Defense first. When things are not acting right and I don't feel in control, I clear positions and clear my head.",
+    "The past 13 months it's been like eating the mushroom in Mario - invincible, nothing can kill you. That supercharged feeling.",
+    "Sell opening range lows on your parabolic longs when the move is exhausted.",
+    "Try to keep stop to one-third or half of average daily range.",
+    "Positions: 10-20% of account normally; sometimes 5%; never 100%."
+  ],
+  "video_date": "2021-02-10",
+  "video_title": "Buy the lows and sell the top on $TLRY",
+  "recap_num": 284
+}

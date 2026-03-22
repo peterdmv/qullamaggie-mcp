@@ -1,0 +1,407 @@
+{
+  "video_id": 168,
+  "youtube_url": "https://www.youtube.com/watch?v=4pNRHwHAJgw&t=7096s",
+  "topics": [
+    "crypto swing trading special",
+    "bitcoin setup analysis historical",
+    "ethereum setup analysis",
+    "position management",
+    "head and shoulders debunked",
+    "twitter large position",
+    "SHOP/SPOT failed breakouts",
+    "workhorse vs overstock setup comparison",
+    "ADR indicator for TradingView and ThinkOrSwim",
+    "stair-step stock movement pattern",
+    "day trading vs swing trading criticism"
+  ],
+  "tickers_discussed": [
+    {
+      "ticker": "TWTR",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Bought 100k shares. Biggest position. Risking 65k. Breaking out. Subscription model catalyst. Reminds of May 2018 pattern."
+    },
+    {
+      "ticker": "JD",
+      "direction": "long",
+      "setup_type": "episodic_pivot",
+      "outcome": "win",
+      "notes": "5-star earnings breakout. Slower ADR stock so trailing with 20-day MA instead of 10-day."
+    },
+    {
+      "ticker": "SHOP",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "loss",
+      "notes": "70k loss. Failed breakout. Still intact on daily with higher lows. Could be 5-star setup tomorrow if sideways."
+    },
+    {
+      "ticker": "SPOT",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "stopped_out",
+      "notes": "Failed breakout. Building higher low. May set up again."
+    },
+    {
+      "ticker": "SC",
+      "direction": "long",
+      "setup_type": "other",
+      "outcome": "loss",
+      "notes": "Random extended setup. Shouldn't have traded it."
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "long",
+      "setup_type": "breakout",
+      "outcome": "still_holding",
+      "notes": "Trailing 10 day MA. Relentless, can't go down."
+    },
+    {
+      "ticker": "W",
+      "direction": "long",
+      "setup_type": "high_tight_flag",
+      "outcome": "still_holding",
+      "notes": "Setting up another flag. May add on breakout. Still long quarter size."
+    },
+    {
+      "ticker": "NVAX",
+      "direction": "short",
+      "setup_type": "parabolic_short",
+      "outcome": "still_holding",
+      "notes": "Looks like building base for long. If doesn't break 140, may cover."
+    },
+    {
+      "ticker": "WKHS",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Had solid setup - sideways 2 months, higher lows. Missed entry at high 15s/low 16s. Example of good setup vs extended stock (OSTK)."
+    },
+    {
+      "ticker": "OSTK",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "No setup. Extended, not surfing any MA, way above all MAs. No edge buying here."
+    },
+    {
+      "ticker": "AMD",
+      "direction": "watching",
+      "setup_type": "base_breakout",
+      "outcome": "unknown",
+      "notes": "Really getting tight. Very liquid. Getting excited."
+    },
+    {
+      "ticker": "PINS",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Starting to break on 60-min. Still have initial position from earnings."
+    },
+    {
+      "ticker": "PDD",
+      "direction": "long",
+      "setup_type": "flag_pattern",
+      "outcome": "still_holding",
+      "notes": "Looks good. China names showing strength. Earnings in few days."
+    },
+    {
+      "ticker": "CRSP",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "5-star setup yesterday. Too thin for him. Stalked for a week."
+    },
+    {
+      "ticker": "FSLY",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Huge move up 1000%, pulled back 40%. Building higher lows. If breaks out over 81 tomorrow, taking big size."
+    },
+    {
+      "ticker": "EBS",
+      "direction": "watching",
+      "setup_type": "high_tight_flag",
+      "outcome": "unknown",
+      "notes": "Setting up nicely. Insanely good earnings."
+    },
+    {
+      "ticker": "CWH",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Had setup few days ago, now following through. Textbook 4.5 star."
+    },
+    {
+      "ticker": "GRWG",
+      "direction": "watching",
+      "setup_type": "parabolic_short",
+      "outcome": "unknown",
+      "notes": "Starting to watch for short tomorrow if goes to high 20s."
+    },
+    {
+      "ticker": "BTC",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Crypto special: Showed 10+ years of BTC setups. Same patterns as stocks. Currently surfing 20 day after failed breakout, building higher lows."
+    },
+    {
+      "ticker": "ETH",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Same patterns as stocks. 5-star setup example: surfing 20 day, higher lows, tight range, breakout doubled in weeks."
+    },
+    {
+      "ticker": "XRP",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Building potential base but lagging BTC and ETH."
+    },
+    {
+      "ticker": "LTC",
+      "direction": "watching",
+      "setup_type": "other",
+      "outcome": "unknown",
+      "notes": "Short flags, hard to catch. Same principle applies."
+    },
+    {
+      "ticker": "RUN",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Solar sector. Starting to set up."
+    },
+    {
+      "ticker": "EMPH",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Solar sector breaking out despite short seller hit pieces."
+    },
+    {
+      "ticker": "TWLO",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Close to stopping out. Building higher lows. If breaks 254, could be good."
+    },
+    {
+      "ticker": "DOKU",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Building higher lows, ideally sideways 3-5 more days."
+    },
+    {
+      "ticker": "NEON",
+      "direction": "watching",
+      "setup_type": "breakout",
+      "outcome": "unknown",
+      "notes": "Good setup."
+    },
+    {
+      "ticker": "SNAP",
+      "direction": "watching",
+      "setup_type": "flag_pattern",
+      "outcome": "unknown",
+      "notes": "Slower stock but triggering."
+    }
+  ],
+  "trading_rules": [
+    {
+      "rule_text": "Momentum strategies work in every market, every asset class, and have for 200 years. Same patterns in stocks work in crypto.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Stocks move in stairs: move higher, go sideways, move higher, go sideways. Your job is to buy at the exact moment the next stair step is forming.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Win rate of 25% is fine. Key is small losers, big winners. One monster trade pays back 50 losers.",
+      "category": "risk_management",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For lower ADR stocks (sub 5-6%), use 20-day MA as trailing stop instead of 10-day.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "For higher ADR stocks (5-6%+), use 10-day MA as trailing stop.",
+      "category": "exit",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Ignore head and shoulders pattern completely. 95% of head and shoulders patterns are failures. Focus on flags and channels.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "You need to identify setups BEFORE the breakout. Spend hundreds/thousands of hours studying setups from the past.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Pre-market scan: dollar volume (at least 10 million) and price percent change (at least 7% up). That's it.",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Workhorse had a solid setup (2 months sideways, higher lows, coming off a base). Overstock had no setup (straight up, no base, way above MAs). You need to identify the difference.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Day trading: SMB's best trader makes 300k/year after 20 years. If you've traded 20 years you should make 300k/week, not per year. Swing/position trading is the way.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Over 200% returns after tax, probably 300% before tax and fees. Triple digit returns year in year out is how you take thousands into tens of millions.",
+      "category": "psychology",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Choppy stocks (red every other day even while trending up) are much harder to trade. Prefer stocks that when they move, they move cleanly (TSLA, SHOP, AMD).",
+      "category": "screening",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "If breakout pulls back, that's a bad sign. But if it builds another higher low and reclaims range, you can rebuy.",
+      "category": "entry",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Bigger position on better setups, smaller on weaker ones. SHOP got bigger than SPOT because better setup.",
+      "category": "position_sizing",
+      "confidence": "explicit"
+    },
+    {
+      "rule_text": "Bitcoin had 10-20 bagger moves that never closed below the 10-day moving average. Same trailing stop method works on crypto.",
+      "category": "exit",
+      "confidence": "explicit"
+    }
+  ],
+  "setups_described": [
+    {
+      "setup_type": "breakout",
+      "description": "Stair-step pattern applicable to all asset classes including crypto. Stock/crypto makes a move, goes sideways finding support on rising 10/20/50 day MAs, gets tight, breaks out.",
+      "entry_criteria": "Buy at exact moment next stair step higher is forming - when price breaks out of tight consolidation near rising MAs",
+      "exit_criteria": "Stop below range. Trail with 10-day MA (high ADR) or 20-day MA (low ADR). Sell 1/3 to 1/2 on day 3-5.",
+      "keywords": [
+        "stair step",
+        "higher lows",
+        "tightness",
+        "moving averages",
+        "range breakout",
+        "works on all asset classes"
+      ]
+    },
+    {
+      "setup_type": "crypto_breakout",
+      "description": "Same breakout patterns from stocks applied to Bitcoin and Ethereum. Historical examples from 2012-2020 showing identical setups.",
+      "entry_criteria": "Crypto makes big move, finds support on 10/20/50 day MAs, builds tight range with higher lows, breaks out",
+      "exit_criteria": "Trail with 10-day moving average. Never closed below 10-day on some massive moves (10-20 baggers).",
+      "keywords": [
+        "bitcoin",
+        "ethereum",
+        "crypto",
+        "10 day trailing stop",
+        "stair step",
+        "same patterns as stocks"
+      ]
+    }
+  ],
+  "quantitative_criteria": [
+    {
+      "setup_type": "pre_market_scan",
+      "metric": "dollar_volume",
+      "threshold": "10000000",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "pre_market_scan",
+      "metric": "daily_move_percent",
+      "threshold": "7",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "trailing_stop_high_adr",
+      "metric": "adr_percent",
+      "threshold": "5-6",
+      "operator": "min",
+      "direction": "minimum"
+    },
+    {
+      "setup_type": "trailing_stop_low_adr",
+      "metric": "adr_percent",
+      "threshold": "5",
+      "operator": "max",
+      "direction": "maximum"
+    }
+  ],
+  "trade_examples": [
+    {
+      "ticker": "TWTR",
+      "setup_type": "flag_pattern",
+      "direction": "long",
+      "outcome": "still_holding",
+      "lesson": "100k shares, biggest position. Relentlessly building higher lows. Subscription model catalyst. Reminds of 2018 pattern that went 40-45% in weeks."
+    },
+    {
+      "ticker": "SHOP",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "loss",
+      "lesson": "70k loss but stock still intact on daily. If it goes sideways tomorrow, could be 5-star setup again. Leaders pull back then buyers come in."
+    },
+    {
+      "ticker": "BTC",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "Historical Bitcoin analysis: multiple 5-star breakout setups over years using exact same patterns as stocks. 10-20 bagger moves with 10-day trailing stop."
+    },
+    {
+      "ticker": "ETH",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "5-star setup on Ethereum: surfing 20 day, higher lows, tight range, breakout. Doubled in couple weeks. Same setups as stocks."
+    },
+    {
+      "ticker": "WKHS",
+      "setup_type": "breakout",
+      "direction": "long",
+      "outcome": "unknown",
+      "lesson": "Solid 2-month base with higher lows is a proper setup. Contrast with OSTK which is extended with no base - no edge. Must identify the difference."
+    },
+    {
+      "ticker": "JD",
+      "setup_type": "episodic_pivot",
+      "direction": "long",
+      "outcome": "win",
+      "lesson": "5-star earnings breakout of slower stock. Use 20-day trailing stop for lower ADR. Slower stocks need more sideways time before setup."
+    }
+  ],
+  "market_regime_notes": "Tough swing trading market. High breakout failure rate but some names working well. SHOP/SPOT/SC failed but JD/TWTR/W/BE working. Airlines/cruise lines keep having brief strength then fading. Key is patience and taking 5-star setups only. The market will tell you when it's ready through follow-through on breakouts.",
+  "key_quotes": [
+    "Momentum strategies work in every market, every asset class, and have for 200 years.",
+    "Your win rate can be 25%. The key is small losers, big winners. One monster trade pays back 50 losers.",
+    "Ignore head and shoulders completely. 95% fail. Focus on flags and channels. Anyone says head and shoulders, think of the shampoo.",
+    "Stocks move in stairs. Your job is to buy at the exact moment the next stair step higher is forming.",
+    "Day trading: SMB's best trader makes 300k per year after 20 years. If you've been trading 20 years you should make 300k a week not per year."
+  ],
+  "video_date": "2020-08-19",
+  "video_title": "Crypto setups special! -Swing Trading School about 65 minutes in",
+  "recap_num": 178
+}
