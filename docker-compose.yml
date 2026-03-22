@@ -2,6 +2,9 @@ services:
   qullamaggie-mcp:
     build: .
     image: qullamaggie-mcp:latest
-    stdin_open: true
+    command: ["python", "server.py", "--transport", "streamable-http"]
+    ports:
+      - "9871:9871"
     volumes:
       - ./knowledge:/app/knowledge:ro
+    restart: unless-stopped

@@ -47,7 +47,49 @@ Sources: 360 YouTube transcripts (speech-to-text) + 77 stream-only recaps from [
 
 ## Installation
 
-### Option A — Docker (recommended)
+### Option A — HTTP server via Docker Compose (recommended)
+
+Runs as a persistent daemon accessible from any device on your network or Tailscale tailnet.
+
+```bash
+git clone https://github.com/peterdmv/qullamaggie-mcp.git
+cd qullamaggie-mcp
+docker compose up -d
+```
+
+The server listens on port `9871`. MCP endpoint: `http://<host-ip>:9871/mcp`
+
+Connect from **Claude Code** (`.mcp.json`):
+
+```json
+{
+  "mcpServers": {
+    "qullamaggie": {
+      "type": "streamable-http",
+      "url": "http://localhost:9871/mcp"
+    }
+  }
+}
+```
+
+Connect from **Claude Desktop** (`%APPDATA%\Claude\claude_desktop_config.json` on Windows):
+
+```json
+{
+  "mcpServers": {
+    "qullamaggie": {
+      "type": "streamable-http",
+      "url": "http://<host-ip>:9871/mcp"
+    }
+  }
+}
+```
+
+Connect from **claude.ai web**: Settings → Connectors → Add custom connector → `http://<host-ip>:9871/mcp`
+
+### Option B — Stdio via Docker (local only)
+
+One-shot container, launched on demand by the MCP client. No port exposed.
 
 ```bash
 git clone https://github.com/peterdmv/qullamaggie-mcp.git
@@ -55,7 +97,7 @@ cd qullamaggie-mcp
 docker build -t qullamaggie-mcp:latest .
 ```
 
-Register in Claude Code (`~/.claude/claude_desktop_config.json` or `.mcp.json`):
+Register in Claude Code (`.mcp.json`):
 
 ```json
 {
@@ -68,7 +110,7 @@ Register in Claude Code (`~/.claude/claude_desktop_config.json` or `.mcp.json`):
 }
 ```
 
-### Option B — Run directly with uv
+### Option C — Run directly with uv
 
 ```bash
 git clone https://github.com/peterdmv/qullamaggie-mcp.git
@@ -88,6 +130,10 @@ Register:
   }
 }
 ```
+
+### Tailscale
+
+If your server is on a [Tailscale](https://tailscale.com) tailnet, replace `<host-ip>` with the server's Tailscale IP (e.g. `100.x.x.x`) or its MagicDNS hostname. All tailnet peers can then connect to the same server instance.
 
 ---
 
